@@ -1,0 +1,109 @@
+/* The palette, type, and layout follow the reference site's academic theme. */
+:root {
+  --paper: #faf9f6;
+  --panel: #fff;
+  --ink: #1d2230;
+  --muted: #5b6170;
+  --line: #e4e1d9;
+  --soft: #f2efe9;
+  --crimson: #8c0b42;
+  --crimson-dark: #6a0832;
+  --accent: #2f5d8a;
+  --radius: 10px;
+  --serif: "Newsreader", Georgia, "Times New Roman", serif;
+  --sans: "IBM Plex Sans", system-ui, "Segoe UI", sans-serif;
+  --mono: "IBM Plex Mono", Consolas, monospace;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--paper); color: var(--ink); font: 16.5px/1.65 var(--sans); }
+a { color: var(--crimson); text-underline-offset: 3px; }
+a:hover { color: var(--crimson-dark); }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+[id] { scroll-margin-top: 1rem; }
+.wrap { max-width: 1100px; margin-inline: auto; padding-inline: 20px; }
+.skip { position: absolute; left: 10px; top: 10px; padding: 6px 12px; background: var(--panel); z-index: 2; }
+.skip:not(:focus) { clip-path: inset(50%); }
+.nmsu-band { background: var(--crimson); color: var(--panel); }
+.unit { display: flex; flex-direction: column; justify-content: center; min-height: 64px; padding-block: 10px; font-size: .95rem; line-height: 1.35; }
+.unit strong { font-weight: 600; }
+.unit a { color: inherit; text-decoration: none; }
+.unit a:hover { text-decoration: underline; }
+.unit a:focus-visible { outline-color: currentColor; }
+.sitebar { background: var(--panel); border-bottom: 1px solid var(--line); }
+.sitebar .wrap { display: flex; align-items: center; justify-content: space-between; gap: 8px 16px; min-height: 60px; flex-wrap: wrap; padding-block: 8px; }
+.brand { font: 600 1.6rem var(--serif); color: var(--ink); text-decoration: none; }
+.nav { display: flex; flex-wrap: wrap; gap: 2px; margin: 0; padding: 0; list-style: none; }
+.nav a { display: block; padding: 8px 10px; border-radius: 7px; color: var(--ink); font-size: .94rem; text-decoration: none; }
+.nav a:hover { background: var(--soft); }
+.nav a[aria-current] { color: var(--crimson); background: #f7ecf0; font-weight: 600; }
+
+.hero, .pagehead { border-bottom: 1px solid var(--line); }
+.hero { padding: 54px 0; background: var(--panel); }
+.pagehead { padding: 46px 0 26px; background: linear-gradient(180deg, var(--panel), var(--paper)); }
+.eyebrow { margin-bottom: 8px; color: var(--crimson); font-size: .76rem; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; }
+h1, h2 { font-family: var(--serif); font-weight: 600; line-height: 1.15; }
+h1 { margin: 0 0 10px; font-size: clamp(2rem, 4.4vw, 2.8rem); letter-spacing: -.01em; }
+.hero h1 { font-size: clamp(2.2rem, 5vw, 3.3rem); }
+.hero p, .pagehead p { max-width: 46rem; margin: 0; color: var(--muted); font-size: 1.1rem; }
+.btns { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 22px; }
+.btn { display: inline-block; padding: 9px 17px; border: 1px solid var(--crimson); border-radius: 8px; font-weight: 600; text-decoration: none; }
+.primary { background: var(--crimson); color: var(--panel); }
+.primary:hover { background: var(--crimson-dark); color: var(--panel); }
+.ghost:hover { background: #f7ecf0; }
+
+.page-body { padding-block: 34px 60px; }
+h2 { margin: 2rem 0 .7rem; font-size: 1.75rem; }
+h3 { margin: 1.6rem 0 .4rem; font-size: 1.12rem; }
+p, ul, ol { margin: 0 0 1rem; }
+h2:first-child, h3:first-child { margin-top: 0; }
+.prose { max-width: 48rem; min-width: 0; overflow-wrap: break-word; }
+.grid { display: grid; gap: 18px; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.grid.three { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.card { padding: 20px 22px; background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); }
+.card h3 { margin-top: 0; }
+.card h2 { margin-top: 0; font-size: 1.4rem; }
+.card p:last-child { margin-bottom: 0; }
+.tag { margin-bottom: 5px; color: var(--accent); font-size: .77rem; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.backlink { font-size: .93rem; }
+.docs { display: grid; grid-template-columns: 210px minmax(0, 1fr); gap: 40px; }
+.toc { align-self: start; position: sticky; top: 1rem; font-size: .93rem; }
+.toc strong { display: block; color: var(--muted); font-size: .76rem; letter-spacing: .1em; text-transform: uppercase; }
+.toc ul { margin: 8px 0 0; padding: 0; list-style: none; }
+.toc a { display: block; padding: 4px 0 4px 10px; border-left: 2px solid var(--line); color: var(--ink); text-decoration: none; }
+.toc .h3 a { padding-left: 22px; }
+.toc a:hover { border-color: var(--crimson); color: var(--crimson); }
+.lecture-nav { display: flex; flex-wrap: wrap; gap: 8px 24px; margin-top: 30px; padding-top: 16px; border-top: 1px solid var(--line); }
+code, output { font-family: var(--mono); }
+code { padding: 1px 4px; background: var(--soft); border-radius: 4px; }
+pre { overflow: auto; padding: 14px; background: var(--soft); border-radius: var(--radius); }
+pre code { padding: 0; }
+img { max-width: 100%; height: auto; }
+.math.block { overflow-x: auto; }
+.prose table { display: block; max-width: 100%; overflow-x: auto; border-collapse: collapse; }
+.prose td, .prose th { padding: 6px 12px; border: 1px solid var(--line); text-align: left; }
+
+.demo { max-width: 48rem; margin-bottom: 24px; }
+.controls { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px 24px; }
+.controls label { font-weight: 600; }
+.controls input { display: block; width: 100%; margin: 8px 0 12px; accent-color: var(--crimson); }
+.readout { margin: 10px 0 0; }
+.readout output { color: var(--crimson); font-weight: 600; }
+.demo figure { margin: 12px 0 0; }
+.demo canvas:not([hidden]) { display: block; width: 100%; height: 290px; }
+.demo figcaption { color: var(--muted); font-size: .9rem; }
+.sitefoot { padding-block: 26px 32px; border-top: 4px solid var(--crimson); background: var(--panel); color: var(--muted); font-size: .92rem; }
+.sitefoot .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 16px; }
+.sitefoot strong { color: var(--ink); }
+
+@media (max-width: 860px) {
+  .grid.three { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .docs { grid-template-columns: minmax(0, 1fr); gap: 24px; }
+  .toc { position: static; padding: 14px; background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); }
+}
+@media (max-width: 560px) {
+  .wrap { padding-inline: 16px; }
+  .hero { padding-block: 36px; }
+  .pagehead { padding-block: 32px 22px; }
+  .nav a { padding: 7px 8px; }
+  .grid, .grid.three, .controls { grid-template-columns: minmax(0, 1fr); }
+}

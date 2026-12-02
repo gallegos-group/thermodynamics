@@ -1,0 +1,29 @@
+<!-- Ideal-gas isotherms | Investigate how temperature and volume determine the pressure of one mole of an ideal gas. -->
+<p class="backlink"><a href="index.html">← Computational Laboratory</a></p>
+<div class="card demo" id="ideal-gas">
+  <h2>Pressure–volume curve</h2>
+  <p>Adjust temperature to change the curve. Adjust volume to move the marked point along it.</p>
+  <div class="controls">
+    <label for="temperature">Temperature <span aria-hidden="true"><span id="temperature-value">300</span> K</span>
+      <input id="temperature" type="range" min="200" max="600" step="5" value="300" disabled>
+    </label>
+    <label for="volume">Volume <span aria-hidden="true"><span id="volume-value">10.0</span> L</span>
+      <input id="volume" type="range" min="5" max="25" step="0.5" value="10" disabled>
+    </label>
+  </div>
+  <p class="readout">Pressure <output for="temperature volume" id="pressure">249.4 kPa</output></p>
+  <figure>
+    <canvas id="isotherm" role="img" aria-label="Pressure falls as volume increases at fixed temperature. A point marks the selected volume and pressure." hidden></canvas>
+    <figcaption>The isotherm follows <var>P</var> = <var>nRT</var>/<var>V</var>, with <var>n</var> = 1 mol.</figcaption>
+  </figure>
+  <noscript><p>Enable JavaScript to adjust the inputs, or use the Python calculation below.</p></noscript>
+</div>
+<div class="prose">
+  <h2>Try it</h2>
+  <p>At 300 K, compare the pressures at 10 L and 20 L. Then hold the volume at 10 L and double the temperature. How does the pressure respond in each case?</p>
+  <ul>
+    <li><a href="{{root}}lectures/01-ideal-gas.html">Read the derivation</a></li>
+    <li><a href="{{root}}downloads/ideal_gas.py" download>Download the Python calculation (.py)</a></li>
+  </ul>
+</div>
+<script defer src="{{root}}assets/js/ideal-gas.js"></script>
