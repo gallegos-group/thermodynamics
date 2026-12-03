@@ -14,13 +14,15 @@ The owner accepted the S001 local foundation checkpoint on December 3, 2026. The
 | S001 | **Accepted locally.** Corrected the Otto zero-throughput readout for decimal controls and added an explicit four-suite numerical runner. The local build generates 100 pages. All four numerical suites and three built-site tests pass. The external closeout report records browser coverage and the outstanding-issues register records residual work. |
 | R004-A | Independent-learning architecture implemented in `9fd7f88`. Four pilots and two migrated compression resources use the shared [authoring format](learning-authoring.md). Included in the successful B1 Pages deployment. |
 | R004-B1 | Ten probability and statistical equilibrium problems implemented in `1d7f527` and verified locally. The [Pages workflow](https://github.com/gallegos-group/thermodynamics/actions/runs/47119953929) succeeded for that commit, and a newly deployed problem returned HTTP 200 with its expected title. |
-| R004-B2 | Ten entropy and thermal equilibrium problems implemented and verified locally. Four pilots, two compression resources, and all ten B1 problems remain available. Owner acceptance and deployment verification are pending. |
-| R004-B3 | Ten canonical statistics and thermal response problems implemented and verified locally. The existing pilots, compression resources, B1 and B2 are preserved. Owner acceptance and deployment verification are pending. |
-| R004-B4 | Ten information and variational principles problems implemented and verified locally using the shared learning architecture. The pilots, compression resources, and all B1–B3 problems are preserved. Owner acceptance and deployment verification are pending. |
+| R004-B2 | Ten entropy and thermal equilibrium problems implemented in `bb3595f` and verified locally. Included in the successful B4 Pages deployment, with a public problem checked. |
+| R004-B3 | Ten canonical statistics and thermal response problems implemented in `b87d8d0` and verified locally. Included in the successful B4 Pages deployment, with a public problem checked. |
+| R004-B4 | Ten information and variational principles problems implemented and verified locally in `7851296`. The [Pages workflow](https://github.com/gallegos-group/thermodynamics/actions/runs/47141204269) succeeded for that commit, and public problems from B2, B3, and B4 returned HTTP 200. |
+| R004-B5 | Ten work, heat, and thermodynamic processes problems implemented and verified locally through the shared learning architecture. The pilots, compression resources, and B1–B4 are preserved. Deployment verification is pending. |
+| R004-B6 | Ten thermodynamic cycles, laws, and kinetics problems implemented and verified locally. All 60 proposed B-series problems have individual sources and generated pages. The four R004-A pilots and two migrated compression resources bring the learning inventory to 66. B1–B4 have verified deployments. B5 and B6 are locally verified, with owner acceptance and deployment verification pending. |
 
 ## Future work
 
 - A bounded R003 shared accessibility and fallback package is the next candidate. Verify control units and stable readouts with assistive technology, inspect playback on narrow screens, and pilot static predictions in selected labs.
-- R004-B5 and later problem collections and R005 navigation and experience are future packages.
+- R005 navigation and experience remains a future package.
 - C005 molecular phase space and ideal gases needs verified foundations or owner-accepted blockers, stable build and navigation, coherent existing labs, and an agreed educational roadmap. The owner decides when to resume.
 - Benchmark heading-anchor maintenance, search payload, registry growth and experiment loading when there is measurable friction.
