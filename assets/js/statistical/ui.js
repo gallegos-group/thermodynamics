@@ -119,7 +119,8 @@ export function chart(element, title, description) {
     context.scale(scale, scale);
     context.font = "12px system-ui, sans-serif";
     const {
-      series, xLabel, yLabel, domain, marks = [], band, selected, yMax, yMin = 0, xTicks
+      series, xLabel, yLabel, domain, marks = [], band, selected, yMax, yMin = 0, xTicks, yTicks,
+      xFormat = number, yFormat
     } = data;
     const [min, max] = domain;
     const peak = yMax ?? (Math.max(0, ...series.flatMap(item => item.points.map(point => point[1]))) || 1);
@@ -136,10 +137,10 @@ export function chart(element, title, description) {
     }
     context.textAlign = "right";
     context.textBaseline = "middle";
-    for (const value of ticks(yMin, peak)) {
+    for (const value of yTicks ?? ticks(yMin, peak)) {
       context.fillStyle = "#424958";
       const text = value > 0 && (value >= 1e5 || value < 0.001) ? tickValue.format(value) : number(value);
-      context.fillText(text, left - 6, y(value));
+      context.fillText(yFormat ? yFormat(value) : text, left - 6, y(value));
       context.strokeStyle = "#e4e1d9";
       context.beginPath();
       context.moveTo(left, y(value));
@@ -150,7 +151,7 @@ export function chart(element, title, description) {
     context.strokeRect(left, top, right - left, bottom - top);
     context.textAlign = "center";
     for (const value of xTicks ?? ticks(min, max)) {
-      context.fillText(number(value), x(value), bottom + 13);
+      context.fillText(xFormat(value), x(value), bottom + 13);
     }
     context.fillText(xLabel, (left + right) / 2, height - 9);
     context.textAlign = "left";

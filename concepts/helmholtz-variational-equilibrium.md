@@ -1,0 +1,65 @@
+<!-- Helmholtz free energy and variational equilibrium | Derive the canonical variational principle and its sign qualifications from relative entropy. -->
+## 5. Why Helmholtz free energy governs equilibrium
+
+For a fixed Hamiltonian in contact with a reservoir at fixed finite inverse temperature $\beta$, the canonical distribution is $q_i=e^{-\beta E_i}/Z$. For an arbitrary normalized trial distribution $p$, define
+
+$$
+U[p]=\sum_i p_i E_i,\qquad S[p]=-k_B\sum_i p_i\ln p_i,
+$$
+$$
+F_T[p]=U[p]-TS[p].
+$$
+
+The temperature here is the reservoir temperature, not a temperature assigned to an arbitrary nonequilibrium trial distribution. From $\ln q_i=-\beta E_i-\ln Z$,
+
+$$
+D(p\Vert q)=-S[p]/k_B+\beta U[p]+\ln Z.
+$$
+
+The equilibrium free energy is $F_{\rm eq}=-k_BT\ln Z$ from Package 002. At finite nonzero $T$,
+
+$$
+F_T[p]-F_{\rm eq}=k_BT D(p\Vert q).
+$$
+
+For positive $T$, Gibbs' inequality proves a unique global minimum at the equilibrium distribution. This is a variational principle on probability distributions at fixed spectrum, temperature, volume and particle number where applicable. It is not yet a statement about maximum work or monotonic relaxation under arbitrary dynamics.
+
+### The physical reservoir interpretation
+
+For an energy-conserving composite with weak coupling, changing a system's mean energy by $\Delta U$ changes the reservoir's energy by $-\Delta U$. For a large reservoir of essentially constant $T$, its thermodynamic entropy change is approximately $-\Delta U/T$. In a description where system and reservoir entropy can be added (neglect mutual information changes),
+
+$$
+\Delta S_{\rm total}\simeq\Delta S-\Delta U/T=-\Delta F_T/T.
+$$
+
+At positive temperature the tendency toward greater total entropy is the tendency toward lower system free energy. The exact canonical KL identity above does not require this approximate entropy accounting. The [reservoir construction](finite-reservoir-and-canonical-ensemble.html#10-counting-the-environment-for-a-specified-microstate) gives the physical reason to use the canonical reference in the first place.
+
+### Single two-state unit
+
+For excited-state trial probability $x$, $U=\epsilon x$, $S=-k_B[x\ln x+(1-x)\ln(1-x)]$, and
+
+$$
+F_T(x)=\epsilon x+k_BT[x\ln x+(1-x)\ln(1-x)].
+$$
+
+At positive temperature, energy favors the lower state and the entropy term favors a broad distribution. Differentiate:
+
+$$
+F_T'(x)=\epsilon+k_BT\ln[x/(1-x)],\qquad F_T''(x)=\frac{k_BT}{x(1-x)}.
+$$
+
+The stationary probability is $x_{\rm eq}=1/(1+e^{\beta\epsilon})$. Positive curvature proves the minimum. Low positive temperature favors the lower state; high temperature approaches equal populations. Compare these two contributions in the free-energy landscape.
+
+{{experiment:free-energy-landscape}}
+
+### Negative and infinite temperatures (short qualification)
+
+For a bounded finite spectrum, negative $T$ reverses the sign of $k_BT D$, so equilibrium maximizes $F_T[p]$ rather than minimizing it. The dimensionless functional
+
+$$
+\Phi_\beta[p]=\beta U[p]-S[p]/k_B
+$$
+
+obeys $\Phi_\beta[p]+\ln Z=D(p\Vert q)\ge0$ at any finite $\beta$, including zero. Thus it always has a unique minimum for the finite canonical model. At $\beta=0$ it is just negative dimensionless entropy; the temperature representation is singular. Negative temperature requires an appropriate bounded spectrum and realizable thermal constraints. The generalized mode of the experiment shows the dimensionless functional across both signs of inverse temperature.
+
+[Previous: Statistical information and correlated fluctuations](information-and-correlated-fluctuations.html)

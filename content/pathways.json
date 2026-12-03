@@ -1,7 +1,7 @@
 {
   "statistical-foundations": {
     "title": "From microscopic uncertainty to statistical equilibrium",
-    "objective": "Develop macroscopic predictability from counting, add physical constraints, and compare equilibrium predictions with stochastic energy exchange. Continue through entropy, temperature, and canonical statistics to the Helmholtz identity.",
+    "objective": "Develop macroscopic predictability from counting, add physical constraints, and compare equilibrium predictions with stochastic energy exchange. Continue through entropy, temperature, and canonical statistics to the Helmholtz identity. Then use maximum entropy and relative entropy to justify canonical Helmholtz equilibrium.",
     "prerequisites": "The development starts with labeled coins. Familiarity with algebra and derivatives helps when comparing energy allocations.",
     "steps": [
       {
@@ -93,6 +93,32 @@
         "prompt": "Generalize entropy to unequal probabilities and derive the canonical free-energy identity.",
         "excursions": [
           "gibbs-entropy"
+        ]
+      },
+      {
+        "id": "maximum-entropy-and-conjugate-variables",
+        "resource": "maximum-entropy-and-conjugate-variables",
+        "prompt": "Find the probability distribution that maximizes entropy at specified mean energy, and interpret the multiplier.",
+        "excursions": [
+          "constrained-probability-landscape",
+          "mean-energy-and-inverse-temperature"
+        ]
+      },
+      {
+        "id": "information-and-correlated-fluctuations",
+        "resource": "information-and-correlated-fluctuations",
+        "prompt": "Use relative entropy to distinguish statistical preparations and connect correlations to energy fluctuations.",
+        "excursions": [
+          "joint-correlations-and-entropy",
+          "collective-fluctuations"
+        ]
+      },
+      {
+        "id": "helmholtz-variational-equilibrium",
+        "resource": "helmholtz-variational-equilibrium",
+        "prompt": "Derive the canonical variational principle and its sign qualifications from relative entropy.",
+        "excursions": [
+          "free-energy-landscape"
         ]
       }
     ]

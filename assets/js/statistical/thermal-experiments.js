@@ -22,14 +22,21 @@ export function makeLab(root, specification) {
     + plots.map(() => "<figure></figure>").join("") + '<div class="thermal-data"></div>';
   const form = root.querySelector("form");
   const figures = [...root.querySelectorAll("figure")];
-  const charts = plots.map(([title, description], i) => chart(figures[i], title, description));
+  const charts = plots.map(([title, description, draw = chart], i) => draw(figures[i], title, description));
   const report = table(root.querySelector(".thermal-data"), "Numerical plot data", headings);
+  const inputs = [...form.elements].filter(input => input.name);
+  const precisePresets = new Map();
+  const read = () => Object.fromEntries(inputs.map(input =>
+    [input.name, input.type === "select-one" ? input.value : precisePresets.get(input) ?? input.valueAsNumber]));
   const update = () => {
-    const values = Object.fromEntries([...form.elements].filter(input => input.name).map(input => {
-      if (input.type === "range") setValue(root, input, number(input.valueAsNumber));
-      return [input.name, input.type === "select-one" ? input.value : input.valueAsNumber];
-    }));
+    const values = read();
+    for (const input of inputs) {
+      if (input.type === "range") setValue(root, input, number(values[input.name]));
+    }
     const result = evaluate(values);
+    if (result.activeControls) {
+      for (const input of inputs) input.closest("label").hidden = !result.activeControls.includes(input.name);
+    }
     stats(root.querySelector(".experiment-stats"), result.stats.map(([label, value]) =>
       [label, typeof value === "number" ? number(value) : value]));
     systems(root.querySelector(".state-systems"), result.systems || []);
@@ -37,13 +44,25 @@ export function makeLab(root, specification) {
     result.plots.forEach((data, i) => charts[i](data));
     report(() => formatRows(result.rows));
   };
-  form.addEventListener("input", update);
+  form.addEventListener("input", event => {
+    precisePresets.delete(event.target);
+    update();
+  });
   form.addEventListener("submit", event => event.preventDefault());
-  form.addEventListener("reset", () => requestAnimationFrame(update));
+  form.addEventListener("reset", () => {
+    precisePresets.clear();
+    requestAnimationFrame(update);
+  });
   for (const button of form.querySelectorAll("[data-preset]")) {
     button.addEventListener("click", () => {
-      const [, values] = presets[Number(button.dataset.preset)];
-      for (const [name, value] of Object.entries(values)) form.elements[name].value = value;
+      const [, operation] = presets[Number(button.dataset.preset)];
+      const values = typeof operation === "function" ? operation(read()) : operation;
+      for (const [name, value] of Object.entries(values)) {
+        const input = form.elements[name];
+        input.value = value;
+        // Range controls can round programmatic values on assignment, even with step="any".
+        if (input.type === "range" && input.step === "any") precisePresets.set(input, value);
+      }
       update();
     });
   }

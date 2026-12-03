@@ -252,6 +252,9 @@ class Knowledge:
             "foundation_experiments": self.listing(
                 key for key, resource in self.resources.items() if resource.get("collection") == "foundations"
             ),
+            "variational_experiments": self.listing(
+                key for key, resource in self.resources.items() if resource.get("collection") == "variational"
+            ),
             "thermal_experiments": self.listing(
                 key for key, resource in self.resources.items() if resource.get("collection") == "thermal"
             ),

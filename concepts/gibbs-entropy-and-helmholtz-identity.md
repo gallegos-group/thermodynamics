@@ -76,3 +76,5 @@ For our two-state model it also gives $S/Nk_B=h(x)$ exactly in the canonical ens
 The combination $U-TS$ has emerged without introducing classical work or Legendre transformations. It will become the Helmholtz free energy. A variational interpretation requires care about the sign of temperature. The next question is why this combination governs equilibrium when a system can exchange energy with a reservoir. We will investigate arbitrary trial probability distributions and the entropy of the surroundings, then establish the appropriate variational principle and its temperature-sign qualifications. That is the next package, not the present one.
 
 [Previous: Partition functions and thermal response](partition-function-and-thermal-response.html)
+
+[Continue: Maximum entropy and conjugate variables](maximum-entropy-and-conjugate-variables.html)

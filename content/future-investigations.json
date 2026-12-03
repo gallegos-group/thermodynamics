@@ -1,0 +1,80 @@
+[
+  {
+    "id": "large-deviations",
+    "title": "Large-deviation theory",
+    "concepts": [
+      "counting-and-fluctuations",
+      "relative-entropy",
+      "ensemble-equivalence"
+    ],
+    "motivation": "Explain exponential suppression of macroscopic fluctuations and its relation to free-energy landscapes.",
+    "scope": "Start from binomial population probabilities and connect rate functions to relative entropy at large size.",
+    "status": "deferred"
+  },
+  {
+    "id": "cumulants",
+    "title": "Higher-order cumulants",
+    "concepts": [
+      "partition-function-and-thermal-response",
+      "constraint-covariance"
+    ],
+    "motivation": "Characterize leading departures from Gaussian fluctuations and connect them to higher derivatives of log Z.",
+    "scope": "Develop physically relevant third and fourth energy cumulants and their response interpretation.",
+    "status": "deferred"
+  },
+  {
+    "id": "advanced-inference",
+    "title": "Advanced statistical inference",
+    "concepts": [
+      "mean-energy-constraint",
+      "relative-entropy"
+    ],
+    "motivation": "Clarify physically meaningful uses of reference measures and inference beyond a finite discrete support.",
+    "scope": "Investigate information projections and continuous entropy only where a thermodynamic application motivates them.",
+    "status": "deferred"
+  },
+  {
+    "id": "generalized-gibbs",
+    "title": "Generalized Gibbs ensembles",
+    "concepts": [
+      "constraint-covariance",
+      "dynamical-accessibility"
+    ],
+    "motivation": "Understand restricted equilibration when additional conservation laws persist.",
+    "scope": "Develop concrete examples with extra invariants when they are needed to describe the equilibrium constraints.",
+    "status": "deferred"
+  },
+  {
+    "id": "reversibility",
+    "title": "Microscopic reversibility and recurrence",
+    "concepts": [
+      "entropy-and-statistical-irreversibility",
+      "dynamical-accessibility"
+    ],
+    "motivation": "Reconcile reversible microscopic laws and recurrence with statistically favored macroscopic behavior.",
+    "scope": "Compare prepared initial conditions, Loschmidt reversal, mixing and recurrence in reversible models.",
+    "status": "deferred"
+  },
+  {
+    "id": "fluctuation-theorems",
+    "title": "Fluctuation theorems and stochastic thermodynamics",
+    "concepts": [
+      "entropy-and-statistical-irreversibility",
+      "stochastic-energy-exchange"
+    ],
+    "motivation": "Connect forward and reverse path probabilities with entropy production.",
+    "scope": "Defer to the nonequilibrium development after the thermodynamic account of work and energy exchange is in place.",
+    "status": "deferred"
+  },
+  {
+    "id": "interacting-spins",
+    "title": "Interacting two-state systems",
+    "concepts": [
+      "correlated-energy",
+      "size-and-ensemble-limits"
+    ],
+    "motivation": "Explain how interactions generate collective order, correlations, and phase transitions.",
+    "scope": "Develop an interacting spin model, including its assumptions and physically meaningful thermodynamic predictions.",
+    "status": "deferred"
+  }
+]

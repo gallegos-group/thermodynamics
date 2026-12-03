@@ -3,7 +3,8 @@
 ## Educational model
 
 - Develop permanent thermodynamic knowledge first. Build guided pathways by referencing it. Keep course and semester logistics in the course and schedule areas.
-- Follow scientific questions to the depth they require, including adjacent disciplines. Uneven topical coverage is expected during development. Choose sequence and audience depth when curating pathways, independently of the scope of the knowledge network.
+- Follow scientific questions to the depth required for a clear thermodynamic result or application. Develop adjacent mathematics when it materially advances that purpose and keep supporting excursions concise. Uneven coverage is expected. Choose audience depth independently when curating pathways.
+- Record worthwhile deferred investigations in `content/future-investigations.json`. Merge by stable ID, use existing resource IDs for concept links, and state motivation, scope, and status. A registry entry does not authorize development or publish a page.
 - Start with physical motivation and make molecular and statistical foundations explicit when they clarify the theory. Explain assumptions, approximations, units, and sign conventions. Keep mathematical arguments coherent and give readers meaningful ways to explore related theory, applications, literature, and experiments.
 - Keep the collection open to multiple theoretical routes and levels of depth. Add scientific content and curricula only at the requested scope.
 

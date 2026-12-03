@@ -4,6 +4,8 @@ An open educational resource for exploring matter, energy, and equilibrium from 
 
 Scientific investigations can grow unevenly and cross disciplinary boundaries. Develop the permanent knowledge at the depth the question requires, then curate sequences and audience-specific reading depth separately.
 
+Prioritize developments with a clear thermodynamic purpose. The source-only [Future Investigations registry](content/future-investigations.json) records deferred topics by stable ID, title, linked concept IDs, motivation, intended scope, and status. Merge overlapping requests into existing records. The registry is a development backlog and does not generate public pages.
+
 ## Build and preview on your computer
 
 From the website repository, use Python 3.10 or later. In Windows PowerShell:
@@ -49,6 +51,8 @@ For a concept with its own identity inside a substantial article, register a con
 **Statistical experiments.** A standalone lab page and a Markdown article can each use `{{experiment:resource-id}}` on its own line. Register the lab page and its exact article section under `theory` in `knowledge.json`. The build emits the same accessible component and links the two reading contexts. The implementations live in `assets/js/statistical/`. Pure counting and stochastic models are separate from rendering, and the simulation tracks attempted updates, every histogram observation, and a bounded trace.
 
 Thermal experiments use `"collection": "thermal"` in the registry. Their numerical models are in `thermal-models.js`. The isolated entropy view reuses the fixed-energy swap engine. The explicit and implicit reservoir simulations share browser playback controls while keeping their update rules and sampling statistics separate.
+
+For the maximum-entropy and free-energy numerical checks, serve the repository directory as in the subpath preview instructions. In that preview's browser console, run `await import('/tests/variational-models.mjs').then(module => module.runVariationalChecks())`. The test module is outside the published site.
 
 ## Publish to GitHub Pages
 

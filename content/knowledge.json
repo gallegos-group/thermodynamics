@@ -270,6 +270,90 @@
       "page": "lab/local-ensemble-equivalence.html",
       "theory": "ensemble-equivalence",
       "collection": "foundations"
+    },
+    "maximum-entropy-and-conjugate-variables": {
+      "kind": "concept",
+      "page": "concepts/maximum-entropy-and-conjugate-variables.html"
+    },
+    "information-and-correlated-fluctuations": {
+      "kind": "concept",
+      "page": "concepts/information-and-correlated-fluctuations.html"
+    },
+    "helmholtz-variational-equilibrium": {
+      "kind": "concept",
+      "page": "concepts/helmholtz-variational-equilibrium.html"
+    },
+    "mean-energy-constraint": {
+      "kind": "concept",
+      "page": "concepts/maximum-entropy-and-conjugate-variables.html",
+      "anchor": "1-from-incomplete-information-to-maximum-entropy",
+      "title": "Maximum entropy at fixed mean energy",
+      "description": "Distinguish a constrained expectation from the energy of an individual state."
+    },
+    "conjugate-multiplier": {
+      "kind": "concept",
+      "page": "concepts/maximum-entropy-and-conjugate-variables.html",
+      "anchor": "2-constrained-maximization-and-conjugate-variables",
+      "title": "Conjugate entropy multiplier",
+      "description": "Derive the maximum-entropy distribution and the slope of its optimized entropy."
+    },
+    "constraint-covariance": {
+      "kind": "concept",
+      "page": "concepts/maximum-entropy-and-conjugate-variables.html",
+      "anchor": "several-constraints",
+      "title": "Covariance of constrained observables",
+      "description": "Relate the curvature of the log normalizer to fluctuations of several observables."
+    },
+    "relative-entropy": {
+      "kind": "concept",
+      "page": "concepts/information-and-correlated-fluctuations.html",
+      "anchor": "3-information-and-relative-entropy-a-focused-supporting-development",
+      "title": "Relative entropy and Gibbs' inequality",
+      "description": "Compare distributions through their logarithmic probability ratio."
+    },
+    "correlated-energy": {
+      "kind": "concept",
+      "page": "concepts/information-and-correlated-fluctuations.html",
+      "anchor": "4-correlations-entropy-and-collective-fluctuations",
+      "title": "Correlations and collective energy fluctuations",
+      "description": "Separate marginal entropy, joint entropy, and additive-observable variance."
+    },
+    "variational-temperature-sign": {
+      "kind": "concept",
+      "page": "concepts/helmholtz-variational-equilibrium.html",
+      "anchor": "negative-and-infinite-temperatures-short-qualification",
+      "title": "Temperature sign in the variational principle",
+      "description": "Distinguish minimization of the dimensionless functional from the sign-dependent Helmholtz extremum."
+    },
+    "constrained-probability-landscape": {
+      "kind": "experiment",
+      "page": "lab/constrained-probability-landscape.html",
+      "theory": "mean-energy-constraint",
+      "collection": "variational"
+    },
+    "mean-energy-and-inverse-temperature": {
+      "kind": "experiment",
+      "page": "lab/mean-energy-and-inverse-temperature.html",
+      "theory": "conjugate-multiplier",
+      "collection": "variational"
+    },
+    "joint-correlations-and-entropy": {
+      "kind": "experiment",
+      "page": "lab/joint-correlations-and-entropy.html",
+      "theory": "correlated-energy",
+      "collection": "variational"
+    },
+    "collective-fluctuations": {
+      "kind": "experiment",
+      "page": "lab/collective-fluctuations.html",
+      "theory": "correlated-energy",
+      "collection": "variational"
+    },
+    "free-energy-landscape": {
+      "kind": "experiment",
+      "page": "lab/free-energy-landscape.html",
+      "theory": "helmholtz-variational-equilibrium#single-two-state-unit",
+      "collection": "variational"
     }
   },
   "browse": {
@@ -469,6 +553,83 @@
       "label": "Size dependence",
       "reverse": "Complementary limit",
       "description": "Subextensive corrections and local convergence are different finite-size questions."
+    },
+    {
+      "from": "gibbs-entropy-and-helmholtz-identity",
+      "to": "mean-energy-constraint",
+      "label": "Optional extension",
+      "reverse": "Prerequisite",
+      "description": "The entropy of a microscopic probability distribution can be optimized under physical constraints."
+    },
+    {
+      "from": "finite-reservoir-and-canonical-ensemble",
+      "to": "conjugate-multiplier",
+      "label": "Inference counterpart",
+      "reverse": "Physical justification",
+      "description": "Weak thermal contact gives a physical interpretation to the entropy multiplier."
+    },
+    {
+      "from": "microcanonical-ensemble",
+      "to": "mean-energy-constraint",
+      "label": "Complementary constraint",
+      "reverse": "Comparison",
+      "description": "Fixing an average energy permits a distribution of microscopic energies, unlike a discrete microcanonical shell."
+    },
+    {
+      "from": "partition-function-and-thermal-response",
+      "to": "constraint-covariance",
+      "label": "Optional extension",
+      "reverse": "Prerequisite",
+      "description": "The energy variance is one entry of the Hessian of a multi-observable normalizer."
+    },
+    {
+      "from": "gibbs-entropy-and-helmholtz-identity",
+      "to": "relative-entropy",
+      "label": "Optional extension",
+      "reverse": "Prerequisite",
+      "description": "Relative entropy compares arbitrary microscopic probabilities with a stated reference."
+    },
+    {
+      "from": "counting-and-fluctuations",
+      "to": "correlated-energy",
+      "label": "Optional extension",
+      "reverse": "Prerequisite",
+      "description": "Covariances can alter the concentration of an additive observable."
+    },
+    {
+      "from": "entropy-of-coarse-graining",
+      "to": "correlated-energy",
+      "label": "Complementary description",
+      "reverse": "Conditional entropy",
+      "description": "Nonadditivity of joint entropy reflects statistical dependence between constituents."
+    },
+    {
+      "from": "mean-energy-constraint",
+      "to": "relative-entropy",
+      "label": "Supporting method",
+      "reverse": "Related optimization",
+      "description": "Gibbs' inequality supplies a direct comparison between probability assignments."
+    },
+    {
+      "from": "relative-entropy",
+      "to": "helmholtz-variational-equilibrium",
+      "label": "Thermodynamic application",
+      "reverse": "Prerequisite",
+      "description": "The canonical-relative entropy gives the signed excess Helmholtz free energy."
+    },
+    {
+      "from": "gibbs-entropy-and-helmholtz-identity",
+      "to": "helmholtz-variational-equilibrium",
+      "label": "Variational extension",
+      "reverse": "Prerequisite",
+      "description": "The equilibrium Helmholtz identity normalizes the comparison with trial distributions."
+    },
+    {
+      "from": "thermal-equilibrium-and-temperature",
+      "to": "variational-temperature-sign",
+      "label": "Optional extension",
+      "reverse": "Physical conditions",
+      "description": "A bounded spectrum can support negative temperature, which reverses the Helmholtz extremum."
     }
   ],
   "associations": {
@@ -536,6 +697,19 @@
     "ensemble-equivalence": [
       "local-ensemble-equivalence",
       "finite-environment"
+    ],
+    "mean-energy-constraint": [
+      "constrained-probability-landscape"
+    ],
+    "conjugate-multiplier": [
+      "mean-energy-and-inverse-temperature"
+    ],
+    "correlated-energy": [
+      "joint-correlations-and-entropy",
+      "collective-fluctuations"
+    ],
+    "helmholtz-variational-equilibrium": [
+      "free-energy-landscape"
     ]
   }
 }
