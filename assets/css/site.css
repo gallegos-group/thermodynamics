@@ -231,3 +231,77 @@ img { max-width: 100%; height: auto; }
   .experiment-chart canvas { height: 190px; }
   .unit-grid span { width: 1.2rem; height: 1.2rem; font-size: .65rem; }
 }
+
+.people-filters:not([hidden]) {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: end;
+  gap: .75rem 1.25rem;
+}
+
+.people-filters label {
+  display: grid;
+  gap: .25rem;
+  max-width: 100%;
+}
+
+.people-filters select, .people-filters input {
+  min-height: 2.5rem;
+  max-width: 100%;
+  font: inherit;
+}
+
+.people-directory {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 24rem), 1fr));
+  gap: 1rem;
+}
+
+.person-card:not([hidden]) {
+  display: grid;
+  grid-template-columns: clamp(3rem, 13vw, 6rem) minmax(0, 1fr);
+  align-items: start;
+  gap: .9rem;
+}
+
+.history-portrait {
+  width: 100%;
+  max-width: 96px;
+  height: auto;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+}
+
+.portrait-fallback {
+  display: grid;
+  place-items: center;
+  background: var(--paper);
+  color: var(--crimson);
+}
+
+.person-categories {
+  font-size: .9rem;
+}
+
+.history-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .3rem .8rem;
+  padding: 0;
+  list-style: none;
+  font-size: .9rem;
+}
+
+.history-timeline, .history-notes {
+  margin-top: 2rem;
+}
+
+.historical-note, .reference-record {
+  padding-block: .75rem;
+  border-bottom: 1px solid var(--line);
+}
+
+.historical-note summary {
+  cursor: pointer;
+  font-weight: 600;
+}

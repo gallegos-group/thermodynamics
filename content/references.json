@@ -1,0 +1,521 @@
+{
+  "black-lectures": {
+    "authors": "Joseph Black, edited by John Robison",
+    "title": "Lectures on the Elements of Chemistry, Delivered in the University of Edinburgh",
+    "year": 1803,
+    "venue": "Edinburgh: Mundell and Son",
+    "url": "https://www.e-rara.ch/zut/content/titleinfo/5805709?lang=en",
+    "summary": "Posthumously published lectures explaining specific and latent heat.",
+    "concepts": [],
+    "type": "original",
+    "level": "Historical primary source",
+    "access": "Digitized edition"
+  },
+  "carnot-1824": {
+    "authors": "Sadi Carnot",
+    "title": "Réflexions sur la puissance motrice du feu et sur les machines propres à développer cette puissance",
+    "year": 1824,
+    "venue": "Paris: Bachelier",
+    "url": "https://www.e-rara.ch/zut/doi/10.3931/e-rara-9118",
+    "summary": "Develops the reversible-engine argument in the vocabulary of caloric theory.",
+    "concepts": [],
+    "type": "original",
+    "level": "Historical primary source",
+    "access": "Public-domain scan"
+  },
+  "clapeyron-1834": {
+    "authors": "Émile Clapeyron",
+    "title": "Mémoire sur la puissance motrice de la chaleur",
+    "year": 1834,
+    "venue": "Journal de l’École polytechnique 14, 153–190",
+    "url": "https://catalogue.bnf.fr/ark:/12148/cb40936143n",
+    "summary": "Translates Carnot’s engine analysis into graphical and algebraic form. The catalog describes a facsimile.",
+    "concepts": [],
+    "type": "original",
+    "level": "Historical primary source"
+  },
+  "mayer-1842": {
+    "authors": "Julius Robert Mayer",
+    "title": "Bemerkungen über die Kräfte der unbelebten Natur",
+    "year": 1842,
+    "venue": "Annalen der Chemie und Pharmacie 42, 233–240",
+    "url": "https://academicweb.nd.edu/~powers/ame.20231/mayer1842.pdf",
+    "summary": "Argues for conservation across transformations and estimates the mechanical equivalent of heat.",
+    "concepts": [],
+    "type": "original",
+    "level": "Historical primary source",
+    "access": "Public-domain scan"
+  },
+  "helmholtz-1847": {
+    "authors": "Hermann Helmholtz",
+    "title": "Über die Erhaltung der Kraft",
+    "year": 1847,
+    "venue": "Berlin: G. Reimer",
+    "url": "https://www.si.edu/object/siris_sil_84978",
+    "summary": "Extends conservation reasoning across mechanics, heat, electricity, and magnetism. The Smithsonian record includes a later reprint.",
+    "concepts": [],
+    "type": "original",
+    "level": "Historical primary source"
+  },
+  "joule-1850": {
+    "authors": "James Prescott Joule",
+    "title": "On the Mechanical Equivalent of Heat",
+    "year": 1850,
+    "venue": "Philosophical Transactions of the Royal Society of London 140, 61–82",
+    "url": "https://doi.org/10.1098/rstl.1850.0004",
+    "summary": "Reports calibrated comparisons of mechanical work and warming in friction experiments.",
+    "concepts": [],
+    "type": "original",
+    "level": "Historical primary source"
+  },
+  "kelvin-1848": {
+    "authors": "William Thomson",
+    "title": "On an Absolute Thermometric Scale Founded on Carnot’s Theory of the Motive Power of Heat, and Calculated from Regnault’s Observations",
+    "year": 1848,
+    "venue": "Philosophical Magazine 33, 313–317",
+    "url": "https://sites.pitt.edu/~jdnorton/teaching/2559_Therm_Stat_Mech/docs/Thomson_1848.pdf",
+    "summary": "Proposes a temperature scale independent of the thermometric substance. The 1848 construction predates the modern Kelvin scale.",
+    "concepts": [],
+    "type": "original",
+    "level": "Historical primary source",
+    "access": "Public-domain scan"
+  },
+  "kelvin-1851": {
+    "authors": "William Thomson",
+    "title": "On the Dynamical Theory of Heat, with Numerical Results Deduced from Mr Joule’s Equivalent of a Thermal Unit, and M. Regnault’s Observations on Steam",
+    "year": 1851,
+    "venue": "Transactions of the Royal Society of Edinburgh 20, 261–288",
+    "url": "https://doi.org/10.1017/S0080456800033172",
+    "summary": "Reinterprets heat-engine theory alongside the mechanical equivalence of heat.",
+    "concepts": [],
+    "type": "original",
+    "level": "Historical primary source"
+  },
+  "clausius-1850": {
+    "authors": "Rudolf Clausius",
+    "title": "Ueber die bewegende Kraft der Wärme und die Gesetze, welche sich daraus für die Wärmelehre selbst ableiten lassen",
+    "year": 1850,
+    "venue": "Annalen der Physik und Chemie 79, 368–397 and 500–524",
+    "url": "https://doi.org/10.1002/andp.18501550306",
+    "summary": "Reconciles Carnot’s engine reasoning with the conversion of heat and work. The DOI points to the first installment.",
+    "concepts": [],
+    "type": "original",
+    "level": "Historical primary source"
+  },
+  "clausius-1865": {
+    "authors": "Rudolf Clausius",
+    "title": "Ueber verschiedene für die Anwendung bequeme Formen der Hauptgleichungen der mechanischen Wärmetheorie",
+    "year": 1865,
+    "venue": "Annalen der Physik und Chemie 125, 353–400",
+    "url": "https://www.e-rara.ch/zuz/content/titleinfo/11120287",
+    "summary": "Introduces the name entropy and develops forms of the equations for reversible and irreversible change.",
+    "concepts": [],
+    "type": "original",
+    "level": "Historical primary source",
+    "access": "Public-domain scan"
+  },
+  "rankine-1859": {
+    "authors": "William John Macquorn Rankine",
+    "title": "A Manual of the Steam Engine and Other Prime Movers",
+    "year": 1859,
+    "venue": "London: Richard Griffin and Company",
+    "url": "https://books.google.com/books?id=X4LSvX1rHVQC",
+    "summary": "Connects heat-engine theory to steam engineering and the design and operation of prime movers.",
+    "concepts": [],
+    "type": "original",
+    "level": "Historical primary source",
+    "access": "Public-domain scan"
+  },
+  "otto-1877": {
+    "authors": "Nicolaus August Otto",
+    "title": "Improvement in Gas-Motor Engines",
+    "year": 1877,
+    "venue": "United States patent 194,047",
+    "url": "https://patents.google.com/patent/US194047A/en",
+    "summary": "Describes a practical gas engine with a compression stroke. It is a record of the machine behind the later idealized cycle.",
+    "concepts": [],
+    "type": "original",
+    "level": "Historical patent",
+    "access": "Open patent record"
+  },
+  "maxwell-1860": {
+    "authors": "James Clerk Maxwell",
+    "title": "Illustrations of the Dynamical Theory of Gases.—Part I. On the Motions and Collisions of Perfectly Elastic Spheres",
+    "year": 1860,
+    "venue": "Philosophical Magazine 19, 19–32",
+    "url": "https://doi.org/10.1080/14786446008642818",
+    "summary": "Introduces a probability distribution for molecular velocities in an idealized gas.",
+    "concepts": [],
+    "type": "original",
+    "level": "Historical primary source"
+  },
+  "maxwell-1871": {
+    "authors": "James Clerk Maxwell",
+    "title": "Theory of Heat",
+    "year": 1871,
+    "venue": "London: Longmans, Green, and Co.",
+    "url": "https://books.google.com/books?id=DqAAAAAAMAAJ",
+    "summary": "A historical textbook on heat, thermodynamics, and molecular theory, including the thought experiment later called Maxwell’s demon.",
+    "concepts": [],
+    "type": "original",
+    "level": "Historical primary source",
+    "access": "Public-domain scan"
+  },
+  "gibbs-graphical": {
+    "authors": "J. Willard Gibbs",
+    "title": "Graphical Methods in the Thermodynamics of Fluids",
+    "year": 1873,
+    "venue": "Transactions of the Connecticut Academy of Arts and Sciences 2, 309–342",
+    "url": "https://archiv.ub.uni-heidelberg.de/volltextserver/22435/1/gibbs.pdf",
+    "summary": "Compares choices of thermodynamic coordinates for visualizing state changes and cycles.",
+    "concepts": [],
+    "type": "original",
+    "level": "Historical primary source",
+    "access": "Open collected edition"
+  },
+  "gibbs-surfaces": {
+    "authors": "J. Willard Gibbs",
+    "title": "A Method of Geometrical Representation of the Thermodynamic Properties of Substances by Means of Surfaces",
+    "year": 1873,
+    "venue": "Transactions of the Connecticut Academy of Arts and Sciences 2, 382–404",
+    "url": "https://archiv.ub.uni-heidelberg.de/volltextserver/22435/1/gibbs.pdf",
+    "summary": "Shows how a surface in energy, entropy, and volume encodes equilibrium properties and coexistence.",
+    "concepts": [],
+    "type": "original",
+    "level": "Historical primary source",
+    "access": "Open collected edition"
+  },
+  "gibbs-equilibrium": {
+    "authors": "J. Willard Gibbs",
+    "title": "On the Equilibrium of Heterogeneous Substances",
+    "year": 1876,
+    "venue": "Transactions of the Connecticut Academy of Arts and Sciences 3, 108–248 and 343–524 (1876 and 1878)",
+    "url": "https://archiv.ub.uni-heidelberg.de/volltextserver/22435/1/gibbs.pdf",
+    "summary": "Extends equilibrium criteria to phases, composition, chemical reactions, and interfaces.",
+    "concepts": [],
+    "type": "original",
+    "level": "Advanced historical primary source",
+    "access": "Open collected edition"
+  },
+  "gibbs-1902": {
+    "authors": "J. Willard Gibbs",
+    "title": "Elementary Principles in Statistical Mechanics Developed with Especial Reference to the Rational Foundation of Thermodynamics",
+    "year": 1902,
+    "venue": "New York: Charles Scribner’s Sons",
+    "url": "https://www.gutenberg.org/ebooks/50992",
+    "summary": "Develops microcanonical and canonical ensemble reasoning and the connection between distributions and thermodynamics.",
+    "concepts": [],
+    "type": "original",
+    "level": "Advanced historical textbook",
+    "access": "Public-domain ebook"
+  },
+  "boltzmann-1872": {
+    "authors": "Ludwig Boltzmann",
+    "title": "Weitere Studien über das Wärmegleichgewicht unter Gasmolekülen",
+    "year": 1872,
+    "venue": "Sitzungsberichte der Kaiserlichen Akademie der Wissenschaften, II, 66, 275–370",
+    "url": "https://galileo-unbound.blog/wp-content/uploads/2020/05/boltzmann-1872.pdf?force_download=true",
+    "summary": "Develops the gas kinetic equation and an argument for approach to equilibrium. The linked scan is from Boltzmann’s collected works.",
+    "concepts": [],
+    "type": "original",
+    "level": "Historical primary source",
+    "access": "Public-domain collected edition"
+  },
+  "boltzmann-1877": {
+    "authors": "Ludwig Boltzmann",
+    "title": "Über die Beziehung zwischen dem zweiten Hauptsatze der mechanischen Wärmetheorie und der Wahrscheinlichkeitsrechnung respective den Sätzen über das Wärmegleichgewicht",
+    "year": 1877,
+    "venue": "Sitzungsberichte der Kaiserlichen Akademie der Wissenschaften, II, 76, 373–435",
+    "url": "https://doi.org/10.3390/e17041971",
+    "summary": "Relates equilibrium to the number of microscopic arrangements. The DOI is for Kim Sharp and Franz Matschinsky’s 2015 English translation.",
+    "concepts": [],
+    "type": "original",
+    "level": "Historical primary source",
+    "access": "Open English translation"
+  },
+  "helmholtz-1882": {
+    "authors": "Hermann von Helmholtz",
+    "title": "Die Thermodynamik chemischer Vorgänge",
+    "year": 1882,
+    "venue": "Sitzungsberichte der Königlich Preussischen Akademie der Wissenschaften zu Berlin, 22–39",
+    "url": "https://mwg-digital.badw.de/de/band-i-7/editorische-einleitung/",
+    "summary": "Distinguishes energy from the part available for work in an isothermal setting. The linked historical edition provides context.",
+    "concepts": [],
+    "type": "original",
+    "level": "Historical primary source"
+  },
+  "planck-1900": {
+    "authors": "Max Planck",
+    "title": "Zur Theorie des Gesetzes der Energieverteilung im Normalspectrum",
+    "year": 1900,
+    "venue": "Verhandlungen der Deutschen Physikalischen Gesellschaft 2, 237–245",
+    "url": "https://www.ub.edu/hcub/hfq/sites/default/files/planck_1900_deduccio%281%29.pdf",
+    "summary": "Uses discrete energy elements in the statistical derivation of the thermal radiation law.",
+    "concepts": [],
+    "type": "original",
+    "level": "Historical primary source",
+    "access": "English translation"
+  },
+  "nernst-lecture": {
+    "authors": "Walther Nernst",
+    "title": "Studies on the Specific Heat of Substances at Low Temperatures",
+    "year": 1921,
+    "venue": "Nobel Lecture, 12 December 1921",
+    "url": "https://www.nobelprize.org/prizes/chemistry/1920/nernst/lecture/",
+    "summary": "Retrospective account of the heat theorem and low-temperature calorimetry by its author.",
+    "concepts": [],
+    "type": "original",
+    "level": "Historical lecture",
+    "access": "Open transcript"
+  },
+  "shannon-1948": {
+    "authors": "Claude E. Shannon",
+    "title": "A Mathematical Theory of Communication",
+    "year": 1948,
+    "venue": "Bell System Technical Journal 27, 379–423 and 623–656",
+    "url": "https://people.math.harvard.edu/~ctm/home/text/others/shannon/entropy/entropy.pdf",
+    "summary": "Defines an entropy for uncertain symbol sources and uses it to reason about communication limits.",
+    "concepts": [],
+    "type": "original",
+    "level": "Advanced historical primary source",
+    "access": "Open scan"
+  },
+  "jaynes-1957-i": {
+    "authors": "E. T. Jaynes",
+    "title": "Information Theory and Statistical Mechanics",
+    "year": 1957,
+    "venue": "Physical Review 106, 620–630",
+    "url": "https://doi.org/10.1103/PhysRev.106.620",
+    "summary": "Derives equilibrium distributions from entropy maximization under stated constraints.",
+    "concepts": [],
+    "type": "original",
+    "level": "Historical primary source"
+  },
+  "jaynes-1957-ii": {
+    "authors": "E. T. Jaynes",
+    "title": "Information Theory and Statistical Mechanics. II",
+    "year": 1957,
+    "venue": "Physical Review 108, 171–190",
+    "url": "https://doi.org/10.1103/PhysRev.108.171",
+    "summary": "Develops the connection between constrained statistical inference and thermodynamic reasoning.",
+    "concepts": [],
+    "type": "original",
+    "level": "Historical primary source"
+  },
+  "schottky-history": {
+    "authors": "Reinhard Folk and Yurij Holovatch",
+    "title": "Schottky’s forgotten step to the Ising model",
+    "year": 2022,
+    "venue": "European Physical Journal H 47, article 9",
+    "url": "https://doi.org/10.1140/epjh/s13129-022-00041-0",
+    "summary": "Places Schottky’s equilibrium models in their historical context and leads into discrete-level heat capacity.",
+    "concepts": [
+      "partition-function-and-thermal-response"
+    ],
+    "type": "history",
+    "level": "Specialized",
+    "access": "Open access",
+    "people": [
+      "walter-schottky"
+    ]
+  },
+  "callen": {
+    "authors": "Herbert B. Callen",
+    "title": "Thermodynamics and an Introduction to Thermostatistics",
+    "year": 1985,
+    "venue": "Wiley",
+    "url": "https://www.wiley.com/en-us/-p-9780471862567",
+    "summary": "Develops equilibrium thermodynamics from postulates, then links potentials and equilibrium criteria to thermostatistics.",
+    "concepts": [
+      "equilibrium-relations-and-process-paths",
+      "helmholtz-variational-equilibrium"
+    ],
+    "type": "textbook",
+    "level": "Advanced",
+    "edition": "2nd edition",
+    "access": "Publisher or catalog record"
+  },
+  "smith-van-ness": {
+    "authors": "J. M. Smith, H. C. Van Ness, M. M. Abbott, and M. T. Swihart",
+    "title": "Introduction to Chemical Engineering Thermodynamics",
+    "year": 2022,
+    "venue": "McGraw Hill",
+    "url": "https://www.mheducation.com/highered/product/Introduction-to-Chemical-Engineering-Thermodynamics-Smith.html",
+    "summary": "Covers the laws, property evaluation, and engineering applications including cycles and chemical equilibrium.",
+    "concepts": [
+      "engines-refrigeration-and-property-diagrams",
+      "energy-and-statistical-equilibrium"
+    ],
+    "type": "textbook",
+    "level": "Introductory engineering",
+    "edition": "9th edition",
+    "access": "Publisher or catalog record"
+  },
+  "wu": {
+    "authors": "Jianzhong Wu",
+    "title": "Fundamentals and Practice in Statistical Thermodynamics",
+    "year": 2024,
+    "venue": "Wiley-VCH",
+    "url": "https://www.wiley-vch.de/en/areas-interest/engineering/fundamentals-and-practice-in-statistical-thermodynamics-978-1-394-16142-3",
+    "summary": "Connects molecular models and statistical ensembles to fluid and materials applications.",
+    "concepts": [
+      "finite-reservoir-and-canonical-ensemble",
+      "partition-function-and-thermal-response"
+    ],
+    "type": "textbook",
+    "level": "Advanced",
+    "access": "Publisher or catalog record"
+  },
+  "pathria-beale": {
+    "authors": "R. K. Pathria and Paul D. Beale",
+    "title": "Statistical Mechanics",
+    "year": 2022,
+    "venue": "Academic Press",
+    "url": "https://shop.elsevier.com/books/statistical-mechanics/pathria/978-0-08-102692-2",
+    "summary": "Provides graduate treatment of ensembles, quantum statistics, and collective behavior.",
+    "concepts": [
+      "statistical-equilibrium-foundations",
+      "size-and-ensemble-limits"
+    ],
+    "type": "textbook",
+    "level": "Advanced",
+    "edition": "4th edition",
+    "access": "Publisher or catalog record"
+  },
+  "landau-lifshitz": {
+    "authors": "L. D. Landau and E. M. Lifshitz",
+    "title": "Statistical Physics, Part 1",
+    "year": 1980,
+    "venue": "Pergamon Press",
+    "url": "https://shop.elsevier.com/books/statistical-physics/landau/978-0-08-057046-4",
+    "summary": "Develops equilibrium statistical physics with an emphasis on thermodynamic relations and fluctuations.",
+    "concepts": [
+      "counting-and-fluctuations",
+      "size-and-ensemble-limits"
+    ],
+    "type": "textbook",
+    "level": "Advanced",
+    "edition": "3rd revised edition",
+    "access": "Publisher or catalog record"
+  },
+  "hill": {
+    "authors": "Terrell L. Hill",
+    "title": "An Introduction to Statistical Thermodynamics",
+    "year": 1986,
+    "venue": "Dover Publications",
+    "url": "https://store.doverpublications.com/products/9780486130903",
+    "summary": "Develops ensembles and relates partition functions to measurable thermodynamic properties.",
+    "concepts": [
+      "finite-reservoir-and-canonical-ensemble",
+      "partition-function-and-thermal-response"
+    ],
+    "type": "textbook",
+    "level": "Advanced",
+    "edition": "Dover reprint of the 1960 edition",
+    "access": "Publisher or catalog record"
+  },
+  "mcquarrie": {
+    "authors": "Donald A. McQuarrie",
+    "title": "Statistical Thermodynamics",
+    "year": 1973,
+    "venue": "Harper & Row",
+    "url": "https://kansalliskirjasto.finna.fi/Record/helka.996166653506253",
+    "summary": "Connects molecular partition functions with thermodynamic properties.",
+    "concepts": [
+      "partition-function-and-thermal-response",
+      "ideal-gas"
+    ],
+    "type": "textbook",
+    "level": "Advanced",
+    "access": "Publisher or catalog record"
+  },
+  "laidler": {
+    "authors": "Keith J. Laidler",
+    "title": "The World of Physical Chemistry",
+    "year": 1993,
+    "venue": "Oxford University Press",
+    "url": "https://academic.oup.com/book/53178",
+    "summary": "Surveys the experimental and intellectual history of physical chemistry, including the rise of thermodynamics.",
+    "concepts": [
+      "thermodynamic-laws-and-kinetic-limits"
+    ],
+    "type": "history",
+    "level": "Historical survey"
+  },
+  "nist-webbook": {
+    "authors": "National Institute of Standards and Technology",
+    "title": "NIST Chemistry WebBook, SRD 69",
+    "year": 1997,
+    "venue": "National Institute of Standards and Technology",
+    "url": "https://webbook.nist.gov/chemistry/",
+    "summary": "Provides evaluated thermochemical and fluid property data for applying property relations to real substances.",
+    "concepts": [
+      "property-diagrams",
+      "calorimetric-entropy"
+    ],
+    "type": "data",
+    "level": "Research data",
+    "access": "Open database"
+  },
+  "schottky-1922": {
+    "authors": "Walter Schottky",
+    "title": "Über die Drehung der Atomachsen in festen Körpern (Mit magnetischen, thermischen und chemischen Beziehungen)",
+    "year": 1922,
+    "venue": "Physikalische Zeitschrift 23, 448–455",
+    "url": "https://doi.org/10.1140/epjh/s13129-022-00041-0",
+    "summary": "Computes the heat capacity of a two-level system. The linked historical study identifies and discusses the original article.",
+    "type": "original",
+    "level": "Specialized historical primary source"
+  },
+  "nernst-1906": {
+    "authors": "Walther Nernst",
+    "title": "Ueber die Berechnung chemischer Gleichgewichte aus thermischen Messungen",
+    "year": 1906,
+    "venue": "Nachrichten von der Gesellschaft der Wissenschaften zu Göttingen, Mathematisch-Physikalische Klasse, 1–40",
+    "url": "https://gdz.sub.uni-goettingen.de/id/PPN252457811_1906",
+    "summary": "Presents the heat theorem in the context of determining chemical equilibrium from thermal measurements.",
+    "type": "original",
+    "level": "Specialized historical primary source",
+    "access": "Public-domain scan"
+  },
+  "dlmf-binomial": {
+    "authors": "National Institute of Standards and Technology",
+    "title": "NIST Digital Library of Mathematical Functions, §26.3: Lattice Paths, Binomial Coefficients",
+    "year": 2010,
+    "venue": "National Institute of Standards and Technology",
+    "url": "https://dlmf.nist.gov/26.3",
+    "summary": "Collects binomial identities used in multiplicity counting and finite-system probability distributions.",
+    "concepts": [
+      "counting-and-fluctuations",
+      "logarithmic-multiplicity-and-entropy"
+    ],
+    "type": "mathematics",
+    "level": "Mathematical reference",
+    "access": "Open reference"
+  },
+  "jarzynski-1997": {
+    "authors": "Christopher Jarzynski",
+    "title": "Nonequilibrium Equality for Free Energy Differences",
+    "year": 1997,
+    "venue": "Physical Review Letters 78, 2690–2693",
+    "url": "https://doi.org/10.1103/PhysRevLett.78.2690",
+    "summary": "Relates equilibrium free-energy differences to work measurements over repeated nonequilibrium processes, extending ideas explored in the textbook’s discussion of work and free energy.",
+    "concepts": [
+      "helmholtz-variational-equilibrium",
+      "path-dependent-transfers"
+    ],
+    "type": "research",
+    "level": "Specialized research"
+  },
+  "planck-1911": {
+    "authors": "Max Planck",
+    "title": "Vorlesungen über Thermodynamik",
+    "year": 1911,
+    "venue": "Leipzig: Veit & Comp.",
+    "edition": "3rd revised edition",
+    "url": "https://planck.bbaw.de/schriften.pdf",
+    "summary": "Develops Planck’s low-temperature entropy formulation. The Berlin-Brandenburg Academy bibliography identifies the 1911 edition.",
+    "type": "original",
+    "level": "Historical textbook"
+  }
+}

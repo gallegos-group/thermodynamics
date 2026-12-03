@@ -1,0 +1,1188 @@
+{
+  "joseph-black": {
+    "name": "Joseph Black",
+    "sort": "Black",
+    "birth": 1728,
+    "death": 1799,
+    "discipline": "Chemist and physician",
+    "region": "Scottish Enlightenment",
+    "affiliation": "Universities of Glasgow and Edinburgh",
+    "categories": [
+      "classical",
+      "energy"
+    ],
+    "summary": "Distinguished warming a substance from supplying heat for a change of phase.",
+    "sources": [
+      [
+        "University of Edinburgh School of Chemistry",
+        "https://chem.ed.ac.uk/about-us/history/professors/joseph-black"
+      ]
+    ],
+    "biography": [
+      "Black taught chemistry in Glasgow and Edinburgh when temperature measurements were making heat a quantitative subject. He showed that materials require different quantities of heat for the same rise in temperature. His studies of melting ice and of vaporization showed that heat could be absorbed during a change of state with little or no change in temperature. These distinctions underpin calorimetry and help explain why a single heat capacity cannot describe a path that crosses a phase transition. His lectures were published after his death from materials edited by John Robison."
+    ],
+    "contributions": [
+      {
+        "year": 1760,
+        "period": "Around 1760",
+        "title": "Specific and latent heat",
+        "summary": "Experiments separated temperature change from energy absorbed during melting or vaporization.",
+        "references": [
+          "black-lectures"
+        ],
+        "concepts": {
+          "calorimetric-entropy": "Calorimetric foundations",
+          "partition-function-and-thermal-response": "Specific heat"
+        },
+        "timeline": true
+      }
+    ],
+    "equation": "In modern calorimetry, $Q=m c_p\\Delta T$ approximates heating at constant pressure when $c_p$ is nearly constant. During a phase transition under the same conditions, $Q=m L$ uses the specific latent heat instead.",
+    "future": [
+      "historical-calorimetry"
+    ],
+    "portrait": {
+      "path": "assets/images/history/joseph-black.jpg",
+      "source": "https://digital.sciencehistory.org/works/9p2909353",
+      "creator": "J. Rogers, after Sir Henry Raeburn",
+      "license": "Public Domain Mark 1.0",
+      "alt": "Engraving of Joseph Black seated with a document",
+      "attribution": "J. Rogers, after Sir Henry Raeburn · Courtesy of Science History Institute"
+    }
+  },
+  "sadi-carnot": {
+    "name": "Nicolas Léonard Sadi Carnot",
+    "sort": "Carnot",
+    "birth": 1796,
+    "death": 1832,
+    "discipline": "Engineer and mathematical physicist",
+    "region": "France",
+    "affiliation": "École polytechnique and French military engineering",
+    "categories": [
+      "classical",
+      "engines",
+      "entropy"
+    ],
+    "summary": "Established a theoretical performance standard for heat engines.",
+    "sources": [
+      [
+        "MacTutor History of Mathematics",
+        "https://mathshistory.st-andrews.ac.uk/Biographies/Carnot_Sadi/"
+      ]
+    ],
+    "biography": [
+      "In the early nineteenth century, steam engines pumped mines and supplied industrial power. Engineers had learned much by comparing boilers, cylinders, and working pressures. Carnot asked a different question: could any design exceed a universal limit, and what properties would determine that limit? His 1824 book treated the engine as a device operating between bodies at different temperatures. Returning the working substance to its initial state allowed the same reasoning to apply to repeated cycles.",
+      "Carnot reasoned in terms of caloric, then widely treated as a conserved substance. The hot body supplied caloric and the cold body received it. For Carnot, what drove a heat engine was its passage from a higher to a lower temperature. This account belongs to the theory of his time. The modern energy balance instead relates work output to the difference between the heat supplied and the heat rejected.",
+      "The reversible engine is the part of Carnot’s argument that survived the change in physical theory. If another engine could produce more work for the same heat transfer, it could be coupled to a reversible engine run backward. Comparing the combined transfers exposes a contradiction. The reversibility argument also implies that the limiting performance is independent of the working substance. Clapeyron restated Carnot’s reasoning graphically in 1834, and Clausius and Kelvin subsequently reworked it in light of evidence for energy conservation.",
+      "The textbook uses Carnot’s argument to establish an efficiency bound, and the lab lets readers follow a two-state cycle through heating, cooling, and work strokes. The model’s working substance differs from the steam that motivated Carnot. The two-reservoir constraint and the role of reversible heat exchange are shared.",
+      "The two paths of reversible heat exchange and the intervening adiabatic paths explain why the cycle is a useful idealization. Each element provides a specific comparison with a real engine, where finite temperature differences and friction contribute to lower performance."
+    ],
+    "contributions": [
+      {
+        "year": 1824,
+        "period": "1824",
+        "title": "Reversible heat engines",
+        "summary": "Carnot’s ideal engine established a performance limit based on reversible operation between hot and cold bodies.",
+        "references": [
+          "carnot-1824"
+        ],
+        "concepts": {
+          "carnot-bound": "Established the reversible-engine bound",
+          "carnot-cycle": "Introduced the ideal-engine reasoning"
+        },
+        "timeline": true,
+        "note": true,
+        "experiments": [
+          "two-state-carnot-cycle",
+          "engine-irreversibility-budget"
+        ]
+      }
+    ],
+    "aliases": [
+      "Sadi Carnot"
+    ],
+    "equation": "The modern Carnot efficiency for two reservoirs on the absolute thermodynamic scale is $\\eta_{\\mathrm{rev}}=1-T_{\\mathrm{cold}}/T_{\\mathrm{hot}}$. It is a later formulation of Carnot’s underlying argument.",
+    "related": {
+      "emile-clapeyron": "Clapeyron recast Carnot’s engine theory in graphical form.",
+      "rudolf-clausius": "Clausius adapted Carnot’s engine reasoning to the equivalence of heat and work.",
+      "william-thomson": "Thomson drew on Carnot’s engine theory when proposing an absolute scale."
+    },
+    "future": [
+      "historical-carnot-engine"
+    ],
+    "portrait": {
+      "path": "assets/images/history/sadi-carnot.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Sadi_Carnot_Boilly_1813.jpg",
+      "creator": "After Louis-Léopold Boilly",
+      "license": "Public domain",
+      "alt": "Engraved portrait of Sadi Carnot in École polytechnique uniform",
+      "attribution": "After Louis-Léopold Boilly · Frontispiece, 1878 edition of Réflexions sur la puissance motrice du feu"
+    }
+  },
+  "emile-clapeyron": {
+    "name": "Benoît Paul Émile Clapeyron",
+    "sort": "Clapeyron",
+    "birth": 1799,
+    "death": 1864,
+    "discipline": "Civil engineer and physicist",
+    "region": "France",
+    "affiliation": "École polytechnique and Corps des mines",
+    "categories": [
+      "classical",
+      "engines",
+      "chemical"
+    ],
+    "summary": "Gave Carnot’s heat-engine reasoning a graphical and mathematical form.",
+    "sources": [
+      [
+        "Association française de génie civil",
+        "https://www.afgc.asso.fr/history-heritage/clapeyron-emile/"
+      ]
+    ],
+    "biography": [
+      "Clapeyron worked in railway and steam engineering. In 1834 he restated Carnot’s argument using a pressure–volume diagram, making it possible to follow the stages of a cycle and interpret its area as net work in the modern reading. He also related changes in saturation pressure to the volume change and heat absorbed during a phase transition. Clausius later derived a modern form of that relation from the thermodynamic laws."
+    ],
+    "contributions": [
+      {
+        "year": 1834,
+        "period": "1834",
+        "title": "Pressure–volume diagrams",
+        "summary": "Clapeyron represented the stages of a heat-engine cycle on a pressure–volume plane.",
+        "references": [
+          "clapeyron-1834"
+        ],
+        "concepts": {
+          "property-diagrams": "Developed graphical analysis of cycles",
+          "carnot-cycle": "Reformulated Carnot’s analysis"
+        },
+        "timeline": true,
+        "note": true,
+        "experiments": [
+          "coordinated-property-diagrams"
+        ]
+      }
+    ],
+    "aliases": [
+      "Émile Clapeyron"
+    ],
+    "equation": "The modern coexistence equation is $dp_{\\mathrm{sat}}/dT=\\Delta h/(T\\Delta v)$. The enthalpy and volume differences are taken between coexisting phases.",
+    "future": [
+      "phase-equilibrium"
+    ],
+    "portrait": {
+      "path": "assets/images/history/emile-clapeyron.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Clapeyron-reading.jpg",
+      "creator": "Unknown artist",
+      "license": "Public domain",
+      "alt": "Historical illustration of Émile Clapeyron reading",
+      "attribution": "Unknown artist"
+    }
+  },
+  "julius-robert-mayer": {
+    "name": "Julius Robert Mayer",
+    "sort": "Mayer",
+    "birth": 1814,
+    "death": 1878,
+    "discipline": "Physician and natural philosopher",
+    "region": "German states",
+    "affiliation": "Medical practice in Heilbronn",
+    "categories": [
+      "classical",
+      "energy"
+    ],
+    "summary": "Argued that heat and mechanical effects are quantitatively interchangeable.",
+    "sources": [
+      [
+        "Deutsche Biographie",
+        "https://www.deutsche-biographie.de/pnd118579584.html?language=en"
+      ]
+    ],
+    "biography": [
+      "Mayer approached energy conversion as a physician interested in the connection between oxidation, heat, and muscular work. In 1842 he argued that what he called forces could change form while remaining quantitatively conserved. He estimated the mechanical equivalent of heat using the difference between the heat capacities of a gas at constant pressure and volume. That reasoning complemented the very different experimental program undertaken by Joule."
+    ],
+    "contributions": [
+      {
+        "year": 1842,
+        "period": "1842",
+        "title": "A quantitative conservation argument",
+        "summary": "Mayer estimated the mechanical equivalent of heat from gas heat capacities.",
+        "references": [
+          "mayer-1842"
+        ],
+        "concepts": {
+          "energy-and-statistical-equilibrium": "Argued for conservation across transformations"
+        },
+        "timeline": true,
+        "note": true
+      }
+    ],
+    "related": {
+      "james-prescott-joule": "Mayer and Joule approached the mechanical equivalent of heat through different methods.",
+      "hermann-von-helmholtz": "Both generalized conservation across different physical processes."
+    },
+    "portrait": {
+      "path": "assets/images/history/julius-robert-mayer.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Julius_Robert_Mayer_von_Friedrich_Berrer.jpg",
+      "creator": "Friedrich Berrer",
+      "license": "Public domain",
+      "alt": "Engraved portrait of Julius Robert Mayer",
+      "attribution": "Friedrich Berrer"
+    }
+  },
+  "james-prescott-joule": {
+    "name": "James Prescott Joule",
+    "sort": "Joule",
+    "birth": 1818,
+    "death": 1889,
+    "discipline": "Experimental physicist",
+    "region": "England",
+    "affiliation": "Manchester Literary and Philosophical Society",
+    "categories": [
+      "classical",
+      "energy"
+    ],
+    "summary": "Measured the quantitative equivalence of heat and mechanical work.",
+    "sources": [
+      [
+        "Royal Society manuscript archive",
+        "https://makingscience.royalsociety.org/items/pt_37_3/paper-on-the-mechanical-equivalent-of-heat-by-james-p-prescott-joule"
+      ],
+      [
+        "Science Museum Group apparatus record",
+        "https://collection.sciencemuseumgroup.org.uk/objects/co2526/mechanical-equivalent-of-heat-apparatus"
+      ]
+    ],
+    "biography": [
+      "Joule worked in Manchester when the performance of steam engines and the prospects for electric motors raised practical questions about the costs of producing motion. He began by measuring electrical heating, investigating how a conducting wire’s resistance and the current through it determined the rate of warming. These measurements led to a broader question: could mechanical work and thermal effects be related by a reproducible numerical factor?",
+      "In his best-known apparatus, descending weights drove a paddle wheel through a vessel of liquid. The loss of gravitational potential energy provided a measure of the mechanical input. Joule compared that input with the observed rise in temperature and the effective heat capacity of the apparatus and its contents. The rise was small, so thermometer calibration and corrections for exchange with the surroundings were important. His 1850 paper reported experiments with several materials and forms of friction. Agreement across different procedures helped establish that the measured equivalence belonged to energy conversion itself.",
+      "This work clarifies a distinction used throughout our textbook. Work crosses the system boundary through the motion of the paddles. The organized motion dissipates, raising the internal energy of the fluid. Any subsequent energy exchange with a cooler environment occurs as heat. The temperature rise registers a change of state, while heat and work describe transfers along the path.",
+      "Mayer estimated the equivalence from gas properties, and Helmholtz sought a general conservation principle applying across several branches of physics. Joule supplied experimental evidence that could be brought into Clausius’s and Kelvin’s formulations of the thermodynamic laws. Our path-dependent transfer material allows the same separation between a state change and the way the system undergoes it.",
+      "An experimenter can change the location of the system boundary and ask whether the weights or paddles belong inside it. Keeping track of that choice makes it clear which measured changes contribute to system energy and which enter the balance as transfers."
+    ],
+    "contributions": [
+      {
+        "year": 1850,
+        "period": "1850",
+        "title": "The mechanical equivalent of heat",
+        "summary": "Joule reported careful measurements relating frictional work to warming in a calibrated apparatus.",
+        "references": [
+          "joule-1850"
+        ],
+        "concepts": {
+          "path-dependent-transfers": "Measured the thermal effect of mechanical work",
+          "energy-and-statistical-equilibrium": "Provided experimental evidence for conservation"
+        },
+        "timeline": true,
+        "note": true,
+        "experiments": [
+          "path-and-cycle-transfers"
+        ]
+      }
+    ],
+    "equation": "In the site’s modern sign convention, $\\Delta U=Q+W$ when changes in bulk kinetic and potential energy are negligible. For idealized insulated stirring, $Q=0$ and $\\Delta U=W$.",
+    "artifact": [
+      "Science Museum Group photograph and catalog entry for Joule’s apparatus",
+      "https://collection.sciencemuseumgroup.org.uk/objects/co2526/mechanical-equivalent-of-heat-apparatus"
+    ],
+    "future": [
+      "historical-joule-paddle-wheel"
+    ],
+    "portrait": {
+      "path": "assets/images/history/james-prescott-joule.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Portrait_of_Dr._James_P._Joule_(4670543).jpg",
+      "creator": "Alfred Brothers",
+      "license": "Public domain",
+      "alt": "Historical portrait of James Prescott Joule",
+      "attribution": "Alfred Brothers · National Library of Wales"
+    },
+    "historical_image": {
+      "path": "assets/images/history/joule-apparatus.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Joule's_Apparatus_(Harper's_Scan).png",
+      "creator": "Unknown engraver · Harper’s New Monthly Magazine (1869)",
+      "license": "Public domain in the United States",
+      "alt": "Engraving of the descending weights and paddle wheel in Joule’s experiment",
+      "attribution": "Unknown engraver · Harper’s New Monthly Magazine (1869)"
+    }
+  },
+  "william-john-macquorn-rankine": {
+    "name": "William John Macquorn Rankine",
+    "sort": "Rankine",
+    "birth": 1820,
+    "death": 1872,
+    "discipline": "Civil engineer and physicist",
+    "region": "Scotland",
+    "affiliation": "University of Glasgow",
+    "categories": [
+      "classical",
+      "energy",
+      "engines"
+    ],
+    "summary": "Brought thermodynamic reasoning into steam engineering and engineering education.",
+    "sources": [
+      [
+        "MacTutor History of Mathematics",
+        "https://mathshistory.st-andrews.ac.uk/Biographies/Rankine/"
+      ]
+    ],
+    "biography": [
+      "Rankine worked on railways and later taught engineering at Glasgow. He used mathematical models of heat and work to analyze practical machinery, with particular attention to steam. His manuals combined property calculations, idealized processes, and machine performance. The modern steam-power cycle named for him is useful for reading property diagrams and comparing turbine and pump work with heat supplied and rejected."
+    ],
+    "contributions": [
+      {
+        "year": 1859,
+        "period": "1859",
+        "title": "Engineering analysis of steam engines",
+        "summary": "Rankine brought systematic energy and property calculations into the study of prime movers.",
+        "references": [
+          "rankine-1859"
+        ],
+        "concepts": {
+          "engines-refrigeration-and-property-diagrams": "Applied thermodynamics to steam engineering"
+        },
+        "timeline": true
+      }
+    ],
+    "aliases": [
+      "W. J. M. Rankine"
+    ],
+    "future": [
+      "rankine-cycle"
+    ],
+    "portrait": {
+      "path": "assets/images/history/william-john-macquorn-rankine.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:William_John_Macquorn_Rankine_by_Thomas_Annan_-_Original.jpg",
+      "creator": "Thomas Annan",
+      "license": "Public domain",
+      "alt": "Photograph of William John Macquorn Rankine by Thomas Annan",
+      "attribution": "Thomas Annan · National Galleries of Scotland"
+    }
+  },
+  "rudolf-clausius": {
+    "name": "Rudolf Julius Emanuel Clausius",
+    "sort": "Clausius",
+    "birth": 1822,
+    "death": 1888,
+    "discipline": "Mathematical physicist",
+    "region": "Prussia and the German states",
+    "affiliation": "Berlin, Zürich, Würzburg, and Bonn",
+    "categories": [
+      "classical",
+      "energy",
+      "entropy",
+      "molecular"
+    ],
+    "summary": "Made entropy a state property and formulated the directionality of thermal processes.",
+    "sources": [
+      [
+        "MacTutor History of Mathematics",
+        "https://mathshistory.st-andrews.ac.uk/Biographies/Clausius/"
+      ]
+    ],
+    "biography": [
+      "Carnot’s engine theory explained why a heat engine needs hot and cold bodies. Its original caloric framework treated the intervening heat as conserved. Measurements by Joule and others instead linked the disappearance of mechanical work to the production of heat. Clausius’s 1850 investigation preserved Carnot’s reversible-engine argument while allowing heat and work to be converted. This reconciliation helped establish two separate laws: one for the balance of energy and another for the direction in which processes can proceed.",
+      "The directionality problem is visible in ordinary thermal contact. An energy balance allows a transfer of either sign between two bodies, provided the loss from one equals the gain by the other. Experience distinguishes the spontaneous transfer from the hotter body to the colder one. Clausius used restrictions of this kind to reason about cyclic engines and the direction of uncompensated processes.",
+      "In reversible changes, the heat transferred divided by absolute temperature can be integrated to obtain a difference between equilibrium states. Clausius introduced the name entropy in 1865. A new state property thus emerged from a quantity defined along a specially chosen process. The entropy difference can be evaluated along a reversible path even when the actual process connecting the states is irreversible. Accounting for entropy production then connects the mathematical construction to the behavior of real systems and surroundings.",
+      "The textbook follows this distinction through reversible heat transfer, cyclic inequalities, and entropy balances. Its finite-temperature-contact example lets readers compare the entropy changes of two bodies while their combined energy stays constant. Boltzmann and Gibbs supplied later statistical treatments of entropy. Clausius’s macroscopic construction remains directly useful when the material’s molecules and microscopic probabilities are unknown.",
+      "The same accounting is particularly important for a cyclic device. Its working fluid returns to its initial entropy after a cycle, but the combined environment can gain entropy. This separates entropy production from the change of a particular system’s state property."
+    ],
+    "contributions": [
+      {
+        "year": 1850,
+        "period": "1850",
+        "title": "Energy conservation and the direction of heat transfer",
+        "summary": "Clausius reconciled reversible-engine theory with the conversion of heat and work.",
+        "references": [
+          "clausius-1850"
+        ],
+        "concepts": {
+          "thermodynamic-laws-and-kinetic-limits": "Formulated the thermodynamic laws",
+          "energy-and-statistical-equilibrium": "Reconciled heat-engine theory with conservation"
+        },
+        "timeline": true
+      },
+      {
+        "year": 1865,
+        "period": "1865",
+        "title": "Entropy as a thermodynamic state property",
+        "summary": "Clausius named entropy and used reversible heat transfer divided by absolute temperature to determine its change.",
+        "references": [
+          "clausius-1865"
+        ],
+        "concepts": {
+          "reversible-integrating-factor": "Identified entropy through reversible heat",
+          "reversibility-and-entropy-balances": "Formulated macroscopic entropy balances",
+          "logarithmic-multiplicity-and-entropy": "Established the macroscopic entropy concept"
+        },
+        "timeline": true,
+        "note": true,
+        "experiments": [
+          "reservoir-entropy-generation",
+          "thermal-relaxation-entropy"
+        ]
+      }
+    ],
+    "aliases": [
+      "Rudolf Clausius"
+    ],
+    "equation": "In modern notation, $dS=\\delta Q_{\\mathrm{rev}}/T$ along a reversible path. For a cycle exchanging heat at boundary temperature $T$, the Clausius inequality is $\\oint\\delta Q/T\\le 0$.",
+    "related": {
+      "james-prescott-joule": "Joule’s measurements supported the equivalence of mechanical work and heat used in Clausius’s formulation.",
+      "ludwig-boltzmann": "Boltzmann investigated the statistical foundations of the second law formulated macroscopically by Clausius."
+    },
+    "portrait": {
+      "path": "assets/images/history/rudolf-clausius.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Clausius.jpg",
+      "creator": "Unknown photographer",
+      "license": "Public domain",
+      "alt": "Photograph of Rudolf Clausius",
+      "attribution": "Unknown photographer"
+    }
+  },
+  "hermann-von-helmholtz": {
+    "name": "Hermann Ludwig Ferdinand von Helmholtz",
+    "sort": "Helmholtz",
+    "birth": 1821,
+    "death": 1894,
+    "discipline": "Physician, physiologist, and physicist",
+    "region": "Prussia and Germany",
+    "affiliation": "University of Berlin and Physikalisch-Technische Reichsanstalt",
+    "categories": [
+      "classical",
+      "energy",
+      "chemical"
+    ],
+    "summary": "Developed a broad conservation principle and analyzed energy available for work.",
+    "sources": [
+      [
+        "MacTutor History of Mathematics",
+        "https://mathshistory.st-andrews.ac.uk/Biographies/Helmholtz/"
+      ]
+    ],
+    "biography": [
+      "Helmholtz trained in medicine and worked across physiology, physics, and mathematics. His 1847 treatment of conservation asked how apparently different changes in mechanical, thermal, electrical, and magnetic systems could obey the same quantitative restriction. His later studies of chemical processes distinguished total energy from the energy available for work under specified thermal conditions. That distinction connects directly to the modern Helmholtz free energy and its equilibrium role at fixed temperature and volume."
+    ],
+    "contributions": [
+      {
+        "year": 1847,
+        "period": "1847",
+        "title": "Conservation across physical domains",
+        "summary": "Helmholtz developed a general conservation argument spanning mechanical and thermal phenomena.",
+        "references": [
+          "helmholtz-1847"
+        ],
+        "concepts": {
+          "energy-and-statistical-equilibrium": "Generalized the conservation principle"
+        },
+        "timeline": true,
+        "note": true
+      },
+      {
+        "year": 1882,
+        "period": "1882",
+        "title": "Free energy and isothermal work",
+        "summary": "Helmholtz analyzed the portion of energy available for work in isothermal chemical processes.",
+        "references": [
+          "helmholtz-1882"
+        ],
+        "concepts": {
+          "helmholtz-variational-equilibrium": "Developed the free-energy concept",
+          "gibbs-entropy-and-helmholtz-identity": "Motivated the thermodynamic potential"
+        },
+        "timeline": true,
+        "note": true,
+        "experiments": [
+          "free-energy-landscape"
+        ]
+      }
+    ],
+    "aliases": [
+      "Hermann von Helmholtz"
+    ],
+    "equation": "The modern Helmholtz potential is $F=U-TS$. At fixed temperature and volume, equilibrium minimizes $F$ subject to the remaining constraints.",
+    "portrait": {
+      "path": "assets/images/history/hermann-von-helmholtz.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Hermann_von_Helmholtz.jpg",
+      "creator": "Unknown photographer",
+      "license": "Public domain in the United States",
+      "alt": "Historical photograph of Hermann von Helmholtz",
+      "attribution": "Unknown photographer · Reproduced in Practical Physics, 1914"
+    }
+  },
+  "william-thomson": {
+    "name": "William Thomson, Lord Kelvin",
+    "sort": "Thomson",
+    "birth": 1824,
+    "death": 1907,
+    "discipline": "Mathematical physicist and engineer",
+    "region": "Born in Belfast, worked in Scotland",
+    "affiliation": "University of Glasgow",
+    "categories": [
+      "classical",
+      "engines",
+      "entropy"
+    ],
+    "summary": "Developed absolute thermometry and helped formulate the second law.",
+    "sources": [
+      [
+        "NIST history of the kelvin",
+        "https://www.nist.gov/si-redefinition/kelvin/kelvin-history"
+      ],
+      [
+        "MacTutor History of Mathematics",
+        "https://mathshistory.st-andrews.ac.uk/Biographies/Thomson/"
+      ]
+    ],
+    "biography": [
+      "Thomson taught natural philosophy at Glasgow and brought Carnot’s engine results to the problem of defining temperature independently of a particular thermometer fluid. His 1848 scale used Carnot’s theory as it was then understood. He later adopted the dynamical theory of heat and developed a revised thermodynamic scale. His 1851 treatment articulated restrictions on the production of work from heat, a line of reasoning reflected in the modern Kelvin–Planck statement of the second law."
+    ],
+    "contributions": [
+      {
+        "year": 1848,
+        "period": "1848",
+        "title": "An absolute thermometric scale",
+        "summary": "Thomson used reversible-engine theory to define a scale independent of the choice of thermometric substance.",
+        "references": [
+          "kelvin-1848"
+        ],
+        "concepts": {
+          "thermal-equilibrium-and-temperature": "Proposed absolute thermometry"
+        },
+        "timeline": true,
+        "note": true
+      },
+      {
+        "year": 1851,
+        "period": "1851",
+        "title": "Limits on heat-to-work conversion",
+        "summary": "Thomson reformulated engine theory using the equivalence of heat and work and stated a restriction on cyclic conversion.",
+        "references": [
+          "kelvin-1851"
+        ],
+        "concepts": {
+          "cycle-feasibility": "Formulated a second-law restriction",
+          "thermodynamic-laws-and-kinetic-limits": "Developed the dynamical theory of heat"
+        },
+        "timeline": true
+      }
+    ],
+    "aliases": [
+      "Lord Kelvin",
+      "Baron Kelvin"
+    ],
+    "portrait": {
+      "path": "assets/images/history/william-thomson.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Portrait_of_Lord_Kelvin.jpg",
+      "creator": "Unknown photographer",
+      "license": "Public domain in the United States",
+      "alt": "Portrait of Lord Kelvin from The World’s Work",
+      "attribution": "Unknown photographer · The World’s Work, 1902"
+    }
+  },
+  "nikolaus-otto": {
+    "name": "Nicolaus August Otto",
+    "sort": "Otto",
+    "birth": 1832,
+    "death": 1891,
+    "discipline": "Inventor and engine manufacturer",
+    "region": "German states and Germany",
+    "affiliation": "N. A. Otto & Cie. and Gasmotoren-Fabrik Deutz",
+    "categories": [
+      "classical",
+      "engines"
+    ],
+    "summary": "Developed a practical four-stroke, compressed-charge gas engine.",
+    "sources": [
+      [
+        "Digital Mechanism and Gear Library",
+        "https://www.dmg-lib.org/zeitstrahl/engl/content/personen/otto.htm"
+      ]
+    ],
+    "biography": [
+      "Otto worked on gas engines as alternatives to steam power for smaller installations. The four-stroke engine developed at Deutz compressed the mixture before ignition and became commercially influential. The modern air-standard Otto cycle idealizes compression, heat addition, expansion, and heat rejection. It provides a calculable reference for understanding compression ratio and work while leaving combustion chemistry and the intake and exhaust processes outside the model."
+    ],
+    "contributions": [
+      {
+        "year": 1876,
+        "period": "1876",
+        "title": "The four-stroke gas engine",
+        "summary": "The practical compressed-charge engine later lent its name to the idealized Otto cycle.",
+        "references": [
+          "otto-1877"
+        ],
+        "concepts": {
+          "otto-cycle": "Developed the engine behind the idealized cycle"
+        },
+        "timeline": true,
+        "note": true,
+        "experiments": [
+          "two-level-otto-cycle"
+        ]
+      }
+    ],
+    "aliases": [
+      "Nikolaus Otto",
+      "Nikolaus August Otto"
+    ],
+    "equation": "With constant heat capacities in the air-standard model, $\\eta_{\\mathrm{Otto}}=1-r^{1-\\gamma}$, where $r$ is the compression ratio and $\\gamma=c_p/c_v$. This is a modern model of the cycle.",
+    "portrait": {
+      "path": "assets/images/history/nikolaus-otto.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Nicolaus-August-Otto.jpg",
+      "creator": "Unknown photographer",
+      "license": "Public domain",
+      "alt": "Photograph of Nicolaus August Otto",
+      "attribution": "Unknown photographer"
+    }
+  },
+  "james-clerk-maxwell": {
+    "name": "James Clerk Maxwell",
+    "sort": "Maxwell",
+    "birth": 1831,
+    "death": 1879,
+    "discipline": "Mathematical physicist",
+    "region": "Scotland and Britain",
+    "affiliation": "Aberdeen, King’s College London, and Cambridge’s Cavendish Laboratory",
+    "categories": [
+      "classical",
+      "statistics",
+      "molecular",
+      "entropy"
+    ],
+    "summary": "Made molecular probability distributions central to kinetic theory.",
+    "sources": [
+      [
+        "MacTutor History of Mathematics",
+        "https://mathshistory.st-andrews.ac.uk/Biographies/Maxwell/"
+      ]
+    ],
+    "biography": [
+      "Kinetic theorists wanted to explain gas pressure and temperature in terms of moving molecules. Following the trajectory of each molecule, even in a simple gas, would require an enormous amount of information. Maxwell shifted attention to the distribution of velocities across the population. In his 1860 paper he combined isotropy, meaning the gas has no preferred direction, with a statistical assumption about the velocity components. The resulting normal distribution for each component gives a spread of speeds even in equilibrium.",
+      "This approach changed what a molecular explanation could accomplish. Pressure can be related to the momentum transferred in collisions, and averages over the velocity distribution can be used to connect molecular motion to measurable properties. Equilibrium describes regularities of a population whose individual constituents continue moving. Boltzmann extended this program to study how collisions and probability relate to equilibration.",
+      "Maxwell also asked what the second law means when individual molecules can be observed. In Theory of Heat, an imagined being selects which molecules can pass through a small opening, separating faster from slower molecules. The thought experiment later became known as Maxwell’s demon. It exposes the role of statistical assumptions in the familiar macroscopic principle. Accounting for the physical operations of a real information-processing device belongs to later work.",
+      "Maxwell’s thermodynamic relations connecting different derivatives remain useful in property calculations. Gibbs’s geometrical representation separately drew Maxwell’s attention. He built a physical model of a thermodynamic surface to explore how energy, volume, and entropy could represent the state and coexistence of a fluid. The textbook develops molecular pressure, fluctuations, and coordinated property diagrams as entry points into these distinct parts of Maxwell’s work.",
+      "The molecular-pressure article uses a velocity average to explain a bulk measurement, while the property-diagram experiment uses a different kind of abstraction. Reading the two together shows how Maxwell moved between statistical descriptions of molecules and geometric descriptions of macroscopic properties."
+    ],
+    "contributions": [
+      {
+        "year": 1860,
+        "period": "1860",
+        "title": "A velocity distribution for gases",
+        "summary": "Maxwell described the population of molecular velocities with a probability distribution.",
+        "references": [
+          "maxwell-1860"
+        ],
+        "concepts": {
+          "molecular-pressure": "Developed the statistical kinetic picture of gases",
+          "statistical-equilibrium-foundations": "Introduced molecular population statistics"
+        },
+        "timeline": true,
+        "note": true
+      },
+      {
+        "year": 1871,
+        "period": "1871",
+        "title": "A molecular thought experiment about the second law",
+        "summary": "Maxwell imagined sorting individual gas molecules to probe the statistical basis of macroscopic thermal behavior.",
+        "references": [
+          "maxwell-1871"
+        ],
+        "concepts": {
+          "entropy-and-statistical-irreversibility": "Probed the statistical character of the second law"
+        }
+      }
+    ],
+    "equation": "In modern notation for a classical equilibrium gas, one Cartesian velocity component has density $f(v_x)=(m/2\\pi k_{\\mathrm B}T)^{1/2}\\exp[-mv_x^2/(2k_{\\mathrm B}T)]$.",
+    "related": {
+      "josiah-willard-gibbs": "Maxwell built a thermodynamic surface model after reading Gibbs’s geometrical paper."
+    },
+    "future": [
+      "molecular-velocity-distributions",
+      "equipartition",
+      "maxwell-relations",
+      "historical-maxwell-demon"
+    ],
+    "portrait": {
+      "path": "assets/images/history/james-clerk-maxwell.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:James_Clerk_Maxwell.jpg",
+      "creator": "Probably after a photograph by Fergus of Greenock",
+      "license": "Public domain",
+      "alt": "Portrait of James Clerk Maxwell",
+      "attribution": "Probably after a photograph by Fergus of Greenock"
+    }
+  },
+  "josiah-willard-gibbs": {
+    "name": "Josiah Willard Gibbs",
+    "sort": "Gibbs",
+    "birth": 1839,
+    "death": 1903,
+    "discipline": "Mathematical physicist",
+    "region": "United States",
+    "affiliation": "Yale University",
+    "categories": [
+      "classical",
+      "statistics",
+      "chemical",
+      "entropy"
+    ],
+    "summary": "Developed a general theory of thermodynamic equilibrium and a systematic ensemble formulation.",
+    "sources": [
+      [
+        "MacTutor History of Mathematics",
+        "https://mathshistory.st-andrews.ac.uk/Biographies/Gibbs/"
+      ]
+    ],
+    "biography": [
+      "Gibbs worked at Yale as thermodynamics was expanding beyond steam engines and single substances. In 1873 he asked how the choice of coordinates affects what a thermodynamic diagram reveals. His first paper compared diagrams for fluids. His second represented equilibrium states on a surface with volume, entropy, and energy as coordinates. Its slopes encode temperature and pressure, and tangent constructions can represent coexistence. The geometry gave readers a way to reason about equilibrium and stability from the shape of a property surface.",
+      "In On the Equilibrium of Heterogeneous Substances, published in two installments in 1876 and 1878, Gibbs extended the same concern with equilibrium criteria to systems that can redistribute energy, volume, and material. Different phases can differ in density and composition while satisfying common equilibrium conditions. Gibbs introduced a general treatment of composition changes, along with conditions for phase coexistence and an analysis of surfaces between phases. Chemical potential, the phase rule, and interfacial thermodynamics all grow from this work. Modern chemical engineering uses the framework to predict how material partitions between phases and how reactions approach equilibrium.",
+      "Gibbs approached equilibrium from a different direction in his 1902 book on statistical mechanics. An ensemble describes many imagined systems governed by the same mechanics, with a probability distribution over their states. Choosing the constraints gives different ensemble descriptions. In the canonical ensemble, energy fluctuates while a temperature parameter fixes the probability weighting. The ensemble averages connect the microscopic description to macroscopic observables.",
+      "Our textbook follows the canonical distribution, Gibbs entropy, and the free-energy criterion as related developments. Its property diagrams return to the graphical questions posed in 1873, while its finite-reservoir and ensemble sections make the assumptions behind statistical equilibrium explicit. Together these topics illustrate two lasting parts of Gibbs’s work: how to recognize equilibrium from thermodynamic properties and how to represent equilibrium statistically."
+    ],
+    "contributions": [
+      {
+        "year": 1873,
+        "period": "1873",
+        "title": "Thermodynamic diagrams and property surfaces",
+        "summary": "Gibbs used thermodynamic coordinates and an energy–entropy–volume surface to express state changes and equilibrium geometrically.",
+        "references": [
+          "gibbs-graphical",
+          "gibbs-surfaces"
+        ],
+        "concepts": {
+          "property-diagrams": "Developed graphical and geometrical thermodynamics",
+          "natural-variables-and-work": "Used thermodynamic coordinates and their slopes"
+        },
+        "timeline": true,
+        "note": true,
+        "experiments": [
+          "coordinated-property-diagrams"
+        ]
+      },
+      {
+        "year": 1876,
+        "period": "1876–1878",
+        "title": "Equilibrium of heterogeneous substances",
+        "summary": "Gibbs extended equilibrium criteria to variable compositions, multiple phases, and interfaces.",
+        "references": [
+          "gibbs-equilibrium"
+        ],
+        "concepts": {
+          "helmholtz-variational-equilibrium": "Generalized equilibrium criteria",
+          "equilibrium-relations-and-process-paths": "Developed equilibrium property relations"
+        },
+        "timeline": true
+      },
+      {
+        "year": 1902,
+        "period": "1902",
+        "title": "A systematic ensemble formulation",
+        "summary": "Gibbs organized statistical mechanics around probability distributions over systems governed by the same dynamics.",
+        "references": [
+          "gibbs-1902"
+        ],
+        "concepts": {
+          "finite-reservoir-and-canonical-ensemble": "Systematized the canonical ensemble",
+          "microcanonical-ensemble": "Systematized the microcanonical ensemble",
+          "gibbs-entropy-and-helmholtz-identity": "Connected ensemble probabilities to entropy and free energy",
+          "logarithmic-multiplicity-and-entropy": "Generalized entropy to probability distributions"
+        },
+        "timeline": true,
+        "note": true,
+        "experiments": [
+          "gibbs-entropy",
+          "canonical-monte-carlo"
+        ]
+      }
+    ],
+    "aliases": [
+      "J. Willard Gibbs",
+      "Willard Gibbs"
+    ],
+    "equation": "For a discrete ensemble, the modern Gibbs entropy is $S=-k_{\\mathrm B}\\sum_i p_i\\ln p_i$. For canonical probabilities the modern Helmholtz identity is $F=-k_{\\mathrm B}T\\ln Z$. Gibbs developed the ensemble framework using different notation.",
+    "related": {
+      "hermann-von-helmholtz": "Their thermodynamic treatments made energy available for work central to equilibrium reasoning.",
+      "ludwig-boltzmann": "Their work supplies complementary ensemble and molecular-statistical approaches."
+    },
+    "future": [
+      "chemical-potential",
+      "phase-equilibrium",
+      "phase-rule",
+      "interfacial-thermodynamics"
+    ],
+    "portrait": {
+      "path": "assets/images/history/josiah-willard-gibbs.jpg",
+      "source": "https://digital.sciencehistory.org/works/ywkj3wc",
+      "creator": "Unknown photographer",
+      "license": "Public Domain Mark 1.0",
+      "alt": "Printed portrait of Josiah Willard Gibbs",
+      "attribution": "Wilhelm Engelmann, publisher · Meisenbach Riffarth & Company, printer · Courtesy of Science History Institute"
+    }
+  },
+  "ludwig-boltzmann": {
+    "name": "Ludwig Eduard Boltzmann",
+    "sort": "Boltzmann",
+    "birth": 1844,
+    "death": 1906,
+    "discipline": "Theoretical physicist",
+    "region": "Austrian Empire and Austria-Hungary",
+    "affiliation": "Universities of Vienna and Graz, among others",
+    "categories": [
+      "statistics",
+      "molecular",
+      "entropy"
+    ],
+    "summary": "Connected molecular dynamics and counting to the statistical behavior of entropy.",
+    "sources": [
+      [
+        "MacTutor History of Mathematics",
+        "https://mathshistory.st-andrews.ac.uk/Biographies/Boltzmann/"
+      ],
+      [
+        "University of Washington bibliography",
+        "https://depts.washington.edu/vienna/boltzmann/boltzmannbib.htm"
+      ]
+    ],
+    "biography": [
+      "Boltzmann worked when the molecular nature of matter was still contested and the thermodynamic laws were already powerful tools for describing bulk behavior. Kinetic theory offered a way to make the connection. Gas molecules move and collide according to mechanics, yet large populations exhibit reproducible distributions and macroscopic behavior. The difficulty was to explain both equilibrium and the apparent direction of relaxation using this underlying motion.",
+      "In his 1872 work on gas kinetics, Boltzmann derived a result about approach to equilibrium from a kinetic equation for a dilute gas. Its interpretation depends on how correlations before collisions are treated. Reversing every velocity in a mechanical trajectory gives another allowed trajectory when the mechanical laws are time-reversal invariant. That observation sharpens the question: what assumptions about the preparation of a gas and the information retained about it make relaxation typical?",
+      "His 1877 paper approached equilibrium using combinatorial reasoning. A specified population of molecules across possible energies can be realized by many microscopic arrangements. Different populations have different multiplicities, and equilibrium is associated with overwhelmingly numerous arrangements under the imposed constraints. This explains why a macroscopic description can be stable despite continual molecular motion. Fluctuations are possible, and their relative probabilities depend on the available multiplicities and on how macrostates are specified.",
+      "The textbook revisits this reasoning through microstates, macrostates, fluctuations, and the logarithm of multiplicity. Its reversal and exchange experiments make the separation between microscopic motion and macroscopic predictability concrete. The familiar compact entropy formula uses later notation, while Boltzmann’s combinatorial argument is its historical foundation. Gibbs’s ensemble formulation offers a complementary way of describing distributions when the probabilities are unequal or the system exchanges energy with its surroundings.",
+      "This statistical viewpoint helps explain why sample size matters in the lab. A very small system can wander among quite different macrostates. As the number of components grows, relative fluctuations tend to narrow in the models considered here, making the equilibrium macrostate a better predictor."
+    ],
+    "contributions": [
+      {
+        "year": 1872,
+        "period": "1872",
+        "title": "Kinetic approach to equilibrium",
+        "summary": "Boltzmann studied how distributions change through molecular collisions and derived an equilibrium tendency under kinetic assumptions.",
+        "references": [
+          "boltzmann-1872"
+        ],
+        "concepts": {
+          "entropy-and-statistical-irreversibility": "Investigated statistical irreversibility",
+          "dynamical-accessibility": "Connected collisions with access to equilibrium"
+        },
+        "timeline": true,
+        "note": true,
+        "experiments": [
+          "macroscopic-reversal"
+        ]
+      },
+      {
+        "year": 1877,
+        "period": "1877",
+        "title": "Multiplicity and statistical entropy",
+        "summary": "Counting microscopic arrangements gave Boltzmann a probabilistic account of equilibrium and a statistical interpretation of entropy.",
+        "references": [
+          "boltzmann-1877"
+        ],
+        "concepts": {
+          "logarithmic-multiplicity-and-entropy": "Interpreted entropy through multiplicity",
+          "counting-and-fluctuations": "Developed combinatorial equilibrium reasoning"
+        },
+        "timeline": true,
+        "note": true,
+        "experiments": [
+          "logarithmic-multiplicity",
+          "microstate-explorer"
+        ]
+      }
+    ],
+    "aliases": [
+      "Ludwig Boltzmann"
+    ],
+    "equation": "The modern equal-probability expression is $S=k_{\\mathrm B}\\ln\\Omega$, where $\\Omega$ counts the compatible microstates. Boltzmann’s 1877 paper used a combinatorial argument in different notation.",
+    "portrait": {
+      "path": "assets/images/history/ludwig-boltzmann.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Portrait_of_Ludwig_Boltzmann.jpg",
+      "creator": "Photographer uncredited",
+      "license": "Use permitted with attribution by the American Institute of Physics",
+      "alt": "Historical photograph of Ludwig Boltzmann",
+      "attribution": "AIP Emilio Segrè Visual Archives, Segrè Collection"
+    }
+  },
+  "max-planck": {
+    "name": "Max Karl Ernst Ludwig Planck",
+    "sort": "Planck",
+    "birth": 1858,
+    "death": 1947,
+    "discipline": "Theoretical physicist",
+    "region": "Germany",
+    "affiliation": "University of Berlin",
+    "categories": [
+      "statistics",
+      "entropy",
+      "quantum",
+      "low-temperature"
+    ],
+    "summary": "Used discrete energy elements to derive the thermal radiation law.",
+    "sources": [
+      [
+        "Nobel Prize biography",
+        "https://www.nobelprize.org/prizes/physics/1918/planck/biographical/"
+      ]
+    ],
+    "biography": [
+      "Planck’s work on equilibrium and entropy led him to the spectrum of thermal radiation. In December 1900 he used a count of ways to distribute discrete energy elements among resonators in deriving his radiation law. The element size was proportional to frequency. This marked a turning point in quantum theory and linked Boltzmann-style counting with radiation measurements. Planck subsequently gave a stronger formulation of the low-temperature entropy principle, now associated with a pure perfect crystal in equilibrium."
+    ],
+    "contributions": [
+      {
+        "year": 1900,
+        "period": "1900",
+        "title": "Discrete energy elements in thermal radiation",
+        "summary": "Planck counted allocations of energy elements among resonators to obtain the equilibrium radiation law.",
+        "references": [
+          "planck-1900"
+        ],
+        "concepts": {
+          "logarithmic-multiplicity-and-entropy": "Applied statistical counting to radiation",
+          "partition-function-and-thermal-response": "Introduced discrete energy elements"
+        },
+        "timeline": true,
+        "note": true
+      },
+      {
+        "year": 1911,
+        "period": "1911",
+        "title": "A stronger low-temperature entropy condition",
+        "summary": "Planck’s formulation assigns zero entropy at zero temperature to an ideal pure crystal in internal equilibrium.",
+        "references": [
+          "planck-1911"
+        ],
+        "concepts": {
+          "ground-state-entropy": "Developed a low-temperature entropy formulation"
+        }
+      }
+    ],
+    "aliases": [
+      "Max Planck"
+    ],
+    "equation": "In modern notation, the radiation derivation uses energy elements $\\epsilon=h\\nu$. The interpretation of discrete energy levels developed further in quantum theory.",
+    "related": {
+      "ludwig-boltzmann": "Planck drew on Boltzmann’s combinatorial treatment while deriving the radiation law.",
+      "walther-nernst": "Planck developed a stronger low-temperature entropy formulation after Nernst’s heat theorem."
+    },
+    "portrait": {
+      "path": "assets/images/history/max-planck.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Max_planck.jpg",
+      "creator": "Unknown photographer",
+      "license": "Public domain",
+      "alt": "Photograph of Max Planck",
+      "attribution": "Unknown photographer"
+    }
+  },
+  "walther-nernst": {
+    "name": "Hermann Walther Nernst",
+    "sort": "Nernst",
+    "portrait": {
+      "path": "assets/images/history/walther-nernst.jpg",
+      "source": "https://library.si.edu/image-gallery/74008",
+      "creator": "Unidentified photographer",
+      "license": "No Copyright – United States",
+      "alt": "Photograph of Walther Nernst from the Dibner Library",
+      "attribution": "Unidentified photographer · Smithsonian Libraries, Dibner Library"
+    },
+    "birth": 1864,
+    "death": 1941,
+    "discipline": "Physical chemist",
+    "region": "Prussia and Germany",
+    "affiliation": "Universities of Göttingen and Berlin",
+    "categories": [
+      "classical",
+      "chemical",
+      "low-temperature"
+    ],
+    "summary": "Formulated the heat theorem and advanced low-temperature calorimetry.",
+    "sources": [
+      [
+        "Nobel Prize biography",
+        "https://www.nobelprize.org/prizes/chemistry/1920/nernst/biographical/"
+      ]
+    ],
+    "biography": [
+      "Nernst studied how thermochemical measurements can be used to predict chemical equilibria. His heat theorem constrains the entropy difference between equilibrium states as temperature approaches zero under the theorem’s conditions. Research on specific heats at low temperature tested the assumptions required to extrapolate thermodynamic measurements. Modern discussions distinguish the heat theorem from additional statements about the absolute entropy of a perfect crystal and the unattainability of absolute zero."
+    ],
+    "contributions": [
+      {
+        "year": 1906,
+        "period": "1906",
+        "title": "The heat theorem",
+        "summary": "Nernst used low-temperature restrictions on entropy changes to improve thermochemical predictions of equilibrium. The first printed account followed a presentation in December 1905.",
+        "references": [
+          "nernst-1906",
+          "nernst-lecture"
+        ],
+        "concepts": {
+          "third-law-and-absolute-entropy": "Formulated the heat theorem",
+          "calorimetric-entropy": "Used low-temperature calorimetry"
+        },
+        "timeline": true,
+        "note": true,
+        "experiments": [
+          "ground-degeneracy"
+        ]
+      }
+    ],
+    "aliases": [
+      "Walther Nernst"
+    ],
+    "equation": "A modern expression of the heat theorem under its equilibrium conditions is $\\lim_{T\\to 0}\\Delta S(T)=0$. The statement concerns entropy differences."
+  },
+  "walter-schottky": {
+    "name": "Walter Hans Schottky",
+    "sort": "Schottky",
+    "birth": 1886,
+    "death": 1976,
+    "discipline": "Physicist and electrical engineer",
+    "region": "Born in Zürich, worked in Germany",
+    "affiliation": "University of Rostock and Siemens",
+    "categories": [
+      "statistics",
+      "quantum",
+      "low-temperature"
+    ],
+    "summary": "Linked discrete energy separations to characteristic peaks in heat capacity.",
+    "sources": [
+      [
+        "Deutsche Biographie",
+        "https://www.deutsche-biographie.de/sfz115989.html"
+      ],
+      [
+        "Folk and Holovatch on Schottky’s 1922 paper",
+        "https://doi.org/10.1140/epjh/s13129-022-00041-0"
+      ]
+    ],
+    "biography": [
+      "Schottky investigated thermal and electronic phenomena at a time when discrete energy states were being incorporated into models of matter. The heat-capacity feature named for him can arise when a material has groups of levels separated by a gap. At temperatures well below the gap scale, very few systems occupy the excited group. At higher temperatures the populations shift and absorb energy. The two-level experiment demonstrates how the gap and degeneracy affect the position and size of the resulting heat-capacity peak."
+    ],
+    "contributions": [
+      {
+        "year": 1922,
+        "period": "1922",
+        "title": "Discrete-level heat capacity",
+        "summary": "The Schottky anomaly provides a way to interpret a heat-capacity peak in terms of thermal population of discrete levels.",
+        "references": [
+          "schottky-1922"
+        ],
+        "concepts": {
+          "partition-function-and-thermal-response": "Associated discrete levels with a heat-capacity peak"
+        },
+        "note": true,
+        "experiments": [
+          "schottky-peak"
+        ]
+      }
+    ],
+    "aliases": [
+      "Walter Schottky"
+    ],
+    "equation": "For a modern two-level model with fixed gap $\\Delta$ and excited-state probability $p$, $C=k_{\\mathrm B}(\\beta\\Delta)^2p(1-p)$. Here $\\beta=1/(k_{\\mathrm B}T)$."
+  },
+  "claude-shannon": {
+    "name": "Claude Elwood Shannon",
+    "sort": "Shannon",
+    "portrait": {
+      "path": "assets/images/history/claude-shannon.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Claude_Shannon_1958_MIT_portrait_cropped.jpg",
+      "creator": "MIT Photo Service",
+      "license": "Public domain in the United States",
+      "alt": "MIT portrait of Claude Shannon from 1958",
+      "attribution": "MIT Photo Service · digitized by the MIT Museum"
+    },
+    "birth": 1916,
+    "death": 2001,
+    "discipline": "Mathematician and electrical engineer",
+    "region": "United States",
+    "affiliation": "Bell Telephone Laboratories and MIT",
+    "categories": [
+      "information"
+    ],
+    "summary": "Quantified uncertainty about the symbols emitted by a source.",
+    "sources": [
+      [
+        "MIT obituary",
+        "https://news.mit.edu/2001/shannon"
+      ]
+    ],
+    "biography": [
+      "At Bell Laboratories, Shannon developed a mathematical account of the transmission and coding of messages. His 1948 paper defines an entropy for the probabilities of symbols in a source. For independent draws it quantifies the information per symbol relevant to efficient coding, with the logarithm base setting the unit. The structure resembles Gibbs’s entropy formula because both operate on distributions. The physical interpretation in thermodynamics depends on what the probabilities describe and how the entropy is scaled."
+    ],
+    "contributions": [
+      {
+        "year": 1948,
+        "period": "1948",
+        "title": "Entropy in communication theory",
+        "summary": "Shannon related the uncertainty of a source to the limits of efficient coding and communication.",
+        "references": [
+          "shannon-1948"
+        ],
+        "concepts": {
+          "information-and-correlated-fluctuations": "Defined information entropy",
+          "conditional-entropy": "Developed entropy for dependent sources",
+          "logarithmic-multiplicity-and-entropy": "Quantified uncertainty through entropy"
+        },
+        "timeline": true,
+        "note": true,
+        "experiments": [
+          "joint-correlations-and-entropy"
+        ]
+      }
+    ],
+    "aliases": [
+      "Claude Shannon",
+      "Claude E. Shannon"
+    ],
+    "equation": "A modern expression for source uncertainty in bits is $H=-\\sum_i p_i\\log_2p_i$.",
+    "related": {
+      "edwin-thompson-jaynes": "Jaynes used Shannon’s entropy measure in his formulation of constrained statistical inference."
+    }
+  },
+  "edwin-thompson-jaynes": {
+    "name": "Edwin Thompson Jaynes",
+    "sort": "Jaynes",
+    "birth": 1922,
+    "death": 1998,
+    "discipline": "Theoretical physicist",
+    "region": "United States",
+    "affiliation": "Stanford University and Washington University in St. Louis",
+    "categories": [
+      "statistics",
+      "information",
+      "entropy"
+    ],
+    "summary": "Formulated statistical mechanics as maximum-entropy inference under constraints.",
+    "sources": [
+      [
+        "Washington University memorial",
+        "https://bayes.wustl.edu/etj/etj.html"
+      ]
+    ],
+    "biography": [
+      "Jaynes asked which probability distribution can represent the available information about a system without imposing constraints beyond that information. In two 1957 papers he applied Shannon entropy to equilibrium statistical mechanics. A specified mean energy and normalization lead to the canonical distribution, with a Lagrange multiplier controlling the energy constraint. This provides a variational route to a distribution that the textbook also derives from a physical reservoir. The assumptions behind the two constructions clarify what is being held fixed and how temperature enters."
+    ],
+    "contributions": [
+      {
+        "year": 1957,
+        "period": "1957",
+        "title": "Maximum entropy under known constraints",
+        "summary": "Jaynes used entropy maximization to construct equilibrium probability distributions from specified information.",
+        "references": [
+          "jaynes-1957-i",
+          "jaynes-1957-ii"
+        ],
+        "concepts": {
+          "maximum-entropy-and-conjugate-variables": "Developed maximum-entropy statistical inference",
+          "mean-energy-constraint": "Derived probabilities from a mean-energy constraint",
+          "logarithmic-multiplicity-and-entropy": "Used entropy as an inference criterion"
+        },
+        "timeline": true,
+        "note": true,
+        "experiments": [
+          "constrained-probability-landscape"
+        ]
+      }
+    ],
+    "aliases": [
+      "E. T. Jaynes"
+    ],
+    "equation": "In modern notation, maximize $H=-\\sum_i p_i\\ln p_i$ subject to $\\sum_i p_i=1$ and $\\sum_i p_i E_i=U$."
+  }
+}

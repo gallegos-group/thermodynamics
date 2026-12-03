@@ -1,0 +1,14 @@
+<!-- People of Thermodynamics | Explore the scientists, engineers, publications, and experiments that shaped our understanding of energy, matter, and equilibrium. -->
+<p><a href="#timeline">Explore the historical timeline</a></p>
+<form id="people-filters" class="people-filters" role="search" aria-label="Filter people" hidden>
+  <label>Search people <input type="search" name="query"></label>
+  <label>Contribution <select name="category"><option value="">All contributions</option>{{people_categories}}</select></label>
+  <label>Order <select name="order"><option value="name">Surname (A–Z)</option><option value="birth">Birth year</option></select></label>
+</form>
+<p id="people-status" role="status"></p>
+<div id="people-directory" class="people-directory">{{people_cards}}</div>
+<section class="prose history-timeline" aria-labelledby="timeline">
+  <h2 id="timeline">Historical timeline</h2>
+  <ol>{{historical_timeline}}</ol>
+</section>
+<script defer src="{{root}}assets/js/people.js"></script>

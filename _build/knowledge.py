@@ -12,6 +12,7 @@ KINDS = {
     "workbook": "Workbook",
     "experiment": "Experiment",
     "reference": "Reference",
+    "person": "Person",
 }
 SLUG = re.compile(r"[a-z0-9]+(?:-[a-z0-9]+)*")
 PATHWAY_PREFIX = "pathways/"
@@ -64,11 +65,12 @@ def link_list(links):
 
 
 class Knowledge:
-    def __init__(self, content, pages, page_factory):
+    def __init__(self, content, pages, page_factory, history):
         data = json.loads((content / "knowledge.json").read_text(encoding="utf-8"))
         self.pathways = json.loads((content / "pathways.json").read_text(encoding="utf-8"))
         self.pages = pages
         self.resources = data["resources"]
+        history.register(self.resources, pages)
         self.connections = data["connections"]
         self.associations = data["associations"]
         self.browse = data["browse"]
@@ -102,6 +104,10 @@ class Knowledge:
                 self.related[concept].append((key, KINDS[self.kind(key)], ""))
                 self.related[key].append((concept, "Related theory", ""))
 
+        for source, target, label, reverse, description in history.relationships(self):
+            self.related[source].append((target, label, description))
+            self.related[target].append((source, reverse, description))
+
         self.pathway_pages = [
             self.make_pathway(key, pathway, page_factory)
             for key, pathway in self.pathways.items()
@@ -117,8 +123,8 @@ class Knowledge:
             page = self.pages[PurePosixPath(item["page"])]
         except KeyError as error:
             raise ValueError(f"Unknown resource or page: {reference}") from error
-        if "anchor" in item and (item["kind"] not in {"concept", "experiment"} or not item["anchor"] or not item.get("title")):
-            raise ValueError(f"Section resource must be a titled concept or experiment with an anchor: {key}")
+        if "anchor" in item and (item["kind"] not in {"concept", "experiment", "reference"} or not item["anchor"] or not item.get("title")):
+            raise ValueError(f"Invalid section resource: {key}")
         fragment = fragment or item.get("anchor", "")
         if fragment:
             self.fragments.add((page.url, fragment))
@@ -177,7 +183,11 @@ class Knowledge:
         return page_factory(url, title, pathway["objective"], body)
 
     def context(self, page):
-        resources = [key for key, item in self.resources.items() if item["page"] == str(page.url)]
+        resources = [
+            key for key, item in self.resources.items()
+            if item["page"] == str(page.url)
+            and not (item["kind"] == "reference" and "anchor" in item)
+        ]
         groups = []
         for key in resources:
             related = [
@@ -308,7 +318,7 @@ def search_results(pages, bodies, knowledge):
         if "anchor" in item:
             page, _ = knowledge.resource(key)
             title, description = knowledge.summary(key, page)
-            text = escape(f"{title} {description}")
+            text = escape(f"{title} {description} {item.get('search', '')}")
             entries.append(f'<li data-search="{text}">{knowledge.resource_link(key)}'
                            f'<p>{escape(description)}</p></li>')
     return "".join(entries)

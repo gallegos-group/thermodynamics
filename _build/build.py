@@ -12,6 +12,7 @@ from markdown_it import MarkdownIt
 from mdit_py_plugins.dollarmath import dollarmath_plugin
 
 from knowledge import Knowledge, search_form, search_results
+from history import History
 
 BUILD = Path(__file__).resolve().parent
 ROOT = BUILD.parent
@@ -22,7 +23,8 @@ NAVIGATION = {
     "pathways": "Learning Pathways",
     "workbooks": "Workbooks",
     "lab": "Virtual Laboratory",
-    "references": "Reference",
+    "people": "People",
+    "references": "References",
     "search": "Search",
 }
 PARENT_SECTIONS = {
@@ -160,21 +162,23 @@ def render(page, body, is_article, layout):
     )
 
 
-def make_bodies(pages, lectures, articles, knowledge):
+def make_bodies(pages, lectures, articles, knowledge, history):
     values = knowledge.entries()
+    values.update(history.entries(knowledge))
     values["search_form"] = search_form()
     values["lectures"] = "".join(card(item.url.name, item.title, item.description) for item in lectures)
     bodies = {}
     for page in pages:
         body = page.body
         if page.url in articles:
-            backlink = ('<a href="index.html">← Lecture Library</a>' if page in lectures else
+            backlink = ('<a href="index.html">← People of Thermodynamics</a>' if page.section == "people" else
+                        '<a href="index.html">← Lecture Library</a>' if page in lectures else
                         '<a href="{{root}}textbook/index.html">← Textbook</a>')
             body = f'<p class="backlink">{backlink}</p>' + article_body(page)
         else:
             for key, value in values.items():
                 body = body.replace("{{" + key + "}}", value)
-        bodies[page.url] = knowledge.experiments(body, page)
+        bodies[page.url] = knowledge.experiments(body, page) + history.notes(page, knowledge)
     search = PurePosixPath("search/index.html")
     bodies[search] = bodies[search].replace("{{search_results}}", search_results(pages, bodies, knowledge))
     return bodies
@@ -189,16 +193,17 @@ def main():
     concepts = [
         read_page(path, ROOT) for path in sorted((ROOT / "concepts").glob("*.md"))
     ]
-    pages.extend(lectures + concepts)
-    articles = {page.url for page in lectures + concepts}
+    history = History(ROOT, Page)
+    pages.extend(lectures + concepts + history.pages)
+    articles = {page.url for page in lectures + concepts + history.pages}
     registry = {page.url: page for page in pages}
     if len(registry) != len(pages):
         raise ValueError("Multiple sources render to the same page")
-    knowledge = Knowledge(ROOT / "content", registry, Page)
+    knowledge = Knowledge(ROOT / "content", registry, Page, history)
     if any(page.url in registry for page in knowledge.pathway_pages):
         raise ValueError("A generated pathway conflicts with an existing page")
     pages.extend(knowledge.pathway_pages)
-    bodies = make_bodies(pages, lectures, articles, knowledge)
+    bodies = make_bodies(pages, lectures, articles, knowledge, history)
     for url, fragment in knowledge.fragments:
         if f'id="{html.escape(fragment)}"' not in bodies[url]:
             raise ValueError(f"Unknown fragment for resource: {url}#{fragment}")

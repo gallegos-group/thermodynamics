@@ -1,5 +1,137 @@
 [
   {
+    "id": "chemical-potential",
+    "title": "Chemical potential",
+    "concepts": [
+      "equilibrium-relations-and-process-paths"
+    ],
+    "motivation": "Extend equilibrium to exchange of material.",
+    "scope": "Develop the composition derivative and equilibrium with respect to species transfer or reaction.",
+    "status": "deferred"
+  },
+  {
+    "id": "phase-equilibrium",
+    "title": "Phase equilibrium",
+    "concepts": [
+      "property-diagrams"
+    ],
+    "motivation": "Apply equilibrium criteria to coexisting phases.",
+    "scope": "Connect coexistence conditions to phase diagrams and the Clapeyron equation.",
+    "status": "deferred"
+  },
+  {
+    "id": "phase-rule",
+    "title": "Gibbs phase rule",
+    "concepts": [
+      "equilibrium-relations-and-process-paths"
+    ],
+    "motivation": "Explain the degrees of freedom of coexisting phases.",
+    "scope": "Count independent variables and equilibrium constraints in multicomponent systems.",
+    "status": "deferred"
+  },
+  {
+    "id": "interfacial-thermodynamics",
+    "title": "Interfacial thermodynamics",
+    "concepts": [
+      "generalized-forces"
+    ],
+    "motivation": "Account for interfaces in heterogeneous equilibrium.",
+    "scope": "Develop surface work and the role of interfacial excess properties.",
+    "status": "deferred"
+  },
+  {
+    "id": "molecular-velocity-distributions",
+    "title": "Molecular velocity distributions",
+    "concepts": [
+      "molecular-pressure"
+    ],
+    "motivation": "Connect molecular averages to measured gas properties.",
+    "scope": "Distinguish distributions of velocity components, speed, and kinetic energy.",
+    "status": "deferred"
+  },
+  {
+    "id": "equipartition",
+    "title": "Equipartition of energy",
+    "concepts": [
+      "partition-function-and-thermal-response"
+    ],
+    "motivation": "Connect classical quadratic degrees of freedom to thermal response.",
+    "scope": "Derive equipartition under stated assumptions and compare with discrete-level models.",
+    "status": "deferred"
+  },
+  {
+    "id": "maxwell-relations",
+    "title": "Maxwell relations",
+    "concepts": [
+      "natural-variables-and-work"
+    ],
+    "motivation": "Relate measurable partial derivatives of equilibrium properties.",
+    "scope": "Derive the relations from appropriate potentials and state differentiability assumptions.",
+    "status": "deferred"
+  },
+  {
+    "id": "rankine-cycle",
+    "title": "Steam power and the Rankine cycle",
+    "concepts": [
+      "property-diagrams",
+      "cycle-feasibility"
+    ],
+    "motivation": "Connect steam-property diagrams to boiler, turbine, condenser, and pump models.",
+    "scope": "Use a consistent set of steam properties for an ideal benchmark.",
+    "status": "deferred"
+  },
+  {
+    "id": "historical-calorimetry",
+    "title": "Black’s calorimetry",
+    "concepts": [
+      "calorimetric-entropy"
+    ],
+    "motivation": "Connect early measurements to the distinction between latent and sensible heat.",
+    "scope": "Model melting ice and estimate sensitivity to the vessel’s heat capacity and ambient exchange.",
+    "status": "deferred"
+  },
+  {
+    "id": "historical-joule-paddle-wheel",
+    "title": "Joule’s paddle-wheel experiment",
+    "concepts": [
+      "path-dependent-transfers"
+    ],
+    "motivation": "Interpret temperature rise as evidence of mechanical energy conversion.",
+    "scope": "Model falling weights, stirring, thermometer resolution, and heat leakage.",
+    "status": "deferred"
+  },
+  {
+    "id": "historical-carnot-engine",
+    "title": "Carnot’s historical ideal engine",
+    "concepts": [
+      "carnot-cycle"
+    ],
+    "motivation": "Connect Carnot’s original reversible-engine argument to the modern cycle model.",
+    "scope": "Compare the sequence of idealized operations and how energy transfers are understood today.",
+    "status": "deferred"
+  },
+  {
+    "id": "historical-maxwell-demon",
+    "title": "Maxwell’s demon",
+    "concepts": [
+      "information-and-correlated-fluctuations",
+      "entropy-and-statistical-irreversibility"
+    ],
+    "motivation": "Explore molecular selection and the statistical character of the second law.",
+    "scope": "Specify the controller, its memory, and the system boundary before defining entropy changes.",
+    "status": "deferred"
+  },
+  {
+    "id": "historical-magnetic-cooling",
+    "title": "Historical magnetic cooling experiments",
+    "concepts": [
+      "magnetic-cooling"
+    ],
+    "motivation": "Connect modern adiabatic demagnetization models to laboratory practice.",
+    "scope": "Compare historical measurement and cooling sequences with the existing idealized experiment.",
+    "status": "deferred"
+  },
+  {
     "id": "large-deviations",
     "title": "Large-deviation theory",
     "concepts": [
