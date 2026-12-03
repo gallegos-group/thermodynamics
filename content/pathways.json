@@ -11,7 +11,8 @@
         "excursions": [
           "microstate-explorer",
           "macroscopic-predictability",
-          "statistical-preference"
+          "statistical-preference",
+          "biased-population-probability"
         ]
       },
       {
@@ -72,6 +73,7 @@
         "prompt": "Count the environment, derive canonical weights, and compare exact predictions with Metropolis sampling.",
         "excursions": [
           "finite-environment",
+          "finite-reservoir-investigation",
           "reservoir-approximation",
           "canonical-degeneracy",
           "canonical-monte-carlo",
@@ -110,6 +112,7 @@
         "prompt": "Use relative entropy to distinguish statistical preparations and connect correlations to energy fluctuations.",
         "excursions": [
           "joint-correlations-and-entropy",
+          "correlation-entropy-fluctuations",
           "collective-fluctuations"
         ]
       },
@@ -153,6 +156,7 @@
         "prompt": "Analyze Otto and Carnot cycles, cooling performance, the classical second law, and coordinated state diagrams.",
         "excursions": [
           "two-level-otto-cycle",
+          "otto-zero-throughput",
           "engine-irreversibility-budget",
           "two-state-carnot-cycle",
           "refrigerator-heat-pump",

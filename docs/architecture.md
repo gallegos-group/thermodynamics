@@ -8,12 +8,14 @@ Repository structure reconciled with the completed R001 implementation in commit
 | pages/ | HTML fragments; paths relative to pages/ become public paths |
 | content/knowledge.json | Resource IDs, page/anchor targets, connections, associations, browse orders |
 | content/pathways.json | Ordered learning steps and objectives |
+| content/learning/ | Canonical Markdown and metadata for problems, examples, workbooks, and investigations |
 | content/future-investigations.json | Source-only backlog |
 | content/people.json, content/references.json | Authoritative biography and bibliography records |
 | _build/history.py | Registers R001 resources and generates biographies, bibliography, timeline, notes, and reciprocal relationships |
 | pages/people/, pages/references/, assets/images/history/ | Directory and library fragments and attributed artwork |
 | _build/build.py | Discover, parse, render, stage full static build |
 | _build/knowledge.py | Registry resolution, context, search, pathways, experiment embeds |
+| _build/learning.py, assets/js/workbook.js | Learning-source validation and rendering, catalog and prompt-only search content, shared numerical feedback |
 | _build/layout.html, assets/css/site.css | Shared layout and visual styles |
 | assets/js/statistical/ | Pure models, UI, experiment dispatcher |
 | tests/ | Process and variational numerical regression modules and built-site history checks |

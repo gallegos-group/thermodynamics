@@ -12,10 +12,6 @@
       "kind": "concept",
       "page": "lectures/01-ideal-gas.html"
     },
-    "compression": {
-      "kind": "workbook",
-      "page": "workbooks/isothermal-compression.html"
-    },
     "isotherm": {
       "kind": "experiment",
       "page": "lab/ideal-gas.html"
@@ -1033,7 +1029,6 @@
       "reference"
     ],
     "isothermal-work": [
-      "compression",
       "isotherm",
       "reference"
     ],

@@ -9,6 +9,8 @@ from pathlib import PurePosixPath
 
 KINDS = {
     "concept": "Concept",
+    "problem": "Problem",
+    "example": "Worked example",
     "workbook": "Workbook",
     "experiment": "Experiment",
     "reference": "Reference",
@@ -65,7 +67,7 @@ def link_list(links):
 
 
 class Knowledge:
-    def __init__(self, content, pages, page_factory, history):
+    def __init__(self, content, pages, page_factory, history, register):
         data = json.loads((content / "knowledge.json").read_text(encoding="utf-8"))
         self.pathways = json.loads((content / "pathways.json").read_text(encoding="utf-8"))
         self.pages = pages
@@ -73,6 +75,7 @@ class Knowledge:
         history.register(self.resources, pages)
         self.connections = data["connections"]
         self.associations = data["associations"]
+        register(self.resources, self.associations)
         self.browse = data["browse"]
         self.related = defaultdict(list)
         self.returns = defaultdict(list)
@@ -249,12 +252,10 @@ class Knowledge:
             f'<li>{page_link(page)}<p>{escape(page.description)}</p></li>'
             for page in self.pathway_pages
         )
-        workbooks = self.listing(key for key in self.resources if self.kind(key) == "workbook")
         return {
             "network": self.network(),
             "reading": self.listing(self.browse["reading"]),
             "pathways": f'<ul class="reading-list">{pathways}</ul>',
-            "workbooks": f'<ul class="reading-list">{workbooks}</ul>',
             "statistical_experiments": self.listing(
                 key for key, resource in self.resources.items()
                 if "theory" in resource and "collection" not in resource
