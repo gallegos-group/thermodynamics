@@ -12,12 +12,15 @@ The owner accepted the S001 local foundation checkpoint on December 3, 2026. The
 | M001-A2, A3, A4 | Separate pending packages for maintenance tooling, CI/environment, and assets. S001’s numerical runner is a scoped local validation change. |
 | R003-A | Read-only laboratory audit delivered in the external report, inventory and findings register. `f567645` implements both P1 readout fixes, preparation-specific entropy interpretation and a canonical transition fixture. S001 addresses deterministic coin endpoints and distinguishable runtime fallback. Guided and research laboratory enhancements remain deferred. |
 | S001 | **Accepted locally.** Corrected the Otto zero-throughput readout for decimal controls and added an explicit four-suite numerical runner. The local build generates 100 pages. All four numerical suites and three built-site tests pass. The external closeout report records browser coverage and the outstanding-issues register records residual work. |
-| R004-A | Independent-learning architecture implemented locally. Four original pilots and two migrated compression resources use the same Markdown authoring format, searchable registry, native disclosures, and optional numerical feedback. See the [authoring guide](learning-authoring.md). Owner acceptance and deployment verification are pending. |
-| R004-B1 | Ten probability and statistical equilibrium problems implemented and verified locally using the R004-A authoring format. The four original pilots and two migrated resources remain available. Owner acceptance and deployment verification are pending. |
+| R004-A | Independent-learning architecture implemented in `9fd7f88`. Four pilots and two migrated compression resources use the shared [authoring format](learning-authoring.md). Included in the successful B1 Pages deployment. |
+| R004-B1 | Ten probability and statistical equilibrium problems implemented in `1d7f527` and verified locally. The [Pages workflow](https://github.com/gallegos-group/thermodynamics/actions/runs/47119953929) succeeded for that commit, and a newly deployed problem returned HTTP 200 with its expected title. |
+| R004-B2 | Ten entropy and thermal equilibrium problems implemented and verified locally. Four pilots, two compression resources, and all ten B1 problems remain available. Owner acceptance and deployment verification are pending. |
+| R004-B3 | Ten canonical statistics and thermal response problems implemented and verified locally. The existing pilots, compression resources, B1 and B2 are preserved. Owner acceptance and deployment verification are pending. |
+| R004-B4 | Ten information and variational principles problems implemented and verified locally using the shared learning architecture. The pilots, compression resources, and all B1–B3 problems are preserved. Owner acceptance and deployment verification are pending. |
 
 ## Future work
 
 - A bounded R003 shared accessibility and fallback package is the next candidate. Verify control units and stable readouts with assistive technology, inspect playback on narrow screens, and pilot static predictions in selected labs.
-- R004-B2 and later problem collections and R005 navigation and experience are future packages.
+- R004-B5 and later problem collections and R005 navigation and experience are future packages.
 - C005 molecular phase space and ideal gases needs verified foundations or owner-accepted blockers, stable build and navigation, coherent existing labs, and an agreed educational roadmap. The owner decides when to resume.
 - Benchmark heading-anchor maintenance, search payload, registry growth and experiment loading when there is measurable friction.
