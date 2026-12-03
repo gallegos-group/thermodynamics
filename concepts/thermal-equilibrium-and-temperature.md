@@ -104,7 +104,7 @@ $$
 T=\frac{\epsilon}{k_B\ln[(1-x)/x]}.
 $$
 
-When $0<x<1/2$, beta is positive and T positive. At x=1/2, beta=0, the temperature has divergent one-sided limits $+\infty$ and $-\infty$; do not give a finite temperature. When $1/2<x<1$, beta is negative and T negative, a population inversion. The low and high energy endpoints give the limits $0^+$ and $0^-$ respectively. Experiment 7 displays the entire ordering, preferably in beta as the continuous coordinate. Example values:
+When $0<x<1/2$, beta is positive and T positive. At x=1/2, beta=0, the temperature has divergent one-sided limits $+\infty$ and $-\infty$ rather than a finite temperature. When $1/2<x<1$, beta is negative and T negative, a population inversion. The low and high energy endpoints give the limits $0^+$ and $0^-$ respectively. The [negative-temperature lab](../lab/negative-temperature.html) displays this ordering using inverse temperature as the continuous coordinate. Example values:
 
 | x | beta epsilon | k_B T/epsilon |
 |---:|---:|---:|
@@ -140,7 +140,7 @@ $$
 \boxed{\frac{\partial^2S}{\partial E^2}=-\frac{k_B}{N\epsilon^2x(1-x)}}.
 $$
 
-The smooth entropy is strictly concave in the interior; the combined entropy then has a unique interior maximum if the stationary allocation is accessible. Boundary cases must be considered separately. This is an early example of thermodynamic stability; later connect this curvature reasoning to mechanical and phase stability.
+The smooth entropy is strictly concave in the interior; the combined entropy then has a unique interior maximum if the stationary allocation is accessible. Boundary cases must be considered separately. This is an example of testing thermodynamic stability through entropy curvature.
 
 More generally, at fixed particle number and external controls, define the heat capacity $C=(\partial E/\partial T)$ along a smooth isolated equilibrium branch. Where $T$ and $C$ are finite and nonzero and the relation is locally invertible,
 

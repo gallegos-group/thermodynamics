@@ -207,7 +207,8 @@ const labs = {
         ["Exact variance / ε²", eq.variance],
         ["Gaussian variance / ε²", eq.variance > 0 ? gaussianVariance : "Unavailable at the endpoint"],
         ["Limiting variance / ε²", limitingVariance],
-        ["Finite / limiting variance",b/(a+b-1)],["Total variation distance",tv]],
+        ["Finite / limiting variance",limitingVariance > 0 ? b/(a+b-1) : "Undefined (both variances are zero)"],
+        ["Total variation distance",tv]],
         note: eq.variance > 0
           ? "The Gaussian variance uses the smooth entropy curvature. A close variance comparison can coexist with a poor Gaussian fit to the discrete masses."
           : "Rounding gives a completely empty or full shell. The allocation is fixed and there is no interior Gaussian approximation.",

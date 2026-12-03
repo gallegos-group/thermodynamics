@@ -13,7 +13,7 @@ $$
 \frac{P_{II}}{P_I}=\frac{\Omega_{II}}{\Omega_I}.
 $$
 
-Nothing here strictly requires a new physical quantity. We could continue counting configurations. But counts become unwieldy, and the multiplication rule makes them inconvenient for additive macroscopic reasoning. For N independent binary subsystems, each with both configurations allowed, $\Omega=2^N$ while $\ln\Omega=N\ln2$. This example counts all binary configurations without imposing a shared energy constraint. The logarithm grows linearly rather than exponentially. Experiment 1 visualizes this distinction.
+Nothing here strictly requires a new physical quantity. We could continue counting configurations. But counts become unwieldy, and the multiplication rule makes them inconvenient for additive macroscopic reasoning. For N independent binary subsystems, each with both configurations allowed, $\Omega=2^N$ while $\ln\Omega=N\ln2$. This example counts all binary configurations without imposing a shared energy constraint. The logarithm grows linearly rather than exponentially. The [multiplicity lab](../lab/logarithmic-multiplicity.html) visualizes this distinction.
 
 Suppose we seek a measure $L$ of multiplicity that preserves ordering, is additive for independent collections of states, and is zero when only one state is possible. The functional equation is
 
@@ -47,7 +47,7 @@ $$
 \frac{P_{II}}{P_I}=e^{(S_{II}-S_I)/k_B}=e^{\Delta S/k_B}.
 $$
 
-This is a ratio of equilibrium macrostate probabilities in the same accessible shell, not a universal ratio of transition rates. A difference of $1,5,10,100,1000$ in $S/k_B$ corresponds to ratios of about $2.72,148,22026,2.69\times10^{43},1.97\times10^{434}$. A lower entropy macrostate is not necessarily forbidden, just less statistically favored. Experiment 2 lets readers vary the difference and interpret conditional probabilities if only the two macrostates are considered.
+This is a ratio of equilibrium macrostate probabilities in the same accessible shell, not a universal ratio of transition rates. A difference of $1,5,10,100,1000$ in $S/k_B$ corresponds to ratios of about $2.72,148,22026,2.69\times10^{43},1.97\times10^{434}$. A lower entropy macrostate is not necessarily forbidden, just less statistically favored. The [entropy and probability lab](../lab/entropy-probability-ratio.html) lets readers vary the difference and interpret conditional probabilities if only the two macrostates are considered.
 
 {{experiment:entropy-probability-ratio}}
 
@@ -71,7 +71,7 @@ $$
 \boxed{\frac{S}{Nk_B}\simeq h(x)=-x\ln x-(1-x)\ln(1-x)}.
 $$
 
-Use the continuous limiting convention $0\ln0=0$. Experiment 3 compares exact finite-system values at discrete populations with the smooth leading extensive approximation. At x=0 and x=1 there is only one microstate and entropy is zero. Near x=1/2 the multiplicity is maximal (two tied populations for odd N); the limiting entropy per unit is $k_B\ln2$. The exact entropy at the maximum is generally smaller than $Nk_B\ln2$: the latter counts the entire unconstrained state space. The entropy of a bounded energy shell need not increase with energy. Energy and entropy are fundamentally different properties.
+Use the continuous limiting convention $0\ln0=0$. The [finite shell entropy lab](../lab/finite-shell-entropy.html) compares exact finite-system values at discrete populations with the smooth leading extensive approximation. At x=0 and x=1 there is only one microstate and entropy is zero. Near x=1/2 the multiplicity is maximal (two tied populations for odd N); the limiting entropy per unit is $k_B\ln2$. The exact entropy at the maximum is generally smaller than $Nk_B\ln2$: the latter counts the entire unconstrained state space. The entropy of a bounded energy shell need not increase with energy. Energy and entropy are fundamentally different properties.
 
 {{experiment:finite-shell-entropy}}
 

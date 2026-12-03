@@ -55,7 +55,8 @@ export function monteCarlo(root, { showEntropy = false, compareBoundary = false,
   const fields = form.elements;
   const [trajectory, histogram, entropyFigure] = root.querySelectorAll("figure");
   const drawTrace = chart(trajectory, "Recent trajectory",
-    "Crimson is nA, blue is nB. Horizontal dashed lines mark the equilibrium means." +
+    "Crimson is nA, blue is nB. Horizontal dashed lines mark " +
+    (compareBoundary ? "the equilibrium means for the accessible sector under the selected boundary rule." : "the equilibrium means.") +
     (showRelaxation ? " The gold dashed line is the exact ensemble mean of nA for the starting allocation under the lazy swap rule. A single run can depart from this prediction." : ""));
   const drawMass = chart(histogram, "Allocation probability mass", compareBoundary
     ? "Blue bars show time frequencies, crimson dots show the full-shell prediction, and a gold dot identifies the restricted sector prediction when enabled."
@@ -132,6 +133,7 @@ export function monteCarlo(root, { showEntropy = false, compareBoundary = false,
 
     const start = attempts - traceLength + 1;
     const end = Math.max(start + 10, attempts);
+    const accessibleMean = model.restrictBoundary ? firstAllocation : exact.mean;
     const traceA = Array.from({ length: traceLength }, (_, index) => [start + index, trace[(start + index) % windowSize]]);
     const series = [{ points: traceA, color: crimson }, { points: traceA.map(([t, k]) => [t, total - k]), color: blue }];
     const expectedA = t => lazySwapMean(state.length, firstAllocation, exact.mean, t);
@@ -142,7 +144,7 @@ export function monteCarlo(root, { showEntropy = false, compareBoundary = false,
     drawTrace({ series,
       domain: [start, end], xTicks: [start, Math.round((start + end) / 2), end], yMax: Math.max(model.sizeA, state.length - sizeA),
       xLabel: "Attempted updates", yLabel: "Excitations", marks: [
-        { axis: "y", value: exact.mean, color: crimson }, { axis: "y", value: total - exact.mean, color: blue }
+        { axis: "y", value: accessibleMean, color: crimson }, { axis: "y", value: total - accessibleMean, color: blue }
       ] });
     traceTable(() => traceA.map(([t, k]) => [integer(t), k, total - k,
       ...(showRelaxation ? [number(expectedA(t))] : [])]));
@@ -163,13 +165,15 @@ export function monteCarlo(root, { showEntropy = false, compareBoundary = false,
     stats(get(".sampling"), [
       ["Recorded observations", integer(observations)], ["Empirical mean nA", observations ? number(sampleMean) : "—"],
       ["Empirical SD", observations ? number(Math.sqrt(sampleVariance)) : "—"],
-      ["Exact mean nA", number(exact.mean)], ["Exact SD", number(Math.sqrt(exact.variance))],
-      ["Histogram distance (total variation)", observations ? number(distance) : "—"],
       ...(compareBoundary ? [
         ["Full-shell mean nA", number(exact.mean)],
-        ["Accessible-sector mean nA", number(model.restrictBoundary ? firstAllocation : exact.mean)],
+        ["Full-shell SD nA", number(Math.sqrt(exact.variance))],
+        ["Accessible-sector mean nA", number(accessibleMean)],
+        ["Accessible-sector SD nA", number(model.restrictBoundary ? 0 : Math.sqrt(exact.variance))],
         ["Accessible microstates", integer(multiplicities(sizeA, state.length-sizeA, total, firstAllocation)[model.restrictBoundary ? "product" : "total"])]
-      ] : [])
+      ] : [["Exact mean nA", number(exact.mean)], ["Exact SD", number(Math.sqrt(exact.variance))]]),
+      [compareBoundary ? "Histogram distance to full shell (total variation)" : "Histogram distance (total variation)",
+        observations ? number(distance) : "—"]
     ]);
     if (showEntropy) {
       const points = traceA.map(([t,k]) => [t, entropyByCount[k-exact.min]]);

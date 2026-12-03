@@ -16,7 +16,7 @@ $$
 D(p\Vert q)=-S[p]/k_B+\beta U[p]+\ln Z.
 $$
 
-The equilibrium free energy is $F_{\rm eq}=-k_BT\ln Z$ from Package 002. At finite nonzero $T$,
+The equilibrium free energy is $F_{\rm eq}=-k_BT\ln Z$ as derived from the [canonical entropy](gibbs-entropy-and-helmholtz-identity.html#18-canonical-entropy-and-the-emergence-of-a-new-thermodynamic-quantity). At finite nonzero $T$,
 
 $$
 F_T[p]-F_{\rm eq}=k_BT D(p\Vert q).

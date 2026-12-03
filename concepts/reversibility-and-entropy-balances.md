@@ -45,7 +45,7 @@ A reversible process can be reversed with no net change left in either system or
 
 ## 7. Statistical origin of entropy production in relaxation
 
-Apply the KL result of Package 003 to a single two-state unit initially at probability $x_0$. Hold the gap fixed and bring it into weak contact with an ideal reservoir at $T_R>0$. The final equilibrium probability is $x_e=1/(1+e^{\epsilon/(k_BT_R)})$. For a current probability $x$,
+Apply the [canonical variational identity](helmholtz-variational-equilibrium.html#5-why-helmholtz-free-energy-governs-equilibrium) to a single two-state unit initially at probability $x_0$. Hold the gap fixed and bring it into weak contact with an ideal reservoir at $T_R>0$. The final equilibrium probability is $x_e=1/(1+e^{\epsilon/(k_BT_R)})$. For a current probability $x$,
 
 $$
 Q=\epsilon(x-x_0),\quad \Delta S_{\rm sys}=k_B[h(x)-h(x_0)],\quad \Delta S_R=-Q/T_R.

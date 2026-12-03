@@ -10,6 +10,12 @@ const bars = (values, color) => ({ points: indexed(values), color, style: "bars"
 const line = (points, color, dash = false) => ({ points, color, dash });
 const dot = (points, color) => ({ points, color, style: "points" });
 const unavailable = "—";
+const preparationNotes = {
+  shell: "Uniform full-shell weights give the equilibrium allocation distribution and uniform probabilities within each allocation.",
+  allocation: "The allocation is fixed. All microstates within it have equal probability, so the Gibbs entropy comes entirely from uncertainty within that allocation.",
+  microstate: "One specified microstate fixes the allocation and every microscopic state within it. Both entropy contributions are zero.",
+  representatives: "The representative-state preparation retains the same allocation probabilities as the full shell and removes uncertainty within each allocation."
+};
 
 const definitions = {
   "entropy-decomposition": {
@@ -35,7 +41,7 @@ const definitions = {
         stats:[["Actual total count",n],["Selected nA",k],["Instantaneous allocation entropy / kB",e.allocationEntropy],
           ["Macrostate entropy / kB",e.macroEntropy],["Mean conditional entropy / kB",e.conditionalEntropy],
           ["Ensemble Gibbs entropy / kB",e.gibbs],["Fixed shell entropy / kB",e.shellEntropy]],
-        note:"The representative-state preparation retains the same allocation probabilities as the full shell and removes uncertainty within each allocation.",
+        note:preparationNotes[preparation],
         plots:[
           {series:[bars(measures,crimson)],domain:[-.5,3.5],xTicks:[0,1,2,3],xLabel:"Entropy quantity (see key)",yLabel:"Entropy / kB"},
           {series:[{ ...bars(e.rows.map(row=>row.p),blue), points:e.rows.map(row=>[row.k,row.p]) },
@@ -64,7 +70,13 @@ const definitions = {
       const [a,,c]=counts;
       const [na,,nc]=sizes;
       const ratio=a<na&&c>0 ? (na-a)/(a+1)*c/(nc-c+1):null;
-      const compare=(i,j)=>b[i]===b[j] ? "Equal slopes" : b[i]<b[j] ? labels[i]+" → "+labels[j] : labels[j]+" → "+labels[i];
+      const compare=(i,j)=>{
+        if (b[i] === b[j]) {
+          if (!Number.isFinite(b[i])) return "No transfer: both "+(counts[i]===0?"empty":"full");
+          return "Equal finite slopes";
+        }
+        return b[i]<b[j] ? labels[i]+" → "+labels[j] : labels[j]+" → "+labels[i];
+      };
       const fmt=value=>Number.isFinite(value)?number(value):value>0?"+∞":"−∞";
       return {
         stats:[["Total excitation count",model.total],["Equilibrium mean fraction",percent(model.fraction)],

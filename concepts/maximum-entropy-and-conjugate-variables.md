@@ -17,7 +17,7 @@ $$
 p_0=p_2+2p_3,\qquad p_1=1-2p_2-3p_3.
 $$
 
-The admissible region is the triangle $p_2\ge0$, $p_3\ge0$, $2p_2+3p_3\le1$. Every point corresponds to an entire probability distribution, not a microscopic configuration. This makes the optimization physically and geometrically interpretable (Experiment A).
+The admissible region is the triangle $p_2\ge0$, $p_3\ge0$, $2p_2+3p_3\le1$. Every point corresponds to an entire probability distribution, not a microscopic configuration. This makes the optimization physically and geometrically interpretable (see the [constrained probability landscape](../lab/constrained-probability-landscape.html)).
 
 {{experiment:constrained-probability-landscape}}
 
@@ -75,7 +75,7 @@ $$
 
 Comparing to the physical canonical distribution for a reservoir at inverse temperature $\beta=1/(k_BT)$ identifies $\lambda=\beta$. The mean-energy constraint multiplier is conjugate to energy, and the entropy slope of the optimized distribution is that multiplier. This optimized entropy slope can differ from the finite microcanonical slope. See the discussion of [local and global ensemble predictions](size-and-ensemble-limits.html#local-equivalence-and-global-differences).
 
-Since $dU/d\lambda=-\operatorname{Var}(E)<0$ for a nonconstant finite spectrum at finite multiplier, the inverse problem of finding the multiplier given $U$ is well behaved in the interior. At $\lambda=0$, $U$ is the arithmetic mean of the microscopic state energies, counting degenerate states separately. It need not be halfway between the lowest and highest energies. Above this mean the multiplier is negative; below it positive. Experiment B demonstrates this inverse problem.
+Since $dU/d\lambda=-\operatorname{Var}(E)<0$ for a nonconstant finite spectrum at finite multiplier, the inverse problem of finding the multiplier given $U$ is well behaved in the interior. At $\lambda=0$, $U$ is the arithmetic mean of the microscopic state energies, counting degenerate states separately. It need not be halfway between the lowest and highest energies. Above this mean the multiplier is negative; below it positive. The [mean-energy and inverse-temperature lab](../lab/mean-energy-and-inverse-temperature.html) demonstrates this inverse problem.
 
 {{experiment:mean-energy-and-inverse-temperature}}
 

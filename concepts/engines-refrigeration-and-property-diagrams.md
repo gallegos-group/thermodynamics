@@ -147,7 +147,7 @@ COP greater than one does not violate conservation of energy because heat is mov
 
 ## 16. Classical statements of the second law and cyclic inequality
 
-The Kelvin–Planck statement rules out a cyclic device whose sole effect is extracting heat from one positive-temperature reservoir and converting it completely into work. Energy conservation alone would permit $W_{\rm out}=Q_H$, but $\Delta S_{\rm total}=-Q_H/T_H<0$. The Clausius statement rules out a cyclic device whose sole effect is transferring heat from a colder to a hotter body. Without compensating work or another effect, the entropy change would be $Q(1/T_H-1/T_C)<0$. Both follow from the macroscopic entropy balance in the stated setting. Avoid presenting them as unrestricted statements for negative-temperature reservoirs.
+The Kelvin–Planck statement rules out a cyclic device whose sole effect is extracting heat from one positive-temperature reservoir and converting it completely into work. Energy conservation alone would permit $W_{\rm out}=Q_H$, but $\Delta S_{\rm total}=-Q_H/T_H<0$. The Clausius statement rules out a cyclic device whose sole effect is transferring heat from a colder to a hotter body. Without compensating work or another effect, the entropy change would be $Q(1/T_H-1/T_C)<0$. Both follow from the macroscopic entropy balance in the stated setting. This argument concerns positive-temperature reservoirs.
 
 For a cyclic working substance, $\Delta S=0$. With signed heats into the system and appropriate reservoir or boundary temperatures,
 

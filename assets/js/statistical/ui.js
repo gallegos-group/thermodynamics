@@ -124,12 +124,19 @@ export function chart(element, title, description) {
     } = data;
     const [min, max] = domain;
     const peak = yMax ?? (Math.max(0, ...series.flatMap(item => item.points.map(point => point[1]))) || 1);
-    const left = 61;
-    const right = width - 14;
+    const left = Math.min(61, width / 3);
+    const right = Math.max(left + 1, width - 14);
     const top = 25;
     const bottom = height - 43;
     const x = value => left + (value - min) / (max - min) * (right - left);
     const y = value => bottom - (value - yMin) / (peak - yMin) * (bottom - top);
+    const labelMargin = Math.min(5, width / 4);
+    const availableWidth = width - 2 * labelMargin;
+    const drawCenteredLabel = (label, position, baseline) => {
+      const halfWidth = Math.min(context.measureText(label).width, availableWidth) / 2;
+      const center = Math.max(labelMargin + halfWidth, Math.min(position, width - labelMargin - halfWidth));
+      context.fillText(label, center, baseline, availableWidth);
+    };
 
     if (band) {
       context.fillStyle = "#f2e2e9";
@@ -140,7 +147,8 @@ export function chart(element, title, description) {
     for (const value of yTicks ?? ticks(yMin, peak)) {
       context.fillStyle = "#424958";
       const text = value > 0 && (value >= 1e5 || value < 0.001) ? tickValue.format(value) : number(value);
-      context.fillText(yFormat ? yFormat(value) : text, left - 6, y(value));
+      context.fillText(yFormat ? yFormat(value) : text, Math.max(labelMargin, left - 6), y(value),
+        Math.max(1, left - 6 - labelMargin));
       context.strokeStyle = "#e4e1d9";
       context.beginPath();
       context.moveTo(left, y(value));
@@ -151,11 +159,11 @@ export function chart(element, title, description) {
     context.strokeRect(left, top, right - left, bottom - top);
     context.textAlign = "center";
     for (const value of xTicks ?? ticks(min, max)) {
-      context.fillText(xFormat(value), x(value), bottom + 13);
+      drawCenteredLabel(xFormat(value), x(value), bottom + 13);
     }
-    context.fillText(xLabel, (left + right) / 2, height - 9);
+    drawCenteredLabel(xLabel, (left + right) / 2, height - 9);
     context.textAlign = "left";
-    context.fillText(yLabel, 5, 10);
+    context.fillText(yLabel, labelMargin, 10, availableWidth);
 
     context.save();
     context.beginPath();

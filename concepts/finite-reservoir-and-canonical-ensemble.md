@@ -19,7 +19,7 @@ $$
 \operatorname{Var}(E_A)=\epsilon^2N_Ax(1-x)\frac{N_B}{N_A+N_B-1}.
 $$
 
-In the limit the finite population correction tends to one, giving the independent binomial variance. Indeed, any specified pattern in A with k excitations has probability $(n)_k(N-n)_{N_A-k}/(N)_{N_A}$, where $N=N_A+N_B$ and $(m)_j=m(m-1)\cdots(m-j+1)$. With fixed $N_A$ this tends to $x^k(1-x)^{N_A-k}$. Summing over patterns gives the binomial distribution. This provides an exact finite-to-infinite bridge, independent of a Taylor expansion. Experiment 9 compares the hypergeometric and binomial distributions at the actual rounded total fraction. The mean at fixed x is unchanged; fluctuations increase as the environment's finite energy constraint weakens (for $N_A>1$ and interior x). There is no contradiction between greater fluctuations in A and a more nearly constant environment.
+In the limit the finite population correction tends to one, giving the independent binomial variance. Indeed, any specified pattern in A with k excitations has probability $(n)_k(N-n)_{N_A-k}/(N)_{N_A}$, where $N=N_A+N_B$ and $(m)_j=m(m-1)\cdots(m-j+1)$. With fixed $N_A$ this tends to $x^k(1-x)^{N_A-k}$. Summing over patterns gives the binomial distribution. This provides an exact finite-to-infinite bridge, independent of a Taylor expansion. The [finite-environment lab](../lab/finite-environment.html) compares the hypergeometric and binomial distributions at the actual rounded total fraction. The mean at fixed x is unchanged; fluctuations increase as the environment's finite energy constraint weakens (for $N_A>1$ and interior x). There is no contradiction between greater fluctuations in A and a more nearly constant environment.
 
 For identical independent two-state units at a common interior fraction $x$, the smooth branch gives $k_BT^2C_j=N_j\epsilon^2x(1-x)$ at finite nonzero $T$. Applying the [thermal stability and fluctuation argument](thermal-equilibrium-and-temperature.html#8-what-does-hotter-mean-thermal-equilibrium-and-stability) gives
 
@@ -60,7 +60,7 @@ $$
 \frac{\partial\beta_B}{\partial E_B}=-\frac{1}{N_B\epsilon^2 x_B(1-x_B)}.
 $$
 
-At fixed interior $x_B$, this curvature is of order $1/N_B$. Over a fixed exchange range the nonlinear correction vanishes as the environment grows. Experiment 10 compares the smooth entropy difference with its tangent over a fixed exchange window. The smooth curve approximates the discrete bath shell count.
+At fixed interior $x_B$, this curvature is of order $1/N_B$. Over a fixed exchange range the nonlinear correction vanishes as the environment grows. The [reservoir approximation lab](../lab/reservoir-approximation.html) compares the smooth entropy difference with its tangent over a fixed exchange window. The smooth curve approximates the discrete bath shell count.
 
 At a regular reference state with finite nonzero temperature $T_*$, the quadratic coefficient before the Taylor factor of one half is $\partial\beta_B/\partial E_B=-1/(k_BT_*^2C_B)$. Keeping the quadratic term gives the approximate per-microstate weight
 
@@ -97,7 +97,7 @@ $$
 Z=\sum_j g_j e^{-\beta E_j},\qquad P(E_j)=\frac{g_j e^{-\beta E_j}}{Z}.
 $$
 
-Each particular microstate within level j has probability $e^{-\beta E_j}/Z$. An energy-level probability is multiplicity times individual statistical weight divided by Z. This returns us to the biased coins of Package 001. Experiment 11 uses a five-level spectrum with variable degeneracies to illustrate the competition between multiplicity and weight; at beta zero all individual states are equiprobable, but energy levels are not generally equiprobable. For negative beta, high energies have greater per-state weight, provided the spectrum permits normalization. Shifting every energy by a constant changes Z by a common factor but leaves the normalized probabilities unchanged.
+Each particular microstate within level j has probability $e^{-\beta E_j}/Z$. An energy-level probability is multiplicity times individual statistical weight divided by Z. This returns us to [biased coins](counting-and-fluctuations.html#6-multiplicity-and-statistical-preference-biased-coins). The [canonical degeneracy lab](../lab/canonical-degeneracy.html) uses a five-level spectrum with variable degeneracies to illustrate the competition between multiplicity and weight; at beta zero all individual states are equiprobable, but energy levels are not generally equiprobable. For negative beta, high energies have greater per-state weight, provided the spectrum permits normalization. Shifting every energy by a constant changes Z by a common factor but leaves the normalized probabilities unchanged.
 
 {{experiment:canonical-degeneracy}}
 
@@ -165,7 +165,7 @@ $$
 p_i q_{ij} A(i\to j)=\frac{q_{ij}}{Z}\min(e^{-\beta E_i},e^{-\beta E_j}),
 $$
 
-which is symmetric under exchanging i and j. This proves detailed balance for the canonical distribution. For finite beta, single flips connect the binary state space. Introduce an independent probability 1/2 of doing nothing to ensure aperiodicity even at beta zero. Rejected proposals and lazy updates must be sampled as unchanged states. The algorithm thereby samples the target distribution in the long-run limit. It is a constructed sampling procedure, not physical kinetics. Other transition rules can have the same equilibrium distribution. Experiment 12 displays microscopic states, energy trajectory, empirical distribution and exact canonical prediction. Energy of A fluctuates; the implicit bath accounts for the exchange. MC time is fictitious. Compare this experiment with [isolated energy exchange](../lab/monte-carlo-exchange.html).
+which is symmetric under exchanging i and j. This proves detailed balance for the canonical distribution. For finite beta, single flips connect the binary state space. Introduce an independent probability 1/2 of doing nothing to ensure aperiodicity even at beta zero. Rejected proposals and lazy updates must be sampled as unchanged states. The algorithm thereby samples the target distribution in the long-run limit. It is a constructed sampling procedure, not physical kinetics. Other transition rules can have the same equilibrium distribution. The [canonical Monte Carlo lab](../lab/canonical-monte-carlo.html) displays microscopic states, energy trajectory, empirical distribution and exact canonical prediction. Energy of A fluctuates; the implicit bath accounts for the exchange. MC time is fictitious. Compare this experiment with [isolated energy exchange](../lab/monte-carlo-exchange.html).
 
 {{experiment:canonical-monte-carlo}}
 

@@ -57,7 +57,7 @@ $$
 W=\Delta U-T_R\Delta S+T_RS_{\rm gen}.
 $$
 
-If both endpoints are equilibrated at $T_R$, this is $W=\Delta F+T_RS_{\rm gen}$. Thus $W\ge\Delta F$ and $W_{\rm out}\le-\Delta F$. Equality is attainable in an appropriate reversible process if such a path is available under the controls. Lost work relative to that reversible reference is $T_RS_{\rm gen}$. This is total work, not necessarily useful non-expansion work in an environment with fixed pressure; defer general exergy. For nonequilibrium endpoints use the reservoir-referenced functional $U-T_RS$ rather than equilibrium $F(T,\lambda)$.
+If both endpoints are equilibrated at $T_R$, this is $W=\Delta F+T_RS_{\rm gen}$. Thus $W\ge\Delta F$ and $W_{\rm out}\le-\Delta F$. Equality is attainable in an appropriate reversible process if such a path is available under the controls. Lost work relative to that reversible reference is $T_RS_{\rm gen}$. This is total work, not necessarily useful non-expansion work in an environment with fixed pressure. For nonequilibrium endpoints use the reservoir-referenced functional $U-T_RS$ rather than equilibrium $F(T,\lambda)$.
 
 Three interpretations of Helmholtz free energy are now established: $F=-k_BT\ln Z$ at canonical equilibrium; $F[p]\ge F_{\rm eq}$ at positive reservoir temperature; and maximum obtainable isothermal total work $-\Delta F$ under specified conditions.
 

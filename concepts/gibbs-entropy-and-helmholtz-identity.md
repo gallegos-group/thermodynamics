@@ -34,7 +34,7 @@ $$
 \Omega_{\mathrm{eff}}=e^{S/k_B}
 $$
 
-is a useful measure of how broadly probability is distributed. It equals the actual count for a uniform distribution, is generally noninteger, and is not a literal count otherwise. Experiment 13c redistributes probabilities among four states, showing entropy, effective count, and normalized entropy.
+is a useful measure of how broadly probability is distributed. It equals the actual count for a uniform distribution, is generally noninteger, and is not a literal count otherwise. The [Gibbs entropy lab](../lab/gibbs-entropy.html) redistributes probabilities among four states, showing entropy, effective count, and normalized entropy.
 
 A useful bridge back to Section 4: if the microstates within each allocation are uniform and allocation probabilities are $P(k)$, then the ensemble Gibbs entropy obeys
 
@@ -73,7 +73,7 @@ $$
 
 For our two-state model it also gives $S/Nk_B=h(x)$ exactly in the canonical ensemble: insert $\ln z=\ln(1+e^{-b})$ and $U/N\epsilon=x$, or use independent binary probabilities. Compare this with the *leading large-N* shell entropy per unit derived in Section 3, not an exact finite-N equality of ensemble entropies.
 
-The combination $U-TS$ has emerged without introducing classical work or Legendre transformations. It will become the Helmholtz free energy. A variational interpretation requires care about the sign of temperature. The next question is why this combination governs equilibrium when a system can exchange energy with a reservoir. We will investigate arbitrary trial probability distributions and the entropy of the surroundings, then establish the appropriate variational principle and its temperature-sign qualifications. That is the next package, not the present one.
+The combination $U-TS$ has emerged without introducing classical work or Legendre transformations. It will become the Helmholtz free energy. A variational interpretation requires care about the sign of temperature. The next question is why this combination governs equilibrium when a system can exchange energy with a reservoir. We will investigate arbitrary trial probability distributions and the entropy of the surroundings, then establish the appropriate variational principle and its temperature-sign qualifications. See [Helmholtz free energy and variational equilibrium](helmholtz-variational-equilibrium.html#5-why-helmholtz-free-energy-governs-equilibrium) for the derivation.
 
 [Previous: Partition functions and thermal response](partition-function-and-thermal-response.html)
 

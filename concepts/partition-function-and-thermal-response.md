@@ -40,7 +40,7 @@ $$
 \frac{\ln Z}{N}=\ln(1+e^{-b}),\quad \frac{U}{N\epsilon}=\frac{1}{1+e^b},\quad \frac{\sigma_E^2}{N\epsilon^2}=x(1-x).
 $$
 
-The variance is largest at beta zero, where populations are equal. Experiment 13a synchronizes the three curves and compares total and per-unit values.
+The variance is largest at beta zero, where populations are equal. The [partition-function derivatives lab](../lab/partition-derivatives.html) synchronizes the three curves and compares total and per-unit values.
 
 To see what the higher derivatives encode, define $G(t)=\langle e^{tE}\rangle$, where $t$ is an auxiliary variable with units of inverse energy. For a fixed Hamiltonian and $t$ in a neighborhood of zero where the partition function is finite,
 
@@ -89,7 +89,7 @@ $$
 \boxed{\frac{C_V}{Nk_B}=b^2\frac{e^b}{(1+e^b)^2}=\frac{b^2}{4\cosh^2(b/2)}}.
 $$
 
-At low positive T the upper state is almost empty; both variance and heat capacity approach zero. At intermediate T the population responds strongly. At high positive T the populations saturate at one half: variance approaches $N\epsilon^2/4$, while heat capacity tends to zero. Large variance does not imply large heat capacity when comparing different temperatures, because the factor $T^2$ matters. On the negative-temperature branch the same dimensionless heat capacity is even in b, with corresponding mirrored behavior and inverted populations. Experiment 13b compares mean energy, variance and heat capacity on the positive T branch, with an optional beta/negative-temperature view.
+At low positive T the upper state is almost empty; both variance and heat capacity approach zero. At intermediate T the population responds strongly. At high positive T the populations saturate at one half: variance approaches $N\epsilon^2/4$, while heat capacity tends to zero. Large variance does not imply large heat capacity when comparing different temperatures, because the factor $T^2$ matters. On the negative-temperature branch the same dimensionless heat capacity is even in b, with corresponding mirrored behavior and inverted populations. The [Schottky peak lab](../lab/schottky-peak.html) compares mean energy, variance, and heat capacity on the positive-temperature branch. The [partition-function derivatives lab](../lab/partition-derivatives.html) compares mean energy and variance at positive, zero, and negative inverse temperature.
 
 {{experiment:schottky-peak}}
 

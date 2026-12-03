@@ -23,7 +23,7 @@ $$
 P(k)=\exp[(S_{AB}(k)-S_{\mathrm{shell}})/k_B].
 $$
 
-Thus the shell entropy is greater than or equal to the largest allocation entropy, and their difference is the log-normalization correction. The largest allocation is not an absorbing state; it is simply the most probable allocation (possibly tied). Experiment 4 extends the energy-exchange Monte Carlo simulation to plot both energy and entropy and count increasing, decreasing and unchanged steps. Start far from equilibrium, then examine fluctuations after equilibration. Emphasize that the entropy of this particular coarse-grained macrostate need not increase at each step.
+Thus the shell entropy is greater than or equal to the largest allocation entropy, and their difference is the log-normalization correction. The largest allocation is not an absorbing state; it is simply the most probable allocation (possibly tied). The [isolated entropy trajectory](../lab/isolated-entropy-trajectory.html) extends the energy-exchange Monte Carlo simulation to plot both energy and entropy and count increasing, decreasing and unchanged steps. Start far from equilibrium, then examine fluctuations after equilibration. The entropy of the instantaneous allocation can decrease during individual steps.
 
 {{experiment:isolated-entropy-trajectory}}
 
@@ -50,7 +50,7 @@ $$
 | 100 | 9.82e-59 |
 | 1000 | 1.37e-599 |
 
-The absolute stationary probability of the initial allocation is instead $1/\binom{2N}{N}$. These are equilibrium probabilities, not times to recur or probabilities of a specific time-dependent trajectory. A few hundred constituents already produce overwhelming statistical preferences. Experiment 5 plots the ratio on a logarithmic scale.
+The absolute stationary probability of the initial allocation is instead $1/\binom{2N}{N}$. These are equilibrium probabilities, not times to recur or probabilities of a specific time-dependent trajectory. A few hundred constituents already produce overwhelming statistical preferences. The [macroscopic reversal lab](../lab/macroscopic-reversal.html) plots the ratio on a logarithmic scale.
 
 What about microscopic information? A complete microscopic description retains more information than the population alone. Coarse-graining discards distinctions, not necessarily physical information. For reversible Hamiltonian dynamics, fine-grained ensemble entropy is conserved (with an invariant phase-space measure); coarse-grained entropy may increase. In the stochastic exchange simulation an initially concentrated ensemble can spread across the shell and its Gibbs entropy can increase as well. These are different descriptions and different dynamics. Do not identify the shell entropy, instantaneous allocation entropy and time-dependent probability-distribution entropy. Later connections include information theory, Liouville's theorem, Loschmidt's paradox, recurrence and the arrow of time; these remain open questions for the present development.
 

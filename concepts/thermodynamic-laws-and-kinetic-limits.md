@@ -9,7 +9,8 @@ The zeroth law provides consistent thermal equilibrium and thermometry: equality
 | First | How much heat must be rejected for the specified cooling and work input? |
 | Second | Is the specified cooling feasible, and how large can the COP be? |
 | Third | What does the absolute-zero limit imply for progressively colder operation? |
- For a refrigerator, the zeroth establishes the meaning of temperatures; first relates heat and work; second bounds COP; third addresses extreme cooling. Cross-reference rather than duplicate earlier derivations.
+
+See [Refrigeration and heat pumps](engines-refrigeration-and-property-diagrams.html#15-refrigeration-and-heat-pumps) for the first- and second-law bounds on cooling performance, and [The third law](third-law-and-absolute-entropy.html#18-the-third-law-the-low-temperature-limit) for the low-temperature limit.
 
 ### Engineering feasibility test
 
@@ -34,7 +35,7 @@ $$
 x(t)=x_e+(x_0-x_e)e^{-t/\tau}.
 $$
 
-Multiplying both rates by the same positive factor leaves equilibrium unchanged but changes the relaxation time. Equivalently, choose $k_{01}=x_e/\tau$, $k_{10}=(1-x_e)/\tau$. The kinetics lab compares two systems with identical spectrum and equilibrium distribution but prescribed different relaxation times. The units of seconds are meaningful only for the stipulated kinetic rates, not inferred from thermodynamics. Distinguish thermodynamics (equilibrium and feasibility), statistical mechanics (microscopic origin of properties), kinetics (rates), transport (spatial movement of momentum, energy and matter), and molecular dynamics (specified microscopic equations of motion). Relate to reaction barriers, metastability and kinetic arrest without developing their theories.
+Multiplying both rates by the same positive factor leaves equilibrium unchanged but changes the relaxation time. Equivalently, choose $k_{01}=x_e/\tau$, $k_{10}=(1-x_e)/\tau$. The kinetics lab compares two systems with identical spectrum and equilibrium distribution but prescribed different relaxation times. The units of seconds are meaningful only for the stipulated kinetic rates, not inferred from thermodynamics. Distinguish thermodynamics (equilibrium and feasibility), statistical mechanics (microscopic origin of properties), kinetics (rates), transport (spatial movement of momentum, energy and matter), and molecular dynamics (specified microscopic equations of motion). Reaction barriers, metastability, and kinetic arrest are further examples of why an equilibrium prediction alone does not determine how quickly a system changes.
 
 {{experiment:same-equilibrium-different-rates}}
 
