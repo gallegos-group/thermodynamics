@@ -54,9 +54,9 @@ class SearchText(HTMLParser):
         return " ".join(" ".join(self.blocks).split())
 
 
-def page_link(page, fragment=""):
+def page_link(page, fragment="", title=None):
     href = "{{root}}" + page.url.as_posix() + (f"#{fragment}" if fragment else "")
-    return f'<a href="{escape(href)}">{escape(page.title)}</a>'
+    return f'<a href="{escape(href)}">{escape(title or page.title)}</a>'
 
 
 def link_list(links):
@@ -80,9 +80,9 @@ class Knowledge:
             if not SLUG.fullmatch(key) or resource["kind"] not in KINDS:
                 raise ValueError(f"Invalid resource: {key}")
             self.resource(key)
-        resource_urls = [resource["page"] for resource in self.resources.values()]
+        resource_urls = [(item["page"], item.get("anchor", "")) for item in self.resources.values()]
         if len(resource_urls) != len(set(resource_urls)):
-            raise ValueError("Each registered resource must have a unique page")
+            raise ValueError("Each registered resource must have a unique page or section")
         for view in ("map", "reading"):
             ids = self.browse[view]
             if not ids or len(ids) != len(set(ids)) or any(
@@ -113,20 +113,29 @@ class Knowledge:
     def resource(self, reference):
         key, _, fragment = reference.partition("#")
         try:
-            page = self.pages[PurePosixPath(self.resources[key]["page"])]
+            item = self.resources[key]
+            page = self.pages[PurePosixPath(item["page"])]
         except KeyError as error:
             raise ValueError(f"Unknown resource or page: {reference}") from error
+        if "anchor" in item and (item["kind"] != "concept" or not item["anchor"] or not item.get("title")):
+            raise ValueError(f"Section resource must have a concept kind, title, and anchor: {key}")
+        fragment = fragment or item.get("anchor", "")
         if fragment:
             self.fragments.add((page.url, fragment))
         return page, fragment
 
     def resource_link(self, reference):
-        return page_link(*self.resource(reference))
+        page, fragment = self.resource(reference)
+        return page_link(page, fragment, self.resources[reference.partition("#")[0]].get("title"))
+
+    def summary(self, key, page):
+        item = self.resources[key]
+        return item.get("title", page.title), item.get("description", page.description)
 
     def listing(self, keys):
         return "".join(
-            f"<li>{page_link(page)}<p>{escape(page.description)}</p></li>"
-            for page, _ in (self.resource(key) for key in keys)
+            f"<li>{self.resource_link(key)}<p>{escape(self.summary(key, self.resource(key)[0])[1])}</p></li>"
+            for key in keys
         )
 
     def make_pathway(self, key, pathway, page_factory):
@@ -145,8 +154,7 @@ class Knowledge:
                 destination, _ = self.resource(reference)
                 if (url, anchor, title) not in self.returns[destination.url]:
                     self.returns[destination.url].append((url, anchor, title))
-            page, fragment = self.resource(step["resource"])
-            link = page_link(page, fragment)
+            link = self.resource_link(step["resource"])
             optional = "".join(
                 f'<div class="pathway-option"><strong>{label}</strong>'
                 + link_list(self.resource_link(ref) for ref in step[field]) + '</div>'
@@ -170,21 +178,24 @@ class Knowledge:
 
     def context(self, page):
         resources = [key for key, item in self.resources.items() if item["page"] == str(page.url)]
-        related = []
+        groups = []
         for key in resources:
-            related.extend(
+            related = [
                 f'<strong>{escape(label)}</strong> · {self.resource_link(other)}'
                 + (f'<p>{escape(description)}</p>' if description else "")
                 for other, label, description in self.related[key]
-            )
+            ]
+            if related:
+                heading = f"<h3>{self.resource_link(key)}</h3>" if "anchor" in self.resources[key] else ""
+                groups.append(heading + link_list(related))
         returns = [
             f'<a href="{{{{root}}}}{escape(url.as_posix())}#{escape(anchor)}">'
             f'{escape(title)}</a>'
             for url, anchor, title in self.returns[page.url]
         ]
         links = ""
-        if related:
-            links += "<h2>Connected resources</h2>" + link_list(related)
+        if groups:
+            links += "<h2>Connected resources</h2>" + "".join(groups)
         if returns:
             links += "<h2>Return to a pathway step</h2>" + link_list(returns)
         return f'<section class="resource-context prose">{links}</section>' if links else ""
@@ -195,17 +206,18 @@ class Knowledge:
         details = []
         for key in keys:
             page, _ = self.resource(key)
+            title, description = self.summary(key, page)
             buttons.append(
                 f'<button type="button" data-node="{escape(key)}" aria-pressed="false">'
-                f'{escape(page.title)}</button>'
+                f'{escape(title)}</button>'
             )
             relations = [
                 f'{self.resource_link(other)} <span class="network-relation">{escape(label)}</span>'
                 for other, label, _ in self.related[key] if self.kind(other) == "concept"
             ]
             details.append(
-                f'<div data-concept="{escape(key)}" hidden><h3>{escape(page.title)}</h3>'
-                f'<p>{escape(page.description)}</p><p>{page_link(page)}</p>{link_list(relations)}</div>'
+                f'<div data-concept="{escape(key)}" hidden><h3>{escape(title)}</h3>'
+                f'<p>{escape(description)}</p><p>{self.resource_link(key)}</p>{link_list(relations)}</div>'
             )
         edges = [
             [item["from"], item["to"]] for item in self.connections
@@ -234,7 +246,14 @@ class Knowledge:
             "pathways": f'<ul class="reading-list">{pathways}</ul>',
             "workbooks": f'<ul class="reading-list">{workbooks}</ul>',
             "statistical_experiments": self.listing(
-                key for key, resource in self.resources.items() if "theory" in resource
+                key for key, resource in self.resources.items()
+                if "theory" in resource and "collection" not in resource
+            ),
+            "foundation_experiments": self.listing(
+                key for key, resource in self.resources.items() if resource.get("collection") == "foundations"
+            ),
+            "thermal_experiments": self.listing(
+                key for key, resource in self.resources.items() if resource.get("collection") == "thermal"
             ),
         }
 
@@ -266,7 +285,7 @@ class Knowledge:
                       widget, body)
 
 
-def search_results(pages, bodies):
+def search_results(pages, bodies, knowledge):
     entries = []
     for page in sorted(pages, key=lambda item: item.title.casefold()):
         if page.section == "search":
@@ -277,4 +296,11 @@ def search_results(pages, bodies):
         entries.append(
             f'<li data-search="{text}">{page_link(page)}<p>{escape(page.description)}</p></li>'
         )
+    for key, item in sorted(knowledge.resources.items(), key=lambda entry: entry[1].get("title", "")):
+        if "anchor" in item:
+            page, _ = knowledge.resource(key)
+            title, description = knowledge.summary(key, page)
+            text = escape(f"{title} {description}")
+            entries.append(f'<li data-search="{text}">{knowledge.resource_link(key)}'
+                           f'<p>{escape(description)}</p></li>')
     return "".join(entries)

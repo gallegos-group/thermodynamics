@@ -1,7 +1,7 @@
 {
   "statistical-foundations": {
     "title": "From microscopic uncertainty to statistical equilibrium",
-    "objective": "Develop macroscopic predictability from counting, add physical constraints, and compare equilibrium predictions with stochastic energy exchange.",
+    "objective": "Develop macroscopic predictability from counting, add physical constraints, and compare equilibrium predictions with stochastic energy exchange. Continue through entropy, temperature, and canonical statistics to the Helmholtz identity.",
     "prerequisites": "The development starts with labeled coins. Familiarity with algebra and derivatives helps when comparing energy allocations.",
     "steps": [
       {
@@ -20,7 +20,9 @@
         "prompt": "Add a fixed energy constraint and derive the probabilities of allocating excitations between two systems.",
         "excursions": [
           "energy-constraints",
-          "coupled-equilibrium"
+          "coupled-equilibrium",
+          "microcanonical-ensemble",
+          "density-of-states"
         ]
       },
       {
@@ -28,7 +30,69 @@
         "resource": "stochastic-energy-exchange",
         "prompt": "Follow the allowed updates, then compare the sampled trajectory and allocation histogram with equilibrium theory.",
         "excursions": [
-          "monte-carlo-exchange"
+          "monte-carlo-exchange",
+          "dynamical-accessibility"
+        ]
+      },
+      {
+        "id": "logarithmic-multiplicity-and-entropy",
+        "resource": "logarithmic-multiplicity-and-entropy",
+        "prompt": "Develop entropy from the additivity of logarithmic multiplicity and compare exact and limiting shell counts.",
+        "excursions": [
+          "logarithmic-multiplicity",
+          "entropy-probability-ratio",
+          "finite-shell-entropy",
+          "finite-size-entropy"
+        ]
+      },
+      {
+        "id": "entropy-and-statistical-irreversibility",
+        "resource": "entropy-and-statistical-irreversibility",
+        "prompt": "Separate subsystem, allocation, and shell entropies and examine the statistical rarity of macroscopic reversals.",
+        "excursions": [
+          "isolated-entropy-trajectory",
+          "macroscopic-reversal",
+          "conditional-entropy"
+        ]
+      },
+      {
+        "id": "thermal-equilibrium-and-temperature",
+        "resource": "thermal-equilibrium-and-temperature",
+        "prompt": "Use entropy slopes to predict energy transfer, develop temperature, and examine stability and population inversion.",
+        "excursions": [
+          "entropy-slope",
+          "negative-temperature",
+          "thermal-contact",
+          "zeroth-law"
+        ]
+      },
+      {
+        "id": "finite-reservoir-and-canonical-ensemble",
+        "resource": "finite-reservoir-and-canonical-ensemble",
+        "prompt": "Count the environment, derive canonical weights, and compare exact predictions with Metropolis sampling.",
+        "excursions": [
+          "finite-environment",
+          "reservoir-approximation",
+          "canonical-degeneracy",
+          "canonical-monte-carlo",
+          "ensemble-equivalence"
+        ]
+      },
+      {
+        "id": "partition-function-and-thermal-response",
+        "resource": "partition-function-and-thermal-response",
+        "prompt": "Derive mean energy, variance, and heat capacity from the partition function and locate the Schottky peak.",
+        "excursions": [
+          "partition-derivatives",
+          "schottky-peak"
+        ]
+      },
+      {
+        "id": "gibbs-entropy-and-helmholtz-identity",
+        "resource": "gibbs-entropy-and-helmholtz-identity",
+        "prompt": "Generalize entropy to unequal probabilities and derive the canonical free-energy identity.",
+        "excursions": [
+          "gibbs-entropy"
         ]
       }
     ]

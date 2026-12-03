@@ -3,6 +3,7 @@
 ## Educational model
 
 - Develop permanent thermodynamic knowledge first. Build guided pathways by referencing it. Keep course and semester logistics in the course and schedule areas.
+- Follow scientific questions to the depth they require, including adjacent disciplines. Uneven topical coverage is expected during development. Choose sequence and audience depth when curating pathways, independently of the scope of the knowledge network.
 - Start with physical motivation and make molecular and statistical foundations explicit when they clarify the theory. Explain assumptions, approximations, units, and sign conventions. Keep mathematical arguments coherent and give readers meaningful ways to explore related theory, applications, literature, and experiments.
 - Keep the collection open to multiple theoretical routes and levels of depth. Add scientific content and curricula only at the requested scope.
 
@@ -12,6 +13,7 @@
 - Keep the dependency-light static build, shared layout, and portable relative links. A push to `main` triggers the GitHub Pages deployment. Get explicit approval before pushing or deploying. Regenerate `_site/` from the sources and keep it out of Git.
 - Use `concepts/` for new Markdown articles and retain stable existing URLs in `lectures/`. Keep HTML fragments in `pages/`, JS and CSS in `assets/`, and downloadable material in `downloads/`. Keep article titles and descriptions in the source metadata comment.
 - Register stable resource IDs, typed concept relationships, and linked resources in `content/knowledge.json`. Define objectives, step IDs, and ordered resource references in `content/pathways.json`. Prefer generated links and reciprocal context for connected material. Preserve existing page paths and heading anchors where practical.
+- Register substantial concepts inside an article using an anchor, title, and summary on the same page path. Distinguish prerequisites, optional extensions, and related models in relationship labels. Keep the surrounding derivation together.
 - Keep the homepage network small and driven by metadata. Support ordinary links, accessible lists, and a searchable page directory. Maintain ordinary links back to pathway steps when optional browser enhancements are unavailable.
 
 ## Visual and accessibility conventions

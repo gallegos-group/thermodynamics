@@ -65,13 +65,221 @@
       "kind": "experiment",
       "page": "lab/monte-carlo-exchange.html",
       "theory": "stochastic-energy-exchange#13-probability-versus-dynamics-watching-energy-redistribute"
+    },
+    "logarithmic-multiplicity-and-entropy": {
+      "kind": "concept",
+      "page": "concepts/logarithmic-multiplicity-and-entropy.html"
+    },
+    "entropy-and-statistical-irreversibility": {
+      "kind": "concept",
+      "page": "concepts/entropy-and-statistical-irreversibility.html"
+    },
+    "thermal-equilibrium-and-temperature": {
+      "kind": "concept",
+      "page": "concepts/thermal-equilibrium-and-temperature.html"
+    },
+    "finite-reservoir-and-canonical-ensemble": {
+      "kind": "concept",
+      "page": "concepts/finite-reservoir-and-canonical-ensemble.html"
+    },
+    "partition-function-and-thermal-response": {
+      "kind": "concept",
+      "page": "concepts/partition-function-and-thermal-response.html"
+    },
+    "gibbs-entropy-and-helmholtz-identity": {
+      "kind": "concept",
+      "page": "concepts/gibbs-entropy-and-helmholtz-identity.html"
+    },
+    "logarithmic-multiplicity": {
+      "kind": "experiment",
+      "page": "lab/logarithmic-multiplicity.html",
+      "theory": "logarithmic-multiplicity-and-entropy#1-a-more-useful-measure-of-multiplicity",
+      "collection": "thermal"
+    },
+    "entropy-probability-ratio": {
+      "kind": "experiment",
+      "page": "lab/entropy-probability-ratio.html",
+      "theory": "logarithmic-multiplicity-and-entropy#2-entropy-and-statistical-preference",
+      "collection": "thermal"
+    },
+    "finite-shell-entropy": {
+      "kind": "experiment",
+      "page": "lab/finite-shell-entropy.html",
+      "theory": "logarithmic-multiplicity-and-entropy#3-entropy-of-the-two-state-system",
+      "collection": "thermal"
+    },
+    "isolated-entropy-trajectory": {
+      "kind": "experiment",
+      "page": "lab/isolated-entropy-trajectory.html",
+      "theory": "entropy-and-statistical-irreversibility#4-three-entropy-descriptions-during-energy-exchange",
+      "collection": "thermal"
+    },
+    "macroscopic-reversal": {
+      "kind": "experiment",
+      "page": "lab/macroscopic-reversal.html",
+      "theory": "entropy-and-statistical-irreversibility#5-statistical-irreversibility-and-the-magnitude-of-fluctuations",
+      "collection": "thermal"
+    },
+    "entropy-slope": {
+      "kind": "experiment",
+      "page": "lab/entropy-slope.html",
+      "theory": "thermal-equilibrium-and-temperature#7-temperature-emerges-from-the-two-state-entropy",
+      "collection": "thermal"
+    },
+    "negative-temperature": {
+      "kind": "experiment",
+      "page": "lab/negative-temperature.html",
+      "theory": "thermal-equilibrium-and-temperature#7-temperature-emerges-from-the-two-state-entropy",
+      "collection": "thermal"
+    },
+    "thermal-contact": {
+      "kind": "experiment",
+      "page": "lab/thermal-contact.html",
+      "theory": "thermal-equilibrium-and-temperature#8-what-does-hotter-mean-thermal-equilibrium-and-stability",
+      "collection": "thermal"
+    },
+    "finite-environment": {
+      "kind": "experiment",
+      "page": "lab/finite-environment.html",
+      "theory": "finite-reservoir-and-canonical-ensemble#9-making-one-system-progressively-larger",
+      "collection": "thermal"
+    },
+    "reservoir-approximation": {
+      "kind": "experiment",
+      "page": "lab/reservoir-approximation.html",
+      "theory": "finite-reservoir-and-canonical-ensemble#10-counting-the-environment-for-a-specified-microstate",
+      "collection": "thermal"
+    },
+    "canonical-degeneracy": {
+      "kind": "experiment",
+      "page": "lab/canonical-degeneracy.html",
+      "theory": "finite-reservoir-and-canonical-ensemble#11-the-canonical-distribution-and-partition-function",
+      "collection": "thermal"
+    },
+    "canonical-monte-carlo": {
+      "kind": "experiment",
+      "page": "lab/canonical-monte-carlo.html",
+      "theory": "finite-reservoir-and-canonical-ensemble#13-canonical-monte-carlo-replacing-the-explicit-reservoir",
+      "collection": "thermal"
+    },
+    "partition-derivatives": {
+      "kind": "experiment",
+      "page": "lab/partition-derivatives.html",
+      "theory": "partition-function-and-thermal-response#14-extracting-properties-from-z-mean-and-fluctuations",
+      "collection": "thermal"
+    },
+    "schottky-peak": {
+      "kind": "experiment",
+      "page": "lab/schottky-peak.html",
+      "theory": "partition-function-and-thermal-response#15-heat-capacity-and-fluctuation-response",
+      "collection": "thermal"
+    },
+    "gibbs-entropy": {
+      "kind": "experiment",
+      "page": "lab/gibbs-entropy.html",
+      "theory": "gibbs-entropy-and-helmholtz-identity#17-generalizing-entropy-beyond-equal-probabilities",
+      "collection": "thermal"
+    },
+    "statistical-equilibrium-foundations": {
+      "kind": "concept",
+      "page": "concepts/statistical-equilibrium-foundations.html"
+    },
+    "entropy-of-coarse-graining": {
+      "kind": "concept",
+      "page": "concepts/entropy-of-coarse-graining.html"
+    },
+    "size-and-ensemble-limits": {
+      "kind": "concept",
+      "page": "concepts/size-and-ensemble-limits.html"
+    },
+    "microcanonical-ensemble": {
+      "kind": "concept",
+      "page": "concepts/statistical-equilibrium-foundations.html",
+      "anchor": "the-equilibrium-postulate-and-normalization",
+      "title": "The microcanonical ensemble",
+      "description": "Normalize uniform weights over an accessible shell."
+    },
+    "dynamical-accessibility": {
+      "kind": "concept",
+      "page": "concepts/statistical-equilibrium-foundations.html",
+      "anchor": "stationarity-mixing-and-averages",
+      "title": "Stationarity and dynamical accessibility",
+      "description": "Compare invariant measures, mixing, and time averages."
+    },
+    "density-of-states": {
+      "kind": "concept",
+      "page": "concepts/statistical-equilibrium-foundations.html",
+      "anchor": "discrete-levels-and-continuous-shells",
+      "title": "Density of states",
+      "description": "Distinguish discrete degeneracies, continuous shells, and cumulative counts."
+    },
+    "conditional-entropy": {
+      "kind": "concept",
+      "page": "concepts/entropy-of-coarse-graining.html",
+      "anchor": "conditioning-on-a-macrostate",
+      "title": "Conditional entropy and coarse-graining",
+      "description": "Derive the Gibbs entropy decomposition across macrostates."
+    },
+    "zeroth-law": {
+      "kind": "concept",
+      "page": "concepts/thermal-equilibrium-and-temperature.html",
+      "anchor": "three-systems-and-the-zeroth-law",
+      "title": "Three systems and the zeroth law",
+      "description": "Compare thermal transitivity, stability, and finite transfer ratios."
+    },
+    "finite-size-entropy": {
+      "kind": "concept",
+      "page": "concepts/size-and-ensemble-limits.html",
+      "anchor": "the-leading-finite-size-correction",
+      "title": "Finite-size entropy correction",
+      "description": "Derive the leading logarithmic and inverse-size corrections."
+    },
+    "ensemble-equivalence": {
+      "kind": "concept",
+      "page": "concepts/size-and-ensemble-limits.html",
+      "anchor": "local-equivalence-and-global-differences",
+      "title": "Local ensemble equivalence",
+      "description": "Compare local marginal convergence with global probability differences."
+    },
+    "restricted-energy-exchange": {
+      "kind": "experiment",
+      "page": "lab/restricted-energy-exchange.html",
+      "theory": "dynamical-accessibility",
+      "collection": "foundations"
+    },
+    "entropy-decomposition": {
+      "kind": "experiment",
+      "page": "lab/entropy-decomposition.html",
+      "theory": "entropy-of-coarse-graining#allocation-entropy-and-full-shell-entropy",
+      "collection": "foundations"
+    },
+    "three-system-contact": {
+      "kind": "experiment",
+      "page": "lab/three-system-contact.html",
+      "theory": "zeroth-law",
+      "collection": "foundations"
+    },
+    "finite-size-scaling": {
+      "kind": "experiment",
+      "page": "lab/finite-size-scaling.html",
+      "theory": "finite-size-entropy",
+      "collection": "foundations"
+    },
+    "local-ensemble-equivalence": {
+      "kind": "experiment",
+      "page": "lab/local-ensemble-equivalence.html",
+      "theory": "ensemble-equivalence",
+      "collection": "foundations"
     }
   },
   "browse": {
     "map": [
       "counting-and-fluctuations",
-      "energy-and-statistical-equilibrium",
-      "stochastic-energy-exchange"
+      "microcanonical-ensemble",
+      "stochastic-energy-exchange",
+      "logarithmic-multiplicity-and-entropy",
+      "thermal-equilibrium-and-temperature",
+      "finite-reservoir-and-canonical-ensemble"
     ],
     "reading": [
       "molecular-pressure",
@@ -80,6 +288,13 @@
     ]
   },
   "connections": [
+    {
+      "from": "microcanonical-ensemble",
+      "to": "stochastic-energy-exchange",
+      "label": "Sampling example",
+      "reverse": "Equilibrium target",
+      "description": "The unrestricted lazy swaps sample a uniform fixed-energy shell."
+    },
     {
       "from": "ideal-gas",
       "to": "molecular-pressure",
@@ -107,6 +322,153 @@
       "label": "Dynamical model",
       "reverse": "Exact equilibrium prediction",
       "description": "The lazy swap process samples the fixed-energy sector used to derive the exact hypergeometric probability."
+    },
+    {
+      "from": "stochastic-energy-exchange",
+      "to": "logarithmic-multiplicity-and-entropy",
+      "label": "Logarithmic measure",
+      "reverse": "Fixed-energy foundation",
+      "description": "The fixed-energy allocation count motivates a logarithmic thermodynamic measure."
+    },
+    {
+      "from": "counting-and-fluctuations",
+      "to": "logarithmic-multiplicity-and-entropy",
+      "label": "Logarithmic counting",
+      "reverse": "Multiplicity and coarse-graining",
+      "description": "Coarse-graining groups microstates into macrostates whose multiplicities can be compared."
+    },
+    {
+      "from": "logarithmic-multiplicity-and-entropy",
+      "to": "entropy-and-statistical-irreversibility",
+      "label": "Allocation fluctuations",
+      "reverse": "Shell-counting entropy",
+      "description": "The entropy of an instantaneous allocation fluctuates while the full shell stays fixed."
+    },
+    {
+      "from": "entropy-and-statistical-irreversibility",
+      "to": "thermal-equilibrium-and-temperature",
+      "label": "Local preference",
+      "reverse": "Entropy fluctuations",
+      "description": "Entropy slopes characterize the local preference for energy exchange."
+    },
+    {
+      "from": "thermal-equilibrium-and-temperature",
+      "to": "finite-reservoir-and-canonical-ensemble",
+      "label": "Reservoir limit",
+      "reverse": "Inverse-temperature foundation",
+      "description": "A nearly constant environmental entropy slope yields canonical weights."
+    },
+    {
+      "from": "counting-and-fluctuations",
+      "to": "finite-reservoir-and-canonical-ensemble",
+      "label": "Physically derived weights",
+      "reverse": "Biased coin comparison",
+      "description": "The canonical ensemble derives a binary population bias from energy and thermal contact."
+    },
+    {
+      "from": "finite-reservoir-and-canonical-ensemble",
+      "to": "partition-function-and-thermal-response",
+      "label": "Thermal response",
+      "reverse": "Canonical normalization",
+      "description": "Derivatives of the canonical normalization give energy and its fluctuations."
+    },
+    {
+      "from": "partition-function-and-thermal-response",
+      "to": "gibbs-entropy-and-helmholtz-identity",
+      "label": "Canonical entropy",
+      "reverse": "Canonical moments",
+      "description": "Combine the canonical probabilities and mean energy to derive the Helmholtz identity."
+    },
+    {
+      "from": "entropy-and-statistical-irreversibility",
+      "to": "gibbs-entropy-and-helmholtz-identity",
+      "label": "Ensemble entropy",
+      "reverse": "Allocation coarse-graining",
+      "description": "Grouping Gibbs entropy by allocation distinguishes conditional entropies from entropy of the population distribution."
+    },
+    {
+      "from": "energy-and-statistical-equilibrium",
+      "to": "microcanonical-ensemble",
+      "label": "Generalization",
+      "reverse": "Prerequisite example",
+      "description": "The binary energy shell gives a concrete normalization before generalizing."
+    },
+    {
+      "from": "stochastic-energy-exchange",
+      "to": "dynamical-accessibility",
+      "label": "Optional extension",
+      "reverse": "Prerequisite model",
+      "description": "The same swap proposal can preserve a restricted allocation sector."
+    },
+    {
+      "from": "microcanonical-ensemble",
+      "to": "dynamical-accessibility",
+      "label": "Dynamical qualification",
+      "reverse": "Equilibrium postulate",
+      "description": "A stationary shell measure can fail to describe the evolution of a particular preparation."
+    },
+    {
+      "from": "microcanonical-ensemble",
+      "to": "density-of-states",
+      "label": "Continuous generalization",
+      "reverse": "Prerequisite",
+      "description": "Continuous models replace discrete degeneracy by a measure over a shell."
+    },
+    {
+      "from": "density-of-states",
+      "to": "finite-reservoir-and-canonical-ensemble",
+      "label": "Reservoir counting",
+      "reverse": "Microcanonical foundation",
+      "description": "The bath state count determines the weight for each specified subsystem configuration."
+    },
+    {
+      "from": "entropy-and-statistical-irreversibility",
+      "to": "conditional-entropy",
+      "label": "Generalization",
+      "reverse": "Allocation example",
+      "description": "The entropy chain rule resolves the split between allocation and conditional uncertainty."
+    },
+    {
+      "from": "gibbs-entropy-and-helmholtz-identity",
+      "to": "conditional-entropy",
+      "label": "Optional extension",
+      "reverse": "Prerequisite",
+      "description": "Condition the microscopic Gibbs weights on any partition of state space."
+    },
+    {
+      "from": "thermal-equilibrium-and-temperature",
+      "to": "zeroth-law",
+      "label": "Optional extension",
+      "reverse": "Prerequisite",
+      "description": "Inverse-temperature equality extends to three systems when the stationary contacts are stable."
+    },
+    {
+      "from": "microcanonical-ensemble",
+      "to": "zeroth-law",
+      "label": "Thermal comparison",
+      "reverse": "Isolated foundation",
+      "description": "Accessible shells determine the finite probabilities of contact allocations."
+    },
+    {
+      "from": "logarithmic-multiplicity-and-entropy",
+      "to": "finite-size-entropy",
+      "label": "Asymptotic refinement",
+      "reverse": "Prerequisite",
+      "description": "Stirling corrections quantify how finite entropy falls below its leading extensive term."
+    },
+    {
+      "from": "finite-reservoir-and-canonical-ensemble",
+      "to": "ensemble-equivalence",
+      "label": "Optional extension",
+      "reverse": "Prerequisite",
+      "description": "Compare corresponding local marginals and globally distinguishable energy distributions."
+    },
+    {
+      "from": "finite-size-entropy",
+      "to": "ensemble-equivalence",
+      "label": "Size dependence",
+      "reverse": "Complementary limit",
+      "description": "Subextensive corrections and local convergence are different finite-size questions."
     }
   ],
   "associations": {
@@ -130,6 +492,50 @@
     ],
     "stochastic-energy-exchange": [
       "monte-carlo-exchange"
+    ],
+    "logarithmic-multiplicity-and-entropy": [
+      "logarithmic-multiplicity",
+      "entropy-probability-ratio",
+      "finite-shell-entropy"
+    ],
+    "entropy-and-statistical-irreversibility": [
+      "isolated-entropy-trajectory",
+      "macroscopic-reversal"
+    ],
+    "thermal-equilibrium-and-temperature": [
+      "entropy-slope",
+      "negative-temperature",
+      "thermal-contact"
+    ],
+    "finite-reservoir-and-canonical-ensemble": [
+      "finite-environment",
+      "reservoir-approximation",
+      "canonical-degeneracy",
+      "canonical-monte-carlo"
+    ],
+    "partition-function-and-thermal-response": [
+      "partition-derivatives",
+      "schottky-peak"
+    ],
+    "gibbs-entropy-and-helmholtz-identity": [
+      "gibbs-entropy"
+    ],
+    "dynamical-accessibility": [
+      "restricted-energy-exchange",
+      "monte-carlo-exchange"
+    ],
+    "entropy-of-coarse-graining": [
+      "entropy-decomposition"
+    ],
+    "zeroth-law": [
+      "three-system-contact"
+    ],
+    "finite-size-entropy": [
+      "finite-size-scaling"
+    ],
+    "ensemble-equivalence": [
+      "local-ensemble-equivalence",
+      "finite-environment"
     ]
   }
 }

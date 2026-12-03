@@ -22,6 +22,9 @@ function normalize(logWeights) {
 }
 
 export function binomial(size, probability = 0.5) {
+  if (probability === 0 || probability === 1) {
+    return Array.from({ length: size + 1 }, (_, count) => Number(count === size * probability));
+  }
   const logs = Array.from({ length: size + 1 }, (_, count) => logChoose(size, count)
     + count * Math.log(probability) + (size - count) * Math.log1p(-probability));
   return normalize(logs);
@@ -91,10 +94,11 @@ export function initialState(sizeA, sizeB, total, mode, random) {
 }
 
 export class Exchange {
-  constructor(sizeA, sizeB, total, mode, random) {
+  constructor(sizeA, sizeB, total, mode, random, restrictBoundary = false) {
     this.sizeA = sizeA;
     this.total = total;
     this.random = random;
+    this.restrictBoundary = restrictBoundary;
     this.state = initialState(sizeA, sizeB, total, mode, random);
     this.countA = this.state.subarray(0, sizeA).reduce((sum, value) => sum + value, 0);
     this.attempts = 0;
@@ -108,12 +112,14 @@ export class Exchange {
     const i = Math.floor(this.random() * size);
     const draw = Math.floor(this.random() * (size - 1));
     const j = draw < i ? draw : draw + 1;
+    const crossesBoundary = (i < this.sizeA) !== (j < this.sizeA);
+    if (this.restrictBoundary && crossesBoundary) return "Cross-boundary proposal blocked";
     const difference = this.state[j] - this.state[i];
 
     this.state[j] = this.state[i];
     this.state[i] += difference;
     if (!difference) return "Identical states";
-    if ((i < this.sizeA) === (j < this.sizeA)) return "Swap within one subsystem";
+    if (!crossesBoundary) return "Swap within one subsystem";
 
     const change = i < this.sizeA ? difference : -difference;
     this.countA += change;
@@ -121,4 +127,4 @@ export class Exchange {
   }
 }
 
-export { choose };
+export { choose, logChoose };

@@ -42,16 +42,38 @@ export function stats(element, values) {
   ).join("")}</dl>`;
 }
 
+const systemViews = new WeakMap();
+
 export function systems(element, populations) {
-  element.innerHTML = populations.map(({ title, state, color }) => {
+  const layout = populations.map(({ state, color }) => color + ":" + state.length).join("|");
+  let view = systemViews.get(element);
+  if (view?.layout !== layout) {
+    element.innerHTML = populations.map(({ state, color }) => `<div class="state-system ${color}">
+      <strong></strong><p></p><div class="unit-grid" role="img">
+        ${Array.from(state, (_, index) => `<span aria-hidden="true">${index + 1}</span>`).join("")}
+      </div></div>`).join("");
+    view = {
+      layout,
+      panels: Array.from(element.children, panel => ({
+        title: panel.querySelector("strong"), summary: panel.querySelector("p"), grid: panel.querySelector(".unit-grid")
+      }))
+    };
+    systemViews.set(element, view);
+  }
+  populations.forEach(({ title, state }, index) => {
+    const panel = view.panels[index];
     const count = state.reduce((sum, value) => sum + value, 0);
-    return `<div class="state-system ${color}">
-      <strong>${title}</strong><p>${count} of ${state.length} excited · ${percent(count / state.length)}</p>
-      <div class="unit-grid" role="img" aria-label="${Array.from(state, (value, index) =>
-        value ? index + 1 : null).filter(Boolean).join(", ") || "None"} (excited unit numbers)">
-        ${Array.from(state, (value, index) => `<span class="${value ? "excited" : ""}" aria-hidden="true">${index + 1}</span>`).join("")}
-      </div></div>`;
-  }).join("");
+    const summary = `${count} of ${state.length} excited · ${percent(count / state.length)}`;
+    if (panel.title.textContent !== title) panel.title.textContent = title;
+    if (panel.summary.textContent !== summary) panel.summary.textContent = summary;
+    const excited = [];
+    state.forEach((value, position) => {
+      panel.grid.children[position].classList.toggle("excited", Boolean(value));
+      if (value) excited.push(position + 1);
+    });
+    const label = "Excited unit numbers: " + (excited.join(", ") || "none");
+    if (panel.grid.getAttribute("aria-label") !== label) panel.grid.setAttribute("aria-label", label);
+  });
 }
 
 export function table(element, caption, headings) {
@@ -97,7 +119,7 @@ export function chart(element, title, description) {
     context.scale(scale, scale);
     context.font = "12px system-ui, sans-serif";
     const {
-      series, xLabel, yLabel, domain, marks = [], band, selected, yMax, xTicks
+      series, xLabel, yLabel, domain, marks = [], band, selected, yMax, yMin = 0, xTicks
     } = data;
     const [min, max] = domain;
     const peak = yMax ?? (Math.max(0, ...series.flatMap(item => item.points.map(point => point[1]))) || 1);
@@ -106,7 +128,7 @@ export function chart(element, title, description) {
     const top = 25;
     const bottom = height - 43;
     const x = value => left + (value - min) / (max - min) * (right - left);
-    const y = value => bottom - value / peak * (bottom - top);
+    const y = value => bottom - (value - yMin) / (peak - yMin) * (bottom - top);
 
     if (band) {
       context.fillStyle = "#f2e2e9";
@@ -114,7 +136,7 @@ export function chart(element, title, description) {
     }
     context.textAlign = "right";
     context.textBaseline = "middle";
-    for (const value of ticks(0, peak)) {
+    for (const value of ticks(yMin, peak)) {
       context.fillStyle = "#424958";
       const text = value > 0 && (value >= 1e5 || value < 0.001) ? tickValue.format(value) : number(value);
       context.fillText(text, left - 6, y(value));
@@ -142,11 +164,13 @@ export function chart(element, title, description) {
       context.strokeStyle = item.color;
       context.fillStyle = item.color;
       context.lineWidth = 2;
+      context.setLineDash(item.dash ? [5, 4] : []);
       if (item.style === "bars") {
         const barWidth = Math.max(1, Math.min(35, (item.step ?? 1) * (right - left) / (max - min) * 0.75));
         for (const [value, mass] of item.points) {
           context.globalAlpha = selected === undefined || value === selected ? 1 : 0.31;
-          context.fillRect(x(value) - barWidth / 2, y(mass), barWidth, bottom - y(mass));
+          context.fillRect(x(value) - barWidth / 2, Math.min(y(mass), y(0)),
+            barWidth, Math.abs(y(mass) - y(0)));
         }
         context.globalAlpha = 1;
       } else {

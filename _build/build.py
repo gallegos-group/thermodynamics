@@ -176,7 +176,7 @@ def make_bodies(pages, lectures, articles, knowledge):
                 body = body.replace("{{" + key + "}}", value)
         bodies[page.url] = knowledge.experiments(body, page)
     search = PurePosixPath("search/index.html")
-    bodies[search] = bodies[search].replace("{{search_results}}", search_results(pages, bodies))
+    bodies[search] = bodies[search].replace("{{search_results}}", search_results(pages, bodies, knowledge))
     return bodies
 
 

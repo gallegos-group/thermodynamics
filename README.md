@@ -2,6 +2,8 @@
 
 An open educational resource for exploring matter, energy, and equilibrium from molecular and statistical foundations through engineering applications. Concepts, experiments, workbooks, and references form a permanent knowledge layer. Learning pathways guide readers through that material. CHME 303 and CHME 501 are future course pathways, with semester schedules kept separately.
 
+Scientific investigations can grow unevenly and cross disciplinary boundaries. Develop the permanent knowledge at the depth the question requires, then curate sequences and audience-specific reading depth separately.
+
 ## Build and preview on your computer
 
 From the website repository, use Python 3.10 or later. In Windows PowerShell:
@@ -36,6 +38,8 @@ Develop the theory and explain the meaning and units of the quantities involved.
 
 **Pathways.** Add a stable slug in [pathways.json](content/pathways.json) with a title, objective, optional prerequisites, and ordered steps. Each step has an `id`, a registered `resource`, and a `prompt`. Add `excursions` or `branches` containing resource IDs. A reference such as `isothermal-work#worked-example` leads to a specific section. The build validates page and section targets and generates return links to pathway steps. With JavaScript and session storage, an active return link follows readers as they explore in the same tab. Keep explanations, derivations, and problems in the knowledge layer so many pathways can reuse them.
 
+For a concept with its own identity inside a substantial article, register a concept ID with the article's `page`, a heading `anchor` without the hash, a `title`, and a short `description`. That ID links to the section from the search directory, network, pathways, and lab references. A single article can carry several section IDs. Use directional labels to distinguish prerequisites from related ideas and optional extensions.
+
 **HTML and interactive resources.** Add an HTML fragment in `pages/<section>/` with the same metadata comment. The path beneath `pages/` becomes the published path. Use `{{root}}` in HTML links to compute a portable URL, for example `{{root}}downloads/ideal_gas.py`. Workbooks live under `pages/workbooks/`, with native disclosure elements for hints and solutions. The [compression workbook](pages/workbooks/isothermal-compression.html) shows the optional numeric answer checker using a unit-specific input, expected value, and absolute tolerance. Experiments live under `pages/lab/` with page-specific deferred JavaScript under `assets/js/`. See the [isotherm experiment](pages/lab/ideal-gas.html) for adjustable parameters and an accessible numeric result alongside the plot.
 
 **Downloads and schedules.** Put PDFs, slides, Python, Julia, and Jupyter files in `downloads/`. Link to them with their format and any runtime requirements. Add dated semester pages in `pages/courses/schedules/<course>/` and link them from that schedule index.
@@ -43,6 +47,8 @@ Develop the theory and explain the meaning and units of the quantities involved.
 **Discovery.** The build generates a site-wide search directory from the titles, descriptions, and text of published pages. JavaScript filters the directory in the browser. The page directory, textbook links, and resource cross-references remain usable without JavaScript. Rebuild to include new pages.
 
 **Statistical experiments.** A standalone lab page and a Markdown article can each use `{{experiment:resource-id}}` on its own line. Register the lab page and its exact article section under `theory` in `knowledge.json`. The build emits the same accessible component and links the two reading contexts. The implementations live in `assets/js/statistical/`. Pure counting and stochastic models are separate from rendering, and the simulation tracks attempted updates, every histogram observation, and a bounded trace.
+
+Thermal experiments use `"collection": "thermal"` in the registry. Their numerical models are in `thermal-models.js`. The isolated entropy view reuses the fixed-energy swap engine. The explicit and implicit reservoir simulations share browser playback controls while keeping their update rules and sampling statistics separate.
 
 ## Publish to GitHub Pages
 

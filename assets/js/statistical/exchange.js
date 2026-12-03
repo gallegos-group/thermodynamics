@@ -1,22 +1,27 @@
-import { equilibrium, Exchange, seededRandom } from "./models.js";
+import { equilibrium, Exchange, logChoose, multiplicities, seededRandom } from "./models.js";
+import { allocationEntropy } from "./thermal-models.js";
+import { playback, speedOptions } from "./playback.js";
 import { chart, colors, indexed, integer, number, percent, range, select, setValue, stats, systems, table } from "./ui.js";
 
 const windowSize = 480;
 const { blue, crimson } = colors;
 
-export function monteCarlo(root) {
+export function monteCarlo(root, { showEntropy = false, compareBoundary = false } = {}) {
   root.innerHTML = `
     <form class="experiment-controls">
       <div class="experiment-fields">
         ${range("sizeA", "Units in A", 4, 100, 20)}
         ${range("sizeB", "Units in B", 4, 100, 20)}
-        ${range("total", "Total excitation count n", 0, 40, 20)}
+        ${showEntropy ? range("total", "Target total excitation fraction", 0, 1, 0.5, 0.01)
+          : range("total", "Total excitation count n", 0, 40, 20)}
         ${select("initial", "Initial configuration", [
           ["max-a", "Maximum energy in A"], ["max-b", "Maximum energy in B"],
           ["balanced", "Approximately equal excitation fractions"], ["random", "Uniform random fixed-energy configuration"]
         ])}
-        ${select("speed", "Playback speed", [[1, "1 attempt per redraw"], [8, "8 attempts per redraw"],
-          [64, "64 attempts per redraw"], [256, "256 attempts per redraw"]])}
+        ${select("speed", "Playback speed", speedOptions)}
+        ${compareBoundary ? select("rule", "Boundary rule", [
+          ["all", "Allow swaps across A and B"], ["blocked", "Block cross-boundary proposals"]
+        ]) : ""}
         <label>Random seed<input type="number" name="seed" min="0" max="4294967295" step="1" value="2026"></label>
       </div>
       <div class="experiment-actions">
@@ -26,12 +31,14 @@ export function monteCarlo(root) {
         <button type="button" name="clear">Clear histogram</button>
       </div>
     </form>
+    ${compareBoundary ? "<p>Predict whether the time average for A will agree with the full-shell mean when cross-boundary proposals are blocked. Switch rules using the same seed and preparation to compare runs.</p>" : ""}
     <p><strong>Fictitious Monte Carlo time</strong> counts attempted updates. The histogram records every attempt, including unchanged states. Consecutive observations are correlated.</p>
     <div class="state-systems"></div>
     <div class="experiment-stats instant"></div>
     <p class="exchange-event"></p>
     <figure></figure><div class="trajectory-values"></div>
     <figure></figure><div class="experiment-stats sampling"></div><div class="histogram-values"></div>
+    ${showEntropy ? '<figure></figure><div class="experiment-stats entropies"></div><div class="entropy-values"></div><p>Entropy-step counts accumulate since sampling was last cleared. The plot shows only the recent trajectory. Try clearing the samples after the initial transient.</p>' : ""}
     <details class="experiment-prompts"><summary>Questions to investigate</summary>
       <ul>
         <li>Predict what happens from the default allocation. Does energy in A decrease monotonically? Does the total change?</li>
@@ -46,37 +53,45 @@ export function monteCarlo(root) {
   const get = selector => root.querySelector(selector);
   const form = get("form");
   const fields = form.elements;
-  const [trajectory, histogram] = root.querySelectorAll("figure");
+  const [trajectory, histogram, entropyFigure] = root.querySelectorAll("figure");
   const drawTrace = chart(trajectory, "Recent trajectory", "Crimson is nA, blue is nB. Dashed lines mark the corresponding theoretical means.");
-  const drawMass = chart(histogram, "Allocation probability mass", "Blue bars show empirical frequencies. Crimson dots show exact equilibrium probabilities.");
+  const drawMass = chart(histogram, "Allocation probability mass", compareBoundary
+    ? "Blue bars show time frequencies, crimson dots show the full-shell prediction, and a gold dot identifies the restricted sector prediction when enabled."
+    : "Blue bars show empirical frequencies. Crimson dots show exact equilibrium probabilities.");
   const traceTable = table(get(".trajectory-values"), "Recent trajectory data", ["Attempt", "nA", "nB"]);
-  const massTable = table(get(".histogram-values"), "Empirical and exact probability masses", ["nA", "Observations", "Empirical mass", "Exact mass"]);
+  const massTable = table(get(".histogram-values"), "Empirical and exact probability masses", [
+    "nA", "Observations", "Empirical mass", "Full-shell mass", ...(compareBoundary ? ["Accessible-sector mass"] : [])
+  ]);
   const trace = new Uint16Array(windowSize);
-  let model, exact, counts, traceLength, observations, eventLabel;
-  let pending = null;
-
-  function pause() {
-    if (pending !== null) cancelAnimationFrame(pending);
-    pending = null;
-    fields.play.textContent = "Play";
-    fields.step.disabled = false;
-  }
+  let model, exact, counts, traceLength, observations, eventLabel, firstAllocation;
+  let entropyByCount, entropyChanges, shellEntropy, modalEntropy;
+  const drawEntropy = showEntropy ? chart(entropyFigure, "Recent allocation entropy", "Solid crimson follows the allocation. The lower dashed line is the modal entropy, and the upper dashed line is the full-shell entropy. They coincide when only one allocation is allowed.") : null;
+  const entropyTable = showEntropy ? table(get(".entropy-values"), "Recent allocation entropy data", ["Attempt", "Allocation entropy / kB"]) : null;
+  const pause = playback(root, fields, step, render);
 
   function clear() {
     observations = 0;
     counts.fill(0);
+    entropyChanges = [0, 0, 0];
   }
 
   function reset() {
     pause();
     const a = fields.sizeA.valueAsNumber;
     const b = fields.sizeB.valueAsNumber;
-    fields.total.max = a + b;
-    const n = fields.total.valueAsNumber;
+    if (!showEntropy) fields.total.max = a + b;
+    const n = showEntropy ? Math.round((a+b) * fields.total.valueAsNumber) : fields.total.valueAsNumber;
     const seed = fields.seed.validity.valid && fields.seed.value !== "" ? fields.seed.valueAsNumber : 2026;
     if (fields.seed.value !== String(seed)) fields.seed.value = seed;
     exact = equilibrium(a, b, n);
-    model = new Exchange(a, b, n, fields.initial.value, seededRandom(seed));
+    if (showEntropy) {
+      shellEntropy = logChoose(a+b,n);
+      entropyByCount = exact.mass.map((_,i) => allocationEntropy(a,b,n,exact.min+i));
+      modalEntropy = Math.max(...entropyByCount);
+    }
+    model = new Exchange(a, b, n, fields.initial.value, seededRandom(seed),
+      compareBoundary && fields.rule.value === "blocked");
+    firstAllocation = model.countA;
     counts = new Float64Array(a + 1);
     clear();
     traceLength = 1;
@@ -87,7 +102,12 @@ export function monteCarlo(root) {
   }
 
   function step() {
+    const old = model.countA;
     eventLabel = model.step();
+    if (showEntropy) {
+      const delta = entropyByCount[model.countA-exact.min] - entropyByCount[old-exact.min];
+      entropyChanges[delta < -1e-10 ? 0 : delta > 1e-10 ? 2 : 1]++;
+    }
     counts[model.countA]++;
     observations++;
     trace[model.attempts % windowSize] = model.countA;
@@ -119,9 +139,14 @@ export function monteCarlo(root) {
 
     const exactMass = indexed(exact.mass, exact.min);
     const empirical = exactMass.map(([k]) => [k, observations ? counts[k] / observations : 0]);
-    drawMass({ series: [{ points: empirical, color: blue, style: "bars" }, { points: exactMass, color: crimson, style: "points" }],
+    const massSeries = [{ points: empirical, color: blue, style: "bars" }, { points: exactMass, color: crimson, style: "points" }];
+    if (model.restrictBoundary) massSeries.push({ points: [[firstAllocation, 1]], color: "#866015", style: "points" });
+    drawMass({ series: massSeries,
       domain: [-0.5, sizeA + 0.5], xTicks: [0, Math.round(sizeA / 2), sizeA], xLabel: "Excitations in A (nA)", yLabel: "Probability mass" });
-    massTable(() => exactMass.map(([k, mass], i) => [k, integer(counts[k]), observations ? number(empirical[i][1]) : "—", number(mass)]));
+    massTable(() => exactMass.map(([k, mass], i) => [
+      k, integer(counts[k]), observations ? number(empirical[i][1]) : "—", number(mass),
+      ...(compareBoundary ? [model.restrictBoundary ? Number(k === firstAllocation) : number(mass)] : [])
+    ]));
     const sampleMean = empirical.reduce((sum, [k, value]) => sum + k * value, 0);
     const sampleVariance = empirical.reduce((sum, [k, value]) => sum + (k - sampleMean) ** 2 * value, 0);
     const distance = exactMass.reduce((sum, [, mass], i) => sum + Math.abs(mass - empirical[i][1]), 0) / 2;
@@ -129,35 +154,34 @@ export function monteCarlo(root) {
       ["Recorded observations", integer(observations)], ["Empirical mean nA", observations ? number(sampleMean) : "—"],
       ["Empirical SD", observations ? number(Math.sqrt(sampleVariance)) : "—"],
       ["Exact mean nA", number(exact.mean)], ["Exact SD", number(Math.sqrt(exact.variance))],
-      ["Histogram distance (total variation)", observations ? number(distance) : "—"]
+      ["Histogram distance (total variation)", observations ? number(distance) : "—"],
+      ...(compareBoundary ? [
+        ["Full-shell mean nA", number(exact.mean)],
+        ["Accessible-sector mean nA", number(model.restrictBoundary ? firstAllocation : exact.mean)],
+        ["Accessible microstates", integer(multiplicities(sizeA, state.length-sizeA, total, firstAllocation)[model.restrictBoundary ? "product" : "total"])]
+      ] : [])
     ]);
-  }
-
-  let previousRender = 0;
-  function frame(now) {
-    // Cap redraws at 30 Hz. The simulation still counts every attempt in each displayed batch.
-    if (now - previousRender >= 32) {
-      const batch = Number(fields.speed.value);
-      for (let i = 0; i < batch; i++) step();
-      previousRender = now;
-      render(batch);
+    if (showEntropy) {
+      const points = traceA.map(([t,k]) => [t, entropyByCount[k-exact.min]]);
+      drawEntropy({ series: [{ points, color: crimson }], domain: [start,end],
+        xTicks: [start, Math.round((start+end)/2),end], yMax: shellEntropy+1,
+        xLabel: "Attempted updates", yLabel: "Allocation entropy / kB", marks: [
+          { axis: "y", value: modalEntropy, color: blue },
+          { axis: "y", value: shellEntropy, color: "#866015" }
+        ] });
+      entropyTable(() => points.map(([t,s]) => [integer(t),number(s)]));
+      stats(get(".entropies"), [
+        ["Entropy A / kB",number(logChoose(sizeA,countA))],
+        ["Entropy B / kB",number(logChoose(state.length-sizeA,countB))],
+        ["Allocation entropy / kB",number(entropyByCount[countA-exact.min])],
+        ["Modal allocation entropy / kB",number(modalEntropy)],
+        ["Fixed shell entropy / kB",number(shellEntropy)],
+        ["Entropy increases",integer(entropyChanges[2])],
+        ["Entropy decreases",integer(entropyChanges[0])],
+        ["Entropy unchanged",integer(entropyChanges[1])]
+      ]);
     }
-    pending = requestAnimationFrame(frame);
   }
-
-  fields.play.addEventListener("click", () => {
-    if (pending !== null) {
-      pause();
-    } else {
-      fields.play.textContent = "Pause";
-      fields.step.disabled = true;
-      pending = requestAnimationFrame(frame);
-    }
-  });
-  fields.step.addEventListener("click", () => {
-    step();
-    render();
-  });
   fields.restart.addEventListener("click", reset);
   fields.clear.addEventListener("click", () => { clear(); render(); });
   form.addEventListener("submit", event => event.preventDefault());
@@ -165,6 +189,7 @@ export function monteCarlo(root) {
     if (event.target.matches('input[type="range"]')) reset();
   });
   fields.initial.addEventListener("change", reset);
+  if (compareBoundary) fields.rule.addEventListener("change", reset);
   fields.seed.addEventListener("change", reset);
   reset();
 }
