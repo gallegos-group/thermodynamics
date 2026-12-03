@@ -189,9 +189,11 @@ def main():
     pages = [read_page(path, pages_dir) for path in sorted(pages_dir.rglob("*.html"))]
     lectures = [
         read_page(path, ROOT) for path in sorted((ROOT / "lectures").glob("*.md"))
+        if path.name != "AGENTS.md"
     ]
     concepts = [
         read_page(path, ROOT) for path in sorted((ROOT / "concepts").glob("*.md"))
+        if path.name != "AGENTS.md"
     ]
     history = History(ROOT, Page)
     pages.extend(lectures + concepts + history.pages)
