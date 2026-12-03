@@ -9,7 +9,7 @@
 ## Architecture
 
 - Work inside `thermodynamics/`. The sibling SoftDFT reference is read-only.
-- Keep the dependency-light static build, shared layout, portable relative links, and manual GitHub Pages workflow. Get explicit approval before pushing or deploying. Regenerate `_site/` from the sources and keep it out of Git.
+- Keep the dependency-light static build, shared layout, and portable relative links. A push to `main` triggers the GitHub Pages deployment. Get explicit approval before pushing or deploying. Regenerate `_site/` from the sources and keep it out of Git.
 - Use `concepts/` for new Markdown articles and retain stable existing URLs in `lectures/`. Keep HTML fragments in `pages/`, JS and CSS in `assets/`, and downloadable material in `downloads/`. Keep article titles and descriptions in the source metadata comment.
 - Register stable resource IDs, typed concept relationships, and linked resources in `content/knowledge.json`. Define objectives, step IDs, and ordered resource references in `content/pathways.json`. Prefer generated links and reciprocal context for connected material. Preserve existing page paths and heading anchors where practical.
 - Keep the homepage network small and driven by metadata. Support ordinary links, accessible lists, and a searchable page directory. Maintain ordinary links back to pathway steps when optional browser enhancements are unavailable.
