@@ -23,6 +23,30 @@ $$
 
 for the lazy full-pair proposal defined above. The expected drift points toward $N_A n/M$. Individual updates fluctuate in either direction. This drift describes the chosen algorithm, not a universal physical law.
 
+The drift also permits an exact prediction of the ensemble mean after any number of updates. Let $t$ count attempted lazy updates, $m_t=\mathbb E[n_A(t)]$, and $m_{\rm eq}=N_A n/M$. Since $2\binom M2=M(M-1)$, averaging the conditional drift over the distribution at update $t$ gives
+
+$$
+m_{t+1}-m_t=\frac{m_{\rm eq}-m_t}{M-1}.
+$$
+
+This step uses the law of total expectation and the linear dependence of the drift on $n_A$. Subtracting the equilibrium mean and iterating yields, for $M>2$,
+
+$$
+\boxed{m_t=m_{\rm eq}+(m_0-m_{\rm eq})\left(1-\frac{1}{M-1}\right)^t.}
+$$
+
+For $M=2$, the mean reaches its equilibrium value after one update and remains there. The initial mean is $m_0$ in all cases. The formula is exact for the specified lazy full-pair proposal, not for arbitrary energy exchange dynamics.
+
+For $M>2$, define the relaxation scale in attempted updates by
+
+$$
+\tau=-\frac{1}{\ln[1-1/(M-1)]},\qquad m_t-m_{\rm eq}=(m_0-m_{\rm eq})e^{-t/\tau}.
+$$
+
+At large $M$, $\tau\sim M-1$. For $N_A=20$, $N_B=40$, and $n=24$, start with all excitations in B. The equilibrium mean is 8, the relaxation scale is about 58.5 updates, and after 60 updates the expected population in A is about 5.13. An ensemble of independent runs initialized in this way can be used to estimate this curve; a single trajectory need not follow it.
+
+Convergence of the mean alone does not establish convergence of the entire distribution. For example, initializing every run at $n_A=8$ gives the equilibrium mean from the beginning, but the initial allocation distribution has zero variance rather than the nonzero equilibrium variance. The earlier connectivity, detailed balance and aperiodicity arguments establish convergence of the finite Markov chain; the calculation here describes only one observable's relaxation. Neither the update count nor the relaxation scale is a physical time without an additional physical kinetic model.
+
 At equilibrium there is still microscopic motion under this stochastic model. The subsystem energy fluctuates even though the total energy remains exactly constant. The long-run histogram of allocations should converge toward the analytical hypergeometric distribution, subject to finite sampling and correlations. The instantaneous energy need not equal the mean or the mode; neither the energy of an individual subsystem nor the multiplicity of its allocation must vary monotonically.
 
 {{experiment:monte-carlo-exchange}}

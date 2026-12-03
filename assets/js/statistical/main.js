@@ -15,7 +15,7 @@ const experiments = {
   "statistical-preference": biasedCoins,
   "energy-constraints": constraint,
   "coupled-equilibrium": coupled,
-  "monte-carlo-exchange": monteCarlo,
+  "monte-carlo-exchange": root => monteCarlo(root, { showRelaxation: true }),
   "isolated-entropy-trajectory": root => monteCarlo(root, { showEntropy: true }),
   "restricted-energy-exchange": root => monteCarlo(root, { compareBoundary: true }),
   "canonical-monte-carlo": canonicalMonteCarlo,

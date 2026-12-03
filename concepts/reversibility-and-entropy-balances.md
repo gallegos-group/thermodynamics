@@ -69,6 +69,24 @@ A cooling example begins at $x_0=1/2$ with $k_BT_R/\epsilon=0.3$; the system ent
 
 {{experiment:thermal-relaxation-entropy}}
 
+One way to prepare a nonequilibrium population is to change the gap suddenly. Start with one canonical binary unit at positive reservoir temperature $T$ and gap $\epsilon_0$, with excited probability $x_0$. An ideal sudden change to $\epsilon_1$ keeps the labels fixed and induces no transitions, so the population is unchanged during the work stroke. Therefore $W_{\rm sudden}=x_0(\epsilon_1-\epsilon_0)$ and $Q=0$ during the stroke. The unit then relaxes at fixed gap in contact with the same reservoir, with no further work.
+
+The [reversible isothermal reference](equilibrium-relations-and-process-paths.html#isothermal) between those same equilibrium endpoints has $W_{\rm rev}=F_1-F_0$, where $F_j=-k_BT\ln(1+e^{-\beta\epsilon_j})$. At fixed population, the change in trial free energy during the stroke is exactly the work, since the ensemble entropy is unchanged. The initial trial free energy is $F_0$. Evaluating the [canonical variational gap](helmholtz-variational-equilibrium.html#5-why-helmholtz-free-energy-governs-equilibrium) at the final gap thus gives
+
+$$
+W_{\rm sudden}-W_{\rm rev}=k_BT D(p_0\Vert p_1)\ge0,
+$$
+
+where $p_1$ is the equilibrium distribution at $\epsilon_1$. Equivalently, the excess work is the signed integral of $x_0-x_{\rm eq}(\epsilon)$ from $\epsilon_0$ to $\epsilon_1$. The equilibrium population decreases with gap at positive $T$, so the integral is nonnegative for either direction.
+
+The relaxation heat is $Q_{\rm relax}=\epsilon_1(x_1-x_0)$, so $W_{\rm sudden}+Q_{\rm relax}=\epsilon_1x_1-\epsilon_0x_0=\Delta U$. The entropy balance for the full process is
+
+$$
+S_{\rm gen}=\Delta S_{\rm sys}-Q_{\rm relax}/T=k_BD(p_0\Vert p_1).
+$$
+
+The ideal work stroke preserves ensemble entropy. The entropy generation arises during relaxation as the system exchanges heat with the reservoir. For $N$ independent identically prepared units, the work, heat, and entropy generation each scale by $N$.
+
 ## 8. Entropy balances and process feasibility
 
 For a closed system exchanging heat at boundary temperatures $T_{b,j}$,

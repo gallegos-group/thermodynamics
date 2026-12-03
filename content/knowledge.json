@@ -702,7 +702,7 @@
       "to": "finite-reservoir-and-canonical-ensemble",
       "label": "Reservoir limit",
       "reverse": "Inverse-temperature foundation",
-      "description": "A nearly constant environmental entropy slope yields canonical weights."
+      "description": "A nearly constant environmental entropy slope yields canonical weights. Its curvature gives the leading bath correction and helps quantify finite-system fluctuations."
     },
     {
       "from": "counting-and-fluctuations",
@@ -853,10 +853,24 @@
     },
     {
       "from": "counting-and-fluctuations",
+      "to": "relative-entropy",
+      "label": "Mathematical connection",
+      "reverse": "Binomial example",
+      "description": "The biased-binomial exponent is the relative entropy of the observed fraction with respect to the trial probability."
+    },
+    {
+      "from": "counting-and-fluctuations",
       "to": "correlated-energy",
       "label": "Optional extension",
       "reverse": "Prerequisite",
       "description": "Covariances can alter the concentration of an additive observable."
+    },
+    {
+      "from": "entropy-of-coarse-graining",
+      "to": "relative-entropy",
+      "label": "Ensemble entropy deficit",
+      "reverse": "Uniform shell example",
+      "description": "Relative entropy to uniform shell equilibrium measures the deficit from the shell entropy."
     },
     {
       "from": "entropy-of-coarse-graining",

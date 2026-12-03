@@ -38,4 +38,20 @@ Multiplying both rates by the same positive factor leaves equilibrium unchanged 
 
 {{experiment:same-equilibrium-different-rates}}
 
+The rate model also specifies how fast the [ensemble relative entropy](helmholtz-variational-equilibrium.html#negative-and-infinite-temperatures-short-qualification) decreases. For a fixed gap, a positive-temperature bath, and equilibrium probability $q=x_e\in(0,1)$, the Bernoulli relative entropy is
+
+$$
+D(x\Vert q)=x\ln\frac{x}{q}+(1-x)\ln\frac{1-x}{1-q}.
+$$
+
+For interior $x$, the rate equation gives
+
+$$
+\frac{dD}{dt}=-\frac{x-q}{\tau}\ln\frac{x(1-q)}{q(1-x)}\le0.
+$$
+
+The logarithm is the difference of the increasing log-odds function at $x$ and $q$, so it has the sign of $x-q$. At fixed gap there is no work. Under the stipulated thermal rates the total entropy production rate per unit, including the bath, is $-k_B\,dD/dt$. The production accumulated by time $t$ is $k_B[D(x_0\Vert q)-D(x(t)\Vert q)]$ and tends to $k_BD(x_0\Vert q)$. Multiply by $N$ for $N$ independent identically prepared units. At $x=0$ or $1$ the entropy has a continuous limit, although an instantaneous derivative can diverge. Changing both rates by a common factor changes the time profile and production rate, while leaving the equilibrium and final integrated production unchanged.
+
+Near equilibrium the leading term is $D(x\Vert q)\simeq (x-q)^2/[2q(1-q)]$. Thus for a nonstationary preparation the deficit falls asymptotically as $e^{-2t/\tau}$, compared with $e^{-t/\tau}$ for the population deviation. This factor of two follows from the quadratic relative entropy and the specified exponential relaxation model. The experiment compares both the remaining deficit and the entropy already produced.
+
 [Previous: Third law and absolute entropy](third-law-and-absolute-entropy.html)

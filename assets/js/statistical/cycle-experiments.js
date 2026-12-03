@@ -61,12 +61,16 @@ export const cycleDefinitions = {
       return {
         stats:[["Operating mode",cycle.mode],["Hot equilibrium xH",cycle.xh],["Cold equilibrium xC",cycle.xc],
           ...stats,["Hot contact signed q",heatH],["Cold contact signed q",heatC],
-          ...(cycle.mode==="Engine"?[["Work output",-accumulate(cycle.steps).w],["Efficiency",cycle.efficiency],["Carnot engine bound",cycle.engineBound]]
+          ["Reduced gap mismatch bC − bH",cycle.a],
+          ...(cycle.mode==="Engine"?[["Work output",cycle.workOut],["Efficiency",cycle.efficiency],["Carnot engine bound",cycle.engineBound],
+            ["Efficiency shortfall from Carnot",cycle.nearBoundary.efficiencyDeficit],
+            ["Leading work output near zero output",cycle.nearBoundary.leadingWork],
+            ["Leading entropy generation near zero output / kB",cycle.nearBoundary.leadingEntropy]]
             :cycle.mode==="Refrigerator"?[["Work input",accumulate(cycle.steps).w],["Cooling COP",cycle.cop],["Reversible cooling COP",cycle.refrigeratorBound]]
               :[["Performance ratio","Undefined at zero output"]]),
           ["Reservoir entropy generation Δs",cycle.generated],["Independent two-contact KL sum",cycle.kl]],
         systems:[{title:"Selected working population",state:populationDrawing(current.x),color:"system-a"}],
-        note:"The two thermal strokes fully equilibrate at their fixed gaps. Reservoir entropy generation comes from finite mismatches in contact. The cycle specifies no physical duration or power.",
+        note:"The thermal strokes fully equilibrate at fixed gaps. In engine mode the limiting work and entropy estimates are leading terms for small positive bC − bH at fixed hot gap and bath temperatures. The cycle specifies no duration or power.",
         plots:[coordinates(series,"Excitation probability x","Gap e"),
           levelPlot([{at:0,ground:0,excited:current.e,x:current.x,color:blue}],"Selected state")],
         rows

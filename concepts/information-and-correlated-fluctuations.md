@@ -67,7 +67,30 @@ $$
 
 Perfect correlation and anticorrelation have the same joint entropy and mean energy but very different energy fluctuations. The three distributions are not all canonical equilibria of the same additive Hamiltonian; they illustrate arbitrary statistical preparations or constraints. Experiment C lets you compare these preparations directly.
 
+The product of the fair marginals gives probability $1/4$ to each configuration. In the relative-entropy sum the two equal-bit states each contribute $(1+c)\ln(1+c)/4$, and the two unequal-bit states each contribute $(1-c)\ln(1-c)/4$. Thus
+
+$$
+I(A;B)=\frac{1+c}{2}\ln(1+c)+\frac{1-c}{2}\ln(1-c).
+$$
+
+Use $0\ln0=0$ at the endpoints. The result is even in $c$, vanishes at $c=0$, and reaches $\ln 2$ at $c=\pm1$. Near independence, $I(A;B)=c^2/2+O(c^4)$, while the energy variance changes linearly with $c$. The entropy loss gives the strength of dependence without determining the sign of the covariance or the direction of the change in energy variance.
+
 {{experiment:joint-correlations-and-entropy}}
+
+Compare the joint trial distribution $p$ with $r=p_Ap_B$, the independent trial with the same marginals. The entropy difference is $S[r]-S[p]=k_B I(A;B)$. For an additive Hamiltonian the mean energy is the same in both trials, so at positive $T$ the independent trial lowers the free energy by $k_BT I(A;B)$. If the Hamiltonian includes an interaction $V(i,j)$, the additive terms still cancel and the [trial free energies](helmholtz-variational-equilibrium.html#5-why-helmholtz-free-energy-governs-equilibrium) satisfy
+
+$$
+F_T[p]-F_T[r]=\langle V\rangle_p-\langle V\rangle_r+k_BT I(A;B).
+$$
+
+This comparison at fixed marginals leaves open which distribution is equilibrium. As a separate model, take the pair Hamiltonian to be $V=-J(2s_A-1)(2s_B-1)$, with $J>0$ and no additive excitation terms. For the fair-marginal trials above, $\langle V\rangle_p=-Jc$ and $\langle V\rangle_r=0$. At positive temperature,
+
+$$
+F_T[p]-F_T[r]=-Jc+k_BT I(c),\qquad
+\frac{d}{dc}\big(F_T[p]-F_T[r]\big)=-J+k_BT\operatorname{atanh}(c).
+$$
+
+The second derivative is $k_BT/(1-c^2)>0$ in the interior, giving $c_{\mathrm{eq}}=\tanh(\beta J)$. The entire canonical distribution belongs to this family: simultaneous reversal of both bits preserves the interaction energy and makes each marginal fair. This optimum is therefore also the unrestricted canonical equilibrium of the interacting pair. The gain in interaction energy competes with the entropy cost of correlation.
 
 For an additive observable $A=\sum_i a_i$, expand the centered square to obtain
 

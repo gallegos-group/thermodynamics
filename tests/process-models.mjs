@@ -1,5 +1,5 @@
 import {
-  accumulate, carnotCycle, degenerateLevels, demagnetization, engineBudget, engineFeasibility,
+  accumulate, carnotCycle, compareSuddenWork, degenerateLevels, demagnetization, engineBudget, engineFeasibility,
   kineticPoint, ottoCycle, processPoint, rectangularPaths, refrigeration, relaxation, reservoirTransfer, state
 } from "../assets/js/statistical/process-models.js";
 
@@ -73,6 +73,23 @@ export function runProcessChecks() {
   }
   assert(relaxation(.5,.3,1).ds<0&&relaxation(0,1,1).ds>0,"D heating and cooling");
 
+  let quenchCases=0;
+  for(const t of [.3,1,2])for(const e0 of [.2,1,3])for(const e1 of [.1,e0,4]){
+    const x0=xeq(e0/t), x1=xeq(e1/t);
+    const p=processPoint("isothermal",x0,e0,1,e1);
+    const trial=compareSuddenWork(p);
+    const directKL=x0*Math.log(x0/x1)+(1-x0)*Math.log((1-x0)/(1-x1));
+    close(trial.suddenWork,x0*(e1-e0),"Quench frozen-population work");
+    close(trial.reversibleWork,simpson(e=>xeq(e/t),e0,e1),"Quench reference work by quadrature");
+    close(trial.relaxationHeat,e1*(x1-x0),"Quench heat at fixed final gap");
+    close(trial.suddenWork+trial.relaxationHeat,e1*x1-e0*x0,"Quench first law");
+    close(trial.kl,directKL,"Quench relative entropy");
+    close(trial.excessWork,t*directKL,"Quench excess work");
+    close(trial.generated,directKL,"Quench entropy balance");
+    assert(trial.excessWork>=-tolerance,"Quench work bound in either direction");
+    quenchCases++;
+  }
+
   let processCases=0;
   for(const x of [.05,.25,.45])for(const e of [.5,1,2.5])
   for(const mode of ["isothermal","adiabatic","fixed-gap","isoenergetic"])for(const f of [0,.2,.5,1]){
@@ -113,10 +130,16 @@ export function runProcessChecks() {
     assert(c.generated>=-tolerance,"F nonnegative generation");
     if(c.mode==="Engine")assert(c.efficiency<c.engineBound,"F engine below Carnot");
     if(c.mode==="Refrigerator")assert(c.cop<c.refrigeratorBound,"F refrigerator below Carnot");
-    if(c.mode==="Zero output")assert(c.efficiency===null&&c.cop===null&&c.workOut===0,"F no defined performance at zero output");
+    if(c.mode==="Zero output")assert(c.efficiency===null&&c.cop===null&&c.workOut===0&&c.nearBoundary===null,"F no defined performance at zero output");
     if(th===3){close(c.efficiency,.5,"F stated efficiency");close(c.engineBound,2/3,"F stated Carnot bound");}
     if(th===2&&eh===3){close(c.cop,.5,"F stated COP");close(c.refrigeratorBound,1,"F stated reversible COP");}
     cycles++;
+  }
+  for(const a of [.01,.001,.0001]){
+    const c=ottoCycle(2,1,2,1+a), leading=c.nearBoundary;
+    close(leading.efficiencyDeficit,c.engineBound-c.efficiency,"Otto exact efficiency deficit");
+    close(c.workOut/leading.leadingWork,1,"Otto linear work scaling",2*a);
+    close(c.generated/leading.leadingEntropy,1,"Otto quadratic entropy scaling",a);
   }
 
   const budget=engineBudget(600,300,1000,.25);
@@ -198,6 +221,17 @@ export function runProcessChecks() {
     close(one.equilibrium,kineticPoint(b,.9,.5,0).equilibrium,"N common equilibrium");
     const e=1e-5,d=(kineticPoint(b,.9,tau,tau+e).x-kineticPoint(b,.9,tau,tau-e).x)/(2*e);
     close(d,one.up*(1-one.x)-one.down*one.x,"N ODE derivative",2e-9);
+    const deficitDerivative=(kineticPoint(b,.9,tau,tau+e).deficit-kineticPoint(b,.9,tau,tau-e).deficit)/(2*e);
+    close(one.productionRate,-deficitDerivative,"N entropy production rate",2e-9);
+    close(one.generated,h(one.x)-h(start.x)-b*(one.x-start.x),"N entropy balance with bath");
+    close(kineticPoint(b,.9,tau,30*tau).generated,start.deficit,"N complete production independent of rate");
   }
-  return {tolerance,rectangles,relaxations,processCases,cycles,calorimetry,maxBalance,maxQuadrature,maxKL};
+  for(const x0 of [0,1]){
+    const point=kineticPoint(1,x0,1,0);
+    assert(point.productionRate===Infinity&&Number.isFinite(point.deficit)&&point.generated===0,"N endpoint rate and continuous entropy");
+    assert(Number.isFinite(kineticPoint(1,x0,1,.1).productionRate),"N finite rate after leaving endpoint");
+  }
+  const stationary=kineticPoint(1,kineticPoint(1,.9,1,0).equilibrium,1,5);
+  assert(stationary.productionRate===0&&stationary.deficit===0&&stationary.generated===0,"N stationary preparation");
+  return {tolerance,rectangles,relaxations,quenchCases,processCases,cycles,calorimetry,maxBalance,maxQuadrature,maxKL};
 }

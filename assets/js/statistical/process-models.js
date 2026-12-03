@@ -65,18 +65,38 @@ export function processPoint(mode,x0,e0,fraction,endGap=3) {
   return stroke(initial,current,q,w);
 }
 
+// Compare a frozen-population gap change followed by relaxation at the
+// same reservoir temperature with an existing reversible isothermal stroke.
+export function compareSuddenWork(isothermal) {
+  const {from,to,w: reversibleWork,ds}=isothermal;
+  const suddenWork=from.x*(to.e-from.e);
+  const relaxationHeat=to.e*(to.x-from.x);
+  return {
+    suddenWork,reversibleWork,relaxationHeat,
+    excessWork:suddenWork-reversibleWork,
+    generated:ds-relaxationHeat/from.t,
+    kl:relativeEntropy(bernoulli(from.x),bernoulli(to.x))
+  };
+}
+
 export function ottoCycle(th,tc,eh,ec) {
-  const xh=population(eh/th), xc=population(ec/tc), dx=xh-xc;
+  const bh=eh/th, bc=ec/tc, mismatch=bc-bh;
+  const xh=population(bh), xc=population(bc), dx=xh-xc;
   const states=[state(xc,eh),state(xh,eh),state(xh,ec),state(xc,ec)];
   const [a,b,c,d]=states;
   const steps=[stroke(a,b,eh*dx,0),stroke(b,c,0,xh*(ec-eh)),
     stroke(c,d,-ec*dx,0),stroke(d,a,0,xc*(eh-ec))];
-  const generated=dx*(ec/tc-eh/th);
+  const generated=dx*mismatch;
   const kl=relativeEntropy(bernoulli(xc),bernoulli(xh))+relativeEntropy(bernoulli(xh),bernoulli(xc));
   return {states,steps,xh,xc,generated,kl,workOut:(eh-ec)*dx,
     mode:dx>0?"Engine":dx<0?"Refrigerator":"Zero output",
     efficiency:dx>0?1-ec/eh:null,cop:dx<0?ec/(eh-ec):null,
-    engineBound:1-tc/th,refrigeratorBound:tc/(th-tc)};
+    engineBound:1-tc/th,refrigeratorBound:tc/(th-tc), a:mismatch,
+    nearBoundary:dx>0?{
+      efficiencyDeficit:(tc/th)*mismatch/bh,
+      leadingWork:(th-tc)*bh*xh*(1-xh)*mismatch,
+      leadingEntropy:xh*(1-xh)*mismatch*mismatch
+    }:null};
 }
 
 export function carnotCycle(th,tc,xa,xb) {
@@ -127,5 +147,10 @@ export function engineFeasibility(qh,qc,work) {
 
 export function kineticPoint(b,x0,tau,time) {
   const equilibrium=population(b), up=equilibrium/tau, down=(1-equilibrium)/tau;
-  return {equilibrium,up,down,x:equilibrium+(x0-equilibrium)*Math.exp(-time/tau)};
+  const x=time===0?x0:equilibrium+(x0-equilibrium)*Math.exp(-time/tau);
+  const reference=bernoulli(equilibrium);
+  const deficit=relativeEntropy(bernoulli(x),reference);
+  const generated=relativeEntropy(bernoulli(x0),reference)-deficit;
+  const productionRate=(x-equilibrium)*(slope(equilibrium)-slope(x))/tau;
+  return {equilibrium,up,down,x,deficit,generated,productionRate};
 }

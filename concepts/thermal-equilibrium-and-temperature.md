@@ -142,7 +142,35 @@ $$
 
 The smooth entropy is strictly concave in the interior; the combined entropy then has a unique interior maximum if the stationary allocation is accessible. Boundary cases must be considered separately. This is an early example of thermodynamic stability; later connect this curvature reasoning to mechanical and phase stability.
 
-Rearrange the population equation:
+More generally, at fixed particle number and external controls, define the heat capacity $C=(\partial E/\partial T)$ along a smooth isolated equilibrium branch. Where $T$ and $C$ are finite and nonzero and the relation is locally invertible,
+
+$$
+\frac{\partial^2S}{\partial E^2}=\frac{\partial(1/T)}{\partial E}=-\frac{1}{T^2C}.
+$$
+
+At an interior stationary allocation $E_A^*$ with common temperature $T$, the combined curvature is
+
+$$
+S_{AB}''(E_A^*)=-\frac{1}{T^2}\left(\frac{1}{C_A}+\frac{1}{C_B}\right).
+$$
+
+A positive sum of inverse heat capacities gives a strict local maximum. Zero curvature requires higher-order analysis, and a local maximum need not be global. Two positive heat capacities suffice, but an isolated branch can have negative heat capacity. The criterion applies at finite negative temperature as well, since $T$ enters squared.
+
+For weakly coupled systems with smooth shell entropies and a common energy bin width, the allocation probability is proportional to $\exp(S_{AB}/k_B)$. Near a dominant, stable interior maximum,
+
+$$
+S_{AB}(E_A)\simeq S_{AB}(E_A^*)-\frac{(E_A-E_A^*)^2}{2T^2}\left(\frac{1}{C_A}+\frac{1}{C_B}\right).
+$$
+
+If the probability is concentrated where the quadratic expansion is accurate, and the energy spacing is small compared with the fluctuation width, the resulting Gaussian has variance
+
+$$
+\boxed{\operatorname{Var}(E_A)\simeq\frac{k_BT^2}{1/C_A+1/C_B}}.
+$$
+
+The Gaussian mean and maximum coincide, although the exact distribution can have different values. For positive capacities the result is $k_BT^2C_AC_B/(C_A+C_B)$. At fixed $T$ and $C_A$, letting $C_B\to+\infty$ recovers the canonical variance in this Gaussian regime. The [canonical fluctuation identity](partition-function-and-thermal-response.html#15-heat-capacity-and-fluctuation-response) follows exactly from canonical probabilities under a fixed Hamiltonian. At $\beta=0$, use entropy curvature directly since the temperature parametrization is singular.
+
+For the identical two-state model, rearrange the population equation:
 
 $$
 e^{\beta\epsilon}=\frac{1-x}{x},\qquad

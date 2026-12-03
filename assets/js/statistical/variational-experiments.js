@@ -1,6 +1,6 @@
 import { makeLab } from "./thermal-experiments.js";
 import { binaryEntropy, entropy } from "./thermal-models.js";
-import { binaryCorrelation, collectiveSD, constrainedProbabilities, equallySpaced, freeEnergyTrial, meanEnergyDistribution, unevenSpectrum } from "./variational-models.js";
+import { binaryCorrelation, collectiveSD, constrainedProbabilities, equallySpaced, freeEnergyTrial, meanEnergyDistribution, relativeEntropy, unevenSpectrum } from "./variational-models.js";
 import { triangleChart } from "./probability-landscape.js";
 import { colors, indexed, integer, number, range, select } from "./ui.js";
 
@@ -31,8 +31,9 @@ const definitions = {
       const mean=p.reduce((sum,value,i)=>sum+i*value,0);
       return {
         stats:[...p.map((value,i)=>["Trial p"+i,value]),["Mean energy / ε",mean],["Trial entropy H (nats)",trialEntropy],
-          ["Maximum entropy (nats)",optimum.entropy],["Effective number exp(H)",Math.exp(trialEntropy)],["Optimal λ ε",optimum.b]],
-        note:"Each point represents a whole probability distribution. At the vertices the same mean energy is realized by very different microscopic populations.",
+          ["Maximum entropy (nats)",optimum.entropy],["Exact entropy gap (nats)",relativeEntropy(p,optimum.masses)],
+          ["Effective number exp(H)",Math.exp(trialEntropy)],["Optimal λ ε",optimum.b]],
+        note:"Each point represents a distribution at the same mean energy. The entropy gap equals the relative entropy of the trial distribution to the optimum, including at the vertices.",
         plots:[{selected:[p[2],p[3]],optimum:[optimum.masses[2],optimum.masses[3]],max:optimum.entropy}],
         rows:p.map((value,i)=>[i,i,value,optimum.masses[i]])
       };
@@ -75,10 +76,11 @@ const definitions = {
         stats:[...model.joint.map((value,i)=>["State "+states[i],value]),
           ["Marginal entropy A (nats)",model.marginal],["Marginal entropy B (nats)",model.marginal],
           ["Joint entropy (nats)",model.jointEntropy],["Mutual information (nats)",model.information],
+          ["Signed excitation covariance",model.covariance],
           ["Mean energy / ε",model.mean],["Energy variance / ε²",model.variance]],
         note:c===-1?"At perfect anticorrelation every realization has one excitation, as in a fixed-energy constraint."
           :c===0?"The marginals are independent and fair, as in the original two-coin model."
-          :"The marginals stay fair while the joint weights change. These are statistical preparations; they need not be canonical equilibria of the additive model.",
+          :"Reverse the sign of c to see the same mutual information with the opposite covariance. These trials use the additive energy model with fair marginals.",
         plots:[{series:[bars(model.energy,blue)],domain:[-.5,2.5],xTicks:[0,1,2],yMax:1,xLabel:"Energy / ε",yLabel:"Probability mass"}],
         rows:model.joint.map((value,i)=>[states[i],[0,1,1,2][i],value])
       };
@@ -139,7 +141,7 @@ const definitions = {
           ["Dimensionless excess Φ − Φeq",model.gap],["Helmholtz extremum",b>0?"Minimum":b<0?"Maximum":"Temperature form undefined"]],
         note:b===0?"At β = 0, the dimensionless functional still minimizes at the uniform distribution. No temperature-form free energy is evaluated."
           :b<0?"A bounded spectrum permits negative temperature. The Helmholtz landscape has a maximum, while the dimensionless excess still has a minimum at equilibrium."
-          :"At positive reservoir temperature, the nonnegative probability divergence is equivalent to excess free energy divided by kB T.",
+          :"At positive temperature the excess free energy is the cost of choosing this trial instead of the equilibrium distribution. Moving the trial control compares distributions at a fixed reservoir temperature.",
         plots:[{series,domain:[0,1],xLabel:"Excited-state trial probability x",yLabel,yMin,yMax,marks:[guide(equilibrium)]}],
         rows:[0,.25,.5,.75,1,x,equilibrium].sort((a,b)=>a-b).filter((v,i,arr)=>i===0||v!==arr[i-1]).map(v=>{
           const trial=freeEnergyTrial(v,b);

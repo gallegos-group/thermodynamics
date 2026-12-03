@@ -1,5 +1,5 @@
 import { binomial, equilibrium, logChoose } from "./models.js";
-import { bathChange, binaryEntropy, entropy, population, reversalLog, schottkyPeak, scientificFromLog, slope, spectrum, twoState } from "./thermal-models.js";
+import { bathChange, binaryEntropy, entropy, finiteBathGaussianVariance, population, reversalLog, schottkyPeak, scientificFromLog, slope, spectrum, twoState } from "./thermal-models.js";
 import { chart, colors, controls, indexed, number, percent, range, select, setValue, stats, systems, table } from "./ui.js";
 
 const { crimson, blue, gold } = colors;
@@ -198,12 +198,19 @@ const labs = {
       const b=a*Number(ratio), n=Math.round((a+b)*target), eq=equilibrium(a,b,n), limit=binomial(a,eq.fraction);
       const exact=limit.map((_,k)=>eq.mass[k-eq.min]??0);
       const tv=limit.reduce((sum,p,i)=>sum+Math.abs(p-exact[i]),0)/2;
+      const limitingVariance = a * eq.fraction * (1 - eq.fraction);
+      const gaussianVariance = finiteBathGaussianVariance(a, b, eq.fraction);
       const display=[bars(exact,blue)];
       if(overlay==="show") display.push(dots(indexed(limit)));
       return {stats:[["Environment units",b],["Total excitations",n],["Actual fraction",eq.fraction],["Mean energy / ε",eq.mean],
-        ["Exact SD / ε",Math.sqrt(eq.variance)],["Limiting SD / ε",Math.sqrt(a*eq.fraction*(1-eq.fraction))],
+        ["Exact SD / ε",Math.sqrt(eq.variance)],["Limiting SD / ε",Math.sqrt(limitingVariance)],
+        ["Exact variance / ε²", eq.variance],
+        ["Gaussian variance / ε²", eq.variance > 0 ? gaussianVariance : "Unavailable at the endpoint"],
+        ["Limiting variance / ε²", limitingVariance],
         ["Finite / limiting variance",b/(a+b-1)],["Total variation distance",tv]],
-        note:"The weakened energy constraint lets fluctuations grow toward a finite binomial limit.",
+        note: eq.variance > 0
+          ? "The Gaussian variance uses the smooth entropy curvature. A close variance comparison can coexist with a poor Gaussian fit to the discrete masses."
+          : "Rounding gives a completely empty or full shell. The allocation is fixed and there is no interior Gaussian approximation.",
         plots:[curve(display,[-.5,a+.5],"Excitations in A","Probability mass",{xTicks:[0,Math.floor(a/2),a]})],
         rows:limit.map((p,k)=>[k,exact[k],p])};
     }

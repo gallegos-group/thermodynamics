@@ -28,6 +28,7 @@ export function runVariationalChecks() {
     check(p.every(value=>value>=0) && close(sum(p),1), "Feasible normalization");
     check(close(p[1]+2*p[2]+3*p[3],1), "Feasible mean");
     check(shannon(p)<=optimum.entropy+1e-12, "Maximum bounds the feasible entropy");
+    check(close(relativeEntropy(p,optimum.masses),shannon(optimum.masses)-shannon(p)), "Exact constrained entropy gap");
     feasible++;
   }
   for(let a=0;a<=200;a++)for(let b=0;b<=200;b++)testFeasible(a/200,b/200);
@@ -62,6 +63,7 @@ export function runVariationalChecks() {
     const mean=v.energy[1]+2*v.energy[2];
     check(close(sum(v.joint),1)&&close(mean,1),"Joint normalization and mean");
     check(close(v.joint[0]+v.joint[1],.5)&&close(v.joint[0]+v.joint[2],.5),"Fair marginals");
+    check(close(v.covariance,v.joint[3]-(v.joint[2]+v.joint[3])*(v.joint[1]+v.joint[3])),"Signed covariance from joint weights");
     check(close(v.energy[1]+4*v.energy[2]-mean**2,v.variance),"Grouped energy variance");
     check(close(shannon(v.joint),v.jointEntropy)&&close(v.information,Math.log(4)-v.jointEntropy),"Entropy and information");
   }

@@ -1,6 +1,6 @@
 import { select, range } from "./ui.js";
 import { binaryEntropy, population } from "./thermal-models.js";
-import { accumulate, processPoint, rectangularPaths, relaxation, reservoirTransfer, state } from "./process-models.js";
+import { accumulate, compareSuddenWork, processPoint, rectangularPaths, relaxation, reservoirTransfer, state } from "./process-models.js";
 import { blue, crimson, gold, coordinates, dot, levelPlot, line, populationDrawing,
   samples, signed, stagePresets, stageRange, transferStats } from "./process-ui.js";
 
@@ -37,6 +37,7 @@ function processDefinition(diagrams) {
       const x0=diagrams?population(e0/values.t0):values.x0;
       const at=f=>processPoint(mode,x0,e0,f);
       const current=at(progress);
+      const comparison=!diagrams&&mode==="isothermal"?compareSuddenWork(current):null;
       const points=samples().map(at);
       const plot=(convert,x,y)=>coordinates([line(points.map(step=>convert(step.to)),blue),
         dot(...convert(current.to))],x,y);
@@ -45,8 +46,16 @@ function processDefinition(diagrams) {
         plot(s=>[s.s,s.u],"Entropy s","Internal energy u"),
         plot(s=>[s.e,s.force],"Gap e","Force per unit Yε/N"));
       return {
-        stats:[...stateStats(current.to),...transferStats(current)],
-        note:mode==="adiabatic"?"The gap and temperature change at fixed population. There is no heat transfer."
+        stats:[...stateStats(current.to),...transferStats(current),...(comparison?[
+          ["Reversible work into system",signed(comparison.reversibleWork)],
+          ["Sudden work into system",signed(comparison.suddenWork)],
+          ["Relaxation heat into system",signed(comparison.relaxationHeat)],
+          ["Excess work (sudden minus reversible)",comparison.excessWork],
+          ["Entropy generated / kB",comparison.generated],
+          ["Relative entropy to final equilibrium (nats)",comparison.kl]
+        ]:[])],
+        note:comparison?"The plot shows the reversible isotherm. The comparison uses the same endpoints: change the gap at frozen population, then let the system relax at the final gap with the original reservoir. The sudden stroke takes no heat; entropy is generated during relaxation."
+          :mode==="adiabatic"?"The gap and temperature change at fixed population. There is no heat transfer."
           :"The path is interpreted as reversible with continuously matched thermal contacts wherever the populations change.",
         plots:planes,
         rows:samples(10).map(f=>{const p=at(f),s=p.to;return [f,s.x,s.e,s.t,s.u,s.s,p.q,p.w,p.du,s.force];})

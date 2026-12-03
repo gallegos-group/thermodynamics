@@ -3,6 +3,7 @@ import { degenerateLevels, demagnetization, kineticPoint } from "./process-model
 import { blue, crimson, gold, dot, levelPlot, line, populationDrawing, samples } from "./process-ui.js";
 
 const degeneracies=[1,2,4].map(value=>[value,value]);
+const displayRate = rate => Number.isFinite(rate)?rate:"Diverges at the initial endpoint";
 
 export const limitDefinitions = {
   "ground-degeneracy": {
@@ -67,21 +68,33 @@ export const limitDefinitions = {
       +range("slow","Slow relaxation time (s)",1,10,5,.1)+range("time","Elapsed time (s)",0,30,3,.1),
     presets:[["Return to time zero",{time:0}],["Select one slow time constant",({slow})=>({time:slow})]],
     prompt:"If two systems have identical canonical equilibrium populations, must they reach those populations at the same rate?",
-    plots:[["Population relaxation with prescribed rates","Blue shows τ = 0.5 s. Crimson shows the adjustable slower relaxation. The dashed gold line marks common equilibrium."]],
-    headings:["Elapsed seconds","Fast trajectory x","Slow trajectory x","Common equilibrium"],
+    plots:[["Population relaxation with prescribed rates","Blue shows τ = 0.5 s. Crimson shows the adjustable slower relaxation. The dashed gold line marks common equilibrium."],
+      ["Entropy remaining to be produced","Blue is the fast case and crimson the slow case. Both have the same initial deficit and reach zero deficit at equilibrium."]],
+    headings:["Elapsed seconds","Fast trajectory x","Slow trajectory x","Common equilibrium","Fast deficit D (nats)","Slow deficit D (nats)"],
     evaluate({b,x0,slow,time}) {
       const fast=kineticPoint(b,x0,.5,time), delayed=kineticPoint(b,x0,slow,time);
       const ts=samples(240).map(f=>30*f);
+      const fastCurve=ts.map(t=>kineticPoint(b,x0,.5,t));
+      const slowCurve=ts.map(t=>kineticPoint(b,x0,slow,t));
       return {
         stats:[["Common equilibrium",fast.equilibrium],["Fast current population",fast.x],["Slow current population",delayed.x],
-          ["Fast k01 (1/s)",fast.up],["Fast k10 (1/s)",fast.down],["Slow k01 (1/s)",delayed.up],["Slow k10 (1/s)",delayed.down]],
-        note:"Seconds arise from the assigned rates, not from the equilibrium distribution or from Monte Carlo attempts. Rescaling both rates preserves their ratio and changes the time constant.",
-        plots:[{series:[line(ts.map(t=>[t,kineticPoint(b,x0,.5,t).x]),blue),
-          line(ts.map(t=>[t,kineticPoint(b,x0,slow,t).x]),crimson),
+          ["Fast k01 (1/s)",fast.up],["Fast k10 (1/s)",fast.down],["Slow k01 (1/s)",delayed.up],["Slow k10 (1/s)",delayed.down],
+          ["Fast entropy produced / kB",fast.generated],["Slow entropy produced / kB",delayed.generated],
+          ["Fast production rate (kB/s)",displayRate(fast.productionRate)],["Slow production rate (kB/s)",displayRate(delayed.productionRate)]],
+        note:"Seconds are set by the prescribed rates. Changing the rates changes the timing of entropy production, while the total produced after complete relaxation is the same.",
+        plots:[{series:[line(ts.map((t,i)=>[t,fastCurve[i].x]),blue),
+          line(ts.map((t,i)=>[t,slowCurve[i].x]),crimson),
           line([[0,fast.equilibrium],[30,fast.equilibrium]],gold,{dash:true}),
           dot(time,fast.x,blue),dot(time,delayed.x,crimson)],domain:[0,30],yMin:0,yMax:1,
-          xLabel:"Elapsed time (s)",yLabel:"Excitation probability"}],
-        rows:[0,.5,1,slow,10,20,30].map(t=>[t,kineticPoint(b,x0,.5,t).x,kineticPoint(b,x0,slow,t).x,fast.equilibrium])
+          xLabel:"Elapsed time (s)",yLabel:"Excitation probability"},
+          {series:[line(ts.map((t,i)=>[t,fastCurve[i].deficit]),blue),
+            line(ts.map((t,i)=>[t,slowCurve[i].deficit]),crimson),
+            dot(time,fast.deficit,blue),dot(time,delayed.deficit,crimson)],domain:[0,30],yMin:0,
+            xLabel:"Elapsed time (s)",yLabel:"Relative entropy D (nats)"}],
+        rows:[0,.5,1,slow,10,20,30].map(t=>{
+          const f=kineticPoint(b,x0,.5,t), s=kineticPoint(b,x0,slow,t);
+          return [t,f.x,s.x,fast.equilibrium,f.deficit,s.deficit];
+        })
       };
     }
   }

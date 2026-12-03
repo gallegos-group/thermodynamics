@@ -93,6 +93,11 @@ export function initialState(sizeA, sizeB, total, mode, random) {
   return state;
 }
 
+// Expected count under unrestricted lazy swaps, conditional on the starting count.
+export function lazySwapMean(size, initialCount, equilibriumMean, attempts) {
+  return equilibriumMean + (initialCount - equilibriumMean) * (1 - 1 / (size - 1)) ** attempts;
+}
+
 export class Exchange {
   constructor(sizeA, sizeB, total, mode, random, restrictBoundary = false) {
     this.sizeA = sizeA;

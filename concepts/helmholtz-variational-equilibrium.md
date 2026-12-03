@@ -24,6 +24,14 @@ $$
 
 For positive $T$, Gibbs' inequality proves a unique global minimum at the equilibrium distribution. This is a variational principle on probability distributions at fixed spectrum, temperature, volume and particle number where applicable. It is not yet a statement about maximum work or monotonic relaxation under arbitrary dynamics.
 
+If only a family $\mathcal P$ of normalized trial distributions is tractable, then at positive temperature
+
+$$
+\inf_{p\in\mathcal P} F_T[p]\ge F_{\rm eq}.
+$$
+
+Enlarging the family cannot raise this infimum. For a chosen trial, the exact gap is the relative-entropy term above. Factorized distributions are one possible trial family. The [fixed-marginal comparison for a binary pair](information-and-correlated-fluctuations.html#4-correlations-entropy-and-collective-fluctuations) does not establish that the product of the exact marginals minimizes $D(p\Vert q)$ over all factorized trials.
+
 ### The physical reservoir interpretation
 
 For an energy-conserving composite with weak coupling, changing a system's mean energy by $\Delta U$ changes the reservoir's energy by $-\Delta U$. For a large reservoir of essentially constant $T$, its thermodynamic entropy change is approximately $-\Delta U/T$. In a description where system and reservoir entropy can be added (neglect mutual information changes),
@@ -61,5 +69,15 @@ $$
 $$
 
 obeys $\Phi_\beta[p]+\ln Z=D(p\Vert q)\ge0$ at any finite $\beta$, including zero. Thus it always has a unique minimum for the finite canonical model. At $\beta=0$ it is just negative dimensionless entropy; the temperature representation is singular. Negative temperature requires an appropriate bounded spectrum and realizable thermal constraints. The generalized mode of the experiment shows the dimensionless functional across both signs of inverse temperature.
+
+At negative $T$, the corresponding restricted-family bound is $\sup_{p\in\mathcal P}F_T[p]\le F_{\rm eq}$. Minimizing $\Phi_\beta$ gives the same sign-independent variational procedure for either sign of $\beta$ and at zero.
+
+Suppose a stochastic update $K$ acts on a column vector of ensemble probabilities and preserves the canonical distribution, $Kq=q$. The data-processing inequality gives
+
+$$
+D(Kp\Vert q)=D(Kp\Vert Kq)\le D(p\Vert q).
+$$
+
+For each output state $i$, the log-sum inequality applied to $K_{ij}p_j$ and $K_{ij}q_j$ bounds its contribution by the sum over inputs $j$. Summing over outputs uses the unit column sums. This is the same relative-entropy contraction discussed for the [uniform shell](entropy-of-coarse-graining.html#deterministic-motion-stochastic-motion-and-coarse-graining), now with a canonical stationary reference. The dimensionless functional is nonincreasing at any finite $\beta$. At fixed positive $T$ the trial free energy is nonincreasing, while at fixed negative $T$ it is nondecreasing. Stationarity alone gives neither strict decrease of the divergence nor convergence to $q$. These are statements about ensemble distributions after updates. A physical kinetic model is needed to connect update counts to elapsed time or to study individual trajectories.
 
 [Previous: Statistical information and correlated fluctuations](information-and-correlated-fluctuations.html)

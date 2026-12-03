@@ -21,6 +21,11 @@ export const reversalLog = n => -2 * logChoose(n, n / 2);
 export const bathChange = (size, x, transfer) => size * (binaryEntropy(x - transfer / size) - binaryEntropy(x));
 export const allocationEntropy = (a, b, n, k) => logChoose(a, k) + logChoose(b, n - k);
 
+// Smooth two-state entropy curvature, in squared units of the common energy gap.
+export function finiteBathGaussianVariance(sizeA, sizeB, fraction) {
+  return sizeA * fraction * (1 - fraction) * sizeB / (sizeA + sizeB);
+}
+
 export function spectrum(levels, degeneracies, b) {
   const logFactors = levels.map(energy => -b * energy);
   const logs = logFactors.map((factor, index) => factor + Math.log(degeneracies[index]));

@@ -1,12 +1,12 @@
-import { equilibrium, Exchange, logChoose, multiplicities, seededRandom } from "./models.js";
+import { equilibrium, Exchange, lazySwapMean, logChoose, multiplicities, seededRandom } from "./models.js";
 import { allocationEntropy } from "./thermal-models.js";
 import { playback, speedOptions } from "./playback.js";
 import { chart, colors, indexed, integer, number, percent, range, select, setValue, stats, systems, table } from "./ui.js";
 
 const windowSize = 480;
-const { blue, crimson } = colors;
+const { blue, crimson, gold } = colors;
 
-export function monteCarlo(root, { showEntropy = false, compareBoundary = false } = {}) {
+export function monteCarlo(root, { showEntropy = false, compareBoundary = false, showRelaxation = false } = {}) {
   root.innerHTML = `
     <form class="experiment-controls">
       <div class="experiment-fields">
@@ -54,11 +54,14 @@ export function monteCarlo(root, { showEntropy = false, compareBoundary = false 
   const form = get("form");
   const fields = form.elements;
   const [trajectory, histogram, entropyFigure] = root.querySelectorAll("figure");
-  const drawTrace = chart(trajectory, "Recent trajectory", "Crimson is nA, blue is nB. Dashed lines mark the corresponding theoretical means.");
+  const drawTrace = chart(trajectory, "Recent trajectory",
+    "Crimson is nA, blue is nB. Horizontal dashed lines mark the equilibrium means." +
+    (showRelaxation ? " The gold dashed line is the exact ensemble mean of nA for the starting allocation under the lazy swap rule. A single run can depart from this prediction." : ""));
   const drawMass = chart(histogram, "Allocation probability mass", compareBoundary
     ? "Blue bars show time frequencies, crimson dots show the full-shell prediction, and a gold dot identifies the restricted sector prediction when enabled."
     : "Blue bars show empirical frequencies. Crimson dots show exact equilibrium probabilities.");
-  const traceTable = table(get(".trajectory-values"), "Recent trajectory data", ["Attempt", "nA", "nB"]);
+  const traceTable = table(get(".trajectory-values"), "Recent trajectory data",
+    ["Attempt", "nA", "nB", ...(showRelaxation ? ["Expected nA from starting allocation"] : [])]);
   const massTable = table(get(".histogram-values"), "Empirical and exact probability masses", [
     "nA", "Observations", "Empirical mass", "Full-shell mass", ...(compareBoundary ? ["Accessible-sector mass"] : [])
   ]);
@@ -130,12 +133,19 @@ export function monteCarlo(root, { showEntropy = false, compareBoundary = false 
     const start = attempts - traceLength + 1;
     const end = Math.max(start + 10, attempts);
     const traceA = Array.from({ length: traceLength }, (_, index) => [start + index, trace[(start + index) % windowSize]]);
-    drawTrace({ series: [{ points: traceA, color: crimson }, { points: traceA.map(([t, k]) => [t, total - k]), color: blue }],
+    const series = [{ points: traceA, color: crimson }, { points: traceA.map(([t, k]) => [t, total - k]), color: blue }];
+    const expectedA = t => lazySwapMean(state.length, firstAllocation, exact.mean, t);
+    if (showRelaxation) {
+      const prediction = traceA.map(([t]) => [t, expectedA(t)]);
+      series.push({ points: prediction, color: gold, dash: true });
+    }
+    drawTrace({ series,
       domain: [start, end], xTicks: [start, Math.round((start + end) / 2), end], yMax: Math.max(model.sizeA, state.length - sizeA),
       xLabel: "Attempted updates", yLabel: "Excitations", marks: [
         { axis: "y", value: exact.mean, color: crimson }, { axis: "y", value: total - exact.mean, color: blue }
       ] });
-    traceTable(() => traceA.map(([t, k]) => [integer(t), k, total - k]));
+    traceTable(() => traceA.map(([t, k]) => [integer(t), k, total - k,
+      ...(showRelaxation ? [number(expectedA(t))] : [])]));
 
     const exactMass = indexed(exact.mass, exact.min);
     const empirical = exactMass.map(([k]) => [k, observations ? counts[k] / observations : 0]);

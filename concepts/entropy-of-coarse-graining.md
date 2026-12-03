@@ -47,4 +47,19 @@ An ensemble uniform within one allocation has zero allocation uncertainty and Gi
 
 An invertible deterministic evolution that preserves phase-space measure conserves fine-grained Gibbs entropy relative to that measure. A finite permutation illustrates why: it rearranges the same probabilities. Replacing the microscopic description with probabilities on cells is a different operation. Making the probabilities uniform inside each cell discards conditional structure.
 
-In the stochastic exchange model, the transition matrix within the accessible sector is doubly stochastic. Concavity of $-p\ln p$ implies that its action cannot decrease the finite-state ensemble entropy: use Jensen's inequality at each output probability and sum, using both unit row and column sums. This follows from that particular rule, whereas the instantaneous allocation entropy can rise or fall within a trajectory. The [shell entropy comparison](entropy-and-statistical-irreversibility.html#4-three-entropy-descriptions-during-energy-exchange) and the [Gibbs entropy construction](gibbs-entropy-and-helmholtz-identity.html#17-generalizing-entropy-beyond-equal-probabilities) concern different descriptions of the same model.
+On a finite accessible shell of $\Omega$ microstates, the equilibrium probabilities are $q_i=1/\Omega$. For a preparation with probabilities $p_i$ supported on that shell, the [relative entropy](information-and-correlated-fluctuations.html#3-information-and-relative-entropy-a-focused-supporting-development) gives the deficit from the shell entropy:
+
+$$
+D(p\Vert q)=\sum_i p_i\ln\frac{p_i}{q_i}=\ln\Omega+\sum_i p_i\ln p_i,\qquad
+\boxed{S_{\mathrm{shell}}-S_{\mathrm{Gibbs}}=k_BD(p\Vert q)}.
+$$
+
+Terms with $p_i=0$ contribute zero. Applying $\ln y\le y-1$ to $y=q_i/p_i$ on the positive support of $p$ gives $D(p\Vert q)\ge 1-\sum_{i:p_i>0}q_i\ge0$, with equality only for $p=q$. The preparation changes the distribution of statistical weight while the shell count stays fixed. With eight accessible states, one specified microstate has zero Gibbs entropy and deficit $k_B\ln8$. Uniform equilibrium has zero deficit.
+
+In a stochastic update, $p'_i=\sum_j K_{ij}p_j$, where $K_{ij}$ is the probability of moving from $j$ to $i$. The columns sum to one by probability conservation. In the lazy swap model, the uniform distribution is stationary, so the rows also sum to one. Concavity of $f(u)=-u\ln u$ then gives
+
+$$
+f(p'_i)\ge\sum_j K_{ij}f(p_j).
+$$
+
+Summing over $i$ and using the column sums gives $S_{\mathrm{Gibbs}}(p')\ge S_{\mathrm{Gibbs}}(p)$. Equivalently, the entropy deficit cannot increase. This is a special case of relative entropy contraction under stochastic maps. Equality can hold away from equilibrium, as with a permutation of the microstates. Convergence of the lazy swap model follows separately from irreducibility and aperiodicity on the finite accessible shell. The instantaneous allocation entropy can rise or fall along a single trajectory. The [shell entropy comparison](entropy-and-statistical-irreversibility.html#4-three-entropy-descriptions-during-energy-exchange) and the [Gibbs entropy construction](gibbs-entropy-and-helmholtz-identity.html#17-generalizing-entropy-beyond-equal-probabilities) concern different descriptions of the same model.

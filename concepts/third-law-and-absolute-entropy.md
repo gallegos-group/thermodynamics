@@ -43,6 +43,15 @@ For independent magnetic moments aligned or opposed to a field, the splitting is
 
 Important energy-reference distinction: the model levels $(0,2\mu B)$ differ from the physical Zeeman levels $(-\mu B,+\mu B)$ by a field-dependent offset. For the model with $E_0=0$, work on one unit is $2\mu x(B_2-B_1)$ and the corresponding work output on field reduction is positive. For the physical Zeeman Hamiltonian $U=\mu B(2x-1)$, work on one unit is $\mu(2x-1)(B_2-B_1)$; for $x<1/2$ and decreasing $B$ it is positive. The entropy and temperature scaling are unchanged. The demagnetization lab reports the physical Zeeman work first and keeps the shifted result visible for comparison. Field-energy accounting of an actual apparatus is beyond this model.
 
+For one nondegenerate two-state unit the dimensionless canonical entropy is $h(b)=\ln(1+e^{-b})+b/(1+e^b)$, with $b=\epsilon/(k_BT)$. At fixed positive gap, cooling sends $b$ to infinity and $h$ to zero. At fixed positive temperature, closing the gap sends $b$ to zero and $h$ to $\ln 2$. The two iterated limits are therefore
+
+$$
+\lim_{\epsilon\to0^+}\lim_{T\to0^+}h=0,\qquad
+\lim_{T\to0^+}\lim_{\epsilon\to0^+}h=\ln 2.
+$$
+
+Along $\epsilon=bk_BT$ at fixed positive $b$, the entropy instead stays at $h(b)$. At exactly zero field and positive temperature the canonical ensemble is uniform, while the isolated scaling experiment keeps its prepared population. These equilibrium limits do not establish physical attainability.
+
 {{experiment:adiabatic-demagnetization}}
 
 ## 20. Absolute entropy and calorimetry
@@ -53,7 +62,17 @@ $$
 S(T)=S(0)+\int_0^T C_\lambda(T')/T'\,dT'.
 $$
 
-A unique ground state provides $S(0)=0$ under the third-law conditions. This connects statistical entropy with experimentally accessible heat capacities. For the gapped model, substituting $b=\epsilon/(k_BT)$ gives $(S(T)-S(0))/(Nk_B)=\int_b^\infty b' x(b')[1-x(b')]\,db'$, which recovers the canonical entropy above the residual value. In real materials equilibrium phase transitions require adding entropy jumps. At constant pressure, an equilibrium phase transition contributes a separate entropy jump:
+A unique ground state provides $S(0)=0$ under the third-law conditions. This connects statistical entropy with experimentally accessible heat capacities. For the gapped model, substituting $b=\epsilon/(k_BT)$ gives $(S(T)-S(0))/(Nk_B)=\int_b^\infty b' x(b')[1-x(b')]\,db'$, which recovers the canonical entropy above the residual value.
+
+On a regular fixed-constraint equilibrium branch with $C_\lambda(T)\sim AT^\alpha$, $A>0$ and $\alpha>0$, integrating $C_\lambda/T$ gives
+
+$$
+S(T)-S(0)\sim\frac{A}{\alpha}T^\alpha.
+$$
+
+A strictly positive limiting heat capacity would give a logarithmically divergent integral and would be inconsistent with finite limiting entropy on this branch. Integrability alone does not force pointwise $C_\lambda\to0$ without regularity. The gapped model has exponential suppression, while gapless excitations can produce power laws with model-dependent exponents.
+
+At constant pressure, an equilibrium phase transition contributes a separate entropy jump:
 
 $$
 S(T)=S(0)+\int_{\rm single-phase\ regions}C_P(T')/T'\,dT'+\sum_j \Delta H_{{\rm tr},j}/T_{{\rm tr},j}.

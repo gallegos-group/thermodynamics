@@ -152,6 +152,17 @@ $$
 
 Thus the fraction becomes concentrated near one-half as N grows. This does not mean that the probability of exactly N/2 heads approaches one. Indeed, the probability of this exact count decreases for large even N; a narrow interval of fractions can contain many possible counts.
 
+We can quantify the distinction between an exact count and a reproducible fraction. For even $N$, Stirling's approximation $m!\sim\sqrt{2\pi m}(m/e)^m$ gives
+
+$$
+P(n=N/2)=\frac{N!}{[(N/2)!]^2}2^{-N}
+\sim\sqrt{\frac{2}{\pi N}}.
+$$
+
+Here the symbol $\sim$ means that the ratio of the two expressions tends to one. The probability of the single most probable count decreases toward zero. Nevertheless, for any fixed tolerance $\delta>0$, Chebyshev's inequality shows that the probability of the interval $|x-1/2|<\delta$ tends to one. The interval contains an increasing number of discrete counts as $N$ grows. There is no contradiction: macroscopic reproducibility concerns a range of intensive values, not one exact count.
+
+For example, at $N=10^6$ the probability of exactly half heads is approximately 0.000798, whereas the probability of deviating by at least one percentage point is at most 0.0025 by Chebyshev's inequality. The latter is an upper bound, not an estimate of the actual tail probability.
+
 For large independent populations, a Gaussian approximation gives mean 1/2 and variance 1/(4N) for x. The exact distribution assigns probability mass to discrete values of $x$. In the Gaussian approximation, the area under a continuous probability density over an interval approximates the probability in that interval.
 
 The important result is that increasing microscopic complexity can coexist with increasing macroscopic predictability. This is a first mathematical illustration, not a universal proof for all physical systems. Correlations and collective behavior can change fluctuation scaling; we will revisit these effects when we study interacting matter.
@@ -189,6 +200,34 @@ $$
 There are two contributions: the number of configurations and the probability of each configuration. Multiplicity favors a balanced population, but individual weights may favor heads or tails. Neither contribution alone determines the distribution. This is a precursor to a central idea in thermodynamics: statistical populations reflect both the availability of states and their physical weighting.
 
 {{experiment:statistical-preference}}
+
+For the biased population, the fraction has mean $p$ and variance $p(1-p)/N$. We can also examine fluctuations far from the mean, where a Gaussian approximation need not be accurate.
+
+For $0<p<1$ and a fixed interior fraction $x=n/N$, Stirling's approximation applied to the three factorials gives
+
+$$
+\binom Nn\sim\frac{\exp\{N[-x\ln x-(1-x)\ln(1-x)]\}}{\sqrt{2\pi Nx(1-x)}}.
+$$
+
+Multiplying by the microscopic weight $p^{Nx}(1-p)^{N(1-x)}$ and collecting logarithms yields
+
+$$
+P(n)\sim\frac{e^{-ND(x\Vert p)}}{\sqrt{2\pi Nx(1-x)}},
+\qquad D(x\Vert p)=x\ln\frac{x}{p}+(1-x)\ln\frac{1-x}{1-p}.
+$$
+
+This asymptotic expression applies along allowed integer counts with fractions bounded away from zero and one as $N$ increases. The exact endpoint probabilities are $(1-p)^N$ and $p^N$. The exponent combines the logarithmic multiplicity and the logarithmic microscopic weight; neither alone determines the preferred fraction.
+
+To locate its minimum, differentiate with respect to $x$:
+
+$$
+\frac{\partial D}{\partial x}=\ln\frac{x(1-p)}{p(1-x)},\qquad
+\frac{\partial^2 D}{\partial x^2}=\frac{1}{x(1-x)}>0.
+$$
+
+Thus $D$ has its unique minimum at $x=p$, where it is zero. Any fixed interior fraction different from $p$ has a positive exponent cost and an exponentially suppressed probability. For example, with fair coins, $D(0.6\Vert0.5)\simeq0.02014$. At $N=1000$, the exponential factor for exactly 600 heads is about $1.80\times10^{-9}$; the prefactor reduces the probability further. This is a point probability, not the probability of all counts at or above 600.
+
+Near $p$, Taylor expansion gives $D(x\Vert p)=(x-p)^2/[2p(1-p)]+O((x-p)^3)$ for fixed interior $p$. In the central fluctuation regime $x-p=O(N^{-1/2})$, the leading exponential is the Gaussian factor with variance $p(1-p)/N$. Farther from the mean, the full exponent describes the binomial probability more faithfully. This connects the familiar fluctuation scale to the suppression of atypical populations. The same logarithmic expression will reappear as [relative entropy](information-and-correlated-fluctuations.html#3-information-and-relative-entropy-a-focused-supporting-development).
 
 There remains a crucial limitation. We assigned p arbitrarily. In a physical system, can we derive statistical weights from physical information rather than prescribe them?
 

@@ -41,7 +41,7 @@ export function binaryCorrelation(c) {
   const marginal = Math.LN2;
   const jointEntropy = entropy(joint);
   return { joint, energy, marginal, jointEntropy, information: 2*marginal-jointEntropy,
-    mean: 1, variance: (1+c)/2 };
+    mean: 1, variance: (1+c)/2, covariance: c/4 };
 }
 
 export const collectiveSD = (n,c) => Math.sqrt(1/n+(1-1/n)*c);

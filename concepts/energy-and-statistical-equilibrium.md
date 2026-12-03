@@ -164,6 +164,32 @@ $$
 \Omega_{AB}(E_A)=\Omega_A(E_A)\Omega_B(E-E_A).
 $$
 
+Before taking a continuous derivative, return to the exact binary model. Write $k=n_A$ and let $k$ and $k+1$ both be allowed allocations. Cancellation of factorials in the hypergeometric probabilities gives
+
+$$
+\frac{P(k+1)}{P(k)}=\frac{N_A-k}{k+1}\frac{n-k}{N_B-n+k+1}.
+$$
+
+The first factor compares the number of configurations in A after gaining an excitation; the second compares the number in B after losing one. A ratio greater than one means that the neighboring allocation with one more excitation in A is more probable; a ratio less than one means it is less probable. At an interior mode, the ratio from the preceding allocation is at least one and the ratio to the following allocation is at most one. Equality can produce tied modes. At a boundary only the allowed neighbor is compared.
+
+For example, take $N_A=20$, $N_B=40$, and $n=24$. The ratios at $k=7$ and $k=8$ are $221/192$ and $192/225$, respectively. The ratio decreases with $k$ throughout the allowed neighboring pairs, so the unique mode is $k=8$. The two fractions are then both 0.4. This agreement of mode and mean is particular to this example; it is not required in a finite system.
+
+Taking logarithms makes the two subsystem contributions explicit:
+
+$$
+\ln\frac{P(k+1)}{P(k)}=
+[\ln\Omega_A(k+1)-\ln\Omega_A(k)]
++[\ln\Omega_B(n-k-1)-\ln\Omega_B(n-k)].
+$$
+
+Here the multiplicities are written as functions of excitation count. In energy notation, with $E_A=k\epsilon$ and $E_B=(n-k)\epsilon$, a transfer increases $E_A$ by $\epsilon$ and decreases $E_B$ by the same amount. If the logarithmic multiplicities admit smooth interpolations whose slopes vary little over this energy increment, the leading Taylor term is
+
+$$
+\ln\frac{P(k+1)}{P(k)}\approx\epsilon\left(\frac{\partial\ln\Omega_A}{\partial E_A}-\frac{\partial\ln\Omega_B}{\partial E_B}\right).
+$$
+
+The derivatives are evaluated at the initial allocation, holding the other subsystem constraints fixed. This is an approximation to the finite difference, not an exact equality for a finite discrete spectrum. The sign of the exact ratio compares equilibrium probabilities; it does not by itself specify transition rates or guarantee the direction of an individual transfer.
+
 For discrete systems, compare products at allowed energies. For a smooth large-system description, use multiplicities in consistent narrow energy bins (or an appropriate density-of-states formulation). At a differentiable interior maximum with positive multiplicities,
 
 $$

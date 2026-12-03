@@ -79,6 +79,22 @@ Since $dU/d\lambda=-\operatorname{Var}(E)<0$ for a nonconstant finite spectrum a
 
 {{experiment:mean-energy-and-inverse-temperature}}
 
+The optimality gap can also be measured exactly. Let $q_i=e^{-\lambda E_i}/Z$ be the interior maximizer and $p$ any normalized trial distribution with the same mean $U$. Then
+
+$$
+D(p\Vert q)=-H[p]+\lambda U+\ln Z=H[q]-H[p].
+$$
+
+The entropy deficit is $k_BD(p\Vert q)$ for every feasible trial, including trials on the boundary of the feasible set. Its nonnegativity and equality condition give a global proof of optimality. In the constrained probability landscape the gap and relative entropy compare two distributions at the same mean energy.
+
+For a nonconstant finite spectrum and an interior mean, differentiate the optimized entropy slope using $dU/d\lambda=-\operatorname{Var}_q(E)$:
+
+$$
+\frac{d^2S_{\max}}{dU^2}=-\frac{k_B}{\operatorname{Var}_q(E)}.
+$$
+
+This is the curvature of the optimized canonical entropy as a function of its mean energy. The [thermal stability calculation](thermal-equilibrium-and-temperature.html#8-what-does-hotter-mean-thermal-equilibrium-and-stability) instead starts with smooth shell entropies, whose curvatures can differ from this result for finite systems.
+
 ### Several constraints
 
 If additional observables have specified means $a_r=\sum_i p_i A_r(i)$, the same derivation with one multiplier per independent constraint yields
@@ -97,6 +113,8 @@ $$
 $$
 
 The Hessian is a covariance matrix, hence positive semidefinite: the quadratic form for any vector $v$ equals the variance of $\sum_r v_r A_r$. Redundant constraints can produce nonunique multipliers even if the maximizing probability distribution is unique. This result anticipates particle exchange and coupled response properties. The mathematical constraints need physical justification before being interpreted as thermodynamic control variables.
+
+The exact gap extends to several matched mean constraints because the average of each multiplier term cancels in the comparison. For minimization relative to a positive reference $r$ on the allowed support, the analogous gap is $D(p\Vert r)-D(q\Vert r)=D(p\Vert q)$, with $q$ the interior constrained minimizer. If the covariance matrix $C$ of the constrained observables is nonsingular, the response $\partial a_r/\partial\lambda_s=-C_{rs}$ can be inverted. The Hessian of $S_{\max}$ in mean coordinates is then $-k_BC^{-1}$. Affine dependencies or redundant observables can make $C$ singular, so this inverse requires independent mean coordinates.
 
 [Previous: Gibbs entropy and the Helmholtz identity](gibbs-entropy-and-helmholtz-identity.html)
 

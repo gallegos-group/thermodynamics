@@ -98,6 +98,24 @@ $$
 
 At finite nonzero $T$, $Y=k_BT(\partial\ln Z/\partial\lambda)_T=-(\partial F/\partial\lambda)_T$. This supplements the earlier statistical interpretation of $F=-k_BT\ln Z$: its derivatives predict physical forces. For $\lambda=V$ this previews $P=-(\partial F/\partial V)_{T,N}$. A changing integration domain or measure in continuous phase space needs a separate treatment.
 
+With fixed state labels and measure, differentiate the canonical weights at fixed $T$. Write $E_i'=\partial_\lambda E_i$ for a differentiable, temperature-independent spectrum. For any differentiable microscopic observable $A_i(\lambda)$,
+
+$$
+\partial_\lambda p_i=-\beta p_i(E_i'-\langle E'\rangle),\qquad
+\partial_\lambda\langle A\rangle=\langle A'\rangle-\beta\operatorname{Cov}(A,E').
+$$
+
+The first term in the mean response comes from changes to the observable at a given state. The covariance term comes from changes in the populations. For the microscopic force $y_i=-E_i'$ with mean $Y$, this gives
+
+$$
+\left(\frac{\partial Y}{\partial\lambda}\right)_T
+=\langle y'\rangle+\beta\operatorname{Var}(y),\qquad
+\left(\frac{\partial^2F}{\partial\lambda^2}\right)_T
+=\langle E''\rangle-\beta\operatorname{Var}(E').
+$$
+
+The explicit and fluctuation terms need not give a total response of either fixed sign. For $N$ independent binary units with $E=\epsilon n$, the force conjugate to the gap is $y=-n$ and $Y=-Nx$. The explicit force derivative vanishes, so $(\partial Y/\partial\epsilon)_T=N\beta x(1-x)$. This is the parameter-response counterpart of the [canonical thermal fluctuation relation](partition-function-and-thermal-response.html#15-heat-capacity-and-fluctuation-response). The fixed-measure calculation does not by itself account for a changing volume domain.
+
 [Previous: Helmholtz free energy and variational equilibrium](helmholtz-variational-equilibrium.html)
 
 [Continue: Reversible heat and entropy balances](reversibility-and-entropy-balances.html)

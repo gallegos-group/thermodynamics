@@ -46,6 +46,25 @@ where each divergence is between Bernoulli distributions. This identifies the ir
 
 {{experiment:two-level-otto-cycle}}
 
+The rectangle expresses the cycle balance geometrically. Since $U=N\epsilon x$, this protocol separates $dU=N\epsilon\,dx+Nx\,d\epsilon$ into heat and work into the system. Hence the signed area is
+
+$$
+W_{\rm out}=N\oint\epsilon\,dx=-N\oint x\,d\epsilon.
+$$
+
+To approach the zero-output boundary from the engine side, hold $b_H=\epsilon_H/(k_BT_H)>0$ and both reservoir temperatures fixed. Vary $\epsilon_C=k_BT_C(b_H+a)$, with $a=b_C-b_H$. The engine regime has $0<a<b_H(T_H/T_C-1)$ so the gap ordering is preserved. With $x_H$ fixed, $x_H-x_C=x_H(1-x_H)a+O(a^2)$, giving
+
+$$
+\frac{S_{\rm gen}}{Nk_B}=a(x_H-x_C)=x_H(1-x_H)a^2+O(a^3),
+$$
+
+$$
+W_{\rm out}=Nk_B[(T_H-T_C)b_H-T_Ca](x_H-x_C)
+=Nk_B(T_H-T_C)b_H\,x_H(1-x_H)a+O(a^2).
+$$
+
+The exact efficiency deficit on this engine branch is $\eta_{\rm Carnot}-\eta_{\rm Otto}=(T_C/T_H)a/b_H$. Near $a=0$ the work per cycle vanishes linearly, while entropy generation vanishes quadratically. Both heats and work are zero at the boundary itself, so the efficiency ratio is undefined there. A power prediction would also require a cycle duration.
+
 ## 13. Carnot's bound for arbitrary working substances
 
 A heat engine absorbs positive heat $Q_H$ from a hot reservoir, delivers positive net work $W_{\rm out}$, rejects positive heat $Q_C$ to the cold reservoir and returns to its initial state. These are magnitudes in engine mode. For cyclic operation with exactly these two constant positive-temperature reservoirs, no matter exchange and no other net effects,
@@ -145,6 +164,8 @@ At fixed $N$, our two-state equilibrium model uses two independent coordinates, 
 In the property-diagram lab, the gap varies from $0.5E_*$ to $3E_*$ starting at a specified positive reduced temperature. For isothermal changes compute $x=(1+e^{e/t})^{-1}$; for reversible adiabatic changes freeze the initial population and scale $t$ with $e$. Compare the same point and trajectory in four coordinated plots: $(x,e)$, $(s,t)$, $(s,u)$, and $(e,Y_\epsilon/N)$ where $Y_\epsilon/N=-x$. The $T,S$ view makes isothermal and isentropic trajectories horizontal and vertical respectively. The slopes of $U(S,\lambda)$ yield $T$ and $-Y$; slopes of $F(T,\lambda)$ yield $-S$ and $-Y$. Areas have a process interpretation: $Q_{\rm rev}=\int T dS$, $W_{\rm rev}=-\int Y d\lambda$. Likewise, the area $\int P dV$ gives reversible pressure-volume work output. For irreversible processes the area under an equilibrium $T,S$ path is not necessarily actual heat; actual mechanical boundary work uses the relevant external force. 
 
 {{experiment:coordinated-property-diagrams}}
+
+For a reversible equilibrium cycle, the signed work output can be read either as $\oint Y\,d\lambda$ or as the net reversible heat $\oint T\,dS$. These are two representations of the same cycle balance.
 
 [Previous: Equilibrium relations and thermodynamic processes](equilibrium-relations-and-process-paths.html)
 

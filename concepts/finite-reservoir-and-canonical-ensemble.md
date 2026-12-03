@@ -21,6 +21,14 @@ $$
 
 In the limit the finite population correction tends to one, giving the independent binomial variance. Indeed, any specified pattern in A with k excitations has probability $(n)_k(N-n)_{N_A-k}/(N)_{N_A}$, where $N=N_A+N_B$ and $(m)_j=m(m-1)\cdots(m-j+1)$. With fixed $N_A$ this tends to $x^k(1-x)^{N_A-k}$. Summing over patterns gives the binomial distribution. This provides an exact finite-to-infinite bridge, independent of a Taylor expansion. Experiment 9 compares the hypergeometric and binomial distributions at the actual rounded total fraction. The mean at fixed x is unchanged; fluctuations increase as the environment's finite energy constraint weakens (for $N_A>1$ and interior x). There is no contradiction between greater fluctuations in A and a more nearly constant environment.
 
+For identical independent two-state units at a common interior fraction $x$, the smooth branch gives $k_BT^2C_j=N_j\epsilon^2x(1-x)$ at finite nonzero $T$. Applying the [thermal stability and fluctuation argument](thermal-equilibrium-and-temperature.html#8-what-does-hotter-mean-thermal-equilibrium-and-stability) gives
+
+$$
+\operatorname{Var}(E_A)\simeq \epsilon^2N_Ax(1-x)\frac{N_B}{N_A+N_B}.
+$$
+
+The same result at $\beta=0$ follows directly from the smooth entropy curvature. The Gaussian variance divided by the exact hypergeometric variance is $(N_A+N_B-1)/(N_A+N_B)$ for interior populations. This ratio measures the finite-size correction to the variance. Gaussian accuracy for the whole distribution still requires concentration, fine energy spacing relative to the width, and separation from the endpoints. For positive heat capacities the Gaussian variance relative to the canonical variance is $r/(1+r)$, where $r=C_B/C_A$. The experiment compares all three variances at the actual rounded fraction.
+
 {{experiment:finite-environment}}
 
 ## 10. Counting the environment for a specified microstate
@@ -52,7 +60,17 @@ $$
 \frac{\partial\beta_B}{\partial E_B}=-\frac{1}{N_B\epsilon^2 x_B(1-x_B)}.
 $$
 
-At fixed interior x_B, this curvature is of order $1/N_B$. Over a fixed exchange range the higher-order correction vanishes as the environment grows. The tangent becomes a good description of the change in entropy. Experiment 10 compares the full smooth entropy difference with its tangent over a fixed exchange window. The curve represents the smooth approximation to bath entropy, rather than the exact finite-system shell count. More generally the expansion requires a sufficiently smooth entropy and negligible nonlinear terms over the appreciably occupied energies (not just a large number of particles). In the reservoir limit,
+At fixed interior $x_B$, this curvature is of order $1/N_B$. Over a fixed exchange range the nonlinear correction vanishes as the environment grows. Experiment 10 compares the smooth entropy difference with its tangent over a fixed exchange window. The smooth curve approximates the discrete bath shell count.
+
+At a regular reference state with finite nonzero temperature $T_*$, the quadratic coefficient before the Taylor factor of one half is $\partial\beta_B/\partial E_B=-1/(k_BT_*^2C_B)$. Keeping the quadratic term gives the approximate per-microstate weight
+
+$$
+P_i\propto\exp\left[-\beta_B^*\Delta E_i-\frac{(\Delta E_i)^2}{2k_BT_*^2C_B}\right].
+$$
+
+Normalize these weights over accessible microstates. Energy-level probabilities also include degeneracy. For positive $C_B$ the correction suppresses excursions from $E_A^*$ relative to the linearized weight. To neglect it, require $(\Delta E_i)^2/(2k_BT_*^2C_B)\ll1$ across the appreciably occupied range, with higher-order terms small and negligible probability on levels excluded by the finite bath. For a reference energy $E_A^*$ near the canonical mean, a typical canonical fluctuation has $(\Delta E_i)^2$ of order $k_BT_*^2C_A$. This estimates the correction at order $C_A/(2C_B)$ without establishing a uniform error bound. Reservoir quality depends on the bath's thermal response over the exchange range. At $\beta=0$, use the entropy curvature directly.
+
+In the reservoir limit,
 
 $$
 P_i\propto e^{-\beta_B^*(E_i-E_A^*)}\propto e^{-\beta E_i}.

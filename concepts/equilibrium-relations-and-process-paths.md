@@ -61,6 +61,22 @@ If both endpoints are equilibrated at $T_R$, this is $W=\Delta F+T_RS_{\rm gen}$
 
 Three interpretations of Helmholtz free energy are now established: $F=-k_BT\ln Z$ at canonical equilibrium; $F[p]\ge F_{\rm eq}$ at positive reservoir temperature; and maximum obtainable isothermal total work $-\Delta F$ under specified conditions.
 
+On a smooth equilibrium branch, equality of mixed derivatives of $F$ gives a Maxwell relation:
+
+$$
+\left(\frac{\partial S}{\partial\lambda}\right)_T
+=\left(\frac{\partial Y}{\partial T}\right)_\lambda.
+$$
+
+For simple compression at fixed composition this becomes $(\partial S/\partial V)_T=(\partial P/\partial T)_V$. A mechanical response to temperature can therefore determine an entropy derivative. Microscopically, at fixed $\lambda$ and with temperature-independent energies and forces, differentiation of the canonical weights gives
+
+$$
+\partial_T p_i=\frac{p_i(E_i-U)}{k_BT^2},\qquad
+\left(\frac{\partial Y}{\partial T}\right)_\lambda=\frac{\operatorname{Cov}(y,E)}{k_BT^2}.
+$$
+
+For the binary system $y=-n$ and $E=\epsilon n$, so both sides of the Maxwell relation are $-N\epsilon x(1-x)/(k_BT^2)$.
+
 ## 11. Thermodynamic processes as constrained trajectories
 
 At equilibrium on the positive-temperature branch, $x=(1+e^{\epsilon/(k_BT)})^{-1}$. Only two of $x,\epsilon,T$ are independent. Each process constraint determines a trajectory in this state space. Below, all processes are ideal reversible paths unless indicated; suitable continuously adjusted thermal contacts are required where populations change.
@@ -83,6 +99,15 @@ Then $Q=T\Delta S$ and $\Delta U=Q+W$. This explicitly realizes the reversible i
 
 ### Reversible adiabatic
 
+At fixed composition and any other external controls, write $C_\lambda=T(\partial S/\partial T)_\lambda$. The Maxwell relation gives
+
+$$
+dS=\frac{C_\lambda}{T}\,dT+\left(\frac{\partial Y}{\partial T}\right)_\lambda d\lambda,\qquad
+\left(\frac{\partial T}{\partial\lambda}\right)_S=-\frac{T}{C_\lambda}\left(\frac{\partial Y}{\partial T}\right)_\lambda.
+$$
+
+The quotient applies at regular equilibrium points with nonzero heat capacity. For simple compression it gives $(\partial T/\partial V)_S=-(T/C_V)(\partial P/\partial T)_V$. For the binary branch $C_\epsilon=N\epsilon^2x(1-x)/(k_BT^2)$, so the isentropic slope is $dT/d\epsilon=T/\epsilon$. Integrating at positive gaps recovers the population-preserving result below. The quotient does not apply at zero gap or zero heat capacity, and an equilibrium isentrope does not describe an arbitrary irreversible trajectory.
+
 For a thermally isolated, population-preserving gap change, $dx=0$ and $dS=0$. The population ratio fixes $\epsilon/T$, so
 
 $$
@@ -100,6 +125,8 @@ W=Nu_0\ln(\epsilon_2/\epsilon_1),\qquad Q=-W,\qquad \Delta U=0.
 $$
 
 These processes are not automatically isothermal or adiabatic. The process lab compares all four constraints on the positive-temperature branch. A continuously matched reservoir temperature is an idealization for making a path reversible when neither temperature nor entropy is fixed.
+
+In isothermal mode, compare the reversible work to the work for a [sudden gap change followed by relaxation](reversibility-and-entropy-balances.html#7-statistical-origin-of-entropy-production-in-relaxation) between the same equilibrium states. The comparison uses the initial state and selected point on the path as endpoints.
 
 {{experiment:two-state-process-paths}}
 

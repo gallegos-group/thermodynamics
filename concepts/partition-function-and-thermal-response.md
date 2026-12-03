@@ -42,6 +42,29 @@ $$
 
 The variance is largest at beta zero, where populations are equal. Experiment 13a synchronizes the three curves and compares total and per-unit values.
 
+To see what the higher derivatives encode, define $G(t)=\langle e^{tE}\rangle$, where $t$ is an auxiliary variable with units of inverse energy. For a fixed Hamiltonian and $t$ in a neighborhood of zero where the partition function is finite,
+
+$$
+G(t)=\frac{\sum_i e^{-(\beta-t)E_i}}{Z(\beta)}=\frac{Z(\beta-t)}{Z(\beta)}.
+$$
+
+The logarithm $\ln G(t)=\ln Z(\beta-t)-\ln Z(\beta)$ generates cumulants. The $m$th derivative at $t=0$ is
+
+$$
+\boxed{\kappa_m(E)=(-1)^m\frac{\partial^m\ln Z}{\partial\beta^m}}.
+$$
+
+The first two cumulants are the mean and variance. The third is $\langle(E-U)^3\rangle$, and the fourth is $\langle(E-U)^4\rangle-3\operatorname{Var}(E)^2$. A Gaussian has zero fourth cumulant, but that condition alone cannot establish Gaussianity. For independent contributions the generating functions multiply, so their cumulants add.
+
+For the binary model, $dx/d\beta=-\epsilon x(1-x)$. Differentiating the variance gives
+
+$$
+\kappa_3=-\frac{\partial}{\partial\beta}[N\epsilon^2x(1-x)]
+=N\epsilon^3x(1-x)(1-2x).
+$$
+
+The standardized skewness is $\gamma_1=(1-2x)/\sqrt{Nx(1-x)}$. It is positive below half filling, zero for the symmetric distribution at half filling, and negative under population inversion. At fixed interior $x$, the skewness vanishes as $N$ grows. The central limit theorem for independent units explains the Gaussian limit. Vanishing skewness on its own is insufficient. The partition function thus encodes more about the energy distribution than the mean and variance.
+
 {{experiment:partition-derivatives}}
 
 ## 15. Heat capacity and fluctuation-response
@@ -58,7 +81,7 @@ $$
 \boxed{C_V=\frac{\langle E^2\rangle-\langle E\rangle^2}{k_BT^2}},\qquad \boxed{\operatorname{Var}(E)=k_BT^2 C_V}.
 $$
 
-The beta derivative is well defined at beta zero; use limits for the T formula there. This is a fluctuation-response relationship. It shows how a macroscopic response property can be predicted from microscopic equilibrium fluctuations. Later compressibility, susceptibility and particle-number fluctuations will exhibit similar structure. This canonical nonnegative heat capacity does not establish the same result for arbitrary isolated systems. Explicitly temperature-dependent effective Hamiltonians require a different derivation.
+The beta derivative is well defined at beta zero; use limits for the T formula there. This fluctuation-response identity is exact under the fixed-Hamiltonian canonical assumptions. The [finite-system entropy curvature calculation](thermal-equilibrium-and-temperature.html#8-what-does-hotter-mean-thermal-equilibrium-and-stability) instead estimates fluctuations around a stable interior allocation by a Gaussian. Later compressibility, susceptibility and particle-number fluctuations will exhibit similar structure. This canonical nonnegative heat capacity does not establish the same result for arbitrary isolated systems. Explicitly temperature-dependent effective Hamiltonians require a different derivation.
 
 For the independent units, $\operatorname{Var}(E)=N\epsilon^2x(1-x)$, so
 
@@ -85,7 +108,7 @@ $$
 \boxed{k_BT_{\max}/\epsilon=0.41678},\qquad \boxed{C_{V,\max}/(Nk_B)=0.43923}.
 $$
 
-This is not a phase transition; a smooth finite-level population redistribution suffices to produce the peak. It offers an optional connection to experiments on materials with discrete internal levels. A full experimental or historical excursion is deferred rather than inventing citations or claiming a particular real material has exactly this model.
+The peak occurs between low-temperature activation and high-temperature saturation, both limits where the population responds weakly to temperature. A smooth redistribution of population between discrete levels suffices to produce the peak without a phase transition. It offers an optional connection to experiments on materials with discrete internal levels. A full experimental or historical excursion is deferred rather than inventing citations or claiming a particular real material has exactly this model.
 
 [Previous: Finite reservoirs and the canonical ensemble](finite-reservoir-and-canonical-ensemble.html)
 
