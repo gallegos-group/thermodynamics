@@ -25,6 +25,16 @@ We are not yet assigning a probability to an upper-state unit, and we have not i
 
 ## 8. Physical constraints and compatible states
 
+The boundary of a physical system determines which exchanges with its surroundings are permitted. We distinguish three idealized classes:
+
+- An **open system** permits matter to cross its boundary and may also exchange energy.
+- A **closed system** does not exchange matter across its boundary, but energy may cross through heat or work.
+- An **isolated system** exchanges neither matter nor energy with its surroundings.
+
+A sealed vessel heated from outside is closed, not isolated. A flowing section of pipe is open. A perfectly insulated, rigid, sealed vessel with no other energy transfer is an idealization of an isolated system. Insulation alone does not ensure isolation: a moving insulated piston can still transfer energy through work. We will define heat and work more precisely when we develop the first law.
+
+These classifications concern permitted exchanges, not whether a particular exchange happens to vanish at an instant. They also depend on the chosen boundary. For the fixed-field two-state model, isolation means that the total energy is conserved and no units enter or leave. The energy gap and number of units are fixed model parameters.
+
 Consider an isolated eight-unit system with fixed energy $E=3\epsilon$. There are $2^8=256$ configurations in the full binary model, but only
 
 $$
@@ -60,6 +70,10 @@ $$
 E_A+E_B=E,\qquad n_A+n_B=n.
 $$
 
+The outer boundary encloses A and B together; the internal boundary separates them. Each subsystem is closed but not isolated from the other. The composite is isolated. The fixed external field does not perform work through a changing field parameter in this model.
+
+Weak coupling serves two different purposes. It permits transitions that redistribute energy, while its contribution to the energy is neglected relative to the subsystem energies. More generally, the composite energy includes an interaction contribution in addition to the two subsystem energies. The additive expression above is exact in our idealized exchange model and is an approximation when a physical interaction energy is neglected. Weak coupling by itself does not establish that every compatible configuration can be reached; the allowed dynamics must also be considered.
+
 A quantity can fluctuate within a subsystem while remaining conserved in the composite system. The allowed range of the excitation count in A is
 
 $$
@@ -88,6 +102,10 @@ For $N_A=N_B=6$ and n=6:
 The sum is 924. Conservation permits all seven allocations. It does not tell us which is most probable. Counting shows that there are 400 times as many configurations for the balanced allocation as for either extreme allocation.
 
 ## 10. The statistical equilibrium assumption
+
+A system is in **statistical equilibrium** when its equilibrium probability distribution is unchanged by the allowed dynamics, with the external constraints held fixed. Individual microscopic states can continue to change, and instantaneous subsystem energies can fluctuate. Equilibrium does not require molecular motion to cease or every microscopic transfer to vanish. For the isolated exchange model, the equilibrium distribution will have no net mean energy transfer between the subsystems.
+
+Time-independent macroscopic measurements alone do not establish thermodynamic equilibrium. A fluid flowing through a pipe may have a steady temperature and density profile while matter and energy continually pass through it. A **steady state** is a description whose specified macroscopic quantities do not change with time; a driven steady state can sustain currents and gradients. Equilibrium is more restrictive. Even a stationary microscopic distribution need not be the equilibrium distribution appropriate to a specified preparation and constraints.
 
 We now need a statistical assumption beyond conservation and counting. For an isolated system in microcanonical statistical equilibrium, assign equal probability to the microstates in the specified accessible energy sector, assuming the relevant constraints and invariant sectors have been accounted for. In this idealized model we assume the full fixed-excitation sector is sampled.
 

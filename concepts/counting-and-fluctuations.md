@@ -5,9 +5,15 @@ Consider a glass of water. Its molecules are continually moving, rotating, and i
 
 How can we understand a system without knowing the detailed behavior of its constituents? Why can a description that discards so much information remain useful? Why do large systems often behave more predictably than small systems?
 
+Before addressing these questions, we must specify what we are describing. A **system** is the portion of the physical world selected for study; everything outside it is called the **surroundings**. The **boundary** separates the two. It may be a material surface, such as the wall of a vessel, or an imaginary surface drawn through a fluid. The choice depends on the question being asked.
+
+For the glass of water, we might select the liquid alone, the liquid and its vapor, or the entire sealed container. These choices describe different systems. Water molecules can leave the liquid by evaporation even when no water leaves the sealed container. Whether the number of molecules is conserved therefore depends on where we draw the boundary.
+
+An **observable** is a quantity associated with a microscopic state, such as the number of molecules in a region or the total energy. A macroscopic description retains selected observables rather than the detailed molecular configuration. The values of these observables can be measured or inferred without identifying every molecule. We will distinguish the value in one realization from its statistical average.
+
 These questions motivate statistical thermodynamics. Rather than beginning with thermodynamic laws, we will first investigate the mathematical origins of collective predictability. We will gradually introduce physical constraints and discover what additional assumptions are needed to make statistical predictions about matter.
 
-The first system is deliberately not a thermodynamic system. It is a collection of coins. By removing the complexities of molecular motion, interactions, and energy, we can isolate the consequences of counting and probability.
+Our first model is deliberately not a model of thermodynamic matter. It is a collection of coins. By removing the complexities of molecular motion, interactions, and energy, we can isolate the consequences of counting and probability.
 
 ## 2. A world of two possibilities
 
@@ -28,6 +34,8 @@ $$
 There are only $N+1$ possible values of n, from zero to N. For four coins, configurations 0011 and 1010 are different but both have two heads. Knowing n does not generally allow us to reconstruct the complete configuration.
 
 A **microstate** is a complete state within the resolution of the model. A **macrostate** is a description in terms of selected collective variables. The map from a microstate to a macrostate is an example of **coarse-graining**: many distinct microscopic descriptions can yield the same macroscopic description. The choice of macrostate depends on the physical question. In the coin model n is sufficient to report the head population, but not to identify which coins are heads.
+
+A macrostate is not necessarily a complete thermodynamic state specification. For example, knowing the number of molecules in a vessel does not generally determine its energy or pressure. A useful macroscopic description must retain the variables relevant to the physical question. Later we will examine how equilibrium relations restrict which macroscopic variables can be specified independently.
 
 The word complete is relative to the model: the orientation, motion, and material of a real coin are not included in this binary representation.
 
@@ -131,6 +139,8 @@ $$
 \operatorname{Var}(x)=\frac{1}{4N},\qquad
 \sigma_x=\frac{1}{2\sqrt N}.
 $$
+
+The count n is additive: for two disjoint populations, their combined count is the sum of their individual counts. If we replicate a population, both its count and its size scale with the number of copies. This illustrates an **extensive** quantity. The fraction x is an **intensive** descriptor: replicating the same population leaves its value unchanged. Combining populations with different fractions gives a size-weighted average, not the sum of their fractions. In thermodynamics, total mass is extensive, while mass density is intensive. Additivity and extensivity are related but distinct properties; interactions and boundaries can complicate the scaling of physical quantities such as energy.
 
 The fluctuations of this intensive descriptor decrease as the system grows. For N=100, the standard deviation of x is 0.05 (five percentage points); for N=10,000 it is 0.005; for N=1,000,000 it is 0.0005. The number of possible microscopic configurations grows exponentially at the same time.
 

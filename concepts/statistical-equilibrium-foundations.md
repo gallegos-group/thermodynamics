@@ -1,6 +1,10 @@
 <!-- Statistical equilibrium and the microcanonical ensemble | Separate constraints, accessibility, dynamics, and the postulate behind uniform shell weights. -->
 ## Three sets of microscopic states
 
+An ensemble is a probability description of microscopic states for a specified physical preparation. It can be imagined as many independent repetitions of the same preparation, each with the same prescribed constraints but potentially a different microscopic configuration. It is not a collection of subsystems that must physically coexist or interact.
+
+For example, prepare eight labeled two-state units with exactly three excitations. One preparation might choose the three occupied positions uniformly at random. Another might always place them in the same three positions. Both preparations have the same total energy, but their initial probability distributions differ. The first is uniform over the fixed-count shell; the second is concentrated on one configuration. Knowing the energy does not determine which preparation was used, and neither conservation nor the definition of an ensemble establishes that the second preparation will evolve toward the first distribution.
+
 What does knowing the energy of an isolated system tell us about its state? Eight labeled binary units admit $2^8$ configurations. At $E=3\epsilon$, only $\binom83=56$ satisfy the energy constraint. A third set consists of the states reachable from the preparation under the specified law of motion.
 
 If excitations cannot cross the boundary between A and B, then $n_A$ and $n_B$ are separately conserved. An allocation with two excitations in A and one in B may satisfy total energy yet be unreachable from an allocation with all three in A. A further invariant or symmetry may split state space exactly. Alternatively, there may be a route with an exceedingly small transition probability. An exactly forbidden transition and a slow connection have different long-time consequences.
@@ -16,13 +20,15 @@ p_i=\begin{cases}1/\Omega,&i\in\Gamma,\\0,&i\notin\Gamma,\end{cases}
 \langle A\rangle_{\mathrm{mc}}=\frac1\Omega\sum_{i\in\Gamma}A_i.
 $$
 
+The microcanonical average predicts the mean value of an observable across the equilibrium ensemble. It need not be the value in any one realization. In the eight-unit example, if the full three-excitation shell is uniformly weighted, symmetry gives an excitation probability of $3/8$ for each labeled unit. An individual unit is nevertheless either excited or unexcited, never fractionally excited in this model. The fraction $3/8$ describes a probability, not an intermediate microscopic state.
+
 The normalization follows once the weights are chosen. Conservation specifies which states can be included, while equal weighting is an equilibrium assumption. If a preparation distributes probability across invariant sectors, their weights inherit that preparation and generally must be specified separately.
 
 For coupled two-state systems with total count $n$, full accessibility gives $\binom{N_A+N_B}{n}$ shell states. If the dynamics restricts the count in A to $k_0$, only $\binom{N_A}{k_0}\binom{N_B}{n-k_0}$ states are accessible. The first ensemble has a hypergeometric allocation distribution. The second is concentrated on one allocation, even though the microscopic states within it can still fluctuate.
 
 ## Stationarity, mixing, and averages
 
-A configuration $X_t=i$ identifies the particular state at time $t$. An ensemble $\mu_t$ describes repeated preparations. For a Markov transition matrix $P$, the ensemble evolves by $\mu_{t+1}=\mu_tP$. A stationary distribution satisfies $\pi P=\pi$.
+A configuration $X_t=i$ identifies the particular state at time $t$. An ensemble $\mu_t$ describes the distribution of states at that time across repeated preparations evolved under the same dynamics. A time average follows one realization over successive observations, whereas an ensemble average combines different possible realizations at a specified time. Their agreement requires conditions on the dynamics, not merely a large number of observations. For a Markov transition matrix $P$, the ensemble evolves by $\mu_{t+1}=\mu_tP$. A stationary distribution satisfies $\pi P=\pi$.
 
 The [lazy full-pair swap](stochastic-energy-exchange.html) illustrates three distinct conditions. Symmetric transitions give **detailed balance** under the uniform measure, so it is stationary. Swaps connect every pair of fixed-count strings by moving occupied positions to empty positions, giving **irreducibility** within the shell. The lazy step gives a self-transition and hence **aperiodicity**. A finite irreducible aperiodic chain converges in distribution to its stationary measure.
 
