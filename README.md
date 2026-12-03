@@ -6,6 +6,8 @@ Scientific investigations can grow unevenly and cross disciplinary boundaries. D
 
 Prioritize developments with a clear thermodynamic purpose. The source-only [Future Investigations registry](content/future-investigations.json) records deferred topics by stable ID, title, linked concept IDs, motivation, intended scope, and status. Merge overlapping requests into existing records. The registry is a development backlog and does not generate public pages.
 
+For implementation packages, see the [development workflow](docs/workflow.md) and [handoff template](docs/package-template.md). The [architecture guide](docs/architecture.md) maps sources, registries, and generated output.
+
 ## Build and preview on your computer
 
 From the website repository, use Python 3.10 or later. In Windows PowerShell:

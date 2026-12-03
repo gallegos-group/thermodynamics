@@ -1,0 +1,25 @@
+# Architecture
+
+Repository structure reconciled with the completed R001 implementation in commit `b405530`.
+
+| Source | Responsibility |
+|---|---|
+| concepts/, lectures/ | Markdown articles, title/description comment, H2/H3; published paths preserved |
+| pages/ | HTML fragments; paths relative to pages/ become public paths |
+| content/knowledge.json | Resource IDs, page/anchor targets, connections, associations, browse orders |
+| content/pathways.json | Ordered learning steps and objectives |
+| content/future-investigations.json | Source-only backlog |
+| content/people.json, content/references.json | Authoritative biography and bibliography records |
+| _build/history.py | Registers R001 resources and generates biographies, bibliography, timeline, notes, and reciprocal relationships |
+| pages/people/, pages/references/, assets/images/history/ | Directory and library fragments and attributed artwork |
+| _build/build.py | Discover, parse, render, stage full static build |
+| _build/knowledge.py | Registry resolution, context, search, pathways, experiment embeds |
+| _build/layout.html, assets/css/site.css | Shared layout and visual styles |
+| assets/js/statistical/ | Pure models, UI, experiment dispatcher |
+| tests/ | Process and variational numerical regression modules and built-site history checks |
+| downloads/ | Educational downloadable artifacts |
+| _site/ | Generated, ignored; never edit |
+
+Current build: Python >=3.10, pinned markdown-it-py and mdit-py-plugins; MathJax and fonts via CDN. GitHub Actions builds and publishes on main. README contains runnable setup. Existing article anchors are derived from headings; preserve them until explicit anchor support is implemented. `{{experiment:resource-id}}` embeds shared widgets; `{{root}}` resolves relative paths in HTML. Search currently embeds body text in directory HTML. Current dispatcher imports all families.
+
+M001 A1 adds repository-only guidance. Maintenance commands, CI changes, metadata migrations, explicit anchors, and selective loading are future work subject to separate approval. Benchmark concrete costs before changing the architecture.
