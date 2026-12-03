@@ -1,0 +1,26 @@
+import { runExchangeChecks } from "./exchange-model.mjs";
+import { runFiniteBathChecks } from "./finite-bath-model.mjs";
+import { runProcessChecks } from "./process-models.mjs";
+import { runVariationalChecks } from "./variational-models.mjs";
+
+const suites = {
+  exchange: runExchangeChecks,
+  finiteBath: runFiniteBathChecks,
+  process: runProcessChecks,
+  variational: runVariationalChecks,
+};
+
+export const results = {};
+const failures = [];
+for (const [name, run] of Object.entries(suites)) {
+  try {
+    results[name] = run();
+    console.info(name, results[name]);
+  } catch (error) {
+    failures.push(new Error(`${name}: ${error.message}`, { cause: error }));
+    console.error(name, error);
+  }
+}
+if (failures.length) {
+  throw new AggregateError(failures, `${failures.length} numerical suite(s) failed`);
+}

@@ -1,4 +1,4 @@
-import { equilibrium } from "../assets/js/statistical/models.js";
+import { coinWeights, equilibrium } from "../assets/js/statistical/models.js";
 import { finiteBathGaussianVariance } from "../assets/js/statistical/thermal-models.js";
 
 export function runFiniteBathChecks() {
@@ -18,7 +18,18 @@ export function runFiniteBathChecks() {
     close(distribution.variance, exact, "Exact finite-bath variance");
     close(finiteBathGaussianVariance(a, b, distribution.fraction), gaussian, "Gaussian finite-bath variance");
   }
-  close(finiteBathGaussianVariance(5, 5, 0), 0, "Empty shell");
-  close(finiteBathGaussianVariance(5, 5, 1), 0, "Full shell");
-  return { referenceCases: fixtures.length, endpoints: 2 };
+  for (const fraction of [0, 1]) {
+    const shell = equilibrium(5, 5, 10 * fraction);
+    close(shell.mean, 5 * fraction, "Endpoint allocation");
+    close(shell.variance, 0, "Endpoint exact variance");
+    close(shell.mass.length, 1, "Endpoint support size");
+    close(shell.mass[0], 1, "Endpoint shell mass");
+    close(finiteBathGaussianVariance(5, 5, fraction), 0, "Endpoint Gaussian variance limit");
+    for (const { count, mass, weight } of coinWeights(5, fraction)) {
+      const expected = Number(count === 5 * fraction);
+      close(mass, expected, "Endpoint binomial mass");
+      close(weight, expected, "Endpoint microstate weight");
+    }
+  }
+  return { referenceCases: fixtures.length, shellEndpoints: 2, coinEndpoints: 2 };
 }

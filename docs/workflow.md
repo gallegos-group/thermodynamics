@@ -2,18 +2,24 @@
 
 ## Ownership
 
-ChatGPT (with project owner): scientific and historical research, source verification, derivations, educational prose, bibliographic metadata, design and architecture decisions, acceptance criteria. Codex: integrate prepared files, implement specified functionality, reuse components, run relevant checks, fix implementation defects. Deterministic tools: import, generate, index, validate, download approved assets, test and report.
+The project owner and ChatGPT lead scientific direction, derivations, historical research, and pedagogy. Codex critically reviews scientific and technical inputs and leads repository-aware engineering, implementation, accessibility, testing, and maintainability. The owner defines scope and accepts material scientific or product decisions.
+
+## Delegation levels
+
+1. **Level 1 — Prepared integration.** Apply prepared changes mechanically within narrow scope and run focused checks.
+2. **Level 2 — Intelligent implementation.** Review scientific inputs critically and make directly related engineering improvements with tests and judgment within a coherent objective.
+3. **Level 3 — Independent engineering.** Investigate and make substantial implementation decisions within explicitly authorized boundaries. Triage using evidence and improve shared architecture where authorized.
 
 ## Handoff
 
-One coherent objective per package; split by dependency and test boundary, not arbitrary file count. Prepare complete content files and metadata against the current schema. Include resource IDs, target paths, required relationships, source provenance, mandatory changes, explicit exclusions, validation, and stopping conditions. Optional enhancements are backlog only. Mark missing content or factual uncertainty; do not assign Codex open-ended research. Reuse existing assets when approved; never fabricate sources or licenses.
+Use one coherent objective per package and split work by dependency and test boundary. Identify the delegation level, relevant resources, prepared inputs, provenance, acceptance checks, boundaries, and stopping conditions. Optional work is authorized only when it fits the level and scope. Major new science, external research, new assets or dependencies, CI changes, and deployment require appropriate authorization. Mark missing facts and scientific uncertainty. Reuse verified assets and preserve their provenance.
 
 ## Execution
 
 1. Inspect working tree, applicable instructions, target files and direct dependencies. Use lookup tooling once available. Do not re-audit unrelated areas.
-2. Apply prepared changes. For mismatched schema or material scientific uncertainty, report the mismatch or ask for an updated input; do not silently rewrite scientific content.
+2. Implement within the package’s delegation level. Verify suspected defects and favor shared fixes. Record material scientific uncertainty and continue independent work where possible.
 3. Use focused validation while editing; run the defined final gate once after the final change. Rerun a failed check when fixed, not all unrelated checks repeatedly. Use the repository's current CI and deployment workflow. CI changes require separate authorization.
-4. Stop on acceptance or a material blocker. Report changed paths, pass/fail counts, pending items and checks not run. No unsolicited enhancements, pushes or deployment.
+4. Stop on acceptance or when remaining in-scope work is explicitly blocked. Report changed paths, verification coverage, pending items and checks not run. Obtain explicit approval before pushing or deploying.
 
 ## Assets and dependencies
 

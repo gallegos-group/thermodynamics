@@ -29,12 +29,14 @@ for (const widget of document.querySelectorAll("[data-statistical-experiment]"))
   const name = widget.dataset.statisticalExperiment;
   const initialize = experiments[name] || (root => thermalLab(root, name));
   const interactive = widget.querySelector(".experiment-interactive");
+  const fallback = widget.querySelector(".experiment-fallback");
   interactive.hidden = false;
   try {
     initialize(interactive);
-    widget.querySelector(".experiment-fallback").hidden = true;
+    fallback.hidden = true;
   } catch (error) {
     interactive.hidden = true;
+    fallback.textContent = "This experiment could not start. The theory page gives the equations and worked values.";
     console.error(`Could not initialize ${name}`, error);
   }
 }

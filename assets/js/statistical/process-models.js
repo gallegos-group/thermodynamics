@@ -80,8 +80,13 @@ export function compareSuddenWork(isothermal) {
 }
 
 export function ottoCycle(th,tc,eh,ec) {
-  const bh=eh/th, bc=ec/tc, mismatch=bc-bh;
-  const xh=population(bh), xc=population(bc), dx=xh-xc;
+  const bh=eh/th, bc=ec/tc;
+  const gapDifference=bc-bh;
+  // Decimal controls and the divisions can round equal reduced gaps in
+  // opposite directions. Treat only machine-scale differences as zero.
+  const roundoff=4*Number.EPSILON*Math.max(Math.abs(bh),Math.abs(bc));
+  const mismatch=Math.abs(gapDifference)<=roundoff?0:gapDifference;
+  const xh=population(bh), xc=mismatch===0?xh:population(bc), dx=xh-xc;
   const states=[state(xc,eh),state(xh,eh),state(xh,ec),state(xc,ec)];
   const [a,b,c,d]=states;
   const steps=[stroke(a,b,eh*dx,0),stroke(b,c,0,xh*(ec-eh)),

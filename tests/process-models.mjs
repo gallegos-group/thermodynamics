@@ -141,6 +141,19 @@ export function runProcessChecks() {
     close(c.workOut/leading.leadingWork,1,"Otto linear work scaling",2*a);
     close(c.generated/leading.leadingEntropy,1,"Otto quadratic entropy scaling",a);
   }
+  // Both decimal slider pairs satisfy eH*tC = eC*tH exactly.
+  const roundedBoundaries = [[2.09,.38],[2.31,.42]];
+  for (const [eh,ec] of roundedBoundaries) {
+    const c = ottoCycle(1.1,.2,eh,ec);
+    assert(c.mode === "Zero output", "Otto equal reduced gaps give zero output");
+    assert(c.a === 0 && c.xh === c.xc, "Otto boundary has a shared population");
+    assert(c.steps[0].q === 0 && c.steps[2].q === 0 && c.workOut === 0 && c.generated === 0,
+      "Otto boundary has zero heat, net work and entropy generation");
+    assert(c.efficiency === null && c.cop === null && c.nearBoundary === null,
+      "Otto performance is undefined at the rounded boundary");
+    assert(ottoCycle(1.1,.2,eh,ec+.01).mode === "Engine", "Otto adjacent engine");
+    assert(ottoCycle(1.1,.2,eh,ec-.01).mode === "Refrigerator", "Otto adjacent refrigerator");
+  }
 
   const budget=engineBudget(600,300,1000,.25);
   close(budget.reversible,500,"G stated reversible work");close(budget.work,375,"G stated work");
@@ -233,5 +246,6 @@ export function runProcessChecks() {
   }
   const stationary=kineticPoint(1,kineticPoint(1,.9,1,0).equilibrium,1,5);
   assert(stationary.productionRate===0&&stationary.deficit===0&&stationary.generated===0,"N stationary preparation");
-  return {tolerance,rectangles,relaxations,quenchCases,processCases,cycles,calorimetry,maxBalance,maxQuadrature,maxKL};
+  return {tolerance,rectangles,relaxations,quenchCases,processCases,cycles,
+    roundedOttoBoundaries:roundedBoundaries.length,calorimetry,maxBalance,maxQuadrature,maxKL};
 }

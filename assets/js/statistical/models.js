@@ -32,9 +32,11 @@ export function binomial(size, probability = 0.5) {
 
 export function coinWeights(size, probability) {
   const mass = binomial(size, probability);
+  const deterministic = probability === 0 || probability === 1;
   return mass.map((value, count) => ({
     count, mass: value, multiplicity: choose(size, count),
-    weight: Math.exp(count * Math.log(probability) + (size - count) * Math.log1p(-probability))
+    weight: deterministic ? value
+      : Math.exp(count * Math.log(probability) + (size - count) * Math.log1p(-probability))
   }));
 }
 
