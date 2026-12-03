@@ -1,0 +1,130 @@
+---
+{
+  "title": "Making an irreversible process increasingly reversible",
+  "description": "Compare sudden gap changes and derive the work bound for a partition refined at fixed bath temperature.",
+  "format": "problem",
+  "level": "advanced",
+  "audience": "shared",
+  "topic": "Work, heat and thermodynamic processes",
+  "objectives": [
+    "Quantify dissipated work and prove convergence of multistage quenching to reversible isothermal work."
+  ],
+  "prerequisites": [
+    "Canonical binary free energy, entropy balance, and Riemann sums."
+  ],
+  "concepts": [
+    "reversibility-and-entropy-balances",
+    "equilibrium-relations-and-process-paths"
+  ],
+  "labs": [
+    "thermal-relaxation-entropy",
+    "two-state-process-paths"
+  ],
+  "checks": {
+    "protocols": [
+      {
+        "id": "reversible-work",
+        "label": "Reversible reference work divided by the reference energy (dimensionless) · Absolute tolerance 0.001",
+        "target": 0.425489633,
+        "abs_tol": 0.001,
+        "rel_tol": 0,
+        "feedback": "Use the canonical free-energy difference at the fixed bath temperature."
+      },
+      {
+        "id": "single-work",
+        "label": "Single-quench signed work into the system divided by the reference energy (dimensionless) · Absolute tolerance 0.001",
+        "target": 0.943851672,
+        "abs_tol": 0.001,
+        "rel_tol": 0,
+        "feedback": "The population stays at its initial equilibrium value during the quench."
+      },
+      {
+        "id": "two-stage-work",
+        "label": "Two-stage signed work into the system divided by the reference energy (dimensionless) · Absolute tolerance 0.001",
+        "target": 0.685513925,
+        "abs_tol": 0.001,
+        "rel_tol": 0,
+        "feedback": "Use the reequilibrated population at gap 2 for the final stroke."
+      },
+      {
+        "id": "single-generation",
+        "label": "Single-stage total entropy generation divided by the Boltzmann constant (dimensionless) · Absolute tolerance 0.001",
+        "target": 0.518362039,
+        "abs_tol": 0.001,
+        "rel_tol": 0,
+        "feedback": "Subtract the reversible work from actual work at reduced bath temperature one."
+      },
+      {
+        "id": "two-stage-generation",
+        "label": "Two-stage total entropy generation divided by the Boltzmann constant (dimensionless) · Absolute tolerance 0.001",
+        "target": 0.260024293,
+        "abs_tol": 0.001,
+        "rel_tol": 0,
+        "feedback": "Use both quench works and the common endpoint free-energy difference."
+      }
+    ],
+    "bound": [
+      {
+        "id": "error-coefficient",
+        "label": "Coefficient of 1/m in the upper bound on reduced excess work (dimensionless) · Absolute tolerance 0.001",
+        "target": 0.78125,
+        "abs_tol": 0.001,
+        "rel_tol": 0,
+        "feedback": "Sum the integrated derivative bound over the uniform intervals."
+      }
+    ]
+  }
+}
+---
+
+A binary unit in a bath at reduced temperature $t_R=k_BT_R/E_*=1$ starts in equilibrium at gap $e=\epsilon/E_*=0.5$ and finishes in equilibrium at $e=3$. Sudden parameter changes freeze the populations during work, and each is followed by complete equilibration at the new fixed gap. Work and heat are positive into the unit.
+
+## [protocols] Compare one quench with two
+
+Find the reversible isothermal work and compute total work and entropy generation for a single quench and for $0.5\to2\to3$ with full relaxation after each step.
+
+### Hint: Use the population before each work stroke
+
+At this bath temperature $f(e)=-\ln(1+\exp(-e))$, and $\partial_e f=x(e)$. Compare actual work to the free-energy difference.
+
+### Solution
+
+The reversible work is $\Delta f=f(3)-f(0.5)\approx0.425489633$. The single quench does $w_1=2.5x(0.5)\approx0.943851672$. The two quenches do $w_2=1.5x(0.5)+x(2)\approx0.685513925$.
+
+For the complete processes the equilibrium endpoint changes $\Delta u$ and $\Delta s$ are the same. Combining $q=\Delta u-w$ and $s_{\rm gen}=\Delta s-q/t_R$ gives $s_{\rm gen}=(w-\Delta f)/t_R$. Thus $s_{{\rm gen},1}\approx0.518362039$ and $s_{{\rm gen},2}\approx0.260024293$.
+
+## [refine] Prove that refinement reduces work
+
+Find the work for an arbitrary increasing partition and show that splitting an interval reduces it. Identify the KL direction for each stroke plus relaxation and the fine-mesh limit.
+
+### Hint: Use a left Riemann sum
+
+During a stroke, use the relaxed population at the left endpoint. The occupation is decreasing in the gap.
+
+### Solution
+
+For nodes $e_0,\ldots,e_m$ the work is
+
+$$
+w_m=\sum_{j=0}^{m-1}x(e_j)(e_{j+1}-e_j).
+$$
+
+Splitting $[a,b]$ at $c$ reduces work by $(x(a)-x(c))(b-c)>0$. Let $p_a,p_b$ be the canonical laws before the stroke and after final relaxation. The trial free energy of frozen $p_a$ at the new Hamiltonian gives $D(p_a\Vert p_b)=[x(a)(b-a)-(f(b)-f(a))]/t_R$. This is the nonnegative entropy generated by that stroke plus relaxation in units of $k_B$. By continuity, the left sum tends to $\int_{0.5}^3 x(e)\,de=\Delta f$ as the maximum interval width tends to zero.
+
+## [bound] Bound the excess work
+
+With $m$ equal steps, use $|dx/de|\le1/4$ at this bath temperature to bound $w_m-\Delta f$. Does convergence imply finite power in the reversible limit?
+
+### Hint: Integrate the difference inside one interval
+
+For width $d$, bound $x(a)-x(e)$ in terms of the distance from the left endpoint.
+
+### Solution
+
+For each interval, $0\le x(a)-x(e)\le(e-a)/4$, giving error at most $d^2/8$. Summing with $d=2.5/m$ yields
+
+$$
+0\le w_m-\Delta f\le\frac{(2.5)^2}{8m}=\frac{0.78125}{m}.
+$$
+
+This coefficient is an upper bound. The idealized complete equilibrations give no physical durations, so the construction makes no power prediction. The linked labs illustrate relaxation and single-quench comparisons, not this multistage protocol.
