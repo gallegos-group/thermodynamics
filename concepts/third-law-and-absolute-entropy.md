@@ -1,0 +1,66 @@
+<!-- Third law and absolute entropy | Examine ground-state degeneracy, population-preserving magnetic cooling, and calorimetric entropy. -->
+## 18. The third law: the low-temperature limit
+
+At fixed positive gap, define $b=\epsilon/(k_BT)$. The independent two-state model has
+
+$$
+Z=(1+e^{-b})^N,\quad U=N\epsilon/(1+e^b),
+$$
+$$
+S/(Nk_B)=\ln(1+e^{-b})+b/(1+e^b).
+$$
+
+As $T\to0^+$, $b\to\infty$, the excited population vanishes, $U\to0$ (with our energy reference), and $S\to0$. There is one ground configuration, so $k_B\ln\Omega_0=0$. At low temperature $x\sim e^{-b}$ and
+
+$$
+U\sim N\epsilon e^{-b},\quad S\sim Nk_B(1+b)e^{-b},\quad C_\epsilon\sim Nk_B b^2e^{-b}.
+$$
+
+These exponential asymptotics are properties of this gapped model, not universal laws. Gapless excitations can yield power laws. The low-energy spectrum determines low-temperature response.
+
+### Degenerate ground states and residual entropy
+
+Let one unit possess $g_0$ ground microstates at energy 0 and $g_1$ excited microstates at $\epsilon$. Then
+
+$$
+z=g_0+g_1e^{-b},\quad x=g_1e^{-b}/z,
+$$
+$$
+S/(Nk_B)=\ln z+bx,\quad C_\epsilon/(Nk_B)=b^2x(1-x).
+$$
+
+Each ground microstate has probability $1/z$ and each excited microstate $e^{-b}/z$. As $T\to0^+$, $z\to g_0$, the total ground-level population approaches one, and individual ground probabilities approach $1/g_0$. Thus $S(0)=Nk_B\ln g_0$ for independent units. More generally, a uniform ensemble over $\Omega_0$ exactly degenerate ground configurations has $S(0)=k_B\ln\Omega_0$. A selected pure ground configuration is not that uniform ensemble. A finite total degeneracy need not give extensive residual entropy. The ground-degeneracy lab compares probabilities, entropy, energy, and heat capacity, including their analytic endpoint limits. An independently orientable two-state solid with equal energy orientations would have molar residual entropy $R\ln2\simeq5.76$ J mol$^{-1}$ K$^{-1}$. Real ice has correlated proton configurations; glasses can retain configurational uncertainty due to kinetic arrest. The independent-orientation estimate is a model value. Ice and glasses require material-specific models.
+
+{{experiment:ground-degeneracy}}
+
+### Three third-law formulations
+
+Planck: the entropy of a pure perfect crystal with a unique equilibrium ground state tends to zero at absolute zero. Nernst: for appropriate equilibrium changes between external constraints the entropy difference tends to zero as $T\to0^+$, e.g. $S(T,\lambda_2)-S(T,\lambda_1)\to0$. Our fixed positive-gap model illustrates this, since both limiting entropies vanish. Ground-state degeneracy that changes with the control parameter, singular limits and kinetic freezing require care. Unattainability: absolute zero cannot be attained by a finite physical cooling procedure under the usual thermodynamic assumptions. The finite-state partition function illustrates equilibrium limits; it does not independently prove unattainability or universal equivalence of these formulations.
+
+## 19. Adiabatic demagnetization and noncommuting limits
+
+For independent magnetic moments aligned or opposed to a field, the splitting is $\epsilon=2\mu B$ for $B>0$. Under a population-preserving isolated scaling, $\epsilon/T$ is constant, so $T_2/T_1=B_2/B_1$. An idealized cooling protocol first equilibrates the spin system in a strong field with a thermal bath, then isolates and decreases the field. Its spin temperature falls without heat transfer. At fixed nonzero $B$, taking $T\to0^+$ gives the unique ground population; along the adiabatic path with $B,T\to0$ together, the population and entropy remain constant. At $B=0$ the spectrum collapses; nonuniform frozen populations cannot be assigned a unique canonical temperature by this model. This is not a physically achieved absolute-zero thermal equilibrium. Residual interactions and other degrees of freedom limit real cooling.
+
+Important energy-reference distinction: the model levels $(0,2\mu B)$ differ from the physical Zeeman levels $(-\mu B,+\mu B)$ by a field-dependent offset. For the model with $E_0=0$, work on one unit is $2\mu x(B_2-B_1)$ and the corresponding work output on field reduction is positive. For the physical Zeeman Hamiltonian $U=\mu B(2x-1)$, work on one unit is $\mu(2x-1)(B_2-B_1)$; for $x<1/2$ and decreasing $B$ it is positive. The entropy and temperature scaling are unchanged. The demagnetization lab reports the physical Zeeman work first and keeps the shifted result visible for comparison. Field-energy accounting of an actual apparatus is beyond this model.
+
+{{experiment:adiabatic-demagnetization}}
+
+## 20. Absolute entropy and calorimetry
+
+For reversible heating at fixed external parameters and composition, $\delta Q_{\rm rev}=C_\lambda dT$. Thus
+
+$$
+S(T)=S(0)+\int_0^T C_\lambda(T')/T'\,dT'.
+$$
+
+A unique ground state provides $S(0)=0$ under the third-law conditions. This connects statistical entropy with experimentally accessible heat capacities. For the gapped model, substituting $b=\epsilon/(k_BT)$ gives $(S(T)-S(0))/(Nk_B)=\int_b^\infty b' x(b')[1-x(b')]\,db'$, which recovers the canonical entropy above the residual value. In real materials equilibrium phase transitions require adding entropy jumps. At constant pressure, an equilibrium phase transition contributes a separate entropy jump:
+
+$$
+S(T)=S(0)+\int_{\rm single-phase\ regions}C_P(T')/T'\,dT'+\sum_j \Delta H_{{\rm tr},j}/T_{{\rm tr},j}.
+$$
+
+This applies to a specified equilibrium heating path and fixed composition. The single-phase integral excludes the latent heat already included in the sum. Shell counting specifies the entropy of a uniform accessible set, Gibbs entropy uses an ensemble distribution, and calorimetry determines equilibrium entropy changes along a reversible path.
+
+[Previous: Engines, refrigeration, and property diagrams](engines-refrigeration-and-property-diagrams.html)
+
+[Continue: The four laws and the limits of equilibrium predictions](thermodynamic-laws-and-kinetic-limits.html)

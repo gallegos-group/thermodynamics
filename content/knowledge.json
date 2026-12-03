@@ -354,6 +354,268 @@
       "page": "lab/free-energy-landscape.html",
       "theory": "helmholtz-variational-equilibrium#single-two-state-unit",
       "collection": "variational"
+    },
+    "microscopic-energy-transfer": {
+      "kind": "concept",
+      "page": "concepts/microscopic-energy-transfer.html"
+    },
+    "reversibility-and-entropy-balances": {
+      "kind": "concept",
+      "page": "concepts/reversibility-and-entropy-balances.html"
+    },
+    "equilibrium-relations-and-process-paths": {
+      "kind": "concept",
+      "page": "concepts/equilibrium-relations-and-process-paths.html"
+    },
+    "engines-refrigeration-and-property-diagrams": {
+      "kind": "concept",
+      "page": "concepts/engines-refrigeration-and-property-diagrams.html"
+    },
+    "third-law-and-absolute-entropy": {
+      "kind": "concept",
+      "page": "concepts/third-law-and-absolute-entropy.html"
+    },
+    "thermodynamic-laws-and-kinetic-limits": {
+      "kind": "concept",
+      "page": "concepts/thermodynamic-laws-and-kinetic-limits.html"
+    },
+    "population-and-parameter-work": {
+      "kind": "concept",
+      "page": "concepts/microscopic-energy-transfer.html",
+      "anchor": "1-two-mechanisms-for-changing-internal-energy",
+      "title": "Population changes and parameter work",
+      "description": "Separate thermal redistribution from controlled changes of energy levels."
+    },
+    "path-dependent-transfers": {
+      "kind": "concept",
+      "page": "concepts/microscopic-energy-transfer.html",
+      "anchor": "2-different-paths-between-the-same-states",
+      "title": "Path-dependent heat and work",
+      "description": "Compare two analytic transfer paths between the same endpoints."
+    },
+    "generalized-forces": {
+      "kind": "concept",
+      "page": "concepts/microscopic-energy-transfer.html",
+      "anchor": "4-generalized-forces-and-the-meaning-of-free-energy-derivatives",
+      "title": "Generalized forces",
+      "description": "Differentiate the canonical normalizer with respect to an external control."
+    },
+    "reversible-integrating-factor": {
+      "kind": "concept",
+      "page": "concepts/reversibility-and-entropy-balances.html",
+      "anchor": "5-reversible-heat-and-entropy-an-integrating-factor",
+      "title": "Reversible heat and the entropy integrating factor",
+      "description": "Derive reversible heat from the canonical Gibbs entropy differential."
+    },
+    "kl-entropy-production": {
+      "kind": "concept",
+      "page": "concepts/reversibility-and-entropy-balances.html",
+      "anchor": "7-statistical-origin-of-entropy-production-in-relaxation",
+      "title": "Relative entropy and thermal relaxation",
+      "description": "Connect canonical KL divergence to system-plus-reservoir entropy accounting."
+    },
+    "natural-variables-and-work": {
+      "kind": "concept",
+      "page": "concepts/equilibrium-relations-and-process-paths.html",
+      "anchor": "10-natural-variables-and-obtainable-work",
+      "title": "Natural variables and obtainable work",
+      "description": "Derive the total work bound for contact with one reservoir."
+    },
+    "process-trajectories": {
+      "kind": "concept",
+      "page": "concepts/equilibrium-relations-and-process-paths.html",
+      "anchor": "11-thermodynamic-processes-as-constrained-trajectories",
+      "title": "Thermodynamic process trajectories",
+      "description": "Use physical constraints to trace distinct paths in the same state space."
+    },
+    "otto-cycle": {
+      "kind": "concept",
+      "page": "concepts/engines-refrigeration-and-property-diagrams.html",
+      "anchor": "12-a-microscopic-heat-engine-the-two-level-otto-cycle",
+      "title": "Two-level Otto cycle",
+      "description": "Inspect engine and refrigerator operation with finite-temperature thermal strokes."
+    },
+    "carnot-bound": {
+      "kind": "concept",
+      "page": "concepts/engines-refrigeration-and-property-diagrams.html",
+      "anchor": "13-carnot-s-bound-for-arbitrary-working-substances",
+      "title": "Carnot bound",
+      "description": "Derive limits on work conversion from cyclic energy and entropy balances."
+    },
+    "carnot-cycle": {
+      "kind": "concept",
+      "page": "concepts/engines-refrigeration-and-property-diagrams.html",
+      "anchor": "14-a-reversible-two-state-carnot-cycle",
+      "title": "Two-state Carnot cycle",
+      "description": "Construct a reversible cycle with finite work per cycle."
+    },
+    "property-diagrams": {
+      "kind": "concept",
+      "page": "concepts/engines-refrigeration-and-property-diagrams.html",
+      "anchor": "17-property-diagrams-one-state-space-many-descriptions",
+      "title": "Coordinated property diagrams",
+      "description": "Relate values, derivative slopes, and reversible path areas across coordinates."
+    },
+    "ground-state-entropy": {
+      "kind": "concept",
+      "page": "concepts/third-law-and-absolute-entropy.html",
+      "anchor": "18-the-third-law-the-low-temperature-limit",
+      "title": "Absolute zero and residual entropy",
+      "description": "Find the gapped low-temperature limit and identify the role of ground-state degeneracy."
+    },
+    "magnetic-cooling": {
+      "kind": "concept",
+      "page": "concepts/third-law-and-absolute-entropy.html",
+      "anchor": "19-adiabatic-demagnetization-and-noncommuting-limits",
+      "title": "Adiabatic demagnetization",
+      "description": "Investigate magnetic cooling and separate the physical Zeeman work from the shifted model convention."
+    },
+    "calorimetric-entropy": {
+      "kind": "concept",
+      "page": "concepts/third-law-and-absolute-entropy.html",
+      "anchor": "20-absolute-entropy-and-calorimetry",
+      "title": "Calorimetric absolute entropy",
+      "description": "Connect reversible heat capacity integration to entropy references."
+    },
+    "cycle-feasibility": {
+      "kind": "concept",
+      "page": "concepts/thermodynamic-laws-and-kinetic-limits.html",
+      "anchor": "21-the-four-laws-in-a-unified-physical-picture",
+      "title": "Engineering feasibility test",
+      "description": "Apply the first and second laws independently to a cyclic proposal."
+    },
+    "kinetic-rates": {
+      "kind": "concept",
+      "page": "concepts/thermodynamic-laws-and-kinetic-limits.html",
+      "anchor": "22-equilibrium-thermodynamics-does-not-determine-kinetics",
+      "title": "Equilibrium and kinetic rates",
+      "description": "Compare dynamics with identical stationary populations and different rate scales."
+    },
+    "energy-level-and-population-controls": {
+      "kind": "experiment",
+      "page": "lab/energy-transfers-and-paths.html",
+      "anchor": "energy-level-and-population-controls",
+      "title": "Two mechanisms of energy change",
+      "description": "Manipulate the gap and the excitation probability independently.",
+      "theory": "population-and-parameter-work",
+      "collection": "processes"
+    },
+    "path-and-cycle-transfers": {
+      "kind": "experiment",
+      "page": "lab/energy-transfers-and-paths.html",
+      "anchor": "path-and-cycle-transfers",
+      "title": "Path dependence, cycle area, and reversible entropy",
+      "description": "Compare two paths and step through the signed rectangular cycle.",
+      "theory": "path-dependent-transfers",
+      "collection": "processes"
+    },
+    "reservoir-entropy-generation": {
+      "kind": "experiment",
+      "page": "lab/entropy-production.html",
+      "anchor": "reservoir-entropy-generation",
+      "title": "Reservoir heat transfer",
+      "description": "Compute signed entropy transfers for finite and vanishing thermal differences.",
+      "theory": "reversibility-and-entropy-balances#6-reversibility-and-driving-forces",
+      "collection": "processes"
+    },
+    "thermal-relaxation-entropy": {
+      "kind": "experiment",
+      "page": "lab/entropy-production.html",
+      "anchor": "thermal-relaxation-entropy",
+      "title": "Entropy generation in relaxation",
+      "description": "Compare entropy accounting with the independent relative-entropy difference.",
+      "theory": "kl-entropy-production",
+      "collection": "processes"
+    },
+    "two-state-process-paths": {
+      "kind": "experiment",
+      "page": "lab/processes-and-diagrams.html",
+      "anchor": "two-state-process-paths",
+      "title": "Four two-state process trajectories",
+      "description": "Compare isothermal, adiabatic, fixed-gap, and isoenergetic transfers.",
+      "theory": "process-trajectories",
+      "collection": "processes"
+    },
+    "coordinated-property-diagrams": {
+      "kind": "experiment",
+      "page": "lab/processes-and-diagrams.html",
+      "anchor": "coordinated-property-diagrams",
+      "title": "Coordinated property diagrams",
+      "description": "Read the same physical path in four equilibrium coordinates.",
+      "theory": "property-diagrams",
+      "collection": "processes"
+    },
+    "two-level-otto-cycle": {
+      "kind": "experiment",
+      "page": "lab/microscopic-cycles.html",
+      "anchor": "two-level-otto-cycle",
+      "title": "Two-level Otto cycle",
+      "description": "Inspect engine, refrigerator, and zero-output operating regimes.",
+      "theory": "otto-cycle",
+      "collection": "processes"
+    },
+    "two-state-carnot-cycle": {
+      "kind": "experiment",
+      "page": "lab/microscopic-cycles.html",
+      "anchor": "two-state-carnot-cycle",
+      "title": "Two-state Carnot cycle",
+      "description": "Inspect reversible strokes and linked temperature–entropy and population–gap plots.",
+      "theory": "carnot-cycle",
+      "collection": "processes"
+    },
+    "engine-irreversibility-budget": {
+      "kind": "experiment",
+      "page": "lab/engineering-energy-conversion.html",
+      "anchor": "engine-irreversibility-budget",
+      "title": "Cost of engine irreversibility",
+      "description": "Compare reversible and dissipative energy budgets on the same scale.",
+      "theory": "carnot-bound",
+      "collection": "processes"
+    },
+    "refrigerator-heat-pump": {
+      "kind": "experiment",
+      "page": "lab/engineering-energy-conversion.html",
+      "anchor": "refrigerator-heat-pump",
+      "title": "Refrigerator and heat-pump performance",
+      "description": "Compare cooling duty, work, delivered heat, and coefficients of performance.",
+      "theory": "engines-refrigeration-and-property-diagrams#15-refrigeration-and-heat-pumps",
+      "collection": "processes"
+    },
+    "cyclic-engine-feasibility": {
+      "kind": "experiment",
+      "page": "lab/engineering-energy-conversion.html",
+      "anchor": "cyclic-engine-feasibility",
+      "title": "Cyclic engine feasibility",
+      "description": "Test proposed heat and work transfers independently against the two balances.",
+      "theory": "cycle-feasibility",
+      "collection": "processes"
+    },
+    "ground-degeneracy": {
+      "kind": "experiment",
+      "page": "lab/low-temperature.html",
+      "anchor": "ground-degeneracy",
+      "title": "Ground degeneracy and absolute zero",
+      "description": "Explore individual Boltzmann probabilities, residual entropy, and heat capacity.",
+      "theory": "ground-state-entropy",
+      "collection": "processes"
+    },
+    "adiabatic-demagnetization": {
+      "kind": "experiment",
+      "page": "lab/low-temperature.html",
+      "anchor": "adiabatic-demagnetization",
+      "title": "Adiabatic demagnetization",
+      "description": "Compare physical Zeeman and shifted energy conventions in population-preserving magnetic cooling.",
+      "theory": "magnetic-cooling",
+      "collection": "processes"
+    },
+    "same-equilibrium-different-rates": {
+      "kind": "experiment",
+      "page": "lab/relaxation-rates.html",
+      "anchor": "same-equilibrium-different-rates",
+      "title": "Same equilibrium, different kinetics",
+      "description": "Compare two analytic relaxations with common equilibrium and distinct prescribed rates.",
+      "theory": "kinetic-rates",
+      "collection": "processes"
     }
   },
   "browse": {
@@ -630,6 +892,125 @@
       "label": "Optional extension",
       "reverse": "Physical conditions",
       "description": "A bounded spectrum can support negative temperature, which reverses the Helmholtz extremum."
+    },
+    {
+      "from": "finite-reservoir-and-canonical-ensemble",
+      "to": "population-and-parameter-work",
+      "label": "Physical extension",
+      "reverse": "Prerequisite",
+      "description": "Allow the externally controlled spectrum to change."
+    },
+    {
+      "from": "population-and-parameter-work",
+      "to": "path-dependent-transfers",
+      "label": "Application",
+      "reverse": "Prerequisite",
+      "description": "Different transfer paths give the same internal-energy difference."
+    },
+    {
+      "from": "partition-function-and-thermal-response",
+      "to": "generalized-forces",
+      "label": "Control derivative",
+      "reverse": "Prerequisite",
+      "description": "Differentiate the same normalizer with respect to a physical displacement."
+    },
+    {
+      "from": "gibbs-entropy-and-helmholtz-identity",
+      "to": "reversible-integrating-factor",
+      "label": "Physical extension",
+      "reverse": "Prerequisite",
+      "description": "The canonical entropy differential identifies reversible heat under matched contact."
+    },
+    {
+      "from": "helmholtz-variational-equilibrium",
+      "to": "kl-entropy-production",
+      "label": "Relaxation application",
+      "reverse": "Prerequisite",
+      "description": "A difference of canonical divergences quantifies total entropy generated under ideal reservoir contact."
+    },
+    {
+      "from": "entropy-of-coarse-graining",
+      "to": "kl-entropy-production",
+      "label": "Related description",
+      "reverse": "Statistical qualification",
+      "description": "Distinguish ensemble thermodynamic entropy from fluctuating allocation entropy."
+    },
+    {
+      "from": "helmholtz-variational-equilibrium",
+      "to": "natural-variables-and-work",
+      "label": "Work bound",
+      "reverse": "Prerequisite",
+      "description": "Combine reservoir entropy accounting with the closed-system first law."
+    },
+    {
+      "from": "reversible-integrating-factor",
+      "to": "process-trajectories",
+      "label": "Application",
+      "reverse": "Prerequisite",
+      "description": "The integrating factor separates reversible isothermal and adiabatic paths."
+    },
+    {
+      "from": "process-trajectories",
+      "to": "property-diagrams",
+      "label": "Alternate coordinates",
+      "reverse": "Prerequisite",
+      "description": "A single path can be plotted in several thermodynamic coordinates."
+    },
+    {
+      "from": "path-dependent-transfers",
+      "to": "otto-cycle",
+      "label": "Engine application",
+      "reverse": "Geometric foundation",
+      "description": "The controllable gap and population form a rectangle in the cycle."
+    },
+    {
+      "from": "otto-cycle",
+      "to": "carnot-cycle",
+      "label": "Reversible comparison",
+      "reverse": "Irreversible contrast",
+      "description": "Replacing fixed-gap contact with reversible isotherms changes the cycle and its limit."
+    },
+    {
+      "from": "carnot-bound",
+      "to": "cycle-feasibility",
+      "label": "Engineering application",
+      "reverse": "Prerequisite",
+      "description": "The entropy balance can rule out an energy-balanced device."
+    },
+    {
+      "from": "partition-function-and-thermal-response",
+      "to": "ground-state-entropy",
+      "label": "Low-temperature limit",
+      "reverse": "Prerequisite",
+      "description": "The leading terms of the level spectrum control both entropy and heat capacity."
+    },
+    {
+      "from": "ground-state-entropy",
+      "to": "calorimetric-entropy",
+      "label": "Entropy reference",
+      "reverse": "Equilibrium limit",
+      "description": "Calorimetric entropy integrates the heat capacity above the ground-state contribution."
+    },
+    {
+      "from": "process-trajectories",
+      "to": "magnetic-cooling",
+      "label": "Application",
+      "reverse": "Prerequisite",
+      "description": "Population-preserving gap scaling lowers spin temperature in the ideal model."
+    },
+    {
+      "from": "dynamical-accessibility",
+      "to": "kinetic-rates",
+      "label": "Optional comparison",
+      "reverse": "Prerequisite distinction",
+      "description": "Unlike Monte Carlo attempts, physical time requires specified rate coefficients."
+    },
+    {
+      "from": "zeroth-law",
+      "to": "cycle-feasibility",
+      "label": "Thermal foundation",
+      "reverse": "Application",
+      "description": "The temperatures used by the feasibility test are equilibrium properties."
     }
   ],
   "associations": {
@@ -710,6 +1091,48 @@
     ],
     "helmholtz-variational-equilibrium": [
       "free-energy-landscape"
+    ],
+    "population-and-parameter-work": [
+      "energy-level-and-population-controls"
+    ],
+    "path-dependent-transfers": [
+      "path-and-cycle-transfers"
+    ],
+    "reversibility-and-entropy-balances": [
+      "reservoir-entropy-generation"
+    ],
+    "kl-entropy-production": [
+      "thermal-relaxation-entropy"
+    ],
+    "process-trajectories": [
+      "two-state-process-paths"
+    ],
+    "property-diagrams": [
+      "coordinated-property-diagrams"
+    ],
+    "otto-cycle": [
+      "two-level-otto-cycle"
+    ],
+    "carnot-cycle": [
+      "two-state-carnot-cycle"
+    ],
+    "carnot-bound": [
+      "engine-irreversibility-budget"
+    ],
+    "engines-refrigeration-and-property-diagrams": [
+      "refrigerator-heat-pump"
+    ],
+    "cycle-feasibility": [
+      "cyclic-engine-feasibility"
+    ],
+    "ground-state-entropy": [
+      "ground-degeneracy"
+    ],
+    "magnetic-cooling": [
+      "adiabatic-demagnetization"
+    ],
+    "kinetic-rates": [
+      "same-equilibrium-different-rates"
     ]
   }
 }

@@ -4,6 +4,10 @@ import { canonicalMonteCarlo } from "./canonical.js";
 import { thermalLab } from "./thermal-experiments.js";
 import { foundationLabs } from "./foundation-experiments.js";
 import { variationalLabs } from "./variational-experiments.js";
+import { makeLab } from "./thermal-experiments.js";
+import { transferDefinitions } from "./transfer-experiments.js";
+import { cycleDefinitions } from "./cycle-experiments.js";
+import { limitDefinitions } from "./limit-experiments.js";
 
 const experiments = {
   "microstate-explorer": microstates,
@@ -16,7 +20,9 @@ const experiments = {
   "restricted-energy-exchange": root => monteCarlo(root, { compareBoundary: true }),
   "canonical-monte-carlo": canonicalMonteCarlo,
   ...foundationLabs,
-  ...variationalLabs
+  ...variationalLabs,
+  ...Object.fromEntries(Object.entries({ ...transferDefinitions, ...cycleDefinitions, ...limitDefinitions })
+    .map(([name, definition]) => [name, root => makeLab(root, definition)]))
 };
 
 for (const widget of document.querySelectorAll("[data-statistical-experiment]")) {

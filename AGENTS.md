@@ -6,6 +6,7 @@
 - Follow scientific questions to the depth required for a clear thermodynamic result or application. Develop adjacent mathematics when it materially advances that purpose and keep supporting excursions concise. Uneven coverage is expected. Choose audience depth independently when curating pathways.
 - Record worthwhile deferred investigations in `content/future-investigations.json`. Merge by stable ID, use existing resource IDs for concept links, and state motivation, scope, and status. A registry entry does not authorize development or publish a page.
 - Start with physical motivation and make molecular and statistical foundations explicit when they clarify the theory. Explain assumptions, approximations, units, and sign conventions. Keep mathematical arguments coherent and give readers meaningful ways to explore related theory, applications, literature, and experiments.
+- Use heat and work positive into the system. For cyclic devices, explicitly distinguish signed transfers from positive input, output, and rejection magnitudes. Use a fixed energy scale for labs with changing gaps.
 - Keep the collection open to multiple theoretical routes and levels of depth. Add scientific content and curricula only at the requested scope.
 
 ## Architecture
@@ -15,6 +16,7 @@
 - Use `concepts/` for new Markdown articles and retain stable existing URLs in `lectures/`. Keep HTML fragments in `pages/`, JS and CSS in `assets/`, and downloadable material in `downloads/`. Keep article titles and descriptions in the source metadata comment.
 - Register stable resource IDs, typed concept relationships, and linked resources in `content/knowledge.json`. Define objectives, step IDs, and ordered resource references in `content/pathways.json`. Prefer generated links and reciprocal context for connected material. Preserve existing page paths and heading anchors where practical.
 - Register substantial concepts inside an article using an anchor, title, and summary on the same page path. Distinguish prerequisites, optional extensions, and related models in relationship labels. Keep the surrounding derivation together.
+- Group related lab experiments on a shared page when useful. Give each experiment its own stable anchor and keep the inline and standalone versions on the same implementation.
 - Keep the homepage network small and driven by metadata. Support ordinary links, accessible lists, and a searchable page directory. Maintain ordinary links back to pathway steps when optional browser enhancements are unavailable.
 
 ## Visual and accessibility conventions

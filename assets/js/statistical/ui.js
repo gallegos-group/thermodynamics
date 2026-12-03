@@ -166,12 +166,20 @@ export function chart(element, title, description) {
       context.fillStyle = item.color;
       context.lineWidth = 2;
       context.setLineDash(item.dash ? [5, 4] : []);
-      if (item.style === "bars") {
+      if (item.style === "area") {
+        context.beginPath();
+        item.points.forEach(([value, height], index) => {
+          if (index) context.lineTo(x(value), y(height));
+          else context.moveTo(x(value), y(height));
+        });
+        context.closePath();
+        context.fill();
+      } else if (item.style === "bars" || item.style === "stack") {
         const barWidth = Math.max(1, Math.min(35, (item.step ?? 1) * (right - left) / (max - min) * 0.75));
-        for (const [value, mass] of item.points) {
+        for (const [value, mass, base = 0] of item.points) {
           context.globalAlpha = selected === undefined || value === selected ? 1 : 0.31;
-          context.fillRect(x(value) - barWidth / 2, Math.min(y(mass), y(0)),
-            barWidth, Math.abs(y(mass) - y(0)));
+          context.fillRect(x(value) - barWidth / 2, Math.min(y(base+mass), y(base)),
+            barWidth, Math.abs(y(base+mass) - y(base)));
         }
         context.globalAlpha = 1;
       } else {
@@ -188,6 +196,22 @@ export function chart(element, title, description) {
             else context.moveTo(x(value), y(mass));
           });
           context.stroke();
+          if (item.arrow && item.points.length > 1) {
+            const i = Math.floor((item.points.length-1)/2);
+            const [x0,y0] = item.points[i];
+            const [x1,y1] = item.points[i+1];
+            const px=(x(x0)+x(x1))/2, py=(y(y0)+y(y1))/2;
+            const dx=x(x1)-x(x0), dy=y(y1)-y(y0);
+            if (Math.hypot(dx,dy)>1e-8) {
+              const angle=Math.atan2(dy,dx);
+              context.setLineDash([]);
+              context.beginPath();
+              context.moveTo(px-7*Math.cos(angle-.5),py-7*Math.sin(angle-.5));
+              context.lineTo(px,py);
+              context.lineTo(px-7*Math.cos(angle+.5),py-7*Math.sin(angle+.5));
+              context.stroke();
+            }
+          }
         }
       }
     }

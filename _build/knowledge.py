@@ -117,8 +117,8 @@ class Knowledge:
             page = self.pages[PurePosixPath(item["page"])]
         except KeyError as error:
             raise ValueError(f"Unknown resource or page: {reference}") from error
-        if "anchor" in item and (item["kind"] != "concept" or not item["anchor"] or not item.get("title")):
-            raise ValueError(f"Section resource must have a concept kind, title, and anchor: {key}")
+        if "anchor" in item and (item["kind"] not in {"concept", "experiment"} or not item["anchor"] or not item.get("title")):
+            raise ValueError(f"Section resource must be a titled concept or experiment with an anchor: {key}")
         fragment = fragment or item.get("anchor", "")
         if fragment:
             self.fragments.add((page.url, fragment))
@@ -255,6 +255,9 @@ class Knowledge:
             "variational_experiments": self.listing(
                 key for key, resource in self.resources.items() if resource.get("collection") == "variational"
             ),
+            "process_experiments": self.listing(
+                key for key, resource in self.resources.items() if resource.get("collection") == "processes"
+            ),
             "thermal_experiments": self.listing(
                 key for key, resource in self.resources.items() if resource.get("collection") == "thermal"
             ),
@@ -264,19 +267,21 @@ class Knowledge:
         """Expand a shared lab component at the exact point it is referenced."""
         def widget(match):
             key = match["id"]
-            lab, _ = self.resource(key)
+            lab, lab_anchor = self.resource(key)
             theory, anchor = self.resource(self.resources[key]["theory"])
             if self.kind(key) != "experiment" or self.kind(self.resources[key]["theory"].partition("#")[0]) != "concept" or not anchor:
                 raise ValueError(f"Expected an experiment with a concept section: {key}")
-            title = escape(lab.title)
+            title = escape(self.summary(key, lab)[0])
             standalone = page.url == lab.url
-            related = ("<a href=\"{{root}}" + escape(lab.url.as_posix()) + "\">Open in the Virtual Laboratory</a>"
+            target = lab.url.as_posix() + (f"#{lab_anchor}" if lab_anchor else "")
+            related = ("<a href=\"{{root}}" + escape(target) + "\">Open in the Virtual Laboratory</a>"
                        if not standalone else
                        "<a href=\"{{root}}" + escape(theory.url.as_posix()) + "#" + escape(anchor) +
                        "\">Read the theoretical development</a>")
-            heading = "" if standalone else f"<h3>{title}</h3>"
+            heading = f"<h2>{title}</h2>" if standalone and lab_anchor else "" if standalone else f"<h3>{title}</h3>"
+            identifier = f' id="{escape(lab_anchor)}"' if standalone and lab_anchor else ""
             return f"""
-            <section class="statistical-experiment" data-statistical-experiment="{key}" aria-label="{title}">
+            <section{identifier} class="statistical-experiment" data-statistical-experiment="{key}" aria-label="{title}">
               {heading}
               <p class="experiment-link">{related}</p>
               <div class="experiment-interactive" hidden></div>

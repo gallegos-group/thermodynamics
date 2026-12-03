@@ -1,7 +1,7 @@
 {
   "statistical-foundations": {
     "title": "From microscopic uncertainty to statistical equilibrium",
-    "objective": "Develop macroscopic predictability from counting, add physical constraints, and compare equilibrium predictions with stochastic energy exchange. Continue through entropy, temperature, and canonical statistics to the Helmholtz identity. Then use maximum entropy and relative entropy to justify canonical Helmholtz equilibrium.",
+    "objective": "Develop macroscopic predictability from counting, add physical constraints, and compare equilibrium predictions with stochastic energy exchange. Continue through entropy, temperature, and canonical statistics to the Helmholtz identity. Then use maximum entropy and relative entropy to justify canonical Helmholtz equilibrium. Connect those statistical results to energy transfer, entropy balances, cycles, and the limits of equilibrium prediction.",
     "prerequisites": "The development starts with labeled coins. Familiarity with algebra and derivatives helps when comparing energy allocations.",
     "steps": [
       {
@@ -119,6 +119,62 @@
         "prompt": "Derive the canonical variational principle and its sign qualifications from relative entropy.",
         "excursions": [
           "free-energy-landscape"
+        ]
+      },
+      {
+        "id": "microscopic-energy-transfer",
+        "resource": "microscopic-energy-transfer",
+        "prompt": "Separate changes of energy levels and populations, compare paths, and derive canonical forces.",
+        "excursions": [
+          "energy-level-and-population-controls",
+          "path-and-cycle-transfers"
+        ]
+      },
+      {
+        "id": "reversibility-and-entropy-balances",
+        "resource": "reversibility-and-entropy-balances",
+        "prompt": "Derive the integrating factor and distinguish reversible transfers from entropy generation.",
+        "excursions": [
+          "reservoir-entropy-generation",
+          "thermal-relaxation-entropy"
+        ]
+      },
+      {
+        "id": "equilibrium-relations-and-process-paths",
+        "resource": "equilibrium-relations-and-process-paths",
+        "prompt": "Distinguish property relations from process balances, derive obtainable work, and compare four ideal trajectories.",
+        "excursions": [
+          "two-state-process-paths"
+        ]
+      },
+      {
+        "id": "engines-refrigeration-and-property-diagrams",
+        "resource": "engines-refrigeration-and-property-diagrams",
+        "prompt": "Analyze Otto and Carnot cycles, cooling performance, the classical second law, and coordinated state diagrams.",
+        "excursions": [
+          "two-level-otto-cycle",
+          "engine-irreversibility-budget",
+          "two-state-carnot-cycle",
+          "refrigerator-heat-pump",
+          "coordinated-property-diagrams"
+        ]
+      },
+      {
+        "id": "third-law-and-absolute-entropy",
+        "resource": "third-law-and-absolute-entropy",
+        "prompt": "Examine ground-state degeneracy, population-preserving magnetic cooling, and calorimetric entropy.",
+        "excursions": [
+          "ground-degeneracy",
+          "adiabatic-demagnetization"
+        ]
+      },
+      {
+        "id": "thermodynamic-laws-and-kinetic-limits",
+        "resource": "thermodynamic-laws-and-kinetic-limits",
+        "prompt": "Test cyclic proposals with energy and entropy balances and distinguish equilibrium from kinetics.",
+        "excursions": [
+          "cyclic-engine-feasibility",
+          "same-equilibrium-different-rates"
         ]
       }
     ]

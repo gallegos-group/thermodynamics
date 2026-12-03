@@ -15,7 +15,7 @@ const formatRows = rows => rows.map(row => row.map(value => typeof value === "nu
 const curve = (series, domain, xLabel, yLabel, more = {}) => ({ series, domain, xLabel, yLabel, ...more });
 
 export function makeLab(root, specification) {
-  const { fields, plots, prompt, evaluate, headings, presets = [] } = specification;
+  const { fields, plots, prompt, evaluate, headings, presets = [], configure } = specification;
   root.innerHTML = '<p class="prediction"><strong>Predict.</strong> ' + prompt + '</p>'
     + controls(fields + presets.map((item, i) => '<button type="button" data-preset="' + i + '">' + item[0] + '</button>').join(""))
     + '<div class="state-systems"></div><div class="experiment-stats"></div><p class="interpretation"></p>'
@@ -28,7 +28,8 @@ export function makeLab(root, specification) {
   const precisePresets = new Map();
   const read = () => Object.fromEntries(inputs.map(input =>
     [input.name, input.type === "select-one" ? input.value : precisePresets.get(input) ?? input.valueAsNumber]));
-  const update = () => {
+  const update = event => {
+    configure?.(form.elements, event?.target?.name);
     const values = read();
     for (const input of inputs) {
       if (input.type === "range") setValue(root, input, number(values[input.name]));
@@ -46,7 +47,7 @@ export function makeLab(root, specification) {
   };
   form.addEventListener("input", event => {
     precisePresets.delete(event.target);
-    update();
+    update(event);
   });
   form.addEventListener("submit", event => event.preventDefault());
   form.addEventListener("reset", () => {

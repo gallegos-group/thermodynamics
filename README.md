@@ -54,6 +54,10 @@ Thermal experiments use `"collection": "thermal"` in the registry. Their numeric
 
 For the maximum-entropy and free-energy numerical checks, serve the repository directory as in the subpath preview instructions. In that preview's browser console, run `await import('/tests/variational-models.mjs').then(module => module.runVariationalChecks())`. The test module is outside the published site.
 
+Part I is the Packages 001–004 development milestone. The energy-transfer labs use heat and work positive into the system. Changing-gap models use a fixed reference energy for reduced temperature, gap, and all transfers. Grouped lab entries have their own registry anchors so article embeds, search results, and pathway excursions can open the specific experiment.
+
+From the same subpath preview, run `await import('/tests/process-models.mjs').then(module => module.runProcessChecks())` in the browser console to verify the Part I process and cycle models, including independent work and calorimetry quadrature.
+
 ## Publish to GitHub Pages
 
 In the repository’s Pages settings, select **GitHub Actions** as the source. After local review and approval, push the changes to `main`. Each push to `main` runs the publishing workflow, which builds `_site/` and deploys it to the public website. You can also start the workflow manually from its Actions page. The generated `_site/` directory is excluded from Git. [Pages settings](https://github.com/gallegos-group/thermodynamics/settings/pages) · [Publishing workflow](https://github.com/gallegos-group/thermodynamics/actions/workflows/pages.yml) · [Public website](https://gallegos-group.github.io/thermodynamics/)

@@ -49,21 +49,24 @@
     "title": "Microscopic reversibility and recurrence",
     "concepts": [
       "entropy-and-statistical-irreversibility",
-      "dynamical-accessibility"
+      "dynamical-accessibility",
+      "kinetic-rates"
     ],
     "motivation": "Reconcile reversible microscopic laws and recurrence with statistically favored macroscopic behavior.",
-    "scope": "Compare prepared initial conditions, Loschmidt reversal, mixing and recurrence in reversible models.",
+    "scope": "Compare prepared initial conditions, Loschmidt reversal, mixing and recurrence in reversible models. Compare reversible-in-distribution sampling with specified kinetic rate models.",
     "status": "deferred"
   },
   {
     "id": "fluctuation-theorems",
-    "title": "Fluctuation theorems and stochastic thermodynamics",
+    "title": "Stochastic thermodynamics and Jarzynski equality",
     "concepts": [
       "entropy-and-statistical-irreversibility",
-      "stochastic-energy-exchange"
+      "stochastic-energy-exchange",
+      "kl-entropy-production",
+      "natural-variables-and-work"
     ],
-    "motivation": "Connect forward and reverse path probabilities with entropy production.",
-    "scope": "Defer to the nonequilibrium development after the thermodynamic account of work and energy exchange is in place.",
+    "motivation": "Connect forward and reverse path probabilities with entropy production. Irreversible fluctuating work can reveal equilibrium free-energy differences.",
+    "scope": "Defer to the nonequilibrium development after the thermodynamic account of work and energy exchange is in place. Connect forward and reverse protocols and the Jarzynski identity after specifying microscopic work.",
     "status": "deferred"
   },
   {
@@ -75,6 +78,116 @@
     ],
     "motivation": "Explain how interactions generate collective order, correlations, and phase transitions.",
     "scope": "Develop an interacting spin model, including its assumptions and physically meaningful thermodynamic predictions.",
+    "status": "deferred"
+  },
+  {
+    "id": "quantum-heat-work",
+    "title": "Quantum heat/work definitions",
+    "concepts": [
+      "population-and-parameter-work"
+    ],
+    "motivation": "Coherence and time-dependent Hamiltonians alter the microscopic accounting.",
+    "scope": "Examine operational definitions with changing eigenstates and coherence.",
+    "status": "deferred"
+  },
+  {
+    "id": "microscopic-work",
+    "title": "Microscopic work distributions",
+    "concepts": [
+      "path-dependent-transfers",
+      "kinetic-rates"
+    ],
+    "motivation": "Microscopic realizations can give different energy transfers.",
+    "scope": "Develop stochastic transfer distributions under a prescribed driving protocol.",
+    "status": "deferred"
+  },
+  {
+    "id": "finite-time-thermo",
+    "title": "Finite-time and endoreversible thermodynamics",
+    "concepts": [
+      "otto-cycle",
+      "carnot-cycle",
+      "kinetic-rates"
+    ],
+    "motivation": "Finite work per cycle does not specify power.",
+    "scope": "Compare explicit contact times, losses, and efficiency, including quantum engines where relevant.",
+    "status": "deferred"
+  },
+  {
+    "id": "exergy",
+    "title": "General exergy and availability",
+    "concepts": [
+      "natural-variables-and-work",
+      "cycle-feasibility"
+    ],
+    "motivation": "Useful work can differ from total work in an environment that does pressure and composition exchanges.",
+    "scope": "Extend the limited isothermal result to a specified environment and useful-work accounting.",
+    "status": "deferred"
+  },
+  {
+    "id": "nonequilibrium-thermo",
+    "title": "Nonequilibrium thermodynamics and Onsager relations",
+    "concepts": [
+      "kl-entropy-production",
+      "reversible-integrating-factor"
+    ],
+    "motivation": "Thermal and mechanical driving forces produce entropy.",
+    "scope": "Develop transport and coupled fluxes near equilibrium after their physical setting is introduced.",
+    "status": "deferred"
+  },
+  {
+    "id": "low-temperature",
+    "title": "Detailed low-temperature thermodynamics",
+    "concepts": [
+      "ground-state-entropy",
+      "calorimetric-entropy"
+    ],
+    "motivation": "Gapless excitations and material response need distinct low-temperature models.",
+    "scope": "Compare spectral scaling and measured heat capacities.",
+    "status": "deferred"
+  },
+  {
+    "id": "ice-entropy",
+    "title": "Configurational entropy of ice",
+    "concepts": [
+      "ground-state-entropy",
+      "relative-entropy"
+    ],
+    "motivation": "Molecular orientations can be constrained and correlated.",
+    "scope": "Develop a material-specific state-counting model.",
+    "status": "deferred"
+  },
+  {
+    "id": "glass-entropy",
+    "title": "Glass formation and residual entropy",
+    "concepts": [
+      "ground-state-entropy",
+      "kinetic-rates"
+    ],
+    "motivation": "Kinetic arrest makes entropy accounting preparation dependent.",
+    "scope": "Distinguish equilibrium limits from configurational uncertainty under cooling protocols.",
+    "status": "deferred"
+  },
+  {
+    "id": "cryogenics",
+    "title": "Practical cryogenic refrigeration",
+    "concepts": [
+      "magnetic-cooling",
+      "ground-state-entropy"
+    ],
+    "motivation": "Residual interactions and apparatus constraints limit idealized magnetic cooling.",
+    "scope": "Analyze realistic cooling stages and attainable temperatures.",
+    "status": "deferred"
+  },
+  {
+    "id": "master-equations",
+    "title": "Master equations and relaxation",
+    "concepts": [
+      "kinetic-rates",
+      "dynamical-accessibility"
+    ],
+    "motivation": "Microscopic dynamics require specified transition mechanisms.",
+    "scope": "Extend the rate model to multiple states and connect relaxation with invariant measures.",
     "status": "deferred"
   }
 ]
