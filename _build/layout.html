@@ -34,10 +34,15 @@
         <div class="eyebrow">$section</div>
         <h1>$title</h1>
         <p>$description</p>
-        $actions
       </div>
     </div>
-    <div class="wrap page-body">$body</div>
+    <div class="wrap page-body">
+      <aside class="pathway-return" aria-label="Active pathway" hidden>
+        <a href="${root}pathways/index.html">Return to your pathway step</a>
+        <button type="button">Dismiss</button>
+      </aside>
+      $body
+    </div>
   </main>
   <footer class="sitefoot">
     <div class="wrap">

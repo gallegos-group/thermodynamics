@@ -11,17 +11,25 @@ from tempfile import TemporaryDirectory
 from markdown_it import MarkdownIt
 from mdit_py_plugins.dollarmath import dollarmath_plugin
 
+from knowledge import Knowledge, search_form, search_results
+
 BUILD = Path(__file__).resolve().parent
 ROOT = BUILD.parent
 OUTPUT = ROOT / "_site"
 NAVIGATION = {
-    "": "Home",
-    "courses": "Courses",
-    "lectures": "Lecture Library",
-    "lab": "Computational Laboratory",
-    "problems": "Problem Library",
-    "references": "References",
-    "about": "About",
+    "": "Explore",
+    "textbook": "Textbook",
+    "pathways": "Learning Pathways",
+    "workbooks": "Workbooks",
+    "lab": "Virtual Laboratory",
+    "references": "Reference",
+    "search": "Search",
+}
+PARENT_SECTIONS = {
+    "concepts": "textbook",
+    "lectures": "textbook",
+    "courses": "pathways",
+    "problems": "workbooks",
 }
 MATH_SCRIPTS = """
   <script defer src="{root}assets/js/math.js"></script>
@@ -69,14 +77,14 @@ def card(href, title, description):
             f'{html.escape(title)}</a></h2><p>{html.escape(description)}</p></article>')
 
 
-def lecture_body(lecture, lectures):
-    tokens = MARKDOWN.parse(lecture.body)
+def article_body(page):
+    tokens = MARKDOWN.parse(page.body)
     sections = {}
     for index, token in enumerate(tokens):
         if token.type != "heading_open":
             continue
         if token.tag not in ("h2", "h3"):
-            raise ValueError(f"{lecture.url}: use ## and ### for lecture headings")
+            raise ValueError(f"{page.url}: use ## and ### for article headings")
         inline = tokens[index + 1]
         label = "".join(
             child.content if child.type != "softbreak" else " "
@@ -96,7 +104,14 @@ def lecture_body(lecture, lectures):
         f'<li class="{level}"><a href="#{html.escape(anchor)}">{html.escape(label)}</a></li>'
         for anchor, (label, level) in sections.items()
     )
-    index = lectures.index(lecture)
+    article = MARKDOWN.renderer.render(tokens, MARKDOWN.options, {})
+    contents = (f'<nav class="toc" aria-label="On this page">'
+                f'<strong>On this page</strong><ul>{toc}</ul></nav>') if toc else ""
+    return f'<div class="docs">{contents}<article class="prose">{article}</article></div>'
+
+
+def lecture_navigation(page, lectures):
+    index = lectures.index(page)
     neighbors = "".join(
         f'<a rel="{direction}" href="{html.escape(other.url.name)}">'
         f'{caption} · {html.escape(other.title)}</a>'
@@ -106,66 +121,87 @@ def lecture_body(lecture, lectures):
             [("next", "Next lecture", lectures[index + 1])] if index + 1 < len(lectures) else []
         )
     )
-    article = MARKDOWN.renderer.render(tokens, MARKDOWN.options, {})
-    return f"""
-    <p class="backlink"><a href="index.html">← Lecture Library</a></p>
-    <div class="docs">
-      <nav class="toc" aria-label="On this page">
-        <strong>On this page</strong><ul>{toc}</ul>
-      </nav>
-      <article class="prose">{article}</article>
-    </div>
-    <nav class="lecture-nav" aria-label="Lecture navigation">
-      <a href="index.html">All lectures</a>{neighbors}
-    </nav>
-    """
+    return (f'<nav class="lecture-nav" aria-label="Lecture navigation">'
+            f'<a href="index.html">All lectures</a>{neighbors}</nav>')
 
 
-def render(page, lectures, layout):
+def render(page, body, is_article, layout):
     root = "../" * (len(page.url.parts) - 1)
-    is_lecture = page in lectures
-    body = lecture_body(page, lectures) if is_lecture else page.body
-    if page.url == PurePosixPath("lectures/index.html"):
-        cards = "".join(card(lecture.url.name, lecture.title, lecture.description)
-                        for lecture in lectures)
-        body = body.replace("{{lectures}}", cards)
-
     is_home = page.section == ""
-    actions = ""
-    if is_home:
-        actions = ('<div class="btns"><a class="btn primary" href="courses/index.html">Explore courses</a>'
-                   '<a class="btn ghost" href="lectures/index.html">Browse lectures</a></div>')
-
+    active_section = PARENT_SECTIONS.get(page.section, page.section)
     navigation = []
     for section, label in NAVIGATION.items():
         target = PurePosixPath(section, "index.html")
         href = posixpath.relpath(target, page.url.parent)
         current = ""
-        if section == page.section:
+        if section == active_section:
             current = ' aria-current="page"' if target == page.url else ' aria-current="location"'
         navigation.append(f'<li><a href="{href}"{current}>{label}</a></li>')
 
+    scripts = f'<script defer src="{root}assets/js/pathway.js"></script>'
+    if is_article:
+        scripts += MATH_SCRIPTS.format(root=root)
+    if "data-statistical-experiment=" in body:
+        scripts += f'<script type="module" src="{root}assets/js/statistical/main.js"></script>'
+    section_title = NAVIGATION.get(page.section, page.section.replace("-", " ").title())
+    if is_home:
+        section_title = "An open thermodynamics resource"
+    elif page.section == "concepts":
+        section_title = "Textbook · Concept"
+    elif page.section == "lectures":
+        section_title = "Textbook · Lecture Library"
+
     return layout.substitute(
         root=root, title=html.escape(page.title), description=html.escape(page.description),
-        section=html.escape(NAVIGATION[page.section] if not is_home else
-                            "Chemical & Materials Engineering"),
+        section=html.escape(section_title),
         navigation="".join(navigation), header_class="hero" if is_home else "pagehead",
-        actions=actions, scripts=MATH_SCRIPTS.format(root=root) if is_lecture else "",
+        scripts=scripts,
         body=body.replace("{{root}}", root),
     )
+
+
+def make_bodies(pages, lectures, articles, knowledge):
+    values = knowledge.entries()
+    values["search_form"] = search_form()
+    values["lectures"] = "".join(card(item.url.name, item.title, item.description) for item in lectures)
+    bodies = {}
+    for page in pages:
+        body = page.body
+        if page.url in articles:
+            backlink = ('<a href="index.html">← Lecture Library</a>' if page in lectures else
+                        '<a href="{{root}}textbook/index.html">← Textbook</a>')
+            body = f'<p class="backlink">{backlink}</p>' + article_body(page)
+        else:
+            for key, value in values.items():
+                body = body.replace("{{" + key + "}}", value)
+        bodies[page.url] = knowledge.experiments(body, page)
+    search = PurePosixPath("search/index.html")
+    bodies[search] = bodies[search].replace("{{search_results}}", search_results(pages, bodies))
+    return bodies
 
 
 def main():
     pages_dir = ROOT / "pages"
     pages = [read_page(path, pages_dir) for path in sorted(pages_dir.rglob("*.html"))]
-    lecture_sources = ROOT / "lectures"
     lectures = [
-        read_page(path, ROOT)
-        for path in sorted(lecture_sources.glob("*.md"))
+        read_page(path, ROOT) for path in sorted((ROOT / "lectures").glob("*.md"))
     ]
-    urls = [page.url for page in pages + lectures]
-    if len(urls) != len(set(urls)):
+    concepts = [
+        read_page(path, ROOT) for path in sorted((ROOT / "concepts").glob("*.md"))
+    ]
+    pages.extend(lectures + concepts)
+    articles = {page.url for page in lectures + concepts}
+    registry = {page.url: page for page in pages}
+    if len(registry) != len(pages):
         raise ValueError("Multiple sources render to the same page")
+    knowledge = Knowledge(ROOT / "content", registry, Page)
+    if any(page.url in registry for page in knowledge.pathway_pages):
+        raise ValueError("A generated pathway conflicts with an existing page")
+    pages.extend(knowledge.pathway_pages)
+    bodies = make_bodies(pages, lectures, articles, knowledge)
+    for url, fragment in knowledge.fragments:
+        if f'id="{html.escape(fragment)}"' not in bodies[url]:
+            raise ValueError(f"Unknown fragment for resource: {url}#{fragment}")
     if OUTPUT.exists() and (OUTPUT.is_symlink() or not (OUTPUT / ".nojekyll").is_file()):
         raise ValueError(f"{OUTPUT} is reserved for generated site output")
 
@@ -174,15 +210,19 @@ def main():
         destination = Path(staging) / "_site"
         for name in ("assets", "downloads"):
             shutil.copytree(ROOT / name, destination / name)
-        for page in pages + lectures:
+        for page in pages:
             path = destination / page.url
             path.parent.mkdir(parents=True, exist_ok=True)
-            path.write_text(render(page, lectures, layout), encoding="utf-8", newline="\n")
+            body = bodies[page.url] + knowledge.context(page)
+            if page in lectures:
+                body += lecture_navigation(page, lectures)
+            path.write_text(render(page, body, page.url in articles, layout),
+                            encoding="utf-8", newline="\n")
         (destination / ".nojekyll").touch()
         if OUTPUT.exists():
             shutil.rmtree(OUTPUT)
         shutil.copytree(destination, OUTPUT)
-    print(f"Built {len(urls)} pages in {OUTPUT}")
+    print(f"Built {len(pages)} pages in {OUTPUT}")
 
 
 if __name__ == "__main__":

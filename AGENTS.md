@@ -1,25 +1,25 @@
 # Thermodynamics site conventions
 
+## Educational model
+
+- Develop permanent thermodynamic knowledge first. Build guided pathways by referencing it. Keep course and semester logistics in the course and schedule areas.
+- Start with physical motivation and make molecular and statistical foundations explicit when they clarify the theory. Explain assumptions, approximations, units, and sign conventions. Keep mathematical arguments coherent and give readers meaningful ways to explore related theory, applications, literature, and experiments.
+- Keep the collection open to multiple theoretical routes and levels of depth. Add scientific content and curricula only at the requested scope.
+
 ## Architecture
 
-- Work within this independent site. Treat the sibling SoftDFT reference as read-only.
-- Use `_build/build.py` and `_build/layout.html` for shared rendering. Keep conventional HTML fragments in `pages/`, Markdown lecture sources in `lectures/`, styles in `assets/css/`, demo scripts in `assets/js/`, and student files in `downloads/`.
-- Change source files and regenerate `_site/`. Keep generated files out of version control.
-- Keep serving static and dependency-light. Use portable relative URLs and preserve published filenames and heading anchors where practical.
-- Keep the GitHub Pages workflow manually triggered. Get explicit user approval before pushing or deploying.
+- Work inside `thermodynamics/`. The sibling SoftDFT reference is read-only.
+- Keep the dependency-light static build, shared layout, portable relative links, and manual GitHub Pages workflow. Get explicit approval before pushing or deploying. Regenerate `_site/` from the sources and keep it out of Git.
+- Use `concepts/` for new Markdown articles and retain stable existing URLs in `lectures/`. Keep HTML fragments in `pages/`, JS and CSS in `assets/`, and downloadable material in `downloads/`. Keep article titles and descriptions in the source metadata comment.
+- Register stable resource IDs, typed concept relationships, and linked resources in `content/knowledge.json`. Define objectives, step IDs, and ordered resource references in `content/pathways.json`. Prefer generated links and reciprocal context for connected material. Preserve existing page paths and heading anchors where practical.
+- Keep the homepage network small and driven by metadata. Support ordinary links, accessible lists, and a searchable page directory. Maintain ordinary links back to pathway steps when optional browser enhancements are unavailable.
 
 ## Visual and accessibility conventions
 
-- Use the shared NMSU crimson (`#8c0b42`), off-white paper (`#faf9f6`), white panels, Newsreader headings, IBM Plex Sans body type, and IBM Plex Mono for code. Use the site CSS variables and existing layouts when adding pages.
-- Keep the department and university text links, a consistent navigation bar, readable line lengths, and responsive cards. Maintain the site's independent teaching identity.
-- Use one page H1 from the layout, logical heading levels, descriptive link labels, and visible keyboard focus. Give interactive controls visible labels and expose scientific results as text alongside plots. Label variables and units.
+- Use the established crimson `#8c0b42`, off-white `#faf9f6`, white panels, Newsreader headings, IBM Plex Sans body text, and IBM Plex Mono for code. Use shared CSS and an academic, restrained layout with readable narrative widths.
+- Prefer diagrams, equations, plots, and meaningful relationships as visuals. Use logical headings, descriptive links, visible focus, accessible controls, and text results alongside scientific visualizations. Keep graphics and interactive controls usable on small screens.
+- Share scientific experiment implementations between their laboratory pages and article embeds. Report discrete probability masses and continuous densities with their own labels. Document model assumptions and observable units, and verify stochastic dynamics independently of rendering.
 
-## Content conventions
+## Local verification
 
-- Keep course descriptions, derivations, problems, and demonstrations reusable across terms. Publish semester information only in `pages/courses/schedules/`.
-- Use the metadata comment documented in the README. Write lecture subsections with H2 and H3 headings so the build can generate in-page navigation. State physical assumptions, units, and sign conventions.
-- Keep sample material concise. Use stable filenames for downloads and add these through explicit links with recognizable formats.
-
-## Local checks
-
-Run the build after edits. Check new or changed links and fragment targets, preview a nested page and the site under a repository-style subpath, and check mobile layout and keyboard access for changes affecting navigation or interactive pages. For math and demos, verify rendered equations and compare numerical output with a known value.
+Rebuild after editing. Check links and section anchors at the root and under a repository-style subpath. For navigation changes, exercise the map, search, and pathway return on desktop and mobile, including ordinary links without JavaScript. For scientific changes, verify equations in the browser and compare numeric output with a known result.

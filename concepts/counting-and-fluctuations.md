@@ -1,0 +1,185 @@
+<!-- Microscopic configurations and macroscopic predictability | Use coin populations to distinguish configurations, multiplicity, and probability, then examine how fluctuations scale. -->
+## 1. Why is the macroscopic world predictable?
+
+Consider a glass of water. Its molecules are continually moving, rotating, and interacting. A microscopic description would require an enormous amount of information. Yet a handful of macroscopic measurements can characterize many of its observable properties with remarkable reproducibility.
+
+How can we understand a system without knowing the detailed behavior of its constituents? Why can a description that discards so much information remain useful? Why do large systems often behave more predictably than small systems?
+
+These questions motivate statistical thermodynamics. Rather than beginning with thermodynamic laws, we will first investigate the mathematical origins of collective predictability. We will gradually introduce physical constraints and discover what additional assumptions are needed to make statistical predictions about matter.
+
+The first system is deliberately not a thermodynamic system. It is a collection of coins. By removing the complexities of molecular motion, interactions, and energy, we can isolate the consequences of counting and probability.
+
+## 2. A world of two possibilities
+
+Consider four distinguishable coins, labeled 1 through 4. We represent tails by zero and heads by one. A complete description of the configuration is
+
+$$
+\boldsymbol{s}=(s_1,s_2,\ldots,s_N),\qquad s_i\in\{0,1\}.
+$$
+
+For four coins, the sixteen configurations are 0000, 0001, 0010, 0011, 0100, 0101, 0110, 0111, 1000, 1001, 1010, 1011, 1100, 1101, 1110, 1111. Each configuration is distinct because the coins are labeled. For N coins there are $2^N$ possible configurations, by the multiplication principle.
+
+Suppose we are interested only in the number of heads:
+
+$$
+n=\sum_{i=1}^N s_i.
+$$
+
+There are only $N+1$ possible values of n, from zero to N. For four coins, configurations 0011 and 1010 are different but both have two heads. Knowing n does not generally allow us to reconstruct the complete configuration.
+
+A **microstate** is a complete state within the resolution of the model. A **macrostate** is a description in terms of selected collective variables. The map from a microstate to a macrostate is an example of **coarse-graining**: many distinct microscopic descriptions can yield the same macroscopic description. The choice of macrostate depends on the physical question. In the coin model n is sufficient to report the head population, but not to identify which coins are heads.
+
+The word complete is relative to the model: the orientation, motion, and material of a real coin are not included in this binary representation.
+
+{{experiment:microstate-explorer}}
+
+## 3. Multiplicity: counting configurations
+
+How many configurations contain exactly n heads? Choose n of the N distinguishable positions to be heads. The other positions must be tails. There are $N!$ orderings of all positions, but permuting the n selected positions or the N−n remaining positions does not change the choice. Thus
+
+$$
+\Omega_N(n)=\binom{N}{n}=\frac{N!}{n!(N-n)!}.
+$$
+
+Here $0!=1$. For four coins:
+
+| Heads | Multiplicity |
+|---:|---:|
+| 0 | 1 |
+| 1 | 4 |
+| 2 | 6 |
+| 3 | 4 |
+| 4 | 1 |
+
+Every microstate belongs to exactly one of these macrostates, so
+
+$$
+\sum_{n=0}^N\Omega_N(n)=2^N.
+$$
+
+This identity is also the binomial theorem evaluated at unit arguments. It is a statement about counting, not probability.
+
+The ratio of neighboring multiplicities is
+
+$$
+\frac{\Omega_N(n+1)}{\Omega_N(n)}=\frac{N-n}{n+1}.
+$$
+
+It is greater than one on the increasing side of the distribution and less than one on the decreasing side. For even N the unique maximum is at N/2; for odd N there are two equal maxima at the nearest integers on either side of N/2. Even without probability we can identify the macrostates that contain the largest number of configurations.
+
+## 4. Counting is not probability
+
+Assigning probabilities requires additional information. Let $P(\boldsymbol{s})$ denote a normalized probability distribution over configurations. For any macrostate n,
+
+$$
+P(n)=\sum_{\boldsymbol{s}:\,\sum_i s_i=n} P(\boldsymbol{s}).
+$$
+
+This is the general relationship: a macrostate probability is the sum of the probabilities of its constituent microstates. Multiplicity alone is not a probability distribution.
+
+If the coins are independent and fair, each configuration has probability
+
+$$
+P(\boldsymbol{s})=2^{-N},
+$$
+
+so
+
+$$
+P(n)=2^{-N}\Omega_N(n).
+$$
+
+For four independent fair coins the five probabilities are 1/16, 4/16, 6/16, 4/16, 1/16. The most probable population is two heads, although its probability is only 37.5%. Most probable does not mean certain, and a particular microstate with two heads is no more probable than the all-heads microstate.
+
+This distinction will remain essential when we introduce energy and statistical equilibrium.
+
+## 5. Averages, fluctuations, and the emergence of predictability
+
+For an observable A with possible values A_j and probabilities P_j, define its expectation and variance by
+
+$$
+\langle A\rangle=\sum_j P_j A_j,
+\qquad
+\operatorname{Var}(A)=\langle(A-\langle A\rangle)^2\rangle
+=\langle A^2\rangle-\langle A\rangle^2.
+$$
+
+The standard deviation is $\sigma_A=\sqrt{\operatorname{Var}(A)}$. The expectation is an ensemble average, not necessarily the value observed in an individual realization.
+
+For independent fair binary variables, $\langle s_i\rangle=1/2$. Because $s_i^2=s_i$, their variance is 1/4. Linearity of expectation gives
+
+$$
+\langle n\rangle=\sum_i\langle s_i\rangle=\frac N2.
+$$
+
+In general the variance of a sum contains covariance terms:
+
+$$
+\operatorname{Var}(n)=\sum_i\operatorname{Var}(s_i)+2\sum_{i<j}\operatorname{Cov}(s_i,s_j).
+$$
+
+Independence makes the covariances vanish. Therefore
+
+$$
+\operatorname{Var}(n)=\frac N4,\qquad \sigma_n=\frac{\sqrt N}{2}.
+$$
+
+The absolute fluctuations actually grow with system size. But for the fraction of heads $x=n/N$,
+
+$$
+\langle x\rangle=\frac12,\qquad
+\operatorname{Var}(x)=\frac{1}{4N},\qquad
+\sigma_x=\frac{1}{2\sqrt N}.
+$$
+
+The fluctuations of this intensive descriptor decrease as the system grows. For N=100, the standard deviation of x is 0.05 (five percentage points); for N=10,000 it is 0.005; for N=1,000,000 it is 0.0005. The number of possible microscopic configurations grows exponentially at the same time.
+
+A more precise statement follows from Chebyshev's inequality: for any fixed positive tolerance $\delta$,
+
+$$
+P(|x-1/2|\geq\delta)\leq\frac{1}{4N\delta^2}.
+$$
+
+Thus the fraction becomes concentrated near one-half as N grows. This does not mean that the probability of exactly N/2 heads approaches one. Indeed, the probability of this exact count decreases for large even N; a narrow interval of fractions can contain many possible counts.
+
+For large independent populations, a Gaussian approximation gives mean 1/2 and variance 1/(4N) for x. The exact distribution assigns probability mass to discrete values of $x$. In the Gaussian approximation, the area under a continuous probability density over an interval approximates the probability in that interval.
+
+The important result is that increasing microscopic complexity can coexist with increasing macroscopic predictability. This is a first mathematical illustration, not a universal proof for all physical systems. Correlations and collective behavior can change fluctuation scaling; we will revisit these effects when we study interacting matter.
+
+{{experiment:macroscopic-predictability}}
+
+### Mathematical excursions
+
+The [multiplicity calculation](#3-multiplicity-counting-configurations) counts subsets of distinguishable positions. The [probability calculation](#4-counting-is-not-probability) then assigns weights to configurations and sums them over each population.
+
+Covariance measures how variables fluctuate together. Here, all pair covariances vanish because the coins are independent. The concentration of $x$ around one-half illustrates the law of large numbers. The central limit theorem gives a complementary result about shape: after centering $n$ at its mean and dividing by its standard deviation, the distribution approaches a standard normal distribution.
+
+Logarithms turn products into sums. This matters when we [compare multiplicities of energy allocations](energy-and-statistical-equilibrium.html#12-a-universal-candidate-maximizing-multiplicity).
+
+## 6. Multiplicity and statistical preference: biased coins
+
+Why should all configurations have equal probability? Suppose independent coins have head probability p and tail probability 1−p. The multiplicity of a population is unchanged, but the probability of a particular configuration is now
+
+$$
+P(\boldsymbol{s})=p^n(1-p)^{N-n}.
+$$
+
+All configurations in the same population have this weight because the coins are independent and identically distributed. Consequently,
+
+$$
+P(n)=\binom{N}{n}p^n(1-p)^{N-n}.
+$$
+
+The distribution is normalized by the binomial theorem. Its mean and variance are
+
+$$
+\langle n\rangle=Np,\qquad\operatorname{Var}(n)=Np(1-p).
+$$
+
+There are two contributions: the number of configurations and the probability of each configuration. Multiplicity favors a balanced population, but individual weights may favor heads or tails. Neither contribution alone determines the distribution. This is a precursor to a central idea in thermodynamics: statistical populations reflect both the availability of states and their physical weighting.
+
+{{experiment:statistical-preference}}
+
+There remains a crucial limitation. We assigned p arbitrarily. In a physical system, can we derive statistical weights from physical information rather than prescribe them?
+
+[Continue: Energy constraints and statistical equilibrium](energy-and-statistical-equilibrium.html)

@@ -1,0 +1,188 @@
+<!-- Energy constraints and statistical equilibrium | Introduce energy in two-state systems and derive the equilibrium probabilities of energy allocations. -->
+## 7. From configurations to physical states
+
+Replace the coins with N distinguishable two-state units, such as idealized localized spins with two allowed energy levels in a fixed external field. Take the lower energy to be zero and the upper energy to be a positive constant $\epsilon$. The choice of zero is a reference convention.
+
+$$
+E_i(s_i)=\epsilon s_i,\qquad s_i\in\{0,1\}.
+$$
+
+For noninteracting units the total energy is additive:
+
+$$
+E(\boldsymbol{s})=\sum_i E_i(s_i)=\epsilon\sum_i s_i=n\epsilon.
+$$
+
+We have introduced a physical meaning for the same mathematical configurations. The population n now determines the energy. The multiplicity becomes the number of configurations at a specified energy:
+
+$$
+\Omega(E)=\binom{N}{E/\epsilon},
+$$
+
+when $E/\epsilon$ is an integer between zero and N, and zero otherwise. This is a discrete count at an energy level, not a continuous density of states.
+
+We are not yet assigning a probability to an upper-state unit, and we have not introduced a thermal reservoir or temperature.
+
+## 8. Physical constraints and compatible states
+
+Consider an isolated eight-unit system with fixed energy $E=3\epsilon$. There are $2^8=256$ configurations in the full binary model, but only
+
+$$
+\Omega(3\epsilon)=\binom83=56
+$$
+
+are compatible with the energy constraint. A state with four excitations cannot occur at this energy.
+
+More formally, let $\mathcal X$ denote the full state space and define the constrained subset
+
+$$
+\mathcal X_E=\{\boldsymbol{s}\in\mathcal X:E(\boldsymbol{s})=E\},
+\qquad \Omega(E)=|\mathcal X_E|.
+$$
+
+Knowing energy exactly still leaves many microscopic possibilities. A macroscopic constraint does not generally determine the microscopic state.
+
+Distinguish three ideas:
+
+- Possible states: all states admitted by the model.
+- Constraint-compatible states: states satisfying the specified conserved quantities and boundary conditions.
+- Dynamically reachable states: states that can actually be reached from a specified initial state under the allowed dynamics.
+
+A strictly noninteracting system may not possess a mechanism for exchanging excitations. Energy compatibility does not guarantee dynamical accessibility or equilibration. We will introduce an idealized energy-exchange mechanism later.
+
+{{experiment:energy-constraints}}
+
+## 9. Two systems exchanging energy
+
+Consider systems A and B with $N_A$ and $N_B$ distinguishable two-state units and the same energy gap $\epsilon$. Initially their energies are $E_A=n_A\epsilon$ and $E_B=n_B\epsilon$. Establish a weak coupling that permits energy exchange without particle exchange. The composite system is isolated, and we neglect the coupling energy in the energy accounting.
+
+$$
+E_A+E_B=E,\qquad n_A+n_B=n.
+$$
+
+A quantity can fluctuate within a subsystem while remaining conserved in the composite system. The allowed range of the excitation count in A is
+
+$$
+\max(0,n-N_B)\leq n_A\leq\min(N_A,n).
+$$
+
+For each allocation, every compatible configuration of A can be paired with every compatible configuration of B. Thus
+
+$$
+\Omega_{AB}(n_A)=\Omega_A(n_A)\Omega_B(n-n_A)
+=\binom{N_A}{n_A}\binom{N_B}{n-n_A}.
+$$
+
+For $N_A=N_B=6$ and n=6:
+
+| n_A | n_B | Multiplicity A | Multiplicity B | Combined multiplicity |
+|---:|---:|---:|---:|---:|
+| 0 | 6 | 1 | 1 | 1 |
+| 1 | 5 | 6 | 6 | 36 |
+| 2 | 4 | 15 | 15 | 225 |
+| 3 | 3 | 20 | 20 | 400 |
+| 4 | 2 | 15 | 15 | 225 |
+| 5 | 1 | 6 | 6 | 36 |
+| 6 | 0 | 1 | 1 | 1 |
+
+The sum is 924. Conservation permits all seven allocations. It does not tell us which is most probable. Counting shows that there are 400 times as many configurations for the balanced allocation as for either extreme allocation.
+
+## 10. The statistical equilibrium assumption
+
+We now need a statistical assumption beyond conservation and counting. For an isolated system in microcanonical statistical equilibrium, assign equal probability to the microstates in the specified accessible energy sector, assuming the relevant constraints and invariant sectors have been accounted for. In this idealized model we assume the full fixed-excitation sector is sampled.
+
+This is the postulate of equal a priori probabilities. It is not a theorem of combinatorics. Actual microscopic dynamics can have further conserved quantities, disconnected regions, or very long relaxation times. For classical continuous systems an appropriate phase-space measure and energy shell are needed; our finite discrete model avoids that complication.
+
+Counting all configurations across allocations gives
+
+$$
+\Omega_{\rm total}(n)=\sum_k\binom{N_A}{k}\binom{N_B}{n-k}
+=\binom{N_A+N_B}{n}.
+$$
+
+The last equality (Vandermonde's identity) counts the same configurations directly by selecting n excited positions among all units.
+
+Consequently, the exact equilibrium probability is
+
+$$
+\boxed{P(n_A)=\frac{\binom{N_A}{n_A}\binom{N_B}{n-n_A}}{\binom{N_A+N_B}{n}}.}
+$$
+
+This hypergeometric distribution is zero outside the allowed range. In contrast to the biased coin example, we derive the population probabilities from the physical constraint and the statistical equilibrium assumption.
+
+{{experiment:coupled-equilibrium}}
+
+## 11. What does equilibrium equalize?
+
+Let $M=N_A+N_B$ and $q=n/M$. Symmetry of all M positions gives an excitation probability q for each unit, hence
+
+$$
+\langle n_A\rangle=N_Aq,\qquad\langle n_B\rangle=N_Bq.
+$$
+
+The exact variance for M greater than one is
+
+$$
+\operatorname{Var}(n_A)=N_Aq(1-q)\frac{N_B}{M-1}.
+$$
+
+To see the origin of the finite-size correction, two distinct positions have joint excitation probability $n(n-1)/[M(M-1)]$. Their covariance is $-q(1-q)/(M-1)$ because the total excitation count is fixed. Summing the variances and pair covariances over positions in A gives the stated result.
+
+Mean energies follow by multiplying populations by $\epsilon$; energy variance follows by multiplying population variance by $\epsilon^2$.
+
+$$
+\frac{\langle E_A\rangle}{N_A}=\frac{\langle E_B\rangle}{N_B}=\epsilon q.
+$$
+
+The model equalizes mean energy per unit, not total energy. Mean and most probable integer allocation need not coincide. For example, with $N_A=5$, $N_B=49$, and n=8, the mean population in A is 40/54, while the most probable integer allocation is zero. Small systems can have broad distributions and significant finite-size effects.
+
+This equality of energy per unit is a consequence of the identical independent-unit model, not a universal equilibrium condition. Systems with different energy spectra or interactions need not have the same mean energy per constituent at equilibrium.
+
+## 12. A universal candidate: maximizing multiplicity
+
+For two general weakly coupled systems with multiplicities $\Omega_A(E_A)$ and $\Omega_B(E_B)$, suppose energy is the only exchanged conserved quantity and the combined energy is fixed. The probability of an energy allocation is proportional to
+
+$$
+\Omega_{AB}(E_A)=\Omega_A(E_A)\Omega_B(E-E_A).
+$$
+
+For discrete systems, compare products at allowed energies. For a smooth large-system description, use multiplicities in consistent narrow energy bins (or an appropriate density-of-states formulation). At a differentiable interior maximum with positive multiplicities,
+
+$$
+0=\frac{d\Omega_{AB}}{dE_A}
+=\Omega_B\frac{\partial\Omega_A}{\partial E_A}-\Omega_A\frac{\partial\Omega_B}{\partial E_B}.
+$$
+
+Dividing by the product gives
+
+$$
+\boxed{\frac{\partial\ln\Omega_A}{\partial E_A}=\frac{\partial\ln\Omega_B}{\partial E_B}.}
+$$
+
+We have identified a general stationarity condition without prescribing what physical property must equalize. A stationary point is not necessarily a maximum. A strictly negative second derivative of the combined logarithm is sufficient for a local maximum, while global equilibrium requires comparing all allowed allocations, including boundaries. Multiple peaks or broad distributions require additional care.
+
+We have two reasons to examine the logarithm of multiplicity. For fixed subsystem allocations, multiplication of independent configuration counts becomes addition:
+
+$$
+\ln\Omega_{AB}=\ln\Omega_A+\ln\Omega_B.
+$$
+
+Moreover, its derivative appears naturally in the equilibrium condition. Define the dimensionless mathematical quantity $L(E)=\ln\Omega(E)$ for positive multiplicity. Then the favored allocation maximizes
+
+$$
+L_A(E_A)+L_B(E-E_A),
+$$
+
+and an interior stationary allocation satisfies
+
+$$
+\frac{\partial L_A}{\partial E_A}=\frac{\partial L_B}{\partial E_B}.
+$$
+
+The logarithm of the total count after summing over allocations is not exactly the logarithm of the largest product. The latter may dominate in an appropriate large-system limit. Do not conflate them in finite systems.
+
+The additive logarithmic measure and its energy derivative give us a starting point for the next theoretical development. First, we examine how a system can explore the allocations we have counted.
+
+[Previous: Microscopic configurations and macroscopic predictability](counting-and-fluctuations.html)
+
+[Continue: Stochastic energy exchange](stochastic-energy-exchange.html)

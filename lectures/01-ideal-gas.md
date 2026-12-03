@@ -22,4 +22,4 @@ $$
 
 For $n=1.00\,\mathrm{mol}$ at $T=300\,\mathrm{K}$ expanding from $10.0$ to $20.0\,\mathrm{L}$, the gas does approximately $1.73\,\mathrm{kJ}$ of work. For an ideal gas, internal energy depends only on temperature, so the gas absorbs the same amount of heat during the isothermal expansion.
 
-Explore the pressure–volume curve in the [Computational Laboratory](../lab/ideal-gas.html), or [download the Python example](../downloads/ideal_gas.py).
+Explore the pressure–volume curve in the [Virtual Laboratory](../lab/ideal-gas.html), or [download the Python example](../downloads/ideal_gas.py).

@@ -1,0 +1,64 @@
+{
+  "statistical-foundations": {
+    "title": "From microscopic uncertainty to statistical equilibrium",
+    "objective": "Develop macroscopic predictability from counting, add physical constraints, and compare equilibrium predictions with stochastic energy exchange.",
+    "prerequisites": "The development starts with labeled coins. Familiarity with algebra and derivatives helps when comparing energy allocations.",
+    "steps": [
+      {
+        "id": "count-and-predict",
+        "resource": "counting-and-fluctuations",
+        "prompt": "Distinguish the count of compatible configurations from the probability of observing a population.",
+        "excursions": [
+          "microstate-explorer",
+          "macroscopic-predictability",
+          "statistical-preference"
+        ]
+      },
+      {
+        "id": "constrain-and-compare",
+        "resource": "energy-and-statistical-equilibrium",
+        "prompt": "Add a fixed energy constraint and derive the probabilities of allocating excitations between two systems.",
+        "excursions": [
+          "energy-constraints",
+          "coupled-equilibrium"
+        ]
+      },
+      {
+        "id": "watch-energy-redistribute",
+        "resource": "stochastic-energy-exchange",
+        "prompt": "Follow the allowed updates, then compare the sampled trajectory and allocation histogram with equilibrium theory.",
+        "excursions": [
+          "monte-carlo-exchange"
+        ]
+      }
+    ]
+  },
+  "ideal-gas-exploration": {
+    "title": "From molecular motion to compression work",
+    "objective": "Connect a molecular picture of gas pressure to the pressure–volume curve and use that curve to calculate reversible work.",
+    "prerequisites": "Familiarity with the mole, absolute temperature, and definite integrals will help with the work calculation.",
+    "steps": [
+      {
+        "id": "read-the-model",
+        "resource": "ideal-gas",
+        "prompt": "Identify what the ideal-gas model assumes about particle volume and intermolecular interactions.",
+        "excursions": [
+          "molecular-pressure"
+        ]
+      },
+      {
+        "id": "predict-the-curve",
+        "resource": "isotherm",
+        "prompt": "Predict how doubling volume at fixed temperature changes the pressure, then check your prediction in the lab."
+      },
+      {
+        "id": "calculate-work",
+        "resource": "isothermal-work#worked-example",
+        "prompt": "Relate the pressure–volume curve to work and follow the expansion calculation.",
+        "branches": [
+          "compression"
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,135 @@
+{
+  "resources": {
+    "molecular-pressure": {
+      "kind": "concept",
+      "page": "concepts/molecular-pressure.html"
+    },
+    "ideal-gas": {
+      "kind": "concept",
+      "page": "concepts/ideal-gas.html"
+    },
+    "isothermal-work": {
+      "kind": "concept",
+      "page": "lectures/01-ideal-gas.html"
+    },
+    "compression": {
+      "kind": "workbook",
+      "page": "workbooks/isothermal-compression.html"
+    },
+    "isotherm": {
+      "kind": "experiment",
+      "page": "lab/ideal-gas.html"
+    },
+    "reference": {
+      "kind": "reference",
+      "page": "references/index.html"
+    },
+    "counting-and-fluctuations": {
+      "kind": "concept",
+      "page": "concepts/counting-and-fluctuations.html"
+    },
+    "energy-and-statistical-equilibrium": {
+      "kind": "concept",
+      "page": "concepts/energy-and-statistical-equilibrium.html"
+    },
+    "stochastic-energy-exchange": {
+      "kind": "concept",
+      "page": "concepts/stochastic-energy-exchange.html"
+    },
+    "microstate-explorer": {
+      "kind": "experiment",
+      "page": "lab/microstate-explorer.html",
+      "theory": "counting-and-fluctuations#2-a-world-of-two-possibilities"
+    },
+    "macroscopic-predictability": {
+      "kind": "experiment",
+      "page": "lab/macroscopic-predictability.html",
+      "theory": "counting-and-fluctuations#5-averages-fluctuations-and-the-emergence-of-predictability"
+    },
+    "statistical-preference": {
+      "kind": "experiment",
+      "page": "lab/statistical-preference.html",
+      "theory": "counting-and-fluctuations#6-multiplicity-and-statistical-preference-biased-coins"
+    },
+    "energy-constraints": {
+      "kind": "experiment",
+      "page": "lab/energy-constraints.html",
+      "theory": "energy-and-statistical-equilibrium#8-physical-constraints-and-compatible-states"
+    },
+    "coupled-equilibrium": {
+      "kind": "experiment",
+      "page": "lab/coupled-equilibrium.html",
+      "theory": "energy-and-statistical-equilibrium#10-the-statistical-equilibrium-assumption"
+    },
+    "monte-carlo-exchange": {
+      "kind": "experiment",
+      "page": "lab/monte-carlo-exchange.html",
+      "theory": "stochastic-energy-exchange#13-probability-versus-dynamics-watching-energy-redistribute"
+    }
+  },
+  "browse": {
+    "map": [
+      "counting-and-fluctuations",
+      "energy-and-statistical-equilibrium",
+      "stochastic-energy-exchange"
+    ],
+    "reading": [
+      "molecular-pressure",
+      "ideal-gas",
+      "isothermal-work"
+    ]
+  },
+  "connections": [
+    {
+      "from": "ideal-gas",
+      "to": "molecular-pressure",
+      "label": "Physical foundation",
+      "reverse": "Macroscopic model",
+      "description": "Momentum transfer gives a molecular interpretation of gas pressure."
+    },
+    {
+      "from": "ideal-gas",
+      "to": "isothermal-work",
+      "label": "Engineering application",
+      "reverse": "Equation of state",
+      "description": "The equation of state determines the pressure along a reversible isothermal path."
+    },
+    {
+      "from": "counting-and-fluctuations",
+      "to": "energy-and-statistical-equilibrium",
+      "label": "Physical extension",
+      "reverse": "Counting and probability foundation",
+      "description": "An energy gap and a conserved total make the binomial count a count of constraint-compatible physical states."
+    },
+    {
+      "from": "energy-and-statistical-equilibrium",
+      "to": "stochastic-energy-exchange",
+      "label": "Dynamical model",
+      "reverse": "Exact equilibrium prediction",
+      "description": "The lazy swap process samples the fixed-energy sector used to derive the exact hypergeometric probability."
+    }
+  ],
+  "associations": {
+    "ideal-gas": [
+      "isotherm",
+      "reference"
+    ],
+    "isothermal-work": [
+      "compression",
+      "isotherm",
+      "reference"
+    ],
+    "counting-and-fluctuations": [
+      "microstate-explorer",
+      "macroscopic-predictability",
+      "statistical-preference"
+    ],
+    "energy-and-statistical-equilibrium": [
+      "energy-constraints",
+      "coupled-equilibrium"
+    ],
+    "stochastic-energy-exchange": [
+      "monte-carlo-exchange"
+    ]
+  }
+}

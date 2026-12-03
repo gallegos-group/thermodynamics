@@ -1,10 +1,10 @@
 # Thermodynamics
 
-A static teaching website for CHME 303 and CHME 501 at New Mexico State University. The Python build wraps HTML page fragments and Markdown lectures in a shared layout. GitHub Pages serves the resulting files directly.
+An open educational resource for exploring matter, energy, and equilibrium from molecular and statistical foundations through engineering applications. Concepts, experiments, workbooks, and references form a permanent knowledge layer. Learning pathways guide readers through that material. CHME 303 and CHME 501 are future course pathways, with semester schedules kept separately.
 
-## Build and preview
+## Build and preview on your computer
 
-From the `thermodynamics/` directory, use Python 3.10 or later. On Windows PowerShell:
+From the website repository, use Python 3.10 or later. In Windows PowerShell:
 
 ```powershell
 python -m venv .venv
@@ -13,20 +13,37 @@ python -m venv .venv
 .venv\Scripts\python -m http.server 8000 --bind 127.0.0.1 --directory _site
 ```
 
-On macOS and Linux, use `.venv/bin/python` for the last three commands. Open <http://127.0.0.1:8000/>. After editing, rerun the build and refresh the browser. The build replaces the generated `_site/` directory. The preview uses local assets for navigation and demonstrations. MathJax and the preferred web fonts load from CDNs.
+On macOS and Linux, use `.venv/bin/python` for the last three commands. Open <http://127.0.0.1:8000/> while the server runs. This address is local to your computer. Rebuild after edits and refresh the browser. Stop the preview with Ctrl+C. MathJax and web fonts load from CDNs.
 
-To preview a repository subpath, serve the source directory with `python -m http.server 8000 --bind 127.0.0.1` and open <http://127.0.0.1:8000/_site/>. Relative URLs let the same build run at either address.
+To check for subpath compatibility, serve the repository directory by omitting `--directory _site` and open <http://127.0.0.1:8000/_site/>. The same relative URLs work at the root or a repository subpath.
 
-## Author content
+## Author and connect content
 
-- **Pages.** Add an HTML fragment under `pages/<section>/`. The first line must be `<!-- Title | Short page description. -->`. The layout supplies the document, title, page heading, landmarks, and navigation. The fragment’s path becomes its published path, minus `pages/`. Use `{{root}}` in a local URL when linking from the site root, such as `{{root}}downloads/worksheet.pdf`.
-- **Lectures.** Add one file to `lectures/` using the same metadata comment. Start the body with an H2 (`##`), use H3 (`###`) for subsections, and give each heading a descriptive label. Use `$...$` for inline LaTeX and put matching `$$` delimiters on their own lines for display math. The build discovers lectures by filename, uses that order for the library and previous/next links, and generates heading IDs and the table of contents. Numeric filename prefixes set the order. Published URLs retain the filename with an `.html` extension. The [sample source](lectures/01-ideal-gas.md) shows the format.
-- **Schedules.** Add dated HTML pages under `pages/courses/schedules/chme-303/` or `pages/courses/schedules/chme-501/`, for example `2027-spring.html`. Link each term from the matching schedule index. Keep course overviews and reusable materials in their respective permanent sections.
-- **Downloads.** Place PDFs, presentations (`.pptx`), Python (`.py`), Julia (`.jl`), and Jupyter notebooks (`.ipynb`) in `downloads/`. Files are copied as-is. Link with the HTML `download` attribute and name the format in the link. Include any runtime requirements alongside the link.
-- **Demonstrations.** Add a page under `pages/lab/` and a page-specific deferred script under `assets/js/`. Link the page from the lab index. The ideal-gas sample uses native controls, a live text result, and a canvas chart.
+**Scientific articles.** Put a new concept in `concepts/<stable-slug>.md`. Keep the first line as shown, followed by Markdown. The build supplies the H1, table of contents, shared layout, and connected resources. Use H2 and H3 for sections. Write inline math with `$...$` and display math with matching `$$` delimiters on their own lines. Markdown links resolve relative to the published HTML page. Existing lecture URLs under `lectures/` continue to work and can be registered as concepts. See [the ideal-gas model](concepts/ideal-gas.md).
 
-## Deploy to GitHub Pages
+```markdown
+<!-- Concept title | One-sentence explanation of the concept. -->
+## Physical motivation
 
-Use `thermodynamics/` as the root of its own GitHub repository. After publication is approved, commit and push the sources to the default branch. On GitHub, select **Settings → Pages → Build and deployment → Source → GitHub Actions**. Open **Actions → Publish to GitHub Pages → Run workflow**, then choose the branch to publish. The workflow builds and uploads `_site/`, and the deployment reports the site URL. Repeat the manual run after pushing changes you want to publish. The workflow is manually triggered, so a push by itself does not publish.
+Describe the phenomenon, the assumptions, and the question the theory answers.
 
-With a repository named `thermodynamics`, the normal project-site address is `https://<owner>.github.io/thermodynamics/`. The same output also works at a root domain. See [GitHub’s custom Pages workflow documentation](https://docs.github.com/en/pages/getting-started-with-github-pages/using-custom-workflows-with-github-pages).
+## The model
+
+Develop the theory and explain the meaning and units of the quantities involved.
+```
+
+**Registry.** Add a resource ID in [knowledge.json](content/knowledge.json) with its kind (`concept`, `workbook`, `experiment`, or `reference`) and published HTML path. The title and description come from the page metadata. For example, the ideal-gas article is registered as `"ideal-gas": {"kind": "concept", "page": "concepts/ideal-gas.html"}`. A connection names two concept IDs using `from` and `to`, describes the scientific relationship, and provides `label` and `reverse` labels for the two directions. Use `associations` to link concepts to experiments, practice, or references. The build renders links on both pages. Edit `browse.map` to choose a small set of concepts for the homepage and `browse.reading` to order the current textbook reading. Both list existing IDs.
+
+**Pathways.** Add a stable slug in [pathways.json](content/pathways.json) with a title, objective, optional prerequisites, and ordered steps. Each step has an `id`, a registered `resource`, and a `prompt`. Add `excursions` or `branches` containing resource IDs. A reference such as `isothermal-work#worked-example` leads to a specific section. The build validates page and section targets and generates return links to pathway steps. With JavaScript and session storage, an active return link follows readers as they explore in the same tab. Keep explanations, derivations, and problems in the knowledge layer so many pathways can reuse them.
+
+**HTML and interactive resources.** Add an HTML fragment in `pages/<section>/` with the same metadata comment. The path beneath `pages/` becomes the published path. Use `{{root}}` in HTML links to compute a portable URL, for example `{{root}}downloads/ideal_gas.py`. Workbooks live under `pages/workbooks/`, with native disclosure elements for hints and solutions. The [compression workbook](pages/workbooks/isothermal-compression.html) shows the optional numeric answer checker using a unit-specific input, expected value, and absolute tolerance. Experiments live under `pages/lab/` with page-specific deferred JavaScript under `assets/js/`. See the [isotherm experiment](pages/lab/ideal-gas.html) for adjustable parameters and an accessible numeric result alongside the plot.
+
+**Downloads and schedules.** Put PDFs, slides, Python, Julia, and Jupyter files in `downloads/`. Link to them with their format and any runtime requirements. Add dated semester pages in `pages/courses/schedules/<course>/` and link them from that schedule index.
+
+**Discovery.** The build generates a site-wide search directory from the titles, descriptions, and text of published pages. JavaScript filters the directory in the browser. The page directory, textbook links, and resource cross-references remain usable without JavaScript. Rebuild to include new pages.
+
+**Statistical experiments.** A standalone lab page and a Markdown article can each use `{{experiment:resource-id}}` on its own line. Register the lab page and its exact article section under `theory` in `knowledge.json`. The build emits the same accessible component and links the two reading contexts. The implementations live in `assets/js/statistical/`. Pure counting and stochastic models are separate from rendering, and the simulation tracks attempted updates, every histogram observation, and a bounded trace.
+
+## Publish to GitHub Pages
+
+The [course and knowledge website](https://gallegos-group.github.io/thermodynamics/) is the public destination. After local review and approval, commit and push the sources. In the repository’s [Pages settings](https://github.com/gallegos-group/thermodynamics/settings/pages), select **GitHub Actions** as the source. Run [Publish to GitHub Pages](https://github.com/gallegos-group/thermodynamics/actions/workflows/pages.yml) on the approved branch. The workflow builds and uploads `_site/`. Repeat the manual run for approved updates. The generated `_site/` directory is excluded from Git.
