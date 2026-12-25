@@ -18,10 +18,11 @@ Repository structure reconciled with the completed R001 implementation in commit
 | _build/learning.py, assets/js/workbook.js | Learning-source validation and rendering, catalog and prompt-only search content, shared numerical feedback |
 | _build/layout.html, assets/css/site.css | Shared layout and visual styles |
 | assets/js/statistical/ | Pure models, UI, experiment dispatcher |
-| tests/ | Process and variational numerical regression modules and built-site history checks |
+| tests/ | Numerical regression modules, numerical feedback checks, built-site link, history, and learning checks, and source-check tests |
+| tools/check.py | One command for source checks, the build, all test suites, and the resource inventory |
 | downloads/ | Educational downloadable artifacts |
 | _site/ | Generated, ignored; never edit |
 
 Current build: Python >=3.10, pinned markdown-it-py and mdit-py-plugins; MathJax and fonts via CDN. GitHub Actions builds and publishes on main. README contains runnable setup. Existing article anchors are derived from headings; preserve them until explicit anchor support is implemented. `{{experiment:resource-id}}` embeds shared widgets; `{{root}}` resolves relative paths in HTML. Search currently embeds body text in directory HTML. Current dispatcher imports all families.
 
-M001 A1 adds repository-only guidance. Maintenance commands, CI changes, metadata migrations, explicit anchors, and selective loading are future work subject to separate approval. Benchmark concrete costs before changing the architecture.
+M001 A1 adds repository-only guidance. M001 A2 adds the maintenance command in `tools/check.py`. CI changes, metadata migrations, explicit anchors, and selective loading are future work subject to separate approval. Benchmark concrete costs before changing the architecture.

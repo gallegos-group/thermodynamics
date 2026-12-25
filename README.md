@@ -23,6 +23,18 @@ On macOS and Linux, use `.venv/bin/python` for the last three commands. Open <ht
 
 To check for subpath compatibility, serve the repository directory by omitting `--directory _site` and open <http://127.0.0.1:8000/_site/>. The same relative URLs work at the root or a repository subpath.
 
+## Check your changes
+
+With the environment above and Node 22.7 or later on PATH, run one command from the repository root. In Windows PowerShell:
+
+```powershell
+.venv\Scripts\python tools/check.py
+```
+
+On macOS and Linux, use `.venv/bin/python`. The command checks the source registries, rebuilds `_site/`, and runs the Python, built-site, and numerical tests. It ends with an inventory of articles, concepts, experiments, and other resources, and lists articles that have no practice or no experiment. A nonzero exit status means that a check failed or could not run.
+
+Add `--quick` to skip the build and tests. Add `--inventory inventory.json` to save the full inventory, including resource IDs and section anchors, for a new development session. Git ignores that file.
+
 ## Author and connect content
 
 **Scientific articles.** Put a new concept in `concepts/<stable-slug>.md`. Keep the first line as shown, followed by Markdown. The build supplies the H1, table of contents, shared layout, and connected resources. Use H2 and H3 for sections. Write inline math with `$...$` and display math with matching `$$` delimiters on their own lines. Markdown links resolve relative to the published HTML page. Existing lecture URLs under `lectures/` continue to work and can be registered as concepts. See [the ideal-gas model](concepts/ideal-gas.md).
@@ -58,7 +70,7 @@ For a concept with its own identity inside a substantial article, register a con
 
 Thermal experiments use `"collection": "thermal"` in the registry. Their numerical models are in `thermal-models.js`. The isolated entropy view reuses the fixed-energy swap engine. The explicit and implicit reservoir simulations share browser playback controls while keeping their update rules and sampling statistics separate.
 
-Run all four numerical suites with `node --experimental-default-type=module tests/run-model-checks.mjs` from the repository root with Node 22 or later. With the repository served as in the subpath preview instructions, the same runner can be invoked in the browser console with `await import('/tests/run-model-checks.mjs')`. The runner reports case counts and throws on failure. The test modules stay outside the published site.
+Run all four numerical suites with `node tests/run-model-checks.mjs` from the repository root with Node 22.7 or later. With the repository served as in the subpath preview instructions, the same runner can be invoked in the browser console with `await import('/tests/run-model-checks.mjs')`. The runner reports case counts and throws on failure. The test modules stay outside the published site.
 
 Part I is the Packages 001–004 development milestone. The energy-transfer labs use heat and work positive into the system. Changing-gap models use a fixed reference energy for reduced temperature, gap, and all transfers. Grouped lab entries have their own registry anchors so article embeds, search results, and pathway excursions can open the specific experiment.
 

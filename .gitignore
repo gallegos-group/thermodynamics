@@ -2,3 +2,4 @@ _site/
 .venv/
 .deps/
 __pycache__/
+/inventory.json
