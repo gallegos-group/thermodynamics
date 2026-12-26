@@ -1226,7 +1226,15 @@
         "note": true
       }
     ],
-    "equation": "In modern notation his result is $PV=\\tfrac13Nm\\langle v^2\\rangle$. Bernoulli wrote proportions and did not have the factor of one third or a value for $N$."
+    "equation": "In modern notation his result is $PV=\\tfrac13Nm\\langle v^2\\rangle$. Bernoulli wrote proportions and did not have the factor of one third or a value for $N$.",
+    "portrait": {
+      "path": "assets/images/history/daniel-bernoulli.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:ETH-BIB-Bernoulli,_Daniel_(1700-1782)-Portrait-Portr_10971.jpg",
+      "creator": "Unknown artist",
+      "license": "Public domain",
+      "alt": "Painted portrait of Daniel Bernoulli in a wig and velvet coat",
+      "attribution": "Unknown artist · ETH-Bibliothek Zürich"
+    }
   },
   "benjamin-thompson-rumford": {
     "name": "Benjamin Thompson, Count Rumford",
@@ -1279,6 +1287,14 @@
     ],
     "related": {
       "james-prescott-joule": "Joule cited Rumford’s cannon experiment and drew an estimate of the mechanical equivalent from its figures."
+    },
+    "portrait": {
+      "path": "assets/images/history/benjamin-thompson-rumford.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Sir_Benjamin_Thompson_Rumford,_Count,_1753-1814,_head_and_shoulders_portrait,_right_profile_LCCN2005679822.tif",
+      "creator": "Unknown engraver, 1798",
+      "license": "Public domain",
+      "alt": "Engraving of Count Rumford in profile, wearing a uniform",
+      "attribution": "Unknown engraver, 1798 · Library of Congress"
     }
   },
   "amedeo-avogadro": {
@@ -1326,7 +1342,15 @@
         "note": true
       }
     ],
-    "equation": "In modern notation, $N=PV/(k_{\\mathrm B}T)$ has the same value for every dilute gas."
+    "equation": "In modern notation, $N=PV/(k_{\\mathrm B}T)$ has the same value for every dilute gas.",
+    "portrait": {
+      "path": "assets/images/history/amedeo-avogadro.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Portrait_of_Amedeo_Avogadro_-_DPLA_-_7da5faaef3f7cf4a4ad788f9e7453549.jpg",
+      "creator": "Unknown artist",
+      "license": "Public domain",
+      "alt": "Engraved portrait of Amedeo Avogadro",
+      "attribution": "Unknown artist · Science History Institute (cropped)"
+    }
   },
   "thomas-andrews": {
     "name": "Thomas Andrews",
@@ -1561,6 +1585,14 @@
     "equation": "For one mole, $P=RT/(v-b)-a/v^2$, where $b$ measures the room that molecules deny each other and $a$ the strength of their attraction.",
     "related": {
       "heike-kamerlingh-onnes": "Kamerlingh Onnes used corresponding states to plan the liquefaction of helium."
+    },
+    "portrait": {
+      "path": "assets/images/history/johannes-diderik-van-der-waals.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Johannes_Diderik_van_der_Waals.jpg",
+      "creator": "Unknown photographer",
+      "license": "Public domain",
+      "alt": "Photograph of Johannes van der Waals in later life",
+      "attribution": "Unknown photographer, before 1923"
     }
   },
   "heike-kamerlingh-onnes": {
@@ -1612,7 +1644,15 @@
         "timeline": true,
         "note": true
       }
-    ]
+    ],
+    "portrait": {
+      "path": "assets/images/history/heike-kamerlingh-onnes.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Kamerlingh_Onnes_signed.jpg",
+      "creator": "Nobel Foundation",
+      "license": "Public domain",
+      "alt": "Photograph of Heike Kamerlingh Onnes",
+      "attribution": "Nobel Foundation, Les Prix Nobel 1913 (cropped)"
+    }
   },
   "albert-einstein": {
     "name": "Albert Einstein",
@@ -1693,6 +1733,14 @@
     "related": {
       "josiah-willard-gibbs": "Einstein and Gibbs derived the canonical ensemble independently and used its fluctuations differently.",
       "jean-perrin": "Perrin’s measurements confirmed Einstein’s theory of Brownian motion."
+    },
+    "portrait": {
+      "path": "assets/images/history/albert-einstein.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Einstein_patentoffice.jpg",
+      "creator": "Lucien Chavan",
+      "license": "Public domain",
+      "alt": "Photograph of the young Albert Einstein in a checked jacket",
+      "attribution": "Lucien Chavan, about 1904"
     }
   },
   "marian-smoluchowski": {
@@ -1763,6 +1811,14 @@
     "related": {
       "albert-einstein": "Both explained Brownian motion, Einstein in 1905 and Smoluchowski in 1906, by different routes.",
       "james-clerk-maxwell": "Smoluchowski replaced Maxwell’s demon with a trapdoor and showed why it fails."
+    },
+    "portrait": {
+      "path": "assets/images/history/marian-smoluchowski.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Marian_Smoluchowski_(-1913).jpg",
+      "creator": "Unknown photographer",
+      "license": "Public domain",
+      "alt": "Photograph of Marian Smoluchowski",
+      "attribution": "Unknown photographer · Nowości Illustrowane, 1913"
     }
   },
   "jean-perrin": {
@@ -1813,7 +1869,15 @@
     "aliases": [
       "Jean Perrin"
     ],
-    "equation": "At height $h$ the concentration is $n(h)=n(0)\\exp[-m_{\\mathrm{eff}}gh/(k_{\\mathrm B}T)]$, where $m_{\\mathrm{eff}}$ is the mass of the grain minus the mass of the water it displaces."
+    "equation": "At height $h$ the concentration is $n(h)=n(0)\\exp[-m_{\\mathrm{eff}}gh/(k_{\\mathrm B}T)]$, where $m_{\\mathrm{eff}}$ is the mass of the grain minus the mass of the water it displaces.",
+    "portrait": {
+      "path": "assets/images/history/jean-perrin.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Jean_Perrin_1926.jpg",
+      "creator": "Agence de presse Meurisse",
+      "license": "Public domain",
+      "alt": "Photograph of Jean Perrin in 1926",
+      "attribution": "Agence Meurisse, 1926 · Bibliothèque nationale de France"
+    }
   },
   "tatiana-ehrenfest-afanassjewa": {
     "name": "Tatiana Ehrenfest-Afanassjewa",
@@ -1883,6 +1947,14 @@
     "equation": "With $N$ balls, the average number of steps between returns to the state with every ball in the first urn is $2^N$.",
     "related": {
       "ludwig-boltzmann": "The Ehrenfests’ article examined Boltzmann’s arguments and their critics."
+    },
+    "portrait": {
+      "path": "assets/images/history/tatiana-ehrenfest-afanassjewa.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Portrait_of_Tatiana_Ehrenfest,_Mathematician_(2575986246).jpg",
+      "creator": "Unidentified photographer",
+      "license": "No known copyright restrictions",
+      "alt": "Photograph of Tatiana Ehrenfest-Afanassjewa seated in a chair",
+      "attribution": "Unidentified photographer · Smithsonian Institution (cropped)"
     }
   },
   "otto-sackur": {
@@ -2148,6 +2220,14 @@
     "equation": "At large separation, $u(r)\\approx-C/r^6$, where $C$ grows with how easily the electron clouds are distorted.",
     "related": {
       "johannes-diderik-van-der-waals": "London explained the attraction that van der Waals had assumed."
+    },
+    "portrait": {
+      "path": "assets/images/history/fritz-london.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:London,Fritz_1928_M%C3%BCnchen.jpg",
+      "creator": "GFHund",
+      "license": "CC BY 3.0",
+      "alt": "Photograph of Fritz London in Munich in 1928",
+      "attribution": "GFHund, Wikimedia Commons (resized)"
     }
   },
   "maria-goeppert-mayer": {
@@ -2213,7 +2293,15 @@
     "aliases": [
       "Maria Goeppert-Mayer",
       "Maria Mayer"
-    ]
+    ],
+    "portrait": {
+      "path": "assets/images/history/maria-goeppert-mayer.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Maria_Goeppert-Mayer_portrait.jpg",
+      "creator": "U.S. Department of Energy",
+      "license": "Public domain",
+      "alt": "Photograph of Maria Goeppert Mayer in front of a blackboard",
+      "attribution": "U.S. Department of Energy"
+    }
   },
   "leo-szilard": {
     "name": "Leo Szilard",
@@ -2265,6 +2353,14 @@
     "related": {
       "james-clerk-maxwell": "Szilard turned Maxwell’s demon into an engine that can be analyzed step by step.",
       "claude-shannon": "Szilard valued a yes-or-no answer in entropy units nineteen years before Shannon’s theory."
+    },
+    "portrait": {
+      "path": "assets/images/history/leo-szilard.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Leo_Szilard.jpg",
+      "creator": "U.S. Department of Energy",
+      "license": "Public domain",
+      "alt": "Photograph of Leo Szilard in a light suit",
+      "attribution": "U.S. Department of Energy, about 1960"
     }
   },
   "rolf-landauer": {
