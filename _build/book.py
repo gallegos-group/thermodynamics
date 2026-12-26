@@ -50,7 +50,7 @@ class Book:
                     raise ValueError(f"Invalid branch: {name} to {branch['to']}")
                 target = self.page(branch["to"], KINDS[branch["kind"]][1])
                 self.origins.setdefault(target.url, []).append(name)
-        self.people = {escape(name): self.page(key, "people").url for name, key in source["names"].items()}
+        self.people = {escape(name, quote=False): self.page(key, "people").url for name, key in source["names"].items()}
         names = "|".join(re.escape(name) for name in sorted(self.people, key=len, reverse=True))
         self.names = re.compile(rf"\$\$.*?\$\$|\$[^$]*\$|(?<![\w-])({names})(?![\w])", re.S)
         self.core = {PurePosixPath(url).stem for url in pathways[CORE]}

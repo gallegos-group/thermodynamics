@@ -25,5 +25,17 @@
     "concepts": ["from-crowding-and-attraction-to-an-equation-of-state", "corresponding-states", "when-molecules-feel-each-other", "throttling"],
     "experiments": ["two-molecules-at-a-distance", "room-and-attraction", "throttling-a-real-gas"],
     "references": ["andrews-1869", "van-der-waals-1910", "van-delft-2008", "london-1930"]
+  },
+  "can-hard-spheres-freeze": {
+    "people": ["john-kirkwood", "arianna-rosenbluth", "berni-alder", "john-desmond-bernal"],
+    "concepts": ["entropic-freezing", "carnahan-starling", "pair-distribution"],
+    "experiments": ["hard-spheres-under-pressure"],
+    "references": ["aip-hard-spheres", "metropolis-1953", "wood-jacobson-1957", "alder-wainwright-1957", "hoover-ree-1968", "pusey-1986"]
+  },
+  "the-thinnest-film": {
+    "people": ["agnes-pockels", "irving-langmuir"],
+    "concepts": ["surface-tension", "langmuir-isotherm", "bet-isotherm"],
+    "experiments": ["one-layer-or-many"],
+    "references": ["franklin-1774", "pockels-1891", "langmuir-1917", "wang-2013"]
   }
 }

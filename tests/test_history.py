@@ -63,7 +63,7 @@ class HistoricalResources(unittest.TestCase):
         directory = self.documents["people/index.html"]
         library = self.documents["references/index.html"]
         search = self.documents["search/index.html"]
-        self.assertGreaterEqual(len(self.people), 38)
+        self.assertGreaterEqual(len(self.people), 73)
         self.assertIn("timeline", directory.ids)
         for key, person in self.people.items():
             bio = self.documents[f"people/{key}.html"]
