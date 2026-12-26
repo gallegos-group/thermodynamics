@@ -1,6 +1,7 @@
 """Validate and render structured Markdown for independent learning."""
 import json
 import math
+import re
 from dataclasses import dataclass
 from html import escape
 from pathlib import PurePosixPath
@@ -16,6 +17,11 @@ FORMATS = {
 }
 LEVELS = ("foundational", "intermediate", "advanced")
 AUDIENCES = ("undergraduate", "graduate", "shared")
+
+
+NOTEBOOK = re.compile(r"(?:<p>)?\{\{notebook:(?P<id>[a-z0-9-]+)\|(?P<label>[^{}|]+)\}\}(?:</p>)?")
+NOTEBOOK_PAGES = "{{notebook-pages}}"
+MARKERS = re.compile(r"\{\{(?:notebook|experiment)[^{}]*\}\}")
 
 
 def unique_object(pairs):
@@ -78,6 +84,7 @@ class Part:
     prompt: str
     hints: tuple
     solution: str
+    reveal: str = "Show the solution"
 
 
 def parse_parts(markdown, body):
@@ -106,8 +113,10 @@ def parse_parts(markdown, body):
             parts.append(dict(id=key, title=title, prompt=content, hints=[], solution=""))
         elif not parts or parts[-1]["solution"]:
             raise ValueError(f"Unexpected disclosure heading: {heading}")
-        elif heading == "Solution":
+        elif heading == "Solution" or (heading.startswith("Solution: ") and nonempty(heading[10:])):
             parts[-1]["solution"] = content
+            if heading != "Solution":
+                parts[-1]["reveal"] = heading[10:]
         elif heading.startswith("Hint: ") and nonempty(heading[6:]):
             parts[-1]["hints"].append((heading[6:], content))
         else:
@@ -143,7 +152,7 @@ class Learning:
 
     def search_body(self, markdown):
         return (escape(self.classification + " " + " ".join(self.meta["objectives"]))
-                + markdown.render(self.intro + "\n\n" + "\n\n".join(part.prompt for part in self.parts)))
+                + markdown.render(self.intro + "\n\n" + MARKERS.sub("", "\n\n".join(part.prompt for part in self.parts))))
 
 
 def read_learning(source, markdown):
@@ -216,6 +225,19 @@ def check_form(check):
     )
 
 
+def notebook(body):
+    """Turn the notebook markers of an activity into fields that the browser remembers."""
+    body = NOTEBOOK.sub(lambda match: (
+        f'<div class="notebook" data-notebook><label for="note-{match["id"]}">{match["label"]}</label>'
+        f'<textarea id="note-{match["id"]}" disabled></textarea><p>Write this in a notebook of your own.</p></div>'), body)
+    body = re.sub(rf"(?:<p>)?{re.escape(NOTEBOOK_PAGES)}(?:</p>)?", (
+        '<div class="notebook-pages" data-notebook-pages><div></div>'
+        '<p><button type="button" class="btn primary" hidden>Save my notebook as a file</button></p></div>'), body)
+    if "data-notebook" in body:
+        body += '<script defer src="{{root}}assets/js/notebook.js"></script>'
+    return body
+
+
 def learning_body(item, markdown, knowledge, tour=None):
     meta = item.meta
     label = "Problem Library" if item.section == "problems" else "Workbooks"
@@ -246,7 +268,7 @@ def learning_body(item, markdown, knowledge, tour=None):
         if meta["format"] == "example":
             body.append(f'<h3>Worked reasoning</h3>{solution}')
         else:
-            body.append(f'<details><summary>Show the solution</summary>{solution}</details>')
+            body.append(f'<details><summary>{escape(part.reveal)}</summary>{solution}</details>')
         body.append('</section>')
         if tour and part is item.parts[0]:
             body.append(tour.invitation(item))
@@ -255,4 +277,4 @@ def learning_body(item, markdown, knowledge, tour=None):
         body.append('<script type="module" src="{{root}}assets/js/workbook.js"></script>')
     if tour:
         body.append(tour.navigation(item, knowledge.resource_link))
-    return "".join(body) + "</article>"
+    return notebook("".join(body)) + "</article>"

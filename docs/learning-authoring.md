@@ -85,3 +85,17 @@ The pathway `ai-guided-tour` in `content/pathways.json` orders the stops. A step
 A stop is a workbook that follows the pattern above, with two more conditions. Its first part asks for a guess that needs no AI, because the guide text appears right after it. Its last part has the ID `close`.
 
 Each stop needs a file with the same name in `content/guides/`. `opening.txt` there holds the rules that all stops share, and the build adds the list of parts from the workbook. The guide has four headings. `QUESTION` is one physical question. `FACTS` holds checked results, planted mistakes, and what each test cannot notice, so that the AI does not depend on its memory. `PATH` leads from the guess to the parts of the page and names the most common wrong turns. `FINISH` asks for the explanation with everything closed. Write plain text without TeX, and change a number in the guide whenever it changes in the workbook.
+
+## Activities guided by an experiment
+
+The pathway [guided-by-experiments](../content/pathways.json) consists of investigations with one shape. Follow it when you add a stop.
+
+1. **Guess.** Ask for a prediction with a reason. The reply lists guesses that sound right, without saying which one is.
+2. **Measure.** Embed one experiment with `{{experiment:id}}`. The reply says what the data show, and no more.
+3. **Explain.** Let the student try rival explanations on their own readings. A knob must have a physical meaning.
+4. **Attack.** Ask for a rival cause, a deciding test, or a prediction of something not yet measured.
+5. **Close.** Ask for an explanation with everything closed. The reply ends with the question that the next stop takes up.
+
+Titles, descriptions, and objectives must not give away the result. `### Solution: Your label` replaces the words "Show the solution". `{{notebook:id|Label}}` on its own line gives a field that the browser remembers, and `{{notebook-pages}}` shows all notes and saves them as a file. Notes never leave the browser.
+
+The instruments are defined in `assets/js/statistical/bench-models.js`. An instrument has settings, a true value, the size of its noise, ways to draw the data, and explanations with knobs. State in `source` where its numbers come from, and say so plainly if they are invented. Add the intended explanation and its rivals to `tests/bench-models.mjs`, which checks that noisy readings can tell them apart.

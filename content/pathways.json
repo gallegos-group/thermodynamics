@@ -187,6 +187,400 @@
       }
     ]
   },
+  "guided-by-experiments": {
+    "guided": true,
+    "title": "Guided by experiments",
+    "objective": "Meet thermodynamics the way it was found. Push a button, get data, and work out what the molecules must be doing. The theory comes afterward, when you need it.",
+    "prerequisites": "High school chemistry and algebra. A few steps use a derivative or a logarithm.",
+    "steps": [
+      {
+        "id": "shake",
+        "resource": "a-box-you-can-shake",
+        "prompt": "Can you trust a measurement at all? Shake boxes of all sizes and watch their results scatter.",
+        "leg": {
+          "title": "What is matter like?",
+          "text": "Five stops with solid things. You find out why large things are calm, what heat counts, and why a spring can be made of disorder."
+        },
+        "links": [
+          [
+            "The theory that explains it",
+            [
+              "counting-and-fluctuations"
+            ]
+          ],
+          [
+            "Derive it yourself",
+            [
+              "what-the-average-hides"
+            ]
+          ],
+          [
+            "If you want more",
+            [
+              "macroscopic-predictability",
+              "playing-with-probability"
+            ]
+          ]
+        ]
+      },
+      {
+        "id": "cup",
+        "resource": "hot-metal-in-cold-water",
+        "prompt": "Which holds more heat, a gram of lead or a gram of aluminum? Change the question, and the answer becomes simple.",
+        "links": [
+          [
+            "The theory that explains it",
+            [
+              "the-crystal-that-would-not-warm"
+            ]
+          ],
+          [
+            "If you want more",
+            [
+              "what-is-heat"
+            ]
+          ]
+        ]
+      },
+      {
+        "id": "packets",
+        "resource": "why-does-heat-stop",
+        "prompt": "Follow packets of energy that hop blindly, and find out what is equal at the end.",
+        "links": [
+          [
+            "The theory that explains it",
+            [
+              "energy-and-statistical-equilibrium",
+              "thermal-equilibrium-and-temperature",
+              "entropy-and-statistical-irreversibility"
+            ]
+          ],
+          [
+            "If you want more",
+            [
+              "running-backward"
+            ]
+          ]
+        ]
+      },
+      {
+        "id": "copper",
+        "resource": "copper-in-the-cold",
+        "prompt": "Use real data down to one kelvin, and break a model three times.",
+        "links": [
+          [
+            "The theory that explains it",
+            [
+              "finite-reservoir-and-canonical-ensemble",
+              "the-crystal-that-would-not-warm"
+            ]
+          ],
+          [
+            "If you want more",
+            [
+              "crystal-detective"
+            ]
+          ]
+        ]
+      },
+      {
+        "id": "rubber",
+        "resource": "pull-it-and-warm-it",
+        "prompt": "Warm a rubber band. Does it pull harder or softer?",
+        "links": [
+          [
+            "The theory that explains it",
+            [
+              "rubber-bands-and-entropy",
+              "gibbs-entropy-and-helmholtz-identity"
+            ]
+          ],
+          [
+            "If you want more",
+            [
+              "a-spring-under-suspicion"
+            ]
+          ]
+        ]
+      },
+      {
+        "id": "bulb",
+        "resource": "how-cold-is-nothing",
+        "prompt": "Seal three different gases in a bulb. They all point to the same impossible temperature.",
+        "leg": {
+          "title": "What do molecules do to each other?",
+          "text": "Three stops with gases, from molecules that live alone to a crowd at 400 bar."
+        },
+        "links": [
+          [
+            "The theory that explains it",
+            [
+              "ideal-gas",
+              "molecular-pressure"
+            ]
+          ],
+          [
+            "Derive it yourself",
+            [
+              "a-gas-law-without-a-gas"
+            ]
+          ],
+          [
+            "If you want more",
+            [
+              "speeds-of-gas-molecules"
+            ]
+          ]
+        ]
+      },
+      {
+        "id": "wire",
+        "resource": "what-a-gas-can-hold",
+        "prompt": "Heat a gas and watch its molecules begin to turn and to shake.",
+        "links": [
+          [
+            "The theory that explains it",
+            [
+              "molecular-rotation-and-vibration"
+            ]
+          ],
+          [
+            "Derive it yourself",
+            [
+              "listen-to-a-molecule-bend"
+            ]
+          ],
+          [
+            "If you want more",
+            [
+              "when-does-a-bond-start-to-vibrate"
+            ]
+          ]
+        ]
+      },
+      {
+        "id": "squeeze",
+        "resource": "squeezed-until-it-fights-back",
+        "prompt": "Squeeze methane. First it gives in, and then it fights back.",
+        "links": [
+          [
+            "The theory that explains it",
+            [
+              "from-crowding-and-attraction-to-an-equation-of-state",
+              "pairs-and-the-virial-expansion"
+            ]
+          ],
+          [
+            "Derive it yourself",
+            [
+              "when-two-molecules-meet"
+            ]
+          ],
+          [
+            "If you want more",
+            [
+              "fill-the-tank-with-methane"
+            ]
+          ]
+        ]
+      },
+      {
+        "id": "kettle",
+        "resource": "the-price-of-escape",
+        "prompt": "Measure the heat of boiling with nothing but a pressure gauge.",
+        "leg": {
+          "title": "Who leaves, who stays, who changes?",
+          "text": "Five stops with liquids, mixtures, and reactions. Energy and freedom compete in each of them."
+        },
+        "links": [
+          [
+            "The theory that explains it",
+            [
+              "why-a-fluid-splits-in-two"
+            ]
+          ],
+          [
+            "Derive it yourself",
+            [
+              "the-vapor-of-a-crystal"
+            ]
+          ],
+          [
+            "If you want more",
+            [
+              "listening-to-a-heat-of-boiling"
+            ]
+          ]
+        ]
+      },
+      {
+        "id": "mixture",
+        "resource": "two-liquids-one-vapor",
+        "prompt": "Find out from one gauge whether two liquids like each other.",
+        "links": [
+          [
+            "The theory that explains it",
+            [
+              "boiling-a-mixture",
+              "liquids-on-a-lattice"
+            ]
+          ],
+          [
+            "If you want more",
+            [
+              "one-boil-is-not-enough"
+            ]
+          ]
+        ]
+      },
+      {
+        "id": "membrane",
+        "resource": "the-pull-of-dissolved-things",
+        "prompt": "What does water count when it moves toward salt?",
+        "links": [
+          [
+            "The theory that explains it",
+            [
+              "dilute-solutions",
+              "ions-in-solution"
+            ]
+          ],
+          [
+            "Derive it yourself",
+            [
+              "why-salt-melts-ice"
+            ]
+          ],
+          [
+            "If you want more",
+            [
+              "drinking-the-sea"
+            ]
+          ]
+        ]
+      },
+      {
+        "id": "color",
+        "resource": "the-brown-gas",
+        "prompt": "Watch a reaction stop halfway, and find the two numbers that decide where.",
+        "links": [
+          [
+            "The theory that explains it",
+            [
+              "when-molecules-react",
+              "heat-and-yield-of-reactions"
+            ]
+          ],
+          [
+            "Derive it yourself",
+            [
+              "hydrogen-swaps-a-partner"
+            ]
+          ],
+          [
+            "If you want more",
+            [
+              "bread-from-air"
+            ]
+          ]
+        ]
+      },
+      {
+        "id": "blood",
+        "resource": "how-blood-lets-go",
+        "prompt": "Holding tightly is easy. How does a protein let go at the right place?",
+        "links": [
+          [
+            "The theory that explains it",
+            [
+              "sites-that-fill"
+            ]
+          ],
+          [
+            "Derive it yourself",
+            [
+              "one-place-to-rest"
+            ]
+          ],
+          [
+            "If you want more",
+            [
+              "the-breath-of-a-cell"
+            ]
+          ]
+        ]
+      },
+      {
+        "id": "pump",
+        "resource": "more-heat-than-you-paid-for",
+        "prompt": "Four units of heat for one unit of electricity. Is it a fraud?",
+        "leg": {
+          "title": "Machines, atoms, and you",
+          "text": "Test a machine, count the atoms in a mole, and then plan an experiment of your own."
+        },
+        "links": [
+          [
+            "The theory that explains it",
+            [
+              "power-and-cold",
+              "reversibility-and-entropy-balances"
+            ]
+          ],
+          [
+            "Derive it yourself",
+            [
+              "an-engine-made-of-rungs"
+            ]
+          ],
+          [
+            "If you want more",
+            [
+              "heating-a-house-honestly"
+            ]
+          ]
+        ]
+      },
+      {
+        "id": "grains",
+        "resource": "a-grain-that-never-rests",
+        "prompt": "Watch dust tremble in water, and count the molecules in a mole.",
+        "links": [
+          [
+            "The theory that explains it",
+            [
+              "diffusion-and-chemical-potential"
+            ]
+          ],
+          [
+            "If you want more",
+            [
+              "are-atoms-real"
+            ]
+          ]
+        ]
+      },
+      {
+        "id": "yours",
+        "resource": "your-own-experiment",
+        "prompt": "No instrument and no answer. Bring a question and two explanations.",
+        "links": [
+          [
+            "The theory that explains it",
+            [
+              "thinking-like-a-researcher"
+            ]
+          ],
+          [
+            "If you want more",
+            [
+              "the-sealed-samples",
+              "defend-your-model"
+            ]
+          ]
+        ]
+      }
+    ]
+  },
   "core-for-chemical-engineers": {
     "title": "A core path for chemical engineers",
     "objective": "Read the shortest route from counting to equations of state, phase and reaction equilibrium, flow processes, and separations. Articles that are not listed go deeper and can wait.",

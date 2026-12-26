@@ -6,7 +6,7 @@ import { blue, crimson, dot, gold, line, samples } from "./process-ui.js";
 const bars = (values, color, position = i => i) => ({ style: "bars", color, points: values.map((value, i) => [position(i), 100 * value]) });
 const marks = (values, color, position = i => i) => ({ style: "points", color, points: values.map((value, i) => [position(i), 100 * value]) });
 // Round tick values that cover the range from low to high.
-function ticks(low, high) {
+export function ticks(low, high) {
   const raw = (high - low) / 5, size = 10 ** Math.floor(Math.log10(raw)), step = size * [1, 2, 5, 10].find(factor => factor * size >= raw * .999);
   return Array.from({ length: Math.floor(high / step + 1e-9) - Math.ceil(low / step - 1e-9) + 1 }, (_, i) => Number(((Math.ceil(low / step - 1e-9) + i) * step).toPrecision(6)));
 }
