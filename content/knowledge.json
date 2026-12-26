@@ -1445,6 +1445,15 @@
       "theory": "cooperative-binding",
       "collection": "reactions"
     },
+    "a-chain-of-acids": {
+      "kind": "experiment",
+      "page": "lab/reactions.html",
+      "anchor": "a-chain-of-acids",
+      "title": "A chain of acids",
+      "description": "Charge an acid group alone, in a pair, and in a long chain whose neighbors repel.",
+      "theory": "weak-acid",
+      "collection": "reactions"
+    },
     "energy-carried-by-flow": {
       "kind": "concept",
       "page": "concepts/energy-carried-by-flow.html"

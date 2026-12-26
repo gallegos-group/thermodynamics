@@ -1,5 +1,5 @@
 import { range, select } from "./ui.js";
-import { bindingSites, equilibriumMixture, flameTemperature, halfFilling, reactions, reactionState } from "./reaction-models.js";
+import { acidGroups, bindingSites, equilibriumMixture, flameTemperature, halfFilling, reactions, reactionState } from "./reaction-models.js";
 import { crimson, gold, dot, line, samples } from "./process-ui.js";
 
 const shortNames = { nitrogen: "N₂", hydrogen: "H₂", ammonia: "NH₃", "carbon-monoxide": "CO", "carbon-dioxide": "CO₂", water: "H₂O", methane: "CH₄" };
@@ -85,6 +85,31 @@ export const reactionDefinitions = {
           { series: [{ style: "bars", points: here.probabilities.map((value, i) => [i, 100 * value]), color: gold }], domain: [-.5, count + .5], xTicks: here.probabilities.map((_, i) => i), yMax: 100, xLabel: "Guests on one molecule", yLabel: "Molecules (%)" }
         ],
         rows: [10, 20, 26, 40, 60, 100].map(p => [p, 100 * at(p).filled, 100 * alone(p)])
+      };
+    }
+  },
+  "a-chain-of-acids": {
+    fields: range("pH", "pH", 1, 10, 5, .1) + range("shift", "Cost of a charged neighbor (pH units)", 0, 2.5, .5, .05),
+    presets: [["Neighbors do not matter", { shift: 0 }], ["Neighbors as in glutaric acid", { shift: .48 }], ["Very close neighbors", { shift: 2 }]],
+    prompt: "All groups are the same acid with pK 4.6. Where is each one half charged: alone, in a pair, and in a long chain? Guess the order before you look.",
+    plots: [
+      ["Charged groups", "Blue is a group in an endless chain, gold a group in a pair, and dashed crimson a group alone. In this model only next neighbors notice each other."],
+      ["The pair at this pH", "The share of pairs with no charge, one charge, and two charges."]
+    ],
+    headings: ["pH", "Alone (%)", "In a pair (%)", "In a chain (%)"],
+    evaluate({ pH, shift }) {
+      const at = value => acidGroups(value - 4.6, shift), here = at(pH), grid = samples(120).map(s => 1 + 9 * s);
+      const curve = key => grid.map(value => [value, 100 * at(value)[key]]);
+      return {
+        stats: [["Alone, charged (%)", 100 * here.single], ["In a pair, charged (%)", 100 * here.pair], ["In a chain, charged (%)", 100 * here.chain],
+          ["Next to a charge in the chain, charged (%)", 100 * here.neighborCharged]],
+        note: shift === 0 ? "The groups do not notice each other. All three curves are one."
+          : "Charges avoid each other. Compare the share of charged groups in the chain with the share next to a charge.",
+        plots: [
+          { series: [line(curve("chain")), line(curve("pair"), gold), line(curve("single"), crimson, { dash: true }), dot(pH, 100 * here.chain)], domain: [1, 10], xTicks: [2, 4, 6, 8, 10], yMax: 100, xLabel: "pH", yLabel: "Charged (%)" },
+          { series: [{ style: "bars", points: here.pairStates.map((value, i) => [i, 100 * value]), color: gold }], domain: [-.5, 2.5], xTicks: [0, 1, 2], yMax: 100, xLabel: "Charges on the pair", yLabel: "Pairs (%)" }
+        ],
+        rows: [3, 4, 4.6, 5, 6, 7].map(value => [value, 100 * at(value).single, 100 * at(value).pair, 100 * at(value).chain])
       };
     }
   }

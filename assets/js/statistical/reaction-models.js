@@ -86,3 +86,16 @@ export function bindingSites(count, x, coupling = 1) {
   return { filled, probabilities: weights.map(value => value / sum), hill: (square - mean * mean) / (count * filled * (1 - filled)) };
 }
 export const halfFilling = (count, coupling) => coupling ** (-(count - 1) / 2);
+
+// Charged fractions of acid groups in water. gap is pH - pK of a single group, shift the cost in pK units of a charged neighbor.
+export function acidGroups(gap, shift) {
+  const y = 10 ** gap, w = 10 ** -shift, both = y * w, sum = 1 + 2 * y + y * both;
+  // Endless chain with interaction between neighbors only, from the larger eigenvalue of its transfer matrix.
+  const root = Math.sqrt(((1 - both) / 2) ** 2 + y), top = (1 + both) / 2 + root;
+  const chain = y * (w / 2 + (1 - (1 - both) * w / 2) / (2 * root)) / top;
+  const neighbors = both * (.5 - (1 - both) / (4 * root)) / top;
+  return {
+    single: y / (1 + y), pair: (y + y * both) / sum, pairStates: [1 / sum, 2 * y / sum, y * both / sum],
+    chain, neighborCharged: neighbors / chain
+  };
+}

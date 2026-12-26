@@ -1,4 +1,4 @@
-import { bindingSites, equilibriumMixture, flameTemperature, gasState, halfFilling, reactions, reactionState } from "../assets/js/statistical/reaction-models.js";
+import { acidGroups, bindingSites, equilibriumMixture, flameTemperature, gasState, halfFilling, reactions, reactionState } from "../assets/js/statistical/reaction-models.js";
 
 const close = (a, b, tolerance, message) => {
   if (!(Math.abs(a - b) <= tolerance)) throw new Error(`${message}: ${a} versus ${b}`);
@@ -37,5 +37,31 @@ export function runReactionChecks() {
   }
   close(bindingSites(4, halfFilling(4, 4), 4).filled, .5, 1e-12, "Half filling");
   close(bindingSites(4, halfFilling(4, 4), 4).hill, 8 / 3, 1e-9, "Hill coefficient of four coupled sites");
-  return { cases };
+
+  // Acid groups: a chain without repulsion is a set of single groups, and symmetry fixes half charge for pair and chain.
+  close(acidGroups(.7, 0).chain, acidGroups(.7, 0).single, 1e-12, "Independent acid groups");
+  for (const shift of [.48, 1, 2]) {
+    close(acidGroups(shift / 2, shift).pair, .5, 1e-12, "Half charged pair");
+    close(acidGroups(shift, shift).chain, .5, 1e-12, "Half charged chain");
+    // A ring of 14 groups, added up state by state, agrees with the endless chain.
+    for (const gap of [-.5, .3, 1.4]) {
+      let sum = 0, charges = 0, pairs = 0;
+      for (let state = 0; state < 2 ** 14; state++) {
+        let count = 0, touching = 0;
+        for (let i = 0; i < 14; i++) { const on = state >> i & 1; count += on; touching += on & state >> (i + 1) % 14; }
+        const weight = 10 ** (gap * count - shift * touching);
+        sum += weight; charges += count * weight; pairs += touching * weight;
+      }
+      const chain = acidGroups(gap, shift);
+      close(charges / sum / 14, chain.chain, .003, "Ring of acid groups");
+      close(pairs / charges, chain.neighborCharged, .006, "Charged neighbors");
+      cases += 2;
+    }
+  }
+  // Values quoted in the workbook "A chain that keeps its protons".
+  const cost = value => (value - Math.log10(4)) * Math.LN10;
+  close(cost(1.08), 1.10, .005, "Glutaric acid"); close(cost(.86), .59, .005, "Azelaic acid");
+  close(.71 / cost(1.08), .65, .005, "Distance in glutaric acid"); close(.71 / cost(.86), 1.2, .01, "Distance in azelaic acid");
+  close(acidGroups(0, .48).chain, 1 / 3, .01, "A third of the chain is charged");
+  return { cases: cases + 11 };
 }

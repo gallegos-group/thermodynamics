@@ -31,7 +31,11 @@
             "do": "Shake a box of molecules, measure the scatter yourself, and choose between three explanations. This Friday also shows how discussions work: a guess on paper comes first, every time.",
             "leave": "Two sentences: why can you drink from a glass of water without worrying about its left half?"
           },
-          "more": ["are-atoms-real", "why-large-things-are-calm", "macroscopic-fluctuation-probability"]
+          "more": [
+            "are-atoms-real",
+            "why-large-things-are-calm",
+            "macroscopic-fluctuation-probability"
+          ]
         },
         {
           "title": "Why does heat stop?",
@@ -60,7 +64,11 @@
             "do": "Let packets hop between two bodies, predict where they settle, and count the arrangements for a small case by hand. Then ask why it never runs backward.",
             "leave": "Explain to a friend why heat flows from hot to cold, without the words “wants” and “tries”."
           },
-          "more": ["running-backward", "which-way-does-the-heat-go", "macroscopic-reversal"]
+          "more": [
+            "running-backward",
+            "which-way-does-the-heat-go",
+            "macroscopic-reversal"
+          ]
         },
         {
           "title": "One weight for everything",
@@ -89,7 +97,11 @@
             "do": "Follow real measurements on copper down to 1 K. The simplest model fails, a better one works, and then that one fails too. Say each time what was missing.",
             "leave": "Which solid freezes its vibrations first when it is cooled: soft, heavy lead, or hard, light beryllium? Give the reason."
           },
-          "more": ["playing-with-probability", "the-crystal-that-would-not-warm", "how-many-states-can-you-afford"]
+          "more": [
+            "playing-with-probability",
+            "the-crystal-that-would-not-warm",
+            "how-many-states-can-you-afford"
+          ]
         },
         {
           "title": "Heat, work, and no way back",
@@ -118,13 +130,17 @@
             "do": "Play the examiner. Three machines come with big promises, and two balances decide. If you like, let an AI play the inventor.",
             "leave": "Why must an engine give heat away, even when it has no friction?"
           },
-          "more": ["what-is-heat", "the-demon-and-the-price-of-forgetting", "an-engine-made-of-rungs"]
+          "more": [
+            "what-is-heat",
+            "the-demon-and-the-price-of-forgetting",
+            "an-engine-made-of-rungs"
+          ]
         }
       ]
     },
     {
       "title": "Unit 2 — From one molecule to real fluids",
-      "text": "The method stays the same. Now you fill the sum with atoms, then with molecules, and then you let them feel each other. The first designs become possible.",
+      "text": "The method stays the same. Now you fill the sum with atoms, with acid groups on a chain, and with molecules, and then you let them feel each other. The first designs become possible.",
       "weeks": [
         {
           "title": "A gas law without a gas",
@@ -153,7 +169,44 @@
             "do": "The midterm covers weeks 1 to 4. It asks for reasons as well as numbers. To prepare, explain the twelve points under “You can explain” of the first four weeks to another person, with everything closed.",
             "leave": "Nothing. Have a good weekend."
           },
-          "more": ["which-gases-does-a-planet-keep", "the-price-of-one-more", "how-cold-is-nothing"]
+          "more": [
+            "which-gases-does-a-planet-keep",
+            "the-price-of-one-more",
+            "how-cold-is-nothing"
+          ]
+        },
+        {
+          "title": "What the price of one more can do",
+          "opening": "Last week you found the chemical potential, the price of one more particle. This week it goes to work twice. It decides when an acid lets go of a proton, and it pushes molecules through space.",
+          "explain": [
+            "Why a weak acid is a two-level unit, and what pH does to its price.",
+            "Why a charged neighbor makes the next charge harder, and what this does to a chain of thousands.",
+            "How blind walkers and one balance lead to the equation of diffusion."
+          ],
+          "decision": "A gel should stay small in the stomach (about pH 2) and swell in the intestine (about pH 7). Which p$K$ do you choose for its acid groups, and what do their neighbors do to your choice?",
+          "repair": "[[mathematics-you-will-use#logarithms|Logarithms]] and [[mathematics-you-will-use#slopes|slopes]]",
+          "tuesday": {
+            "question": "When does an acid let go of its proton?",
+            "before": "Read [[sites-that-fill#in-plain-words|the plain words]] on sites that fill. Guess: a weak acid is half charged at pH 4.6. What share is charged at pH 5.6?",
+            "class": "Write the two states of one acid group and let pH set the price. The titration curve is the two-level unit from week 3. Then put two groups side by side, list four states, and find that two equal groups show two different constants, even without repulsion.",
+            "after": "Read [[sites-that-fill]] up to “Sites that help each other”. Then compare acids, which hinder each other, with hemoglobin, whose sites help, in [[filling-sites-together]]."
+          },
+          "thursday": {
+            "question": "What pushes a molecule that goes nowhere in particular?",
+            "before": "Read [[diffusion-and-chemical-potential#in-plain-words|the plain words]] on diffusion. Guess: a cloud of ink is 1 cm wide after a day. How wide is it after four days?",
+            "class": "Count walkers who cross a line and get Fick’s law. Write a balance for a thin slice and derive the diffusion equation. Solve it twice: for a spreading drop, and for a film in which nothing changes any more. Then see that the true push is a difference in chemical potential, and test the spreading with [[a-crowd-of-walkers]].",
+            "after": "Work through [[a-drop-of-ink]], and read [[diffusion-and-chemical-potential]] up to “What really pushes a molecule?”."
+          },
+          "friday": {
+            "work": "a-chain-that-keeps-its-protons",
+            "do": "Give an acid group one neighbor, then thousands. Read the repulsion of two charges from measured acids, predict a weak polymer, and find out what your model forgot when the real chain disagrees. The hour begins with the questions that remain from the midterm.",
+            "leave": "Why does a chain of weak acids hold its protons longer than a single group?"
+          },
+          "more": [
+            "how-blood-lets-go",
+            "a-grain-that-never-rests",
+            "ions-in-solution"
+          ]
         },
         {
           "title": "Molecules that turn and shake",
@@ -179,10 +232,14 @@
           },
           "friday": {
             "work": "what-a-gas-can-hold",
-            "do": "Heat four gases on the bench, fit one step size, and find the molecule for which one step is not enough. The hour begins with the questions that remain from the midterm.",
+            "do": "Heat four gases on the bench, fit one step size, and find the molecule for which one step is not enough.",
             "leave": "What would you tell Maxwell, who could not explain the heat capacity of nitrogen?"
           },
-          "more": ["listen-to-a-molecule-bend", "argon-entropy-from-atomic-mass", "filling-the-empty-tank"]
+          "more": [
+            "listen-to-a-molecule-bend",
+            "argon-entropy-from-atomic-mass",
+            "filling-the-empty-tank"
+          ]
         },
         {
           "title": "When molecules feel each other",
@@ -211,7 +268,11 @@
             "do": "Compress methane to 400 bar, separate the two causes, and measure the size of a molecule with a pressure gauge.",
             "leave": "Does a tank of methane at 200 bar and 300 K hold more or less than the ideal law says, and why?"
           },
-          "more": ["the-last-gas", "a-world-without-attraction", "sizing-a-molecule-from-its-liquid"]
+          "more": [
+            "the-last-gas",
+            "a-world-without-attraction",
+            "sizing-a-molecule-from-its-liquid"
+          ]
         },
         {
           "title": "Equations you can design with",
@@ -240,7 +301,11 @@
             "do": "Place a bet, run eight equations against data, and explain the ranking by what each equation was told. Then try to dethrone the winner.",
             "leave": "Three questions for a salesperson who offers you a new equation of state."
           },
-          "more": ["repair-an-equation", "a-program-you-can-trust", "assembling-saft"]
+          "more": [
+            "repair-an-equation",
+            "a-program-you-can-trust",
+            "assembling-saft"
+          ]
         }
       ]
     },
@@ -275,7 +340,12 @@
             "do": "Your first full design. Choose how much propane goes into a cylinder, choose the equation that you trust with it, and sign your number.",
             "leave": "Your filling, your equation, your margin, and one thing that you would still check."
           },
-          "more": ["the-price-of-escape", "a-fluid-that-cannot-decide", "calculate-the-edge-of-a-liquid", "when-a-crack-fills-and-empties"]
+          "more": [
+            "the-price-of-escape",
+            "a-fluid-that-cannot-decide",
+            "calculate-the-edge-of-a-liquid",
+            "when-a-crack-fills-and-empties"
+          ]
         },
         {
           "title": "The right energy for the job",
@@ -301,10 +371,15 @@
           },
           "friday": {
             "exam": "Midterm 2",
-            "do": "The midterm covers weeks 5 to 9, and builds on the first four. Bring the table of processes from week 6. To prepare, explain the points under “You can explain” of weeks 5 to 9 to another person.",
+            "do": "The midterm covers weeks 5 to 10, and builds on the first four. Bring the table of processes from week 7. To prepare, explain the points under “You can explain” of weeks 5 to 10 to another person.",
             "leave": "Look at the [design projects](design-project.html) over the weekend and see which one makes you curious."
           },
-          "more": ["a-spring-under-suspicion", "rubber-bands-and-entropy", "two-ways-to-dry-a-mixture"]
+          "more": [
+            "a-spring-under-suspicion",
+            "rubber-bands-and-entropy",
+            "two-ways-to-dry-a-mixture"
+          ],
+          "project": "**Choose.** Form a group, pick one of the [design projects](design-project.html), and write down your guess with a reason. No calculation yet. You have the weekend after the midterm."
         },
         {
           "title": "Who prefers whom?",
@@ -316,11 +391,10 @@
           ],
           "decision": "Two liquids must be separated. Can distillation do it, and how would you know before you build?",
           "repair": "[[matter-and-energy-you-will-use#molecules|Molecules]] and [[mathematics-you-will-use#logarithms|logarithms]]",
-          "project": "**Choose.** Form a group, pick one of the [design projects](design-project.html), and write down your guess with a reason. No calculation yet.",
           "tuesday": {
             "question": "When do two liquids refuse to mix?",
             "before": "Read [[liquids-on-a-lattice#in-plain-words|the plain words]] on the lattice. Guess: you warm a mixture that has separated into two layers. What happens to the layers?",
-            "class": "Seat molecules at random, count unlike neighbors, and put energy against freedom in one line. Raise the dislike with [[mixing-on-a-lattice]] until the mixture splits. The common tangent from week 9 comes back.",
+            "class": "Seat molecules at random, count unlike neighbors, and put energy against freedom in one line. Raise the dislike with [[mixing-on-a-lattice]] until the mixture splits. The common tangent from week 10 comes back.",
             "after": "Read [[liquids-on-a-lattice]] up to “When do two liquids separate?”. Then try [[sorting-plastics]]."
           },
           "thursday": {
@@ -334,7 +408,12 @@
             "do": "Mix three pairs of liquids on the bench, read their feelings from a pressure gauge, and find the pair for which one number is not enough.",
             "leave": "How do you find out with one pressure gauge whether two liquids like each other?"
           },
-          "more": ["a-diagram-that-looks-right", "one-boil-is-not-enough", "local-composition-and-activity-models"]
+          "more": [
+            "a-diagram-that-looks-right",
+            "one-boil-is-not-enough",
+            "local-composition-and-activity-models"
+          ],
+          "project": "**Choose your properties.** Name the property that your design depends on most. Pick a model for it and test it against at least one measured value that it was not fitted to."
         },
         {
           "title": "Splitting a stream",
@@ -346,7 +425,6 @@
           ],
           "decision": "At which temperature and pressure do you run the drum, and which measurement would you pay for before you order the steel?",
           "repair": "[[matter-and-energy-you-will-use#balances|Balances]]",
-          "project": "**Choose your properties.** Name the property that your design depends on most. Pick a model for it and test it against at least one measured value that it was not fitted to.",
           "tuesday": {
             "question": "What comes out of the drum?",
             "before": "Read [[boiling-a-mixture#worked-example-a-flash-of-benzene-and-toluene|the worked example of a flash]]. Guess: temperature and pressure of the drum stay fixed, and the feed becomes richer. Do the two products change their compositions, their amounts, or both?",
@@ -364,7 +442,12 @@
             "do": "Your second design. Meet a client’s demands for purity and recovery with one drum, and find out what a forgotten number would have cost.",
             "leave": "Your temperature and pressure, and the sentence that you would write to the client about your margin."
           },
-          "more": ["one-number-for-two-strangers", "a-refrigerant-that-cannot-drift", "fresh-water-from-the-sea"]
+          "more": [
+            "one-number-for-two-strangers",
+            "a-refrigerant-that-cannot-drift",
+            "fresh-water-from-the-sea"
+          ],
+          "project": "**Balance a simple case by hand.** Take the ideal or the limiting case of your design and close its material and energy balances on one page."
         },
         {
           "title": "When molecules change partners",
@@ -376,7 +459,6 @@
           ],
           "decision": "Ammonia likes it cold and the catalyst likes it hot. Where do you run the reactor?",
           "repair": "[[matter-and-energy-you-will-use#moles|Moles]] and [[matter-and-energy-you-will-use#balances|balances]]",
-          "project": "**Balance a simple case by hand.** Take the ideal or the limiting case of your design and close its material and energy balances on one page.",
           "tuesday": {
             "question": "Why does a reaction stop halfway?",
             "before": "Read [[when-molecules-react#in-plain-words|the plain words]] on reactions. Look at puzzle 6 on your paper from the first week. Do you still agree with yourself?",
@@ -394,7 +476,12 @@
             "do": "Your third design. Choose the conditions of an ammonia plant, send the gas around the loop, and deal with an uninvited guest.",
             "leave": "Your temperature, your pressure, and the reason why nobody runs the reactor at 400 K."
           },
-          "more": ["the-catalyst-that-cheated", "sites-that-fill", "the-pressure-that-went-missing"]
+          "more": [
+            "the-catalyst-that-cheated",
+            "sites-that-fill",
+            "the-pressure-that-went-missing"
+          ],
+          "project": "**Compare two choices.** Do the full calculation for two versions of your design that differ in one decision. Say which is better, and in which respect."
         }
       ]
     },
@@ -412,12 +499,11 @@
           ],
           "decision": "A house needs heat in winter. Which fluid goes around your heat pump, and how warm do you make the radiators?",
           "repair": "[[matter-and-energy-you-will-use#balances|Balances]] and [[matter-and-energy-you-will-use#energy|energy]]",
-          "project": "**Compare two choices.** Do the full calculation for two versions of your design that differ in one decision. Say which is better, and in which respect.",
           "tuesday": {
             "question": "What does a molecule bring through the door?",
             "before": "Read [[energy-carried-by-flow#in-plain-words|the plain words]] on flow. Guess: an open refrigerator stands in a closed kitchen. Does the kitchen become cooler? Compare with puzzle 2 on your paper.",
             "class": "Follow a small parcel through the door and find $U+PV$. Write both balances once, then cross out terms for a valve, a pump, a turbine, and a nozzle. Read a steam table for the turbine example.",
-            "after": "Read [[energy-carried-by-flow]] and finish reading a property table with its [[energy-carried-by-flow#worked-example-a-turbine|worked example of a turbine]]."
+            "after": "Read [[energy-carried-by-flow]] and work through [[one-balance-many-machines]]."
           },
           "thursday": {
             "question": "Why boil water to move a train?",
@@ -426,71 +512,50 @@
             "after": "Read [[power-and-cold]] up to “Which molecule should do the job?”. Then try [[heating-a-house-honestly]]."
           },
           "friday": {
-            "work": "one-balance-many-machines",
-            "do": "Cross out terms, read a property table, and find which machines must create entropy. Then connect four of them into something useful. The last ten minutes belong to the projects.",
-            "leave": "A ring of four machines, with everything that crosses its boundary."
+            "clinic": "Project clinic",
+            "do": "Bring one page: your decision, your model, the test that it passed, and your two choices compared. Two groups trade pages, and each looks for the weakest assumption of the other. The TA visits every group and asks it to explain one number from molecules to machine.",
+            "leave": "The best objection that you received, and what you will do about it before Tuesday."
           },
-          "more": ["more-heat-than-you-paid-for", "numbers-from-memory", "the-last-gas"]
+          "more": [
+            "more-heat-than-you-paid-for",
+            "numbers-from-memory",
+            "a-sorbent-that-lets-go"
+          ],
+          "project": "**Meet your critic.** Finish the calculation and write the page that you trade on Friday."
         },
         {
-          "title": "What did we really lose?",
-          "opening": "Energy is conserved, so an energy balance can never show you what went wrong. Entropy can. This week you learn to find the machine that is worth repairing.",
+          "title": "Find the leak and defend your design",
+          "opening": "Energy is conserved, so an energy balance can never show you what went wrong. Entropy can. You use it once more, on your own design, and then you defend your decision. On Friday you say the whole course with everything closed.",
           "explain": [
-            "How to turn created entropy into lost work.",
-            "Why the largest flow of energy is not the largest loss.",
-            "What nature charges for a separation, and why real plants pay more."
+            "How to turn created entropy into lost work, and why the largest flow of energy is not the largest loss.",
+            "Your design, from the molecules to the decision, and what you would measure if somebody doubted it.",
+            "The road from counting to design, without notes."
           ],
-          "decision": "You have money to improve one machine in the plant. Which one?",
-          "repair": "The entropy balance of [[reversibility-and-entropy-balances#in-plain-words|week 4]]",
-          "project": "**Find your leak.** Calculate the lost work or the least work of your design and name the step that wastes the most. Bring one page on Thursday.",
+          "decision": "Yours. Defend it.",
+          "repair": "The entropy balance of [[reversibility-and-entropy-balances#in-plain-words|week 4]]. Take the [[ready-for-thermodynamics-again|second self-check]] if you want to see how far you have come",
           "tuesday": {
             "question": "Where does the work disappear?",
             "before": "Read [[lost-work-and-separation#in-plain-words|the plain words]] on lost work. Guess: an electric heater turns all of its electricity into heat. How much of the possible benefit does it waste?",
             "class": "Combine the two balances and find $T_0S_{\\rm gen}$. Audit the steam plant from last week and compare the energy bill with the entropy bill. Then price an unmixing with [[price-of-separation]].",
-            "after": "Read [[lost-work-and-separation]] and work through [[find-the-leak]]."
+            "after": "Do the same for your own design: which step wastes the most? Read [[lost-work-and-separation]] and work through [[find-the-leak]]."
           },
           "thursday": {
-            "question": "Would your design survive a critic?",
-            "before": "Bring one page: your decision, your model, the test that it passed, and the step that wastes the most.",
-            "class": "Design studio. Two groups trade pages. Each group looks for the weakest assumption of the other and proposes the measurement that would decide it. We end with the questions that came up more than once.",
-            "after": "Answer the critic in writing, in at most half a page. Changing your mind is a good answer."
-          },
-          "friday": {
-            "clinic": "Project clinic",
-            "do": "Bring your calculation. Each group gets a few minutes with the TA and explains one number from molecules to machine. The others test their own numbers: units, limits, and a second model.",
-            "leave": "A list of what still has to be done before Tuesday, with a name behind each point."
-          },
-          "more": ["a-sorbent-that-lets-go", "too-good-to-be-true", "diffusion-and-chemical-potential"]
-        },
-        {
-          "title": "Say it with everything closed",
-          "opening": "You began with coins. This week you defend a design, and then write the whole course on one page.",
-          "explain": [
-            "Your design, from the molecules to the decision.",
-            "What you would measure if somebody doubted it.",
-            "The road from counting to design, without notes."
-          ],
-          "decision": "Yours. Defend it.",
-          "repair": "Whichever [[ready-for-thermodynamics-again|second self-check]] topic still feels weak",
-          "project": "**Defend it.** Present your decision on Tuesday and answer the questions. Then hand in the final page.",
-          "tuesday": {
             "question": "Why should anybody build it?",
             "before": "Practice your presentation once with everything closed. Every member must be able to explain every step.",
             "class": "Design review. Each group presents its decision, the physical reason behind it, and the test that could have proved it wrong. The class asks the questions.",
-            "after": "Write down the best question that you heard, and how you would answer it."
-          },
-          "thursday": {
-            "question": "What do you believe now?",
-            "before": "Answer the [[before-you-begin#six-puzzles|six puzzles]] again without looking at your old paper. Then compare the two.",
-            "class": "Write the course on one page from memory: list, weigh, add, ask. Fill in what goes into the sum for a gas, a liquid, a mixture, and a reaction, and what a machine does with it. We compare pages and fill the gaps together.",
-            "after": "Work through [[a-sum-of-your-own]]. If you can unzip a molecule that you have never met, you are ready."
+            "after": "Answer the [[before-you-begin#six-puzzles|six puzzles]] again without looking at your old paper. Then compare the two."
           },
           "friday": {
-            "clinic": "Review with the TA",
-            "do": "Bring the point that you explain worst. Small groups teach each other, and the TA takes the points that nobody could explain.",
+            "clinic": "The course on one page",
+            "do": "Write the course on one page from memory: list, weigh, add, ask. Fill in what goes into the sum for a gas, a liquid, a mixture, and a reaction, and what a machine does with it. Compare pages in small groups. The TA takes the points that nobody could explain.",
             "leave": "One question that this course left open for you. It may become your first research project."
           },
-          "more": ["what-the-average-hides", "a-question-of-your-own", "near-the-critical-point"]
+          "more": [
+            "a-sum-of-your-own",
+            "a-question-of-your-own",
+            "near-the-critical-point"
+          ],
+          "project": "**Find your leak and defend it.** Name the step that wastes the most work, present your decision on Thursday, and hand in the final page."
         }
       ]
     }
