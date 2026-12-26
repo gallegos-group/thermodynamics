@@ -93,6 +93,14 @@ How much work does it take to capture carbon dioxide from air, and from the exha
 - **Do not add the exergy of heat and work as if both were energy.** Check each line with its own temperature.
 - **Chemical exergy.** A fuel at room temperature holds no thermal exergy. Its value lies in the difference in $\mu$ between its atoms and the same atoms in air.
 
+## Right for the wrong reason?
+
+**You see:** a separation plant uses five times the smallest possible work.
+
+**A rival to "it is badly designed":** it must be fast.
+
+The least work belongs to a process that takes forever. Run the same plant at half its rate and measure the work per kilogram. The part that shrinks is the price of speed. The part that stays comes from the design, for instance from heating and cooling something that did not need it.
+
 ## Test your intuition
 
 Answer each question in words before opening the reply.

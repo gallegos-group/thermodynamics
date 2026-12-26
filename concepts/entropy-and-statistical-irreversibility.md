@@ -1,4 +1,6 @@
 <!-- Entropy fluctuations and statistical irreversibility | Separate subsystem, allocation, and shell entropies and examine the statistical rarity of macroscopic reversals. -->
+**Play first.** If you film ten gas molecules, could you tell whether the film runs backward? And with a million? Write down the number at which you think you would begin to be sure. The experiment on [macroscopic reversals](#macroscopic-reversal) lets you test it.
+
 ## 4. Three entropy descriptions during energy exchange
 
 Return to two subsystems, with $n_A+n_B=n$, identical gaps and fixed total energy. For a particular energy allocation k in A,

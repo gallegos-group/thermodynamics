@@ -126,6 +126,14 @@ Here $x_i$ is a mole fraction. The square root is a guess that unlike molecules 
 
 An equation of state gives more than volume. It contains the energy, the entropy, and the tendency of molecules to escape. The next article extracts them.
 
+## Right for the wrong reason?
+
+**You see:** Peng–Robinson gives good vapor pressures for hydrocarbons.
+
+**A rival to "it is a good theory":** the function $\alpha(T)$ was fitted to vapor pressures, so it had to.
+
+Check something that was not fitted. The density of the liquid, the heat capacity, and the speed of sound were not used. They are noticeably worse. This does not make the equation useless. It tells you which questions to ask it.
+
 ## Test your intuition
 
 Answer each question in words before opening the reply.

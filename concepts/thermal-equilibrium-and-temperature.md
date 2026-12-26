@@ -1,4 +1,6 @@
 <!-- Thermal equilibrium and temperature | Use entropy slopes to predict energy transfer, develop temperature, and examine stability and population inversion. -->
+**Play first.** A small cup of boiling water touches a swimming pool of cold water. The pool contains far more energy. Which way does the energy flow, and *why* does it not flow from more to less? Write your reason down. Then open [thermal contact](#thermal-contact) and look at the two slopes. The rest of the article turns that picture into the definition of temperature.
+
 ## 6. Energy exchange is governed by an entropy slope
 
 Let the total energy be fixed, with $E_B=E-E_A$. At fixed other external constraints,

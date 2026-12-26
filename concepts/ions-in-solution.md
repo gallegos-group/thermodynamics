@@ -93,6 +93,14 @@ Clay particles in a river carry negative charge and repel each other. In fresh w
 
 The limiting law is exact at very low concentration. In practice it is good up to about $0.01\,\mathrm{mol/L}$ for singly charged ions. Above $0.1\,\mathrm{mol/L}$ activity coefficients level off and rise again, because ions have size and hold on to water molecules. Engineering models such as Pitzer's equations or electrolyte NRTL add fitted short-range terms to the Debye–Hückel term. They follow the familiar pattern: a derived core and an empirical correction.
 
+## Right for the wrong reason?
+
+**You see:** adding salt lowers the activity coefficient of the ions, in agreement with Debye and Hückel.
+
+**A rival:** some of the ions have paired up, so there are fewer of them.
+
+Both lower the activity. Compare salts of the same charge type at high dilution. The cloud of charge depends only on the charges and the concentration, so all such salts must fall on one curve. Pairs depend on which ions they are. At high dilution they fall together. For ions with two or three charges, or in solvents less polar than water, the pairs are real, and you need both ideas.
+
 ## Test your intuition
 
 Answer each question in words before opening the reply.

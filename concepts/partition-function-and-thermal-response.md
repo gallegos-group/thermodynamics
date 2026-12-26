@@ -1,4 +1,6 @@
 <!-- Partition functions and thermal response | Derive mean energy, variance, and heat capacity from the partition function and locate the Schottky peak. -->
+**Play first.** Heat a crowd of two-state units from very cold to very hot. Sketch how much energy each additional kelvin takes. Does it take more and more, always the same, or something else? Look at the [Schottky peak](../lab/schottky-peak.html) before you read. Explain to yourself why a very hot crowd accepts almost nothing. This one curve will identify molecules, crystals, and [sealed samples](thinking-like-a-researcher.html#a-sealed-box).
+
 ## 14. Extracting properties from Z: mean and fluctuations
 
 Knowing all microscopic probabilities would seem to contradict our original goal of describing matter without resolving every configuration. Can we obtain collective properties directly from Z? Define internal energy $U=\langle E\rangle=\sum_i p_i E_i$. At fixed spectrum and constraints, assuming derivatives and sums can be interchanged,

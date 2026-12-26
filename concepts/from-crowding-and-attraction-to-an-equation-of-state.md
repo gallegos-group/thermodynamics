@@ -149,6 +149,14 @@ Below $T_c$ the equation has a range of densities in which squeezing lowers the 
 
 You already know the answer from boiling water. Working out exactly when it happens and what each part contains is the subject of phase equilibrium. First we will make the equation of state good enough to use.
 
+## Right for the wrong reason?
+
+**You see:** the van der Waals equation predicts a liquid, a vapor, and a critical point.
+
+**A rival:** if it describes all this, its picture of the molecules must be right.
+
+Fit $a$ and $b$ to the critical point of argon, and then ask for $Z_c$. The equation says $0.375$, and argon says $0.29$. Next, ask for the density of the liquid, which is also poor. The picture has the right *ideas*, crowding and attraction. The formula $V-Nb$ for crowding is wrong for a dense fluid, and [hard spheres](hard-spheres-the-skeleton-of-liquids.html) show it directly.
+
 ## Test your intuition
 
 Answer each question in words before opening the reply.

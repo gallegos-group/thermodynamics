@@ -69,6 +69,14 @@ A refinery uses cubic equations for good reasons. Its molecules are simple, the 
 
 We began this part with a fluid that could not stay uniform. We now have a model that says how its liquid is packed, held together, connected, and bonded. All of this was for one kind of molecule. Chemical engineers separate and react mixtures. The next part asks what changes when different molecules share the same liquid.
 
+## Right for the wrong reason?
+
+**You see:** SAFT with three constants fits a vapor-pressure curve very well.
+
+**A rival:** three constants fit almost any smooth curve.
+
+This rival is serious. So do not judge the fit. Judge what follows without a new constant. Plot the constants for a family of molecules. In a true picture the number of segments grows evenly with the number of carbon atoms, and the energy per segment levels off. Then predict the next member of the family before you look at its data.
+
 ## Test your intuition
 
 Answer each question in words before opening the reply.

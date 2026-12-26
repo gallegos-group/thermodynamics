@@ -64,6 +64,14 @@ For human hemoglobin [the half-filling pressure is about $26\,\mathrm{mmHg}$ and
 
 If every site helps its neighbors on a whole surface, the guests condense at once at a certain pressure. The filled fraction jumps. This is the [splitting of a fluid](why-a-fluid-splits-in-two.html) again, in two dimensions. A small team gives a steep curve, and an infinite team gives a phase transition.
 
+## Right for the wrong reason?
+
+**You see:** a loading curve rises and levels off, and the Langmuir equation fits.
+
+**A rival:** there are two kinds of sites, or the molecules repel each other, or the pores are simply full.
+
+Many pictures level off. A single isotherm is a weak test. Measure at several temperatures and calculate the heat of adsorption at each loading. For equal and independent sites it is constant. For two kinds of sites it falls, because the best sites fill first. For molecules that attract each other it rises.
+
 ## Test your intuition
 
 Answer each question in words before opening the reply.

@@ -54,6 +54,14 @@ They are not derived in the sense of the previous part. The idea of a local comp
 
 They remain extremely useful. A good correlation with data near your conditions beats an elegant theory without data. Know what you are using: Wilson, NRTL, and UNIQUAC *interpolate* measurements. UNIFAC *transfers* measurements from other molecules. SAFT *models* the fluid and needs fewer mixture data, but must be fitted as well.
 
+## Right for the wrong reason?
+
+**You see:** the Wilson and NRTL models fit the same activity coefficients equally well.
+
+**A rival to "the local compositions are real":** each has two or three flexible constants.
+
+If the constants described real neighborhoods, then both models should give the same neighborhoods. Often they do not. The data for the vapor cannot decide, because many neighborhoods give the same free energy. Scattering experiments and simulations look at neighbors directly. Use the models as good curves with a physical shape, and not as photographs.
+
 ## Test your intuition
 
 Answer each question in words before opening the reply.

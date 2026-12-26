@@ -84,6 +84,14 @@ The effect was found in early computer simulations and later seen in the laborat
 
 A hard-sphere fluid never splits into liquid and vapor. Its pressure always rises with density. Splitting needs attraction. The next step puts it back without destroying what we have gained.
 
+## Right for the wrong reason?
+
+**You see:** hard spheres become a crystal when they are squeezed enough.
+
+**A rival:** the spheres must attract each other a little.
+
+It is a natural thought, since ordered things look as if they had been pulled into place. In a computer there is no attraction unless you program it, and the crystal still forms. Order gives each sphere more room to rattle, and this gain is larger than the loss of random places. Where you expect a force, look for entropy first.
+
 ## Test your intuition
 
 Answer each question in words before opening the reply.

@@ -73,6 +73,14 @@ $$
 
 For salts the ideal law fails much earlier. Ions feel each other over long distances. That is the next article.
 
+## Right for the wrong reason?
+
+**You see:** the freezing point falls in proportion to the number of dissolved particles.
+
+**A rival:** the solute attracts the water and holds it back.
+
+Then sugar, urea, and alcohol should differ, because they hold water with different strength. At equal numbers they agree in the dilute limit. Counting explains this, and holding does not. The rival returns at higher concentration, where the substances do begin to differ. The deviation is where the attraction can be seen.
+
 ## Test your intuition
 
 Answer each question in words before opening the reply.

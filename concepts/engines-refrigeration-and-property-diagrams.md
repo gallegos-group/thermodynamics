@@ -1,4 +1,6 @@
 <!-- Engines, refrigeration, and property diagrams | Analyze Otto and Carnot cycles, cooling performance, the classical second law, and coordinated state diagrams. -->
+**Play first.** Can you build an engine whose working substance is a set of tiny switches? You may heat them, cool them, and stretch or shrink the step between their two positions. Plan four strokes on paper. Then run the [two-level engine](#two-level-otto-cycle), and find settings where it gives work and settings where it swallows it.
+
 ## 12. A microscopic heat engine: the two-level Otto cycle
 
 Consider a cyclic working substance of $N$ independent two-state units whose gap can be controlled externally. It exchanges heat with two reservoirs, $T_H>T_C>0$, at fixed gaps $\epsilon_H>\epsilon_C>0$ respectively. Thermal strokes completely equilibrate the units; adiabatic strokes preserve their populations. Define

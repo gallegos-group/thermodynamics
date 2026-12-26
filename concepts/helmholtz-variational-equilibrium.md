@@ -1,4 +1,6 @@
 <!-- Helmholtz free energy and variational equilibrium | Derive the canonical variational principle and its sign qualifications from relative entropy. -->
+**Play first.** A ball in a valley wants low energy. A gas wants many states. A molecule in contact with a warm room wants both. Guess what happens to the balance when the room becomes warmer, then move the point in the [free-energy landscape](#free-energy-landscape). The lowest place of the curve is where nature will be found.
+
 ## 5. Why Helmholtz free energy governs equilibrium
 
 For a fixed Hamiltonian in contact with a reservoir at fixed finite inverse temperature $\beta$, the canonical distribution is $q_i=e^{-\beta E_i}/Z$. For an arbitrary normalized trial distribution $p$, define

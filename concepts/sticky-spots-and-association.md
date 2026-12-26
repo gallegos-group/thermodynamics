@@ -86,6 +86,14 @@ Return to the [experiment of the previous article](../lab/liquid-state.html#buil
 
 One spot holds one bond in this theory, and closed rings of bonds are ignored. It also does not know that a second bond may form more easily after the first. Water's density maximum depends on the direction of its bonds in space, and a theory without directions does not predict it well.
 
+## Right for the wrong reason?
+
+**You see:** a model with sticky spots describes the high boiling point of methanol.
+
+**A rival:** methanol simply attracts more strongly in all directions.
+
+Both can be fitted to the boiling point. They differ in the entropy. Partners on a sticky spot must be in one direction, and this costs freedom. So methanol has a larger entropy of vaporization than a round molecule with the same boiling point. Infrared light gives a second test. A free O–H group and a bonded one absorb at different frequencies, and you can count them.
+
 ## Test your intuition
 
 Answer each question in words before opening the reply.

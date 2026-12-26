@@ -94,6 +94,14 @@ Multiply by $T$ and use the Maxwell relation $(\partial S/\partial V)_T=(\partia
 
 We can move a molecular free energy to the variables of an experiment. We can also replace an entropy that cannot be measured with a volume that can. For a mixture the most useful form is $G(T,P,N_1,N_2,\dots)$. The next question is what $\mu_i$ means when several kinds of molecules share one phase.
 
+## Right for the wrong reason?
+
+**You see:** a process runs by itself, and $G$ falls.
+
+**A rival:** systems like to have low energy.
+
+Ice that melts in your hand and salts that cool the water in which they dissolve gain energy. What falls is $G$, and only because the pressure and temperature are held. Put the same system into a closed and insulated box. $G$ is no longer the judge there, and you must ask for the total entropy. The likes of a system are really the freedom of the whole world.
+
 ## Test your intuition
 
 Answer each question in words before opening the reply.

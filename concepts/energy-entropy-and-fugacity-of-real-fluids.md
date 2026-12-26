@@ -166,6 +166,14 @@ The path from the ideal gas to a real fluid used one method throughout. Score th
 
 One question has appeared three times without an answer. Below the critical temperature, squeezing a uniform fluid would lower its pressure. The cubic equation offers two volumes. And a door between a dense fluid and a thin one would balance when their fugacities match. All three describe the same event. A substance can split into two parts, liquid and vapor, that coexist. That is where phase equilibrium begins.
 
+## Right for the wrong reason?
+
+**You see:** a gas cools when it passes through a valve.
+
+**A rival:** it cools because it expands, and expanding gases always cool.
+
+That is true if the gas does work on something. Behind a valve it does not. Test it with an ideal gas, or with helium at room temperature. Helium becomes slightly *warmer*. So expansion alone is not the cause. The molecules cool because they climb out of their attraction, and in helium at room temperature crowding matters more.
+
 ## Test your intuition
 
 Answer each question in words before opening the reply.

@@ -115,6 +115,14 @@ Every one of these flows creates entropy, at the rate of flow times driving forc
 - **More than two species.** Then a gradient of one can drag another uphill even in an ideal gas.
 - **Diffusion or flow?** In a real room the perfume travels mostly with drafts. In still air the first meter would take many hours.
 
+## Right for the wrong reason?
+
+**You see:** a drop of ink spreads through a glass of water.
+
+**A rival:** the water is flowing.
+
+In a glass on a table, it usually is. Differences in temperature of a tenth of a degree move water faster than diffusion does. Test the law of time. Under diffusion, twice the distance takes four times as long. Under flow, it takes about twice as long. Then stop the flow with a gel and compare. Many classroom demonstrations of diffusion show convection.
+
 ## Test your intuition
 
 Answer each question in words before opening the reply.

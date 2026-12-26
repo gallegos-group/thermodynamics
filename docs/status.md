@@ -30,10 +30,11 @@ The owner accepted the S001 local foundation checkpoint on December 3, 2026. The
 | C005-I | Adds Part VII, flow, power, and separation: open-system balances, property tables, power and refrigeration cycles, liquefaction, exergy, and the least work of separation. Adds three articles, five experiments, four activities, a pathway, and a numerical suite. Embedded property tables were evaluated with CoolProp. Verified locally. Awaiting the owner's review. Not published. |
 | C005-J | Adds Part VIII, beyond uniform averages: diffusion, interfaces, nucleation, and the critical point. Adds three articles, six experiments, four activities, a pathway, and a numerical suite. Verified locally. Awaiting the owner's review. Not published. |
 | C005-K | Adds five workbooks and five thought experiments for Parts II to VI, and a core pathway of 22 articles for undergraduate chemical engineers. Verified locally. Awaiting the owner's review. Not published. |
+| C005-L | Turns the book toward guess, predict, look, build, and attack. Adds a research guide, a probability playground, and four side trails (crystals, rubber, information, light) with eight experiments, six activities, two pathways, and a numerical suite. Adds "Play first" openings to 14 Part I articles and "Right for the wrong reason?" sections to 31 later articles. Copper data come from NSRDS-NBS 18. Verified locally. Awaiting the owner's review. Not published. |
 
 ## Future work
 
 - A bounded R003 shared accessibility and fallback package is the next candidate. Verify control units and stable readouts with assistive technology, inspect playback on narrow screens, and pilot static predictions in selected labs.
 - R005 navigation and experience remains a future package.
-- C005-F to C005-K need the owner's scientific review. After that, candidates are photographs or drawings for the articles, more practice for `attraction-as-a-perturbation`, and transport of heat and momentum.
+- C005-F to C005-L need the owner's scientific review. After that, candidates are photographs or drawings for the articles, more practice for `attraction-as-a-perturbation`, and transport of heat and momentum.
 - Benchmark heading-anchor maintenance, search payload, registry growth and experiment loading when there is measurable friction.

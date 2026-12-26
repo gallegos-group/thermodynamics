@@ -101,6 +101,14 @@ What is the least work needed to separate one mole of air into nitrogen and oxyg
 
 Each species in a mixture carries its own chemical potential. The mixing entropy lowers all of them. What remains is energy: who prefers whom as a neighbor?
 
+## Right for the wrong reason?
+
+**You see:** ethanol and water mixed have less volume than before.
+
+**A rival:** small water molecules slip into the holes between large ethanol molecules.
+
+This picture is popular, and it may be part of the truth. But steel balls and sand also do this, and nobody would call it chemistry. Look at the heat. Mixing also releases heat, which filled holes do not explain. Look at the partial volume of a little ethanol in much water, which is smaller than its volume in pure ethanol. New bonds and a new arrangement of the water are needed too.
+
 ## Test your intuition
 
 Answer each question in words before opening the reply.

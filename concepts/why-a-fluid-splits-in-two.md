@@ -153,6 +153,14 @@ Between the two lies a range in which the uniform fluid resists small disturbanc
 
 The last item is the way forward. A better theory of phase equilibrium needs a better theory of liquids. The next step is to stop asking how many neighbors a molecule has on average and to look at where they are.
 
+## Right for the wrong reason?
+
+**You see:** the logarithm of a vapor pressure is nearly a straight line against $1/T$.
+
+**A rival to "the heat of vaporization is constant":** two errors cancel.
+
+The heat of vaporization falls as you approach the critical point. The volume and $Z$ of the vapor fall too. The slope contains the *ratio* $\Delta H/\Delta Z$, which changes little. So a straight line does not prove that $\Delta H$ is constant. Measure the heat directly, and you will see it fall to zero at the critical point.
+
 ## Test your intuition
 
 Answer each question in words before opening the reply.

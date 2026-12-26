@@ -79,6 +79,14 @@ Fritz Haber showed that this works. The award speech for his Nobel Prize mention
 - **Other reactions.** Atoms may have more choices than we wrote down. Every possible reaction adds its own balance.
 - **Liquids and real gases.** Replace the pressures with fugacities, or with the activities $\gamma_ix_i$ of a [liquid mixture](mixtures-and-the-phase-rule.html). The balance itself does not change.
 
+## Right for the wrong reason?
+
+**You see:** no more product forms.
+
+**A rival to "it is at equilibrium":** the reaction is only very slow, or the catalyst has died.
+
+Come from the other side. Start with pure product. If both runs end at the same composition, it is equilibrium. If they stop at different compositions, they were stuck. You can also add fresh catalyst. It may change the time but never the balance.
+
 ## Test your intuition
 
 Answer each question in words before opening the reply.

@@ -84,6 +84,14 @@ Every kilogram of hydrogen made in this way brings at least $5.5\,\mathrm{kg}$ o
 - **Temperature dependence of $\Delta H$.** It changes slowly, by the difference of heat capacities. Over a few hundred kelvins a constant value is often good enough.
 - **More than one reaction.** Real mixtures choose among many products. One can also let a computer search for the lowest total Gibbs energy with fixed numbers of atoms, without writing any reactions.
 
+## Right for the wrong reason?
+
+**You see:** the yield of an exothermic reaction *rises* when you heat the reactor.
+
+**A rival to "the theory is wrong":** you were not at equilibrium.
+
+When it is cold, the reaction is limited by speed, and heat helps. When it is hot, it is limited by balance, and heat hurts. The yield has a peak between the two. Double the time in the reactor. On the cold side the yield grows, and on the hot side it does not.
+
 ## Test your intuition
 
 Answer each question in words before opening the reply.

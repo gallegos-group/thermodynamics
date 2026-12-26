@@ -1,4 +1,6 @@
 <!-- Finite reservoirs and the canonical ensemble | Count the environment, derive canonical weights, and compare exact predictions with Metropolis sampling. -->
+**Play first.** One small unit touches a huge bath. Every arrangement of the whole is equally likely. So is the unit equally likely to have low and high energy? Guess the shape of the answer, then let the bath grow in the [first experiment](#finite-environment). You may recognize the shape from [Playing with probability](playing-with-probability.html#why-an-exponential).
+
 ## 9. Making one system progressively larger
 
 Return to a system A exchanging energy with B. We may wish to study A without describing all of B. If A stays fixed and B grows, an energy exchange substantial for A can be negligible relative to B. A thermal reservoir is an environment whose inverse temperature changes negligibly over the relevant system energy exchanges. Weak coupling is essential to treating energy as additive. Merely being large is not enough near singular points or if the system's exchange range grows too rapidly.

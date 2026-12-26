@@ -1,4 +1,6 @@
 <!-- Logarithmic multiplicity and entropy | Develop entropy from the additivity of logarithmic multiplicity and compare exact and limiting shell counts. -->
+**Play first.** You double a system. What happens to the number of arrangements, and what happens to its logarithm? Guess, then add units one by one in the [first experiment](#logarithmic-multiplicity). If you want to see how entropy measures freedom before you meet the formulas, spend ten minutes [bending a distribution](playing-with-probability.html#bend-it).
+
 ## 1. A more useful measure of multiplicity
 
 We began with coins to understand why a macroscopic description can be predictable despite microscopic uncertainty. Then we gave the states physical energies, constrained the energy, and allowed two systems to exchange excitations. We found that the probability of an energy allocation in two weakly coupled isolated systems is

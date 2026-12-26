@@ -118,6 +118,14 @@ The drops on ions became Wilson's great discovery. A fast particle leaves a trai
 - **Surface active molecules.** Soap prefers the edge, lowers $\gamma$, and makes foams possible. Agnes Pockels measured this at home in Germany with a trough of her own design. Lord Rayleigh [sent her letter to *Nature*, which printed it in 1891](https://www.sciencehistory.org/stories/distillations-pod/agnes-pockels-and-the-kitchen-sink-myth/). Laboratories still use such troughs.
 - **Tension is a free energy.** It includes entropy, falls on heating, and is not simply the energy of missing bonds.
 
+## Right for the wrong reason?
+
+**You see:** water in a clean bottle cools well below zero and stays liquid.
+
+**A rival:** it contains something dissolved that lowers the freezing point.
+
+Drop in a tiny crystal of ice. Water with an equilibrium freezing point below that temperature would melt the crystal. Supercooled water freezes around it at once, and warms up to zero. The first is a matter of balance, and the second is a matter of a barrier.
+
 ## Test your intuition
 
 Answer each question in words before opening the reply.

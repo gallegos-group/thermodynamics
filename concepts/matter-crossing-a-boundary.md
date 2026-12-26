@@ -243,6 +243,14 @@ One result deserves a second look. A place that holds one atom at most is a two-
 
 First we must face the assumption that has carried us since the first two-state unit. Every particle so far ignored every other particle. Real molecules attract and repel, and that is what separates an ideal gas from a real one.
 
+## Right for the wrong reason?
+
+**You see:** the number of molecules in a small window fluctuates, and the relative fluctuation is $1/\sqrt N$.
+
+**A rival:** the detector is noisy, and any noise shrinks when you average.
+
+Change the gas instead of the detector. Real noise of the detector does not know about attraction. The counts do. If you bring the gas near its critical point at the same average density, the fluctuations of the molecules grow enormously, and the noise of the detector stays the same.
+
 ## Test your intuition
 
 Answer each question in words before opening the reply.

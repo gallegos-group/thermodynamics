@@ -129,6 +129,14 @@ Steam at $100\,\mathrm{bar}$ and $500\,^\circ\mathrm C$ has $h=3375\,\mathrm{kJ/
 - **Which temperature in $\dot Q/T$?** The one at the boundary where the heat crosses. Choose a larger box and the creation of entropy between machine and surroundings moves inside.
 - **Equilibrium inside.** We assign $T$, $P$, and $h$ to a moving fluid. This assumes that molecules collide often enough to share their energy locally. In shock waves or very thin gases it fails.
 
+## Right for the wrong reason?
+
+**You see:** a tank becomes hot when a gas flows in from a pipe.
+
+**A rival:** friction at the valve heats the gas.
+
+Friction moves energy around and brings none in. Choose an ideal gas and compare two valves, one narrow and one wide. The final temperature of an insulated tank is the same, $\gamma T$ if the tank began empty. It does not depend on the valve at all. The heat came from the work with which the gas behind pushed the gas in front.
+
 ## Test your intuition
 
 Answer each question in words before opening the reply.

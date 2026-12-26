@@ -1,4 +1,6 @@
 <!-- Maximum entropy and conjugate variables | Find the probability distribution that maximizes entropy at specified mean energy, and interpret the multiplier. -->
+**Play first.** If you have not done it yet, find the answer of this article with your hands first. [Bend a distribution](playing-with-probability.html#bend-it) with a known average and look at the shape on top of the entropy hill. Then come back. Here we prove that the shape is always there, that it is the only one, and what its steepness means.
+
 ## 1. From incomplete information to maximum entropy
 
 We previously [derived the canonical distribution](finite-reservoir-and-canonical-ensemble.html#11-the-canonical-distribution-and-partition-function) by embedding a system in a much larger isolated composite system. Can we recover the same distribution from a different question: given a specified mean energy, which statistical description is consistent with our knowledge without assigning additional unsupported constraints?

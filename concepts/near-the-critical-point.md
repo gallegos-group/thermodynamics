@@ -88,6 +88,14 @@ We began with units that had two levels. We counted arrangements and found entro
 
 If you can ask these three questions about a new material, a new process, or a new climate, you do not have to remember this book.
 
+## Right for the wrong reason?
+
+**You see:** the density gap closes as $(T_c-T)^{0.35}$ over the range that you measured.
+
+**A rival:** the exponent is $1/2$, as average theories say, and you were too far from the critical point.
+
+The fit also depends on the value of $T_c$, which you do not know exactly. A small error in $T_c$ changes the exponent. So plot the *local* slope, and see how it changes as you come closer. If the average theory were right, the slope would rise toward $0.5$. In real fluids it goes to about $0.33$. A power law over a short range is never proof of an exponent.
+
 ## Test your intuition
 
 Answer each question in words before opening the reply.

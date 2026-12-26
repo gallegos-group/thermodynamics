@@ -90,6 +90,14 @@ Compress air to $200\,\mathrm{bar}$ at $300\,\mathrm K$. Reference data give $y=
 - **Ideal cycles are maps.** Friction, pressure drops, and temperature differences in exchangers all cost extra.
 - **Cooling water has a temperature too.** The river sets $T_{\rm cold}$. On a hot day a power plant delivers less.
 
+## Right for the wrong reason?
+
+**You see:** a heat pump delivers three units of heat for one unit of electricity.
+
+**A rival:** the meter is wrong, since nothing can have an efficiency of $300\%$.
+
+Measure the third flow. The outdoor air leaves colder than it came. The heat that is missing there is the heat that you gained. When a number looks impossible, look for a flow that nobody has counted before you doubt either the law or the meter.
+
 ## Test your intuition
 
 Answer each question in words before opening the reply.

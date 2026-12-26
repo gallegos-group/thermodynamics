@@ -82,6 +82,14 @@ Water is less volatile by a factor of $2.3$. But a little water in much ethanol 
 
 When should you trust Raoult's law? Compare the neighbors. Benzene and toluene, or hexane and heptane, are nearly ideal. Alcohol and hydrocarbon are not. A molecule that breaks hydrogen bonds to enter the mixture will be unhappy there, and its activity coefficient will be well above one. Acetone and chloroform are the opposite. Neither pure liquid has hydrogen bonds, but together they form some. Their activity coefficients are below one, and the azeotrope boils at a higher temperature than either liquid.
 
+## Right for the wrong reason?
+
+**You see:** a distillation gets stuck at one composition.
+
+**A rival:** the column is too short.
+
+Both give an incomplete separation. Add stages. A short column improves, and an azeotrope does not. Or change the pressure. The composition of an azeotrope moves, since it depends on the ratio of two vapor pressures. That is also the trick by which engineers get past it.
+
 ## Test your intuition
 
 Answer each question in words before opening the reply.

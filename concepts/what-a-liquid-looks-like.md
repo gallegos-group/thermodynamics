@@ -108,6 +108,14 @@ A water molecule has about [four nearest neighbors](https://pmc.ncbi.nlm.nih.gov
 
 We can measure or simulate $g(r)$. We would like to predict it. The last point suggests a plan: first solve the liquid of hard spheres, and then add the attraction to it.
 
+## Right for the wrong reason?
+
+**You see:** the first peak of $g(r)$ is high.
+
+**A rival:** the molecules attract each other strongly.
+
+Hard spheres have no attraction at all, and they show the same peak. In a dense crowd you stand close to somebody because there is no other place. Change the temperature at the *same density*. If the peak hardly changes, it comes from crowding. In a dilute gas it does change, because there it is $e^{-u/kT}$ and nothing else.
+
 ## Test your intuition
 
 Answer each question in words before opening the reply.

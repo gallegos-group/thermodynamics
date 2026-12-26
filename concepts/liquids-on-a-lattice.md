@@ -87,6 +87,14 @@ The cost of unlike contacts can be estimated from the pure liquids. The energy o
 - **Hydrogen bonds.** Unlike partners may attract more than either like pair. Then $\chi<0$, and the geometric mean rule fails. Acetone and chloroform are the classic pair.
 - **Compressibility.** Some solutions separate when *heated*, because the free volumes of solvent and polymer differ. A full lattice cannot show this. SAFT can.
 
+## Right for the wrong reason?
+
+**You see:** two liquids mix completely when they are heated.
+
+**A rival to "entropy wins":** hot molecules move faster and stir better.
+
+Stirring changes the speed and not the final state. Wait longer at the low temperature. If they still do not mix, it was not a matter of speed. Better still, look for pairs that *separate* when heated, such as some polymers in water. The simple lattice with a fixed $\chi$ cannot do this. Such a system tells you that $\chi$ itself contains entropy.
+
 ## Test your intuition
 
 Answer each question in words before opening the reply.

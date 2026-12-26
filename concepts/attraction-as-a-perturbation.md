@@ -80,6 +80,14 @@ $$
 
 It describes argon and methane, which are nearly round. Most chemicals are not round. The next article joins the spheres into chains.
 
+## Right for the wrong reason?
+
+**You see:** hard spheres plus an average attraction reproduce the pressure of a liquid.
+
+**A rival:** the structure does not matter, and any smooth background would do.
+
+Lower the density. At high density all neighborhoods are alike, and the average is good. In a thin gas the few molecules that are close to each other matter most, and the simple average fails there. A theory that is good for a liquid and poor for a gas tells you that it lives from crowding.
+
 ## Test your intuition
 
 Answer each question in words before opening the reply.
