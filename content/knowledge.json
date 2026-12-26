@@ -1444,6 +1444,126 @@
       "description": "Let binding sites help each other and compare the delivery of oxygen.",
       "theory": "cooperative-binding",
       "collection": "reactions"
+    },
+    "energy-carried-by-flow": {
+      "kind": "concept",
+      "page": "concepts/energy-carried-by-flow.html"
+    },
+    "flow-energy-balance": {
+      "kind": "concept",
+      "page": "concepts/energy-carried-by-flow.html",
+      "anchor": "two-balances-for-every-machine",
+      "title": "Balances for flowing matter",
+      "description": "Follow energy and entropy through a machine in steady flow."
+    },
+    "nozzle-flow": {
+      "kind": "concept",
+      "page": "concepts/energy-carried-by-flow.html",
+      "anchor": "speed-from-disorder-the-nozzle",
+      "title": "Nozzles and choked flow",
+      "description": "Turn random molecular motion into directed speed."
+    },
+    "compression-work": {
+      "kind": "concept",
+      "page": "concepts/energy-carried-by-flow.html",
+      "anchor": "squeezing-a-gas",
+      "title": "Work of compression",
+      "description": "Explain why cooling between stages saves work."
+    },
+    "steam-tables": {
+      "kind": "concept",
+      "page": "concepts/energy-carried-by-flow.html",
+      "anchor": "reading-a-property-table",
+      "title": "Property tables",
+      "description": "Read and check a table of enthalpy and entropy."
+    },
+    "power-and-cold": {
+      "kind": "concept",
+      "page": "concepts/power-and-cold.html"
+    },
+    "rankine-cycle": {
+      "kind": "concept",
+      "page": "concepts/power-and-cold.html",
+      "anchor": "the-steam-cycle",
+      "title": "Steam power cycle",
+      "description": "Explain the efficiency of a steam plant by the average temperature of heating."
+    },
+    "vapor-compression": {
+      "kind": "concept",
+      "page": "concepts/power-and-cold.html",
+      "anchor": "pumping-heat-uphill",
+      "title": "Refrigerators and heat pumps",
+      "description": "Lift heat with a fluid that evaporates and condenses."
+    },
+    "gas-liquefaction": {
+      "kind": "concept",
+      "page": "concepts/power-and-cold.html",
+      "anchor": "cold-enough-to-liquefy-air",
+      "title": "Liquefaction of gases",
+      "description": "Use molecular attraction to liquefy air."
+    },
+    "lost-work-and-separation": {
+      "kind": "concept",
+      "page": "concepts/lost-work-and-separation.html"
+    },
+    "exergy": {
+      "kind": "concept",
+      "page": "concepts/lost-work-and-separation.html",
+      "anchor": "how-much-work-is-hidden-in-a-stream",
+      "title": "Exergy and lost work",
+      "description": "Relate the entropy created to the work that is lost."
+    },
+    "minimum-work-of-separation": {
+      "kind": "concept",
+      "page": "concepts/lost-work-and-separation.html",
+      "anchor": "the-least-work-to-unmix",
+      "title": "Least work of separation",
+      "description": "Calculate the price of unmixing."
+    },
+    "gas-through-a-nozzle": {
+      "kind": "experiment",
+      "page": "lab/flow-and-cycles.html",
+      "anchor": "gas-through-a-nozzle",
+      "title": "Gas through a nozzle",
+      "description": "Follow the speed of a gas and find the shape of the channel.",
+      "theory": "nozzle-flow",
+      "collection": "flows"
+    },
+    "squeezing-in-stages": {
+      "kind": "experiment",
+      "page": "lab/flow-and-cycles.html",
+      "anchor": "squeezing-in-stages",
+      "title": "Squeezing in stages",
+      "description": "Compress a gas in steps and cool it in between.",
+      "theory": "compression-work",
+      "collection": "flows"
+    },
+    "steam-power-cycle": {
+      "kind": "experiment",
+      "page": "lab/flow-and-cycles.html",
+      "anchor": "steam-power-cycle",
+      "title": "Steam power cycle",
+      "description": "Choose pressure and temperatures of a steam plant.",
+      "theory": "rankine-cycle",
+      "collection": "flows"
+    },
+    "pumping-heat": {
+      "kind": "experiment",
+      "page": "lab/flow-and-cycles.html",
+      "anchor": "pumping-heat",
+      "title": "Pumping heat",
+      "description": "Lift heat with three working fluids.",
+      "theory": "vapor-compression",
+      "collection": "flows"
+    },
+    "price-of-separation": {
+      "kind": "experiment",
+      "page": "lab/flow-and-cycles.html",
+      "anchor": "price-of-separation",
+      "title": "Price of separation",
+      "description": "Find the least work to capture a dilute substance.",
+      "theory": "minimum-work-of-separation",
+      "collection": "flows"
     }
   },
   "browse": {
@@ -2294,6 +2414,97 @@
       "label": "A team without limit",
       "reverse": "A small team",
       "description": "Cooperation of infinitely many sites becomes condensation."
+    },
+    {
+      "from": "matter-crossing-a-boundary",
+      "to": "flow-energy-balance",
+      "label": "Matter brings energy",
+      "reverse": "Counting at the door",
+      "description": "Every molecule that crosses a boundary carries enthalpy and entropy."
+    },
+    {
+      "from": "throttling",
+      "to": "flow-energy-balance",
+      "label": "All machines at once",
+      "reverse": "One machine",
+      "description": "The valve is one case of the general balance."
+    },
+    {
+      "from": "reversibility-and-entropy-balances",
+      "to": "flow-energy-balance",
+      "label": "A balance for a place",
+      "reverse": "A balance for a system",
+      "description": "The entropy balance is extended to flowing matter."
+    },
+    {
+      "from": "speeds-of-molecules",
+      "to": "nozzle-flow",
+      "label": "Order from disorder",
+      "reverse": "The random speeds",
+      "description": "A nozzle turns random motion into directed motion."
+    },
+    {
+      "from": "pressure-from-levels",
+      "to": "compression-work",
+      "label": "Levels move up",
+      "reverse": "The microscopic picture",
+      "description": "Compression without heat raises the levels and warms the gas."
+    },
+    {
+      "from": "vapor-pressure",
+      "to": "steam-tables",
+      "label": "From theory to a table",
+      "reverse": "The rule behind it",
+      "description": "The two columns of a table have equal Gibbs energy."
+    },
+    {
+      "from": "carnot-bound",
+      "to": "rankine-cycle",
+      "label": "A real machine",
+      "reverse": "The limit",
+      "description": "A steam plant approaches the limit through its average temperature."
+    },
+    {
+      "from": "phase-coexistence-conditions",
+      "to": "rankine-cycle",
+      "label": "Splitting makes power",
+      "reverse": "Why it splits",
+      "description": "Condensation makes compression cheap."
+    },
+    {
+      "from": "residual-properties",
+      "to": "gas-liquefaction",
+      "label": "Attraction at work",
+      "reverse": "Source of the numbers",
+      "description": "Only the residual enthalpy produces liquid in a Linde machine."
+    },
+    {
+      "from": "kl-entropy-production",
+      "to": "exergy",
+      "label": "Entropy has a price",
+      "reverse": "Origin of entropy production",
+      "description": "Created entropy times the outside temperature is lost work."
+    },
+    {
+      "from": "gibbs-energy",
+      "to": "exergy",
+      "label": "Surroundings set the scale",
+      "reverse": "At constant temperature",
+      "description": "Exergy resembles the Gibbs energy at the temperature of the surroundings."
+    },
+    {
+      "from": "ideal-mixing",
+      "to": "minimum-work-of-separation",
+      "label": "Undo the mixing",
+      "reverse": "Why mixing happens",
+      "description": "The least work of separation cancels the entropy of mixing."
+    },
+    {
+      "from": "osmotic-pressure",
+      "to": "minimum-work-of-separation",
+      "label": "All separations",
+      "reverse": "Water and salt",
+      "description": "Desalination is one example of the least work."
     }
   ],
   "associations": {
@@ -2515,6 +2726,21 @@
     ],
     "cooperative-binding": [
       "filling-sites-together"
+    ],
+    "nozzle-flow": [
+      "gas-through-a-nozzle"
+    ],
+    "compression-work": [
+      "squeezing-in-stages"
+    ],
+    "rankine-cycle": [
+      "steam-power-cycle"
+    ],
+    "vapor-compression": [
+      "pumping-heat"
+    ],
+    "minimum-work-of-separation": [
+      "price-of-separation"
     ]
   }
 }

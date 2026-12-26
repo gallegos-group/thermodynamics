@@ -1006,5 +1006,47 @@
     "type": "textbook",
     "level": "Review",
     "access": "Open"
+  },
+  "house-2011": {
+    "authors": "K. Z. House and coworkers",
+    "title": "Economic and energetic analysis of capturing CO2 from ambient air",
+    "year": 2011,
+    "venue": "Proceedings of the National Academy of Sciences",
+    "url": "https://dspace.mit.edu/handle/1721.1/71854",
+    "summary": "Compares practical separations of dilute gases with the least work.",
+    "concepts": [
+      "minimum-work-of-separation"
+    ],
+    "type": "original",
+    "level": "Research paper",
+    "access": "Open"
+  },
+  "sholl-lively-2016": {
+    "authors": "D. S. Sholl and R. P. Lively",
+    "title": "Seven chemical separations to change the world",
+    "year": 2016,
+    "venue": "Nature 532, 435",
+    "url": "https://www.nature.com/articles/532437a.pdf",
+    "summary": "Estimates the energy used by separations and names important targets.",
+    "concepts": [
+      "minimum-work-of-separation"
+    ],
+    "type": "textbook",
+    "level": "General",
+    "access": "Open"
+  },
+  "linde-hampson-history": {
+    "authors": "C. Flavell-While",
+    "title": "Carl von Linde and William Hampson: Cool inventions",
+    "year": 2010,
+    "venue": "The Chemical Engineer",
+    "url": "https://www.thechemicalengineer.com/features/cewctw-carl-von-linde-and-william-hampson-cool-inventions/",
+    "summary": "Tells how air was first liquefied on a large scale.",
+    "concepts": [
+      "gas-liquefaction"
+    ],
+    "type": "history",
+    "level": "General",
+    "access": "Open"
   }
 }

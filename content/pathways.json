@@ -519,5 +519,42 @@
         ]
       }
     ]
+  },
+  "flow-power-and-separation": {
+    "title": "Flow, power, and separation",
+    "objective": "Analyze machines and cycles with two balances, and judge a process by the work it wastes.",
+    "prerequisites": "Enthalpy, entropy, phase equilibrium, and mixing.",
+    "steps": [
+      {
+        "id": "flow",
+        "resource": "energy-carried-by-flow",
+        "prompt": "Cross out the terms that vanish for each machine.",
+        "excursions": [
+          "gas-through-a-nozzle",
+          "squeezing-in-stages",
+          "one-balance-many-machines",
+          "filling-the-empty-tank"
+        ]
+      },
+      {
+        "id": "cycles",
+        "resource": "power-and-cold",
+        "prompt": "Find the average temperature of heating and explain what limits each cycle.",
+        "excursions": [
+          "steam-power-cycle",
+          "pumping-heat",
+          "heating-a-house-honestly"
+        ]
+      },
+      {
+        "id": "price",
+        "resource": "lost-work-and-separation",
+        "prompt": "Locate lost work and calculate the least work of a separation.",
+        "excursions": [
+          "price-of-separation",
+          "two-ways-to-dry-a-mixture"
+        ]
+      }
+    ]
   }
 }

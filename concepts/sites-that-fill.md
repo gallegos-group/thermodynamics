@@ -93,3 +93,5 @@ Yes. More oxygen is released exactly where it is needed. The protons bind to oth
 </details>
 
 [Previous: Heat and yield of reactions](heat-and-yield-of-reactions.html)
+
+[Next: Energy carried by flow](energy-carried-by-flow.html)

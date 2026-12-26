@@ -64,3 +64,18 @@ export function separationWork({ x, captured, purity, temperature = 298.15 }) {
   const product = x * captured / purity, rest = 1 - product, left = (x - product * purity) / rest;
   return { work: gasConstant * temperature / 1000 * (product * mixing(purity) + rest * mixing(left) - mixing(x)) / (x * captured), left, product };
 }
+
+export const nozzleGases = {
+  air: { name: "Air", gamma: 1.4, molarMass: .02896 },
+  steam: { name: "Steam", gamma: 1.3, molarMass: .018015 },
+  helium: { name: "Helium", gamma: 5 / 3, molarMass: .0040026 },
+  hydrogen: { name: "Hydrogen", gamma: 1.4, molarMass: .002016 }
+};
+// Ideal gas released from rest without heat or friction. fraction is the local pressure over the storage pressure.
+export function nozzle({ gas, temperature }, fraction) {
+  const { gamma, molarMass } = nozzleGases[gas], r = gasConstant / molarMass, cooled = fraction ** ((gamma - 1) / gamma);
+  const cp = gamma * r / (gamma - 1), local = temperature * cooled, speed = Math.sqrt(2 * cp * (temperature - local));
+  const sound = Math.sqrt(gamma * r * local), flux = fraction / cooled * speed;
+  const throat = (2 / (gamma + 1)) ** (gamma / (gamma - 1)), throatFlux = throat ** (1 / gamma) * Math.sqrt(2 * cp * temperature * (gamma - 1) / (gamma + 1));
+  return { speed, temperature: local, sound, mach: speed / sound, area: flux ? throatFlux / flux : Infinity, throat, limit: Math.sqrt(2 * cp * temperature) };
+}
