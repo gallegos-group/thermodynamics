@@ -1,0 +1,29 @@
+{
+  "what-is-heat": {
+    "people": ["joseph-black", "benjamin-thompson-rumford", "sadi-carnot", "julius-robert-mayer", "james-prescott-joule", "rudolf-clausius"],
+    "concepts": ["path-dependent-transfers", "microscopic-energy-transfer", "carnot-bound", "energy-and-statistical-equilibrium"],
+    "references": ["rumford-1798", "joule-1850", "young-2015"]
+  },
+  "are-atoms-real": {
+    "people": ["daniel-bernoulli", "amedeo-avogadro", "john-james-waterston", "james-clerk-maxwell", "josef-loschmidt", "albert-einstein", "marian-smoluchowski", "jean-perrin"],
+    "concepts": ["molecular-pressure", "counting-and-fluctuations", "matter-crossing-a-boundary", "gas-of-particles"],
+    "references": ["bernoulli-1738", "einstein-1905", "perrin-1910"]
+  },
+  "running-backward": {
+    "people": ["ludwig-boltzmann", "josef-loschmidt", "tatiana-ehrenfest-afanassjewa", "max-planck"],
+    "concepts": ["entropy-and-statistical-irreversibility", "stochastic-energy-exchange", "counting-and-fluctuations"],
+    "experiments": ["isolated-entropy-trajectory", "macroscopic-reversal"],
+    "references": ["boltzmann-1872", "boltzmann-1877", "ehrenfest-1911", "uffink-sep"]
+  },
+  "the-demon": {
+    "people": ["james-clerk-maxwell", "marian-smoluchowski", "leo-szilard", "claude-shannon", "rolf-landauer"],
+    "concepts": ["entropy-of-coarse-graining", "information-and-correlated-fluctuations", "speeds-of-molecules", "reversibility-and-entropy-balances"],
+    "references": ["maxwell-1871", "szilard-1929", "landauer-1961", "berut-2012", "maroney-sep"]
+  },
+  "the-last-gas": {
+    "people": ["thomas-andrews", "johannes-diderik-van-der-waals", "heike-kamerlingh-onnes", "john-edward-lennard-jones", "fritz-london"],
+    "concepts": ["from-crowding-and-attraction-to-an-equation-of-state", "corresponding-states", "when-molecules-feel-each-other", "throttling"],
+    "experiments": ["two-molecules-at-a-distance", "room-and-attraction", "throttling-a-real-gas"],
+    "references": ["andrews-1869", "van-der-waals-1910", "van-delft-2008", "london-1930"]
+  }
+}

@@ -15,6 +15,7 @@ KINDS = {
     "experiment": "Experiment",
     "reference": "Reference",
     "person": "Person",
+    "story": "History story",
 }
 SLUG = re.compile(r"[a-z0-9]+(?:-[a-z0-9]+)*")
 PATHWAY_PREFIX = "pathways/"

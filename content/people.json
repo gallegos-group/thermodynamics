@@ -1184,5 +1184,1135 @@
       "E. T. Jaynes"
     ],
     "equation": "In modern notation, maximize $H=-\\sum_i p_i\\ln p_i$ subject to $\\sum_i p_i=1$ and $\\sum_i p_i E_i=U$."
+  },
+  "daniel-bernoulli": {
+    "name": "Daniel Bernoulli",
+    "sort": "Bernoulli",
+    "birth": 1700,
+    "death": 1782,
+    "discipline": "Mathematician and physician",
+    "region": "Switzerland and Russia",
+    "affiliation": "St Petersburg Academy and University of Basel",
+    "categories": [
+      "molecular",
+      "statistics"
+    ],
+    "summary": "Explained the pressure of a gas by the impacts of moving particles, more than a century before it was widely accepted.",
+    "sources": [
+      [
+        "MacTutor History of Mathematics",
+        "https://mathshistory.st-andrews.ac.uk/Biographies/Bernoulli_Daniel/"
+      ]
+    ],
+    "biography": [
+      "Bernoulli trained in medicine, taught mathematics in St Petersburg, and later held chairs in Basel that included botany, physiology, and physics. His Hydrodynamica appeared in 1738. Most of it concerns flowing water. One section treats air.",
+      "There he pictured a cylinder closed by a movable lid that carries a weight. Inside are very many tiny particles in rapid motion, and their repeated impacts hold up the lid. Halve the volume and the impacts come about twice as often, which gives the inverse relation between pressure and volume found by Boyle. He then went further. If heating makes the particles faster, each impact is harder and the impacts are more frequent, so the pressure grows as the square of the speed.",
+      "This is the same argument that opens our article on molecular pressure. It had little influence for a century, when heat was usually pictured as a fluid. The idea was right, but nothing in 1738 could measure the speed, size, or number of the particles."
+    ],
+    "contributions": [
+      {
+        "year": 1738,
+        "period": "1738",
+        "title": "Pressure from moving particles",
+        "summary": "Bernoulli derived the inverse relation between pressure and volume from particle impacts and tied pressure to the square of their speed.",
+        "references": [
+          "bernoulli-1738"
+        ],
+        "concepts": {
+          "molecular-pressure": "Explained pressure by particle impacts",
+          "ideal-gas": "Gave a molecular reason for Boyle’s law"
+        },
+        "timeline": true,
+        "note": true
+      }
+    ],
+    "equation": "In modern notation his result is $PV=\\tfrac13Nm\\langle v^2\\rangle$. Bernoulli wrote proportions and did not have the factor of one third or a value for $N$."
+  },
+  "benjamin-thompson-rumford": {
+    "name": "Benjamin Thompson, Count Rumford",
+    "sort": "Rumford",
+    "birth": 1753,
+    "death": 1814,
+    "discipline": "Natural philosopher and administrator",
+    "region": "Colonial Massachusetts, Britain, Bavaria, and France",
+    "affiliation": "Bavarian army and the Royal Institution",
+    "categories": [
+      "classical",
+      "energy"
+    ],
+    "summary": "Boiled water with the friction of a cannon borer and argued that heat is motion.",
+    "sources": [
+      [
+        "Encyclopedia.com: Count Rumford",
+        "https://www.encyclopedia.com/people/literature-and-arts/american-literature-biographies/count-rumford"
+      ],
+      [
+        "Linda Hall Library",
+        "https://www.lindahall.org/about/news/scientist-of-the-day/benjamin-thompson/"
+      ]
+    ],
+    "biography": [
+      "Thompson was born in Woburn, Massachusetts. He sided with the British in the American Revolution, left for London in 1776, and spent years reorganizing the army of the Elector of Bavaria, who made him a count. He later helped found the Royal Institution in London. In 1805 he married Marie-Anne Lavoisier, widow of the chemist who had listed caloric among the elements. The marriage lasted about two years.",
+      "While supervising the Munich arsenal he noticed how hot brass became when cannon were bored. He enclosed a blunt borer and a casting in a box of water and had it turned by horses. After two and a half hours the water boiled, with no fire. He also checked whether the metal chips had lost some capacity to hold heat, and found that they had not.",
+      "A supply that never runs out, he argued, cannot be a material substance. Most of his contemporaries were not convinced and adapted the caloric theory. His paper offered no exchange rate between work and heat, and that number had to wait for Mayer and Joule."
+    ],
+    "contributions": [
+      {
+        "year": 1798,
+        "period": "1798",
+        "title": "Heat without limit from friction",
+        "summary": "Boring a cannon under water produced heat for as long as the horses kept turning, which was hard to reconcile with a stored heat substance.",
+        "references": [
+          "rumford-1798"
+        ],
+        "concepts": {
+          "path-dependent-transfers": "Showed work producing the effect of heating",
+          "energy-and-statistical-equilibrium": "Argued that heat is a form of motion"
+        },
+        "timeline": true,
+        "note": true
+      }
+    ],
+    "aliases": [
+      "Benjamin Thompson",
+      "Sir Benjamin Thompson"
+    ],
+    "related": {
+      "james-prescott-joule": "Joule cited Rumford’s cannon experiment and drew an estimate of the mechanical equivalent from its figures."
+    }
+  },
+  "amedeo-avogadro": {
+    "name": "Amedeo Avogadro",
+    "sort": "Avogadro",
+    "birth": 1776,
+    "death": 1856,
+    "discipline": "Physicist and chemist",
+    "region": "Piedmont",
+    "affiliation": "University of Turin",
+    "categories": [
+      "molecular",
+      "chemical"
+    ],
+    "summary": "Proposed that equal volumes of gases hold equal numbers of molecules.",
+    "sources": [
+      [
+        "Science History Institute",
+        "https://www.sciencehistory.org/education/scientific-biographies/amedeo-avogadro/"
+      ],
+      [
+        "American Physical Society",
+        "https://aps.org/publications/apsnews/201602/physicshistory.cfm"
+      ]
+    ],
+    "biography": [
+      "Avogadro came from a family of lawyers in Turin and practiced law before turning to science. In 1811 he used the simple whole-number ratios in which gases combine to propose that equal volumes, at the same temperature and pressure, contain equal numbers of molecules.",
+      "The proposal created a puzzle that he solved boldly. Two volumes of hydrogen and one of oxygen make two volumes of steam, so each oxygen molecule must split. He accepted that molecules of an element can consist of more than one atom. Many chemists thought that like atoms could not bind, and the idea was neglected for about fifty years. Stanislao Cannizzaro defended it at the Karlsruhe congress of 1860, after Avogadro’s death.",
+      "Avogadro never knew the number that carries his name. Loschmidt’s estimate of the size of a molecule in 1865 made the first route to it, and Perrin proposed the name when he measured it. Statistical mechanics explains the hypothesis: the pressure of a dilute gas depends on how many molecules there are and not on what they are."
+    ],
+    "contributions": [
+      {
+        "year": 1811,
+        "period": "1811",
+        "title": "Equal volumes, equal numbers",
+        "summary": "Avogadro’s hypothesis connected the volume of a gas with the number of its molecules, whatever their kind.",
+        "references": [
+          "avogadro-1811"
+        ],
+        "concepts": {
+          "ideal-gas": "Related gas volume to molecular number",
+          "gas-of-particles": "Anticipated that dilute gases differ only through particle number"
+        },
+        "timeline": true,
+        "note": true
+      }
+    ],
+    "equation": "In modern notation, $N=PV/(k_{\\mathrm B}T)$ has the same value for every dilute gas."
+  },
+  "thomas-andrews": {
+    "name": "Thomas Andrews",
+    "sort": "Andrews",
+    "birth": 1813,
+    "death": 1885,
+    "discipline": "Chemist and physician",
+    "region": "Ireland",
+    "affiliation": "Queen’s College, Belfast",
+    "categories": [
+      "molecular",
+      "chemical",
+      "low-temperature"
+    ],
+    "summary": "Found the critical point and showed that gas and liquid can join without a boundary.",
+    "sources": [
+      [
+        "Dictionary of Scientific Biography",
+        "https://encyclopedia.com/science/dictionaries-thesauruses-pictures-and-press-releases/andrews-thomas"
+      ]
+    ],
+    "biography": [
+      "Andrews practiced medicine in Belfast before he gave it up to help establish Queen’s College, where he taught chemistry until 1879. In the 1860s he compressed carbon dioxide in fine glass tubes at carefully held temperatures and recorded how its volume changed.",
+      "Below about 31 °C the gas condensed with a visible surface. Above that temperature no pressure produced a surface. He also found a route around the boundary. Carbon dioxide can begin as a gas and end as a liquid through gradual changes, with no abrupt change in volume anywhere. When asked whether the fluid at 35 °C and 108 atmospheres was a gas or a liquid, he wrote that the question did not admit of a positive reply.",
+      "This gave experimenters a rule. A gas must first be cooled below its critical temperature, and only then can pressure condense it. It also gave van der Waals the title and the problem of his thesis."
+    ],
+    "contributions": [
+      {
+        "year": 1869,
+        "period": "1869",
+        "title": "The critical point",
+        "summary": "Andrews carried carbon dioxide continuously from gas to liquid and identified the temperature above which no surface forms.",
+        "references": [
+          "andrews-1869"
+        ],
+        "concepts": {
+          "critical-softening": "Measured the critical point",
+          "corresponding-states": "Supplied the isotherms that a theory of fluids had to explain"
+        },
+        "experiments": [
+          "room-and-attraction"
+        ],
+        "timeline": true,
+        "note": true
+      }
+    ],
+    "related": {
+      "johannes-diderik-van-der-waals": "Van der Waals set out to explain the continuity that Andrews had measured."
+    }
+  },
+  "john-james-waterston": {
+    "name": "John James Waterston",
+    "sort": "Waterston",
+    "birth": 1811,
+    "death": 1883,
+    "discipline": "Engineer and naval instructor",
+    "region": "Scotland and India",
+    "affiliation": "East India Company, Bombay",
+    "categories": [
+      "molecular",
+      "statistics"
+    ],
+    "summary": "Developed a kinetic theory of gases that the Royal Society left in its archive for decades.",
+    "sources": [
+      [
+        "MacTutor History of Mathematics",
+        "https://mathshistory.st-andrews.ac.uk/Biographies/Waterston/"
+      ],
+      [
+        "Royal Society blog",
+        "https://royalsociety.org/blog/2023/03/every-cloud"
+      ]
+    ],
+    "biography": [
+      "Waterston was born in Edinburgh, worked as a railway surveyor, and taught naval cadets in Bombay. From India he sent the Royal Society a long paper in 1845. It treated a gas as free elastic molecules in motion and reached the conclusion that, in a mixture, the average kinetic energy of each kind of molecule is the same.",
+      "One referee called the paper “nothing but nonsense”. A short abstract appeared and the manuscript went into the archive. Waterston had kept no copy, so he could not publish it elsewhere. Maxwell and others rebuilt the theory without him.",
+      "Lord Rayleigh found the manuscript after Waterston’s death and had it published in 1892. He judged that its neglect had probably delayed the subject by ten or fifteen years. Waterston had walked out along the Edinburgh shore in 1883 and was never seen again.",
+      "His result is what the textbook calls equipartition. His story is a reminder that a theory also needs readers, and that an unknown author with a correct argument can look exactly like an unknown author with a wrong one."
+    ],
+    "contributions": [
+      {
+        "year": 1845,
+        "period": "1845, published 1892",
+        "title": "An unread theory of gases",
+        "summary": "Waterston found that different molecules in a mixture share the same average kinetic energy. The full paper was published only in 1892.",
+        "references": [
+          "waterston-1892"
+        ],
+        "concepts": {
+          "equipartition": "Stated equal average kinetic energy for unlike molecules",
+          "molecular-pressure": "Developed a kinetic theory of gases"
+        },
+        "timeline": true,
+        "note": true
+      }
+    ],
+    "equation": "In modern notation, $\\tfrac12m_1\\langle v_1^2\\rangle=\\tfrac12m_2\\langle v_2^2\\rangle$ for two gases at the same temperature.",
+    "related": {
+      "james-clerk-maxwell": "Maxwell reached the equal sharing of kinetic energy independently while Waterston’s paper lay unread."
+    }
+  },
+  "josef-loschmidt": {
+    "name": "Josef Loschmidt",
+    "sort": "Loschmidt",
+    "birth": 1821,
+    "death": 1895,
+    "discipline": "Chemist and physicist",
+    "region": "Bohemia and Austria",
+    "affiliation": "University of Vienna",
+    "categories": [
+      "molecular",
+      "statistics",
+      "entropy"
+    ],
+    "summary": "Estimated the size of a molecule and asked why reversible motion gives irreversible behavior.",
+    "sources": [
+      [
+        "Physics Today",
+        "https://physicstoday.aip.org/features/joseph-loschmidt-physicist-and-chemist"
+      ],
+      [
+        "Stanford Encyclopedia of Philosophy",
+        "https://plato.stanford.edu/entries/statphys-boltzmann/"
+      ]
+    ],
+    "biography": [
+      "Loschmidt was the son of a poor Bohemian farmer. He worked in a paper factory, saw his own chemical business fail, and became a school teacher in Vienna at thirty-five. In a booklet of 1861 he drew structural formulas for many molecules, long before such drawings were common.",
+      "In 1865 he found the size of a molecule. The distance a molecule travels between collisions depends on how large molecules are and how many there are. The shrinkage of a gas when it becomes a liquid depends on the same two unknowns in another combination. Two measurements therefore fix both. He obtained a diameter near one nanometer for air, about three times too large. It was the first reliable indication of the scale.",
+      "He became a colleague and friend of Boltzmann and also his most useful critic. In 1876 he pointed out that if every velocity in a gas were reversed, the gas would retrace its past. A mechanical proof that entropy must always increase therefore cannot exist. Boltzmann’s answer led him to count states."
+    ],
+    "contributions": [
+      {
+        "year": 1865,
+        "period": "1865",
+        "title": "The size of a molecule",
+        "summary": "Loschmidt combined the mean free path with the volume of the condensed liquid and found a molecular diameter near one nanometer.",
+        "references": [],
+        "concepts": {
+          "when-molecules-feel-each-other": "Gave the first good estimate of molecular size",
+          "indistinguishable-particles": "Set the scale of the number of molecules in a gas"
+        },
+        "timeline": true,
+        "note": true
+      },
+      {
+        "year": 1876,
+        "period": "1876",
+        "title": "The reversibility objection",
+        "summary": "Reversing every velocity gives another allowed motion, so the laws of mechanics alone cannot demand that entropy increase.",
+        "references": [],
+        "concepts": {
+          "entropy-and-statistical-irreversibility": "Challenged the mechanical proof of irreversibility"
+        },
+        "experiments": [
+          "macroscopic-reversal"
+        ],
+        "timeline": true,
+        "note": true
+      }
+    ],
+    "aliases": [
+      "Johann Josef Loschmidt",
+      "Joseph Loschmidt"
+    ],
+    "equation": "His relation can be written $d=8\\varepsilon\\ell$, where $\\ell$ is the mean free path and $\\varepsilon$ is the volume of the liquid divided by the volume of the gas. With his values, $8(8.66\\times10^{-4})(140\\,\\mathrm{nm})\\approx0.97\\,\\mathrm{nm}$.",
+    "related": {
+      "ludwig-boltzmann": "Loschmidt’s reversibility objection pushed his friend Boltzmann toward a statistical account of entropy."
+    }
+  },
+  "johannes-diderik-van-der-waals": {
+    "name": "Johannes Diderik van der Waals",
+    "sort": "Waals",
+    "birth": 1837,
+    "death": 1923,
+    "discipline": "Physicist",
+    "region": "Netherlands",
+    "affiliation": "University of Amsterdam",
+    "categories": [
+      "molecular",
+      "classical",
+      "chemical"
+    ],
+    "summary": "Showed that size and attraction are enough to explain why gases become liquids.",
+    "sources": [
+      [
+        "Nobel Prize biography",
+        "https://www.nobelprize.org/nobel_prizes/physics/laureates/1910/waals-bio.html"
+      ]
+    ],
+    "biography": [
+      "Van der Waals began as an elementary school teacher in Leiden. He attended university lectures in his spare time but could not sit the examinations because he had no Latin or Greek. A change in the law removed that requirement for science students, and he received his doctorate in 1873 at the age of thirty-five.",
+      "His thesis, On the Continuity of the Gas and Liquid State, asked what must change in the ideal gas if molecules are real objects. He gave them size, which removes room, and attraction, which lowers the pressure. The equation that results describes a gas at low density, a liquid at high density, and Andrews’s critical point between them. One model covers both states because the molecules are the same in both.",
+      "In 1880 he showed that when properties are measured relative to the critical point, different fluids follow nearly the same law. This allowed the behavior of an untested fluid to be predicted, and it guided the liquefaction of hydrogen and helium. He later worked on mixtures and on the structure of the liquid surface, and received the Nobel Prize in 1910."
+    ],
+    "contributions": [
+      {
+        "year": 1873,
+        "period": "1873",
+        "title": "One equation for gas and liquid",
+        "summary": "Van der Waals added molecular size and attraction to the ideal gas and obtained condensation and a critical point.",
+        "references": [
+          "van-der-waals-1910"
+        ],
+        "concepts": {
+          "van-der-waals-equation": "Derived the equation that carries his name",
+          "critical-softening": "Explained the critical point"
+        },
+        "experiments": [
+          "room-and-attraction"
+        ],
+        "timeline": true,
+        "note": true
+      },
+      {
+        "year": 1880,
+        "period": "1880",
+        "title": "Corresponding states",
+        "summary": "Measured relative to their critical points, many fluids follow nearly the same equation of state.",
+        "references": [
+          "van-der-waals-1910"
+        ],
+        "concepts": {
+          "corresponding-states": "Proposed the law of corresponding states"
+        },
+        "experiments": [
+          "compressibility-of-real-gases"
+        ],
+        "timeline": true,
+        "note": true
+      }
+    ],
+    "equation": "For one mole, $P=RT/(v-b)-a/v^2$, where $b$ measures the room that molecules deny each other and $a$ the strength of their attraction.",
+    "related": {
+      "heike-kamerlingh-onnes": "Kamerlingh Onnes used corresponding states to plan the liquefaction of helium."
+    }
+  },
+  "heike-kamerlingh-onnes": {
+    "name": "Heike Kamerlingh Onnes",
+    "sort": "Kamerlingh Onnes",
+    "birth": 1853,
+    "death": 1926,
+    "discipline": "Experimental physicist",
+    "region": "Netherlands",
+    "affiliation": "Leiden University",
+    "categories": [
+      "low-temperature",
+      "molecular",
+      "engines"
+    ],
+    "summary": "Turned a theory of molecular similarity into the first liquid helium.",
+    "sources": [
+      [
+        "Nobel Prize biography",
+        "https://www.nobelprize.org/prizes/physics/1913/onnes/biographical/"
+      ],
+      [
+        "Physics Today",
+        "https://physicstoday.aip.org/features/little-cup-of-helium-big-science"
+      ]
+    ],
+    "biography": [
+      "Kamerlingh Onnes became professor in Leiden in 1882 and took as his motto “Door meten tot weten”, knowledge through measurement. He built a laboratory of a new kind, with pumps, compressors, and a school that trained its own instrument makers and glassblowers.",
+      "Helium had resisted every attempt to condense it. He first measured the isotherms of the warm gas and used van der Waals’s ideas to estimate where its critical point must lie. The estimate was near 5 K. It told him that helium cooled by freezing hydrogen would cool further on expansion, and roughly how much hydrogen the attempt would need.",
+      "On 10 July 1908 the work began before dawn. In the evening the thermometer stopped falling, and a lamp shone through the glass revealed a liquid surface as sharp as the edge of a knife. There were about 60 milliliters. In 1911 his laboratory discovered superconductivity with it. For years Leiden was the only place on Earth with liquid helium."
+    ],
+    "contributions": [
+      {
+        "year": 1908,
+        "period": "1908",
+        "title": "Liquid helium",
+        "summary": "Isotherms of the warm gas predicted where helium would condense, and the Leiden laboratory reached it.",
+        "references": [
+          "onnes-1913"
+        ],
+        "concepts": {
+          "corresponding-states": "Used molecular similarity to design an experiment",
+          "throttling": "Cooled helium by expansion",
+          "third-law-and-absolute-entropy": "Opened the temperature range near absolute zero"
+        },
+        "experiments": [
+          "throttling-a-real-gas"
+        ],
+        "timeline": true,
+        "note": true
+      }
+    ]
+  },
+  "albert-einstein": {
+    "name": "Albert Einstein",
+    "sort": "Einstein",
+    "birth": 1879,
+    "death": 1955,
+    "discipline": "Theoretical physicist",
+    "region": "Germany, Switzerland, and the United States",
+    "affiliation": "Bern, Zurich, Berlin, and Princeton",
+    "categories": [
+      "statistics",
+      "molecular",
+      "quantum"
+    ],
+    "summary": "Used fluctuations as evidence for atoms and for energy quanta.",
+    "sources": [
+      [
+        "Peliti and Rechtman on the papers of 1902 to 1904",
+        "https://arxiv.org/abs/1606.04890"
+      ],
+      [
+        "American Institute of Physics",
+        "https://history.aip.org/exhibits/einstein/essay-brownian.htm"
+      ]
+    ],
+    "biography": [
+      "Before relativity made him famous, Einstein taught himself statistical mechanics. Between 1902 and 1904, while beginning work at the patent office in Bern, he published three papers that derived the canonical distribution. He did not know that Gibbs had just published much of it, and later said that he would not have published his own papers if he had.",
+      "Einstein differed from Gibbs in what he did with one result. Both found that the energy of a system in contact with a reservoir fluctuates, with a variance fixed by its heat capacity. Gibbs noted that the fluctuations are far too small to see in ordinary matter. Einstein looked for a place where they are large.",
+      "He found one in 1905. A particle small enough to be jostled and large enough to be seen in a microscope should wander, and the distance it covers in a given time reveals the number of molecules in a mole. Perrin’s measurements confirmed the prediction. In 1907 he applied energy quanta to the vibrations of solids and explained why their heat capacities fall on cooling. That is the argument our article uses for the vibration of molecules."
+    ],
+    "contributions": [
+      {
+        "year": 1904,
+        "period": "1904",
+        "title": "Energy fluctuations and heat capacity",
+        "summary": "Einstein linked the size of energy fluctuations to the heat capacity and treated them as something to be observed.",
+        "references": [],
+        "concepts": {
+          "partition-function-and-thermal-response": "Connected fluctuations with heat capacity",
+          "finite-reservoir-and-canonical-ensemble": "Derived the canonical distribution independently"
+        },
+        "experiments": [
+          "partition-derivatives"
+        ],
+        "timeline": true
+      },
+      {
+        "year": 1905,
+        "period": "1905",
+        "title": "A visible sign of molecules",
+        "summary": "Einstein predicted how far suspended particles wander when molecules strike them, which made the number of molecules measurable.",
+        "references": [
+          "einstein-1905"
+        ],
+        "concepts": {
+          "number-fluctuations": "Made molecular fluctuations observable"
+        },
+        "timeline": true,
+        "note": true
+      },
+      {
+        "year": 1907,
+        "period": "1907",
+        "title": "Quantized vibrations",
+        "summary": "Treating the vibrations of a solid as steps of energy explained why heat capacities fall on cooling.",
+        "references": [],
+        "concepts": {
+          "vibrational-states": "Applied energy quanta to vibration"
+        },
+        "experiments": [
+          "level-ladders-and-heat-capacity"
+        ],
+        "timeline": true,
+        "note": true
+      }
+    ],
+    "equation": "The canonical variance is $\\langle E^2\\rangle-\\langle E\\rangle^2=k_{\\mathrm B}T^2\\,d\\langle E\\rangle/dT$. A wandering particle obeys $\\langle x^2\\rangle=2Dt$ with $D=k_{\\mathrm B}T/(6\\pi\\eta a)$.",
+    "related": {
+      "josiah-willard-gibbs": "Einstein and Gibbs derived the canonical ensemble independently and used its fluctuations differently.",
+      "jean-perrin": "Perrin’s measurements confirmed Einstein’s theory of Brownian motion."
+    }
+  },
+  "marian-smoluchowski": {
+    "name": "Marian Smoluchowski",
+    "sort": "Smoluchowski",
+    "birth": 1872,
+    "death": 1917,
+    "discipline": "Theoretical physicist",
+    "region": "Austria-Hungary and Poland",
+    "affiliation": "Universities of Lviv and Kraków",
+    "categories": [
+      "statistics",
+      "molecular",
+      "entropy"
+    ],
+    "summary": "Showed what fluctuations do, from drifting grains to cloudy fluids and failed demons.",
+    "sources": [
+      [
+        "MacTutor History of Mathematics",
+        "https://mathshistory.st-andrews.ac.uk/Biographies/Smoluchowski/"
+      ],
+      [
+        "Collected contributions, University of Augsburg",
+        "https://www.physik.uni-augsburg.de/theo1/hanggi/Smoluchowski_oeuvre_2.pdf"
+      ]
+    ],
+    "biography": [
+      "Smoluchowski worked in Lviv and Kraków and was also an accomplished mountaineer. He explained Brownian motion at about the same time as Einstein and in a different way. He added up a great many random molecular kicks and showed that their imbalance is enough to move a visible grain. Critics had argued that so many small impacts must cancel. Smoluchowski compared this with a gambler who expects never to win or lose more than a single stake.",
+      "In 1908 he explained why a clear fluid turns milky near its critical point. There the fluid hardly resists compression, so chance variations in density become large and scatter light.",
+      "He then asked whether fluctuations can defeat the second law. Take a tiny trapdoor that opens only one way. Smoluchowski saw that the door itself must be at the temperature of the gas. A door light enough to be opened by a molecule is also shaken open by its own thermal motion, and the molecules leak back. He died of dysentery in Kraków in 1917, at forty-five, shortly after his election as rector of the university."
+    ],
+    "contributions": [
+      {
+        "year": 1906,
+        "period": "1906",
+        "title": "Brownian motion from random kicks",
+        "summary": "Smoluchowski built the motion of a suspended grain from the statistics of many molecular impacts.",
+        "references": [
+          "smoluchowski-1906"
+        ],
+        "concepts": {
+          "number-fluctuations": "Followed the effects of molecular randomness",
+          "counting-and-fluctuations": "Applied the statistics of many random steps"
+        },
+        "experiments": [
+          "a-window-in-a-gas"
+        ],
+        "timeline": true
+      },
+      {
+        "year": 1908,
+        "period": "1908",
+        "title": "Why a critical fluid turns cloudy",
+        "summary": "Near the critical point density fluctuations grow large and scatter light.",
+        "references": [
+          "smoluchowski-1908"
+        ],
+        "concepts": {
+          "critical-softening": "Explained critical opalescence"
+        },
+        "timeline": true,
+        "note": true
+      }
+    ],
+    "aliases": [
+      "Marian von Smoluchowski"
+    ],
+    "related": {
+      "albert-einstein": "Both explained Brownian motion, Einstein in 1905 and Smoluchowski in 1906, by different routes.",
+      "james-clerk-maxwell": "Smoluchowski replaced Maxwell’s demon with a trapdoor and showed why it fails."
+    }
+  },
+  "jean-perrin": {
+    "name": "Jean Baptiste Perrin",
+    "sort": "Perrin",
+    "birth": 1870,
+    "death": 1942,
+    "discipline": "Experimental physicist",
+    "region": "France",
+    "affiliation": "Sorbonne, Paris",
+    "categories": [
+      "molecular",
+      "statistics"
+    ],
+    "summary": "Counted grains under a microscope and settled the argument about atoms.",
+    "sources": [
+      [
+        "Nobel Prize biography",
+        "https://www.nobelprize.org/nobel_prizes/physics/laureates/1926/perrin-bio.html"
+      ],
+      [
+        "Stanford Encyclopedia of Philosophy",
+        "https://plato.stanford.edu/archives/sum2008/entries/atomism-modern/"
+      ]
+    ],
+    "biography": [
+      "Around 1900 several leading scientists still regarded atoms as a convenient fiction. Perrin looked for an experiment that could decide. If gas laws come from molecular motion, he reasoned, then grains visible in a microscope should obey the same laws, because temperature gives every particle the same average kinetic energy.",
+      "He prepared grains of gamboge, a yellow resin, all of nearly the same size, and let them settle in water. They did not all sink. Their number fell with height exactly as the density of air falls with altitude, only far more quickly, because each grain is so much heavier than a molecule. He counted some 13,000 grains at four heights. The rate of decrease gave the number of molecules in a mole, about $7\\times10^{23}$.",
+      "Other methods, from Brownian displacements to the color of the sky and radioactivity, gave nearly the same number. The agreement of such different measurements persuaded most doubters. Perrin received the Nobel Prize in 1926. He left occupied France in 1940 and died in the United States. His remains were later placed in the Panthéon."
+    ],
+    "contributions": [
+      {
+        "year": 1908,
+        "period": "1908",
+        "title": "Counting an atmosphere of grains",
+        "summary": "The number of suspended grains falls exponentially with height, which gave a value for the number of molecules in a mole.",
+        "references": [
+          "perrin-1910"
+        ],
+        "concepts": {
+          "chemical-equilibrium-of-matter": "Tested equilibrium in a gravitational field",
+          "finite-reservoir-and-canonical-ensemble": "Observed the Boltzmann factor directly"
+        },
+        "timeline": true,
+        "note": true
+      }
+    ],
+    "aliases": [
+      "Jean Perrin"
+    ],
+    "equation": "At height $h$ the concentration is $n(h)=n(0)\\exp[-m_{\\mathrm{eff}}gh/(k_{\\mathrm B}T)]$, where $m_{\\mathrm{eff}}$ is the mass of the grain minus the mass of the water it displaces."
+  },
+  "tatiana-ehrenfest-afanassjewa": {
+    "name": "Tatiana Ehrenfest-Afanassjewa",
+    "sort": "Ehrenfest-Afanassjewa",
+    "birth": 1876,
+    "death": 1964,
+    "discipline": "Mathematician and physicist",
+    "region": "Russian Empire and Netherlands",
+    "affiliation": "St Petersburg, Göttingen, and Leiden",
+    "categories": [
+      "statistics",
+      "entropy",
+      "classical"
+    ],
+    "summary": "Clarified what statistical mechanics proves, what it assumes, and how a model can show both.",
+    "sources": [
+      [
+        "MacTutor History of Mathematics",
+        "https://mathshistory.st-andrews.ac.uk/Biographies/Ehrenfest-Afanassjewa/"
+      ],
+      [
+        "Lorentz Institute, Leiden",
+        "https://www.lorentz.leidenuniv.nl/history/einstein/PTAfanassjewa.pdf"
+      ]
+    ],
+    "biography": [
+      "Afanassjewa was born in Kyiv and studied in St Petersburg at a separate institution for women. In Göttingen she found that women were barred from the mathematics club. Paul Ehrenfest, a fellow student, fought the rule and had it changed. They married in 1904 and worked together for years.",
+      "In 1906 they published a small model with a large lesson. Two urns hold numbered balls. At each step a number is drawn and that ball changes urns. The rule has no preferred direction, yet a lopsided start almost always evens out. The full count will return if one waits long enough, and for a hundred balls the wait is beyond imagination. It is often called the dog and flea model.",
+      "Felix Klein then asked the couple for an encyclopedia article on the foundations of statistical mechanics. It appeared in 1911 and set out with unusual honesty where Boltzmann’s arguments were proofs, where they were assumptions, and what the critics had shown. She later published her own analysis of the foundations of thermodynamics, including the question of negative absolute temperature, and worked to reform the teaching of geometry around intuition."
+    ],
+    "contributions": [
+      {
+        "year": 1906,
+        "period": "1906",
+        "title": "The urn model",
+        "summary": "A rule with no preferred direction still carries an uneven division toward an even one, and in principle back again.",
+        "references": [],
+        "concepts": {
+          "entropy-and-statistical-irreversibility": "Showed how reversible rules give apparent irreversibility",
+          "stochastic-energy-exchange": "Introduced a simple model of random exchange"
+        },
+        "experiments": [
+          "isolated-entropy-trajectory"
+        ],
+        "timeline": true,
+        "note": true
+      },
+      {
+        "year": 1911,
+        "period": "1911",
+        "title": "What statistical mechanics assumes",
+        "summary": "The Ehrenfests separated the results of Boltzmann’s theory from its assumptions and examined the objections to it.",
+        "references": [
+          "ehrenfest-1911"
+        ],
+        "concepts": {
+          "statistical-equilibrium-foundations": "Analyzed the assumptions behind equilibrium"
+        },
+        "timeline": true
+      }
+    ],
+    "aliases": [
+      "Tatyana Afanasyeva",
+      "Tatiana Afanassjewa",
+      "Tatiana Ehrenfest"
+    ],
+    "equation": "With $N$ balls, the average number of steps between returns to the state with every ball in the first urn is $2^N$.",
+    "related": {
+      "ludwig-boltzmann": "The Ehrenfests’ article examined Boltzmann’s arguments and their critics."
+    }
+  },
+  "otto-sackur": {
+    "name": "Otto Sackur",
+    "sort": "Sackur",
+    "birth": 1880,
+    "death": 1914,
+    "discipline": "Physical chemist",
+    "region": "Silesia and Prussia",
+    "affiliation": "Breslau and the Kaiser Wilhelm Institute, Berlin",
+    "categories": [
+      "quantum",
+      "chemical",
+      "entropy"
+    ],
+    "summary": "Found that the entropy of an ordinary gas contains Planck’s constant.",
+    "sources": [
+      [
+        "Max Planck Research Library",
+        "https://mprl-series.mpg.de/proceedings/5/5/index.html"
+      ]
+    ],
+    "biography": [
+      "Chemists of Sackur’s time could measure changes in entropy but had no way to calculate its absolute value. Nernst’s heat theorem made the missing constant important, because with it one could predict vapor pressures and chemical equilibria from thermal data.",
+      "In 1911 Sackur calculated the constant for a gas by counting states. Position and velocity vary continuously, so he had to divide them into cells, and the entropy depended on the size of the cell. By 1912 he used cells of size $h^3$, set by Planck’s constant. A quantity discovered in the glow of hot objects had appeared in the entropy of a gas at room temperature.",
+      "He moved to Fritz Haber’s institute in Berlin at the end of 1913. During the war the institute turned to military work. An explosion at his bench killed him in December 1914, when he was thirty-four."
+    ],
+    "contributions": [
+      {
+        "year": 1911,
+        "period": "1911",
+        "title": "Counting the states of a gas",
+        "summary": "Sackur traced the entropy constant of a gas to the size of an elementary cell, which he later set with Planck’s constant.",
+        "references": [
+          "sackur-1911"
+        ],
+        "concepts": {
+          "sackur-tetrode-entropy": "Derived the absolute entropy of a gas",
+          "thermal-wavelength": "Brought Planck’s constant into the counting of motion"
+        },
+        "experiments": [
+          "translational-states-and-entropy"
+        ],
+        "timeline": true,
+        "note": true
+      }
+    ],
+    "equation": "For a monatomic gas, $S=Nk_{\\mathrm B}\\left[\\ln\\dfrac{V}{N\\Lambda^3}+\\dfrac52\\right]$ with $\\Lambda=h/\\sqrt{2\\pi mk_{\\mathrm B}T}$.",
+    "related": {
+      "hugo-tetrode": "Sackur and Tetrode found the entropy constant independently and corrected details of each other’s work.",
+      "walther-nernst": "Nernst’s heat theorem made the absolute entropy of a gas a pressing question."
+    }
+  },
+  "hugo-tetrode": {
+    "name": "Hugo Martin Tetrode",
+    "sort": "Tetrode",
+    "birth": 1895,
+    "death": 1931,
+    "discipline": "Theoretical physicist",
+    "region": "Netherlands",
+    "affiliation": "Independent, Amsterdam",
+    "categories": [
+      "quantum",
+      "entropy",
+      "statistics"
+    ],
+    "summary": "Derived the absolute entropy of a gas at about the age of seventeen.",
+    "sources": [
+      [
+        "Hugo Tetrode, Wikipedia",
+        "https://en.wikipedia.org/wiki/Hugo_Tetrode"
+      ],
+      [
+        "Grimus, On the 100th anniversary of the Sackur–Tetrode equation",
+        "https://arxiv.org/abs/1112.3748"
+      ]
+    ],
+    "biography": [
+      "Tetrode was the son of a banker who later directed the Dutch central bank. His paper on the entropy constant of gases reached the Annalen der Physik in March 1912, the month of his seventeenth birthday. It divided the possible motions of the atoms into cells of size $h^3$ and corrected the count for the fact that identical atoms cannot be told apart.",
+      "He then tested the result with mercury. The vapor pressure of the liquid depends on the entropy of the vapor, so it contains Planck’s constant. A numerical slip spoiled the first comparison. After he corrected it the same year, a pressure gauge and a calorimeter gave a value close to the one found from thermal radiation.",
+      "Tetrode worked alone and avoided company. When Einstein and Ehrenfest came to visit, the maid is said to have told them that he was not receiving. He died of tuberculosis at thirty-five."
+    ],
+    "contributions": [
+      {
+        "year": 1912,
+        "period": "1912",
+        "title": "Planck’s constant in a mercury vapor",
+        "summary": "Tetrode counted the states of identical atoms and tested the resulting entropy with the vapor pressure of mercury.",
+        "references": [
+          "tetrode-1912"
+        ],
+        "concepts": {
+          "sackur-tetrode-entropy": "Derived and tested the absolute entropy of a gas",
+          "indistinguishable-particles": "Corrected the count for identical atoms"
+        },
+        "experiments": [
+          "partition-and-indistinguishability"
+        ],
+        "timeline": true,
+        "note": true
+      }
+    ],
+    "aliases": [
+      "Hugo Tetrode"
+    ]
+  },
+  "gilbert-newton-lewis": {
+    "name": "Gilbert Newton Lewis",
+    "sort": "Lewis",
+    "birth": 1875,
+    "death": 1946,
+    "discipline": "Physical chemist",
+    "region": "United States",
+    "affiliation": "MIT and University of California, Berkeley",
+    "categories": [
+      "chemical",
+      "classical"
+    ],
+    "summary": "Gave chemists quantities that make real mixtures as easy to reason about as ideal gases.",
+    "sources": [
+      [
+        "National Academy of Sciences memoir",
+        "https://www.nasonline.org/wp-content/uploads/2024/06/lewis-gilbert-n.pdf"
+      ]
+    ],
+    "biography": [
+      "Gibbs had shown that equilibrium means equal chemical potentials. Chemists found the quantity awkward, because it falls to minus infinity as a gas becomes dilute. In 1901, soon after his doctorate, Lewis proposed a replacement based on a picture. Every substance has a tendency to escape from the phase it is in. He called its measure fugacity and gave it the units of pressure. For a dilute gas it equals the pressure.",
+      "He followed it with activity in 1907. Both are ways to keep the simple form of the ideal equations and to place all the difficulty of real molecules in one measured quantity.",
+      "At Berkeley he built one of the leading schools of chemical thermodynamics. His 1923 book with Merle Randall gave free energies for 143 substances and taught a generation to use entropy and free energy in daily work. With G. E. Gibson he examined when the third law holds. He is also the source of the electron-pair bond. He died in his laboratory in 1946."
+    ],
+    "contributions": [
+      {
+        "year": 1901,
+        "period": "1901",
+        "title": "Fugacity, the tendency to escape",
+        "summary": "Lewis replaced the chemical potential with a quantity that behaves like a pressure.",
+        "references": [
+          "lewis-1901"
+        ],
+        "concepts": {
+          "fugacity": "Introduced fugacity",
+          "ideal-gas-chemical-potential": "Recast the chemical potential for practical use"
+        },
+        "timeline": true,
+        "note": true
+      }
+    ],
+    "aliases": [
+      "G. N. Lewis",
+      "Gilbert N. Lewis"
+    ],
+    "equation": "In modern notation, $\\mu=\\mu^\\circ+RT\\ln(f/P^\\circ)$, and $f\\to P$ as $P\\to0$.",
+    "related": {
+      "josiah-willard-gibbs": "Lewis turned Gibbs’s chemical potential into quantities that chemists could tabulate."
+    }
+  },
+  "john-edward-lennard-jones": {
+    "name": "John Edward Lennard-Jones",
+    "sort": "Lennard-Jones",
+    "birth": 1894,
+    "death": 1954,
+    "discipline": "Mathematical physicist and theoretical chemist",
+    "region": "England",
+    "affiliation": "Bristol and Cambridge",
+    "categories": [
+      "molecular",
+      "statistics"
+    ],
+    "summary": "Read the forces between molecules from the behavior of gases.",
+    "sources": [
+      [
+        "Dictionary of Scientific Biography",
+        "https://www.encyclopedia.com/science/dictionaries-thesauruses-pictures-and-press-releases/lennard-jones-john-edward"
+      ]
+    ],
+    "biography": [
+      "He was born John Edward Jones and took his wife’s surname, Lennard, when they married in 1925. The papers of 1924 that founded the subject are therefore signed J. E. Jones.",
+      "Nobody could observe the force between two molecules. Jones argued that it could be inferred. He assumed an energy with a steep repulsion and a longer attraction, calculated how a gas of such molecules should flow and how it should depart from the ideal gas law, and adjusted the unknown strengths until calculation and measurement agreed.",
+      "This is the reverse of the calculation in our article on pairs, where the energy is given and the second virial coefficient follows. The familiar powers 12 and 6 came to dominate later. The sixth power has a physical basis in London’s theory, while the twelfth is a convenience. In 1932 he took a chair of theoretical chemistry at Cambridge, and in the late 1930s he and A. F. Devonshire built a theory of liquids in which each molecule moves in a cage of neighbors."
+    ],
+    "contributions": [
+      {
+        "year": 1924,
+        "period": "1924",
+        "title": "Molecular forces from gas measurements",
+        "summary": "Jones assumed a form for the energy of two molecules and found its constants from the measured behavior of gases.",
+        "references": [
+          "lennard-jones-1924"
+        ],
+        "concepts": {
+          "pair-energy": "Proposed the family of pair energies that carries his name",
+          "second-virial-coefficient": "Inferred forces from departures from ideality"
+        },
+        "experiments": [
+          "two-molecules-at-a-distance",
+          "crowding-against-lingering"
+        ],
+        "timeline": true,
+        "note": true
+      }
+    ],
+    "aliases": [
+      "John Edward Jones",
+      "J. E. Jones"
+    ],
+    "equation": "$u(r)=4\\varepsilon[(\\sigma/r)^{12}-(\\sigma/r)^6]$ is the form in common use today.",
+    "related": {
+      "fritz-london": "London’s quantum theory explained the attraction that Lennard-Jones had fitted."
+    }
+  },
+  "fritz-london": {
+    "name": "Fritz Wolfgang London",
+    "sort": "London",
+    "birth": 1900,
+    "death": 1954,
+    "discipline": "Theoretical physicist",
+    "region": "Germany, France, and the United States",
+    "affiliation": "Berlin, Oxford, Paris, and Duke University",
+    "categories": [
+      "quantum",
+      "molecular",
+      "low-temperature"
+    ],
+    "summary": "Explained why neutral atoms attract each other.",
+    "sources": [
+      [
+        "Dictionary of Scientific Biography",
+        "https://www.encyclopedia.com/science/dictionaries-thesauruses-pictures-and-press-releases/london-fritz"
+      ],
+      [
+        "Duke University",
+        "https://physics.duke.edu/about/history/historical-faculty/fritz-london"
+      ]
+    ],
+    "biography": [
+      "London’s doctorate was in philosophy. In 1927 he and Walter Heitler used the new quantum mechanics to explain the bond in the hydrogen molecule. A harder question remained. Argon forms no bonds and carries no charge, yet it condenses. What holds the liquid together?",
+      "In 1930, first with Robert Eisenschitz and then alone, he found the answer. The electrons of an atom are never at rest. A momentary imbalance in one atom induces a matching one in its neighbor, and the two attract. The energy falls as the sixth power of the distance. This gave a physical origin to the attraction that van der Waals had introduced in 1873.",
+      "As a Jewish scientist he was forced out of Germany in 1933. After Oxford and Paris he settled at Duke University in 1939. With his brother Heinz he developed a theory of superconductors, and in 1938 he proposed that the strange behavior of liquid helium comes from many atoms sharing one quantum state."
+    ],
+    "contributions": [
+      {
+        "year": 1930,
+        "period": "1930",
+        "title": "The attraction between neutral atoms",
+        "summary": "Fluctuating electrons in neighboring atoms produce an attraction that falls as the sixth power of distance.",
+        "references": [
+          "london-1930"
+        ],
+        "concepts": {
+          "pair-energy": "Explained the attractive part of the pair energy",
+          "van-der-waals-equation": "Gave a quantum origin to the attraction constant"
+        },
+        "experiments": [
+          "two-molecules-at-a-distance"
+        ],
+        "timeline": true,
+        "note": true
+      }
+    ],
+    "aliases": [
+      "Fritz London"
+    ],
+    "equation": "At large separation, $u(r)\\approx-C/r^6$, where $C$ grows with how easily the electron clouds are distorted.",
+    "related": {
+      "johannes-diderik-van-der-waals": "London explained the attraction that van der Waals had assumed."
+    }
+  },
+  "maria-goeppert-mayer": {
+    "name": "Maria Goeppert Mayer",
+    "sort": "Mayer",
+    "birth": 1906,
+    "death": 1972,
+    "discipline": "Theoretical physicist",
+    "region": "Germany and the United States",
+    "affiliation": "Johns Hopkins, Columbia, Chicago, and San Diego",
+    "categories": [
+      "statistics",
+      "quantum",
+      "molecular"
+    ],
+    "summary": "Connected molecular spectra with entropy and taught statistical mechanics to chemists.",
+    "sources": [
+      [
+        "National Academy of Sciences memoir",
+        "https://www.nasonline.org/wp-content/uploads/2024/06/mayer-maria.pdf"
+      ],
+      [
+        "Dictionary of Scientific Biography",
+        "https://encyclopedia.com/people/science-and-technology/physics-biographies/maria-goeppert-mayer"
+      ]
+    ],
+    "biography": [
+      "Goeppert Mayer took her doctorate in Göttingen and moved to Baltimore in 1930 with her husband, the chemist Joseph Mayer. Rules against hiring relatives kept her from a regular post at Johns Hopkins. At Columbia she had an office and no appointment, and at Chicago she was a professor without pay. Her first full professorship came in San Diego in 1960.",
+      "She did fundamental work throughout. In 1933 the Mayers showed how to calculate the entropy of molecules with several atoms from their spectra. The same reasoning appears in our article on rotation and vibration. Their 1940 book, Statistical Mechanics, grew from teaching chemists and stayed in print for decades. It includes the theory that expresses a real gas as clusters of interacting molecules, which Joseph Mayer and his collaborators had developed from 1937.",
+      "During the war she and Jacob Bigeleisen worked out how exchanging one isotope for another shifts a chemical equilibrium, again from partition functions. She shared the Nobel Prize in Physics in 1963 for the shell model of the nucleus."
+    ],
+    "contributions": [
+      {
+        "year": 1933,
+        "period": "1933",
+        "title": "Entropy from molecular spectra",
+        "summary": "The Mayers calculated the entropy of polyatomic molecules from their spectroscopic levels.",
+        "references": [],
+        "concepts": {
+          "molecular-entropy": "Calculated molecular entropy from spectra"
+        },
+        "experiments": [
+          "molecular-heat-capacity"
+        ],
+        "timeline": true,
+        "note": true
+      },
+      {
+        "year": 1940,
+        "period": "1940",
+        "title": "Statistical Mechanics",
+        "summary": "The Mayers’ textbook brought partition functions and the theory of interacting gases to chemists.",
+        "references": [
+          "mayer-mayer-1940"
+        ],
+        "concepts": {
+          "pairs-and-the-virial-expansion": "Taught the theory of interacting gases",
+          "configurational-average": "Presented the statistical treatment of molecular interactions"
+        },
+        "timeline": true
+      }
+    ],
+    "aliases": [
+      "Maria Goeppert-Mayer",
+      "Maria Mayer"
+    ]
+  },
+  "leo-szilard": {
+    "name": "Leo Szilard",
+    "sort": "Szilard",
+    "birth": 1898,
+    "death": 1964,
+    "discipline": "Physicist",
+    "region": "Hungary, Germany, Britain, and the United States",
+    "affiliation": "Berlin, Columbia, and Chicago",
+    "categories": [
+      "information",
+      "entropy",
+      "statistics"
+    ],
+    "summary": "Reduced Maxwell’s demon to one molecule and asked what knowledge costs.",
+    "sources": [
+      [
+        "National Academy of Sciences memoir",
+        "https://www.nasonline.org/wp-content/uploads/2024/10/Szilard_Leo.pdf"
+      ],
+      [
+        "Stanford Encyclopedia of Philosophy",
+        "https://plato.stanford.edu/archives/win2009/entries/information-entropy/"
+      ]
+    ],
+    "biography": [
+      "Szilard came from Budapest to study engineering in Berlin and turned to physics. His doctoral work of 1922 was on statistical thermodynamics, inspired in part by a seminar of Einstein’s.",
+      "In 1929 he published the simplest version of Maxwell’s demon. One molecule moves in a box. Slide in a partition, find out which side the molecule is on, and let it push the partition back. The gas returns to its initial state and heat from the surroundings has become work. Since the second law should hold, he concluded that obtaining the information must produce entropy, at least $k_{\\mathrm B}\\ln2$ on average. This was the first time that a yes-or-no answer was given a thermodynamic value.",
+      "He left Germany in 1933 and became convinced that a nuclear chain reaction was possible. He took part in the American bomb project, petitioned in 1945 against using the bomb on cities without warning, and spent his last years in biology and in efforts to control nuclear arms."
+    ],
+    "contributions": [
+      {
+        "year": 1929,
+        "period": "1929",
+        "title": "An engine with one molecule",
+        "summary": "Szilard showed that one bit of knowledge about one molecule can be exchanged for a definite amount of work.",
+        "references": [
+          "szilard-1929"
+        ],
+        "concepts": {
+          "conditional-entropy": "Gave knowledge of a state a thermodynamic value",
+          "information-and-correlated-fluctuations": "Connected measurement with entropy"
+        },
+        "timeline": true,
+        "note": true
+      }
+    ],
+    "equation": "The most work that one yes-or-no answer can yield at temperature $T$ is $W=k_{\\mathrm B}T\\ln2$, about $2.9\\times10^{-21}\\,\\mathrm J$ at room temperature.",
+    "related": {
+      "james-clerk-maxwell": "Szilard turned Maxwell’s demon into an engine that can be analyzed step by step.",
+      "claude-shannon": "Szilard valued a yes-or-no answer in entropy units nineteen years before Shannon’s theory."
+    }
+  },
+  "rolf-landauer": {
+    "name": "Rolf William Landauer",
+    "sort": "Landauer",
+    "birth": 1927,
+    "death": 1999,
+    "discipline": "Physicist",
+    "region": "Germany and the United States",
+    "affiliation": "IBM Research",
+    "categories": [
+      "information",
+      "entropy"
+    ],
+    "summary": "Argued that forgetting has a thermodynamic price.",
+    "sources": [
+      [
+        "National Academy of Sciences memoir",
+        "https://www.nasonline.org/wp-content/uploads/2024/06/landauer-rolf.pdf"
+      ]
+    ],
+    "biography": [
+      "Landauer was born in Stuttgart. His mother brought the family to New York in 1938. He studied at Harvard, served in the Navy, and joined IBM in 1952, where he spent the rest of his career.",
+      "He asked whether there is a smallest amount of energy that computing must use. His answer in 1961 was that most operations have no such limit, but some do. Setting a memory to zero whatever it held before merges two possible states into one. The lost alternatives must reappear in the surroundings as heat, at least $k_{\\mathrm B}T\\ln2$ for each bit.",
+      "Charles Bennett later used this idea to settle where Maxwell’s demon pays its debt. The demon may measure without cost, but it must eventually clear its memory. Landauer often repeated that information is physical. Every bit is held by some real object, and that object obeys thermodynamics. Experiments with a trapped bead reached the limit in 2012, while some philosophers of physics still question how general the argument is."
+    ],
+    "contributions": [
+      {
+        "year": 1961,
+        "period": "1961",
+        "title": "The cost of erasing a bit",
+        "summary": "Resetting a memory merges its possible states, so a minimum amount of heat must be released for each bit.",
+        "references": [
+          "landauer-1961"
+        ],
+        "concepts": {
+          "conditional-entropy": "Gave the erasure of information a thermodynamic cost",
+          "reversibility-and-entropy-balances": "Extended entropy balances to memories"
+        },
+        "timeline": true,
+        "note": true
+      }
+    ],
+    "aliases": [
+      "Rolf Landauer"
+    ],
+    "related": {
+      "leo-szilard": "Landauer’s principle led to a different account of where the cost in Szilard’s engine lies."
+    }
   }
 }

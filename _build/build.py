@@ -201,9 +201,13 @@ def main():
         read_page(path, ROOT) for path in sorted((ROOT / "concepts").glob("*.md"))
         if path.name != "AGENTS.md"
     ]
-    history = History(ROOT, Page)
-    pages.extend(lectures + concepts + history.pages)
-    articles = {page.url for page in lectures + concepts + history.pages}
+    stories = [
+        read_page(path, ROOT) for path in sorted((ROOT / "people").glob("*.md"))
+        if path.name != "AGENTS.md"
+    ]
+    history = History(ROOT, Page, stories)
+    pages.extend(lectures + concepts + stories + history.pages)
+    articles = {page.url for page in lectures + concepts + stories + history.pages}
     collection = [read_learning(path, MARKDOWN)
                   for path in sorted((ROOT / "content" / "learning").glob("*.md"))
                   if path.name != "AGENTS.md"]
