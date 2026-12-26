@@ -124,6 +124,26 @@ Comparison with $q$ gives the answer. One quantum state occupies a volume $h^3$ 
 
 Part I built large systems by multiplying independent units. For $N$ units on fixed sites, $Z=z^N$. It is tempting to write $q^N$ for $N$ atoms sharing one box. The pressure would come out right, but the entropy would not. Atoms in a gas have no sites to identify them, and that changes the count.
 
+## Test your intuition
+
+Answer each question in words before opening the reply.
+
+**You squeeze the box to half its length while the atom stays in its ground state. Did you do work? Did you add heat?**
+
+<details><summary>Compare your reasoning</summary>
+
+You did work. The ground energy rises by a factor of four because the wave must bend more sharply. The populations did not change, so no heat was involved.
+
+</details>
+
+**Two boxes at the same temperature each hold one atom, one helium and one xenon. Which atom has more accessible states? Which has more mean energy?**
+
+<details><summary>Compare your reasoning</summary>
+
+Xenon has more states, because its thermal wavelength is shorter and more waves fit in the box. The mean energies are equal at $\tfrac32k_BT$. Mean energy depends on how fast states open with temperature, not on how many are open.
+
+</details>
+
 [Previous: The four laws and the limits of equilibrium predictions](thermodynamic-laws-and-kinetic-limits.html)
 
 [Continue: A gas of identical atoms](gas-of-particles.html)

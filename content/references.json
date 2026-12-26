@@ -362,7 +362,12 @@
       "finite-reservoir-and-canonical-ensemble",
       "partition-function-and-thermal-response",
       "gas-of-particles",
-      "matter-crossing-a-boundary"
+      "matter-crossing-a-boundary",
+      "when-molecules-feel-each-other",
+      "pairs-and-the-virial-expansion",
+      "from-crowding-and-attraction-to-an-equation-of-state",
+      "equations-of-state-for-real-fluids",
+      "energy-entropy-and-fugacity-of-real-fluids"
     ],
     "type": "textbook",
     "level": "Advanced",
@@ -428,7 +433,9 @@
       "ideal-gas",
       "gas-of-particles",
       "molecular-rotation-and-vibration",
-      "matter-crossing-a-boundary"
+      "matter-crossing-a-boundary",
+      "pairs-and-the-virial-expansion",
+      "from-crowding-and-attraction-to-an-equation-of-state"
     ],
     "type": "textbook",
     "level": "Advanced",
@@ -609,5 +616,86 @@
     "type": "original",
     "level": "Advanced",
     "access": "Open excerpt"
+  },
+  "tegeler-1999": {
+    "authors": "C. Tegeler, R. Span, and W. Wagner",
+    "title": "A New Equation of State for Argon Covering the Fluid Region",
+    "year": 1999,
+    "venue": "Journal of Physical and Chemical Reference Data 28, 779",
+    "url": "https://srd.nist.gov/jpcrdreprint/1.556037.pdf",
+    "summary": "Reference equation for argon used to test the pair model and cubic equations.",
+    "concepts": [
+      "pairs-and-the-virial-expansion",
+      "from-crowding-and-attraction-to-an-equation-of-state",
+      "equations-of-state-for-real-fluids",
+      "energy-entropy-and-fugacity-of-real-fluids"
+    ],
+    "type": "data",
+    "level": "Research paper",
+    "access": "Open reprint"
+  },
+  "span-wagner-1996": {
+    "authors": "R. Span and W. Wagner",
+    "title": "A New Equation of State for Carbon Dioxide Covering the Fluid Region",
+    "year": 1996,
+    "venue": "Journal of Physical and Chemical Reference Data 25, 1509",
+    "url": "https://srd.nist.gov/jpcrdreprint/1.555991.pdf",
+    "summary": "Reference equation for carbon dioxide.",
+    "concepts": [
+      "pairs-and-the-virial-expansion",
+      "from-crowding-and-attraction-to-an-equation-of-state",
+      "equations-of-state-for-real-fluids",
+      "energy-entropy-and-fugacity-of-real-fluids"
+    ],
+    "type": "data",
+    "level": "Research paper",
+    "access": "Open reprint"
+  },
+  "span-2000": {
+    "authors": "R. Span and coauthors",
+    "title": "A Reference Equation of State for the Thermodynamic Properties of Nitrogen",
+    "year": 2000,
+    "venue": "Journal of Physical and Chemical Reference Data 29, 1361",
+    "url": "https://srd.nist.gov/jpcrdreprint/1.1349047.pdf",
+    "summary": "Reference equation for nitrogen.",
+    "concepts": [
+      "pairs-and-the-virial-expansion",
+      "from-crowding-and-attraction-to-an-equation-of-state",
+      "equations-of-state-for-real-fluids",
+      "energy-entropy-and-fugacity-of-real-fluids"
+    ],
+    "type": "data",
+    "level": "Research paper",
+    "access": "Open reprint"
+  },
+  "setzmann-wagner-1991": {
+    "authors": "U. Setzmann and W. Wagner",
+    "title": "A New Equation of State and Tables of Thermodynamic Properties for Methane",
+    "year": 1991,
+    "venue": "Journal of Physical and Chemical Reference Data 20, 1061",
+    "url": "https://srd.nist.gov/jpcrdreprint/1.555898.pdf",
+    "summary": "Reference equation for methane.",
+    "concepts": [
+      "pairs-and-the-virial-expansion",
+      "from-crowding-and-attraction-to-an-equation-of-state",
+      "equations-of-state-for-real-fluids"
+    ],
+    "type": "data",
+    "level": "Research paper",
+    "access": "Open reprint"
+  },
+  "van-der-waals-1910": {
+    "authors": "J. D. van der Waals",
+    "title": "The Equation of State for Gases and Liquids",
+    "year": 1910,
+    "venue": "Nobel Lecture",
+    "url": "https://nobelprize.org/prizes/physics/1910/waals/lecture",
+    "summary": "Recounts how molecular size and attraction led to the equation of state.",
+    "concepts": [
+      "from-crowding-and-attraction-to-an-equation-of-state"
+    ],
+    "type": "original",
+    "level": "Advanced",
+    "access": "Open lecture"
   }
 }

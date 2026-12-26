@@ -276,5 +276,56 @@
         ]
       }
     ]
+  },
+  "ideal-to-real-gases": {
+    "title": "From the ideal gas to equations of state",
+    "objective": "Reason from two molecules to the behavior of dense fluids, and use equations of state with judgment.",
+    "prerequisites": "The partition function of an ideal gas and the chemical potential.",
+    "steps": [
+      {
+        "id": "forces",
+        "resource": "when-molecules-feel-each-other",
+        "prompt": "Deduce the shape of molecular forces from familiar facts and estimate their size.",
+        "excursions": [
+          "two-molecules-at-a-distance",
+          "sizing-a-molecule-from-its-liquid"
+        ]
+      },
+      {
+        "id": "pairs",
+        "resource": "pairs-and-the-virial-expansion",
+        "prompt": "Predict the sign of the first correction before calculating it.",
+        "excursions": [
+          "crowding-against-lingering",
+          "who-wins-crowding-or-lingering"
+        ]
+      },
+      {
+        "id": "crowds",
+        "resource": "from-crowding-and-attraction-to-an-equation-of-state",
+        "prompt": "Explain each term of the van der Waals equation in words and find where the fluid goes soft.",
+        "excursions": [
+          "room-and-attraction"
+        ]
+      },
+      {
+        "id": "engineering",
+        "resource": "equations-of-state-for-real-fluids",
+        "prompt": "Predict the compressibility factor from reduced conditions, then judge an equation of state.",
+        "excursions": [
+          "compressibility-of-real-gases",
+          "a-tank-that-holds-more-than-expected"
+        ]
+      },
+      {
+        "id": "properties",
+        "resource": "energy-entropy-and-fugacity-of-real-fluids",
+        "prompt": "Trace where the energy goes when a real gas passes through a valve.",
+        "excursions": [
+          "throttling-a-real-gas",
+          "where-does-the-cold-come-from"
+        ]
+      }
+    ]
   }
 }

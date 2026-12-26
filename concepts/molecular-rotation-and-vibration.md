@@ -183,6 +183,34 @@ Within these limits, a few spectroscopic numbers supply the ideal-gas heat capac
 
 The glass of water that opened Part I held molecules that were moving, rotating, and interacting. We have now counted the first two motions. Interactions remain, and so does a question that comes first: what happens when molecules can leave the box? Letting energy cross a boundary led to temperature. Letting molecules cross will give the [chemical potential](gas-of-particles.html#chemical-potential-the-cost-of-adding-an-atom) its full meaning.
 
+## Test your intuition
+
+Answer each question in words before opening the reply.
+
+**Iodine molecules have heavy atoms and a weak bond. Would you expect their vibration to be open or closed at room temperature?**
+
+<details><summary>Compare your reasoning</summary>
+
+Largely open. Heavy atoms on a soft spring vibrate slowly, so the first step on the ladder is small. It is about $310\,\mathrm K$ in temperature units, compared with $3350\,\mathrm K$ for nitrogen.
+
+</details>
+
+**You heat equal amounts of argon and carbon dioxide with the same amount of energy at constant volume. Which one gets hotter?**
+
+<details><summary>Compare your reasoning</summary>
+
+Argon. All of its energy goes into moving through the box, and that motion is what temperature measures. Carbon dioxide also has to feed rotation and part of its bending.
+
+</details>
+
+**A student fits a polynomial to heat capacities between $300$ and $1000\,\mathrm K$ and uses it at $3000\,\mathrm K$. What should you ask?**
+
+<details><summary>Compare your reasoning</summary>
+
+Ask how many ladders the molecule has and whether they are all open. Once they are, the heat capacity levels off, apart from smaller corrections. A polynomial does not know this and may rise or fall without limit.
+
+</details>
+
 [Previous: A gas of identical atoms](gas-of-particles.html)
 
 [Continue: Matter crossing a boundary](matter-crossing-a-boundary.html)

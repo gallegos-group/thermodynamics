@@ -143,6 +143,34 @@ This logarithm is the starting point for much of chemical engineering thermodyna
 
 Each omission is a separate correction to the same partition function. The ideal gas is the reference from which real behavior is measured.
 
+## Test your intuition
+
+Answer each question in words before opening the reply.
+
+**A gas expands into an evacuated space at constant temperature. Its energy does not change. What did the gas gain, and why does it not go back?**
+
+<details><summary>Compare your reasoning</summary>
+
+It gained places to be. Each atom can now be in either part, so nearly all arrangements are spread out. Returning would require every atom to choose the original part at the same time, like a coin that lands heads $10^{23}$ times.
+
+</details>
+
+**Forgetting the factor $N!$ gives the right pressure. How would you convince someone that it is still wrong?**
+
+<details><summary>Compare your reasoning</summary>
+
+Divide a gas with a wall and then remove the wall. Nothing happens to the gas, but without $N!$ the calculated entropy rises by $k_B\ln2$ per atom. The error comes from treating a swap of two identical atoms as a new arrangement.
+
+</details>
+
+**Compress a gas to half its volume at constant temperature. Did you give the gas energy?**
+
+<details><summary>Compare your reasoning</summary>
+
+You did work, but its energy is unchanged. The same amount left as heat. What the compression used up was room, not energy.
+
+</details>
+
 [Previous: One atom in a box](particle-in-a-box.html)
 
 [Continue: Molecules that rotate and vibrate](molecular-rotation-and-vibration.html)

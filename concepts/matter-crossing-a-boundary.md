@@ -187,7 +187,9 @@ In a pore or a cell, a density is an average over rare visits. In a pipe or a ta
 - **Several species.** Each species has its own chemical potential. A membrane that passes only one species equalizes only that one.
 - **Crowded states.** When states are not rarely occupied, the rules for bosons and fermions replace the approximation used here.
 
-One result deserves a second look. A place that holds one atom at most is a two-state unit whose gap is set by the reservoir. In a gas such places are almost always empty. On a surface, or in the pocket of a protein, an attractive energy can fill them. The next step is to ask how binding sites respond when the pressure or concentration outside changes.
+One result deserves a second look. A place that holds one atom at most is a two-state unit whose gap is set by the reservoir. In a gas such places are almost always empty. On a surface, or in the pocket of a protein, an attractive energy can fill them. We will return to binding later.
+
+First we must face the assumption that has carried us since the first two-state unit. Every particle so far ignored every other particle. Real molecules attract and repel, and that is what separates an ideal gas from a real one.
 
 ## Test your intuition
 
@@ -218,3 +220,5 @@ Less. The energy benefit stays the same, but $k_BT$ grows, so the benefit matter
 </details>
 
 [Previous: Molecules that rotate and vibrate](molecular-rotation-and-vibration.html)
+
+[Continue to Part III: When molecules feel each other](when-molecules-feel-each-other.html)

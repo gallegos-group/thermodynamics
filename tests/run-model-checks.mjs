@@ -4,6 +4,7 @@ import { runGasChecks } from "./gas-models.mjs";
 import { runMatterExchangeChecks } from "./matter-exchange-models.mjs";
 import { runMoleculeChecks } from "./molecule-models.mjs";
 import { runProcessChecks } from "./process-models.mjs";
+import { runRealFluidChecks } from "./real-fluid-models.mjs";
 import { runVariationalChecks } from "./variational-models.mjs";
 
 const suites = {
@@ -13,6 +14,7 @@ const suites = {
   matterExchange: runMatterExchangeChecks,
   molecule: runMoleculeChecks,
   process: runProcessChecks,
+  realFluid: runRealFluidChecks,
   variational: runVariationalChecks,
 };
 

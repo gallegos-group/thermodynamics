@@ -775,6 +775,141 @@
       "description": "Count the molecules inside a small open cube and see when density becomes steady.",
       "theory": "number-fluctuations",
       "collection": "gases"
+    },
+    "when-molecules-feel-each-other": {
+      "kind": "concept",
+      "page": "concepts/when-molecules-feel-each-other.html"
+    },
+    "pair-energy": {
+      "kind": "concept",
+      "page": "concepts/when-molecules-feel-each-other.html",
+      "anchor": "a-formula-for-the-pair-energy",
+      "title": "Pair energy of two molecules",
+      "description": "Describe attraction and repulsion with a diameter and a well depth."
+    },
+    "configurational-average": {
+      "kind": "concept",
+      "page": "concepts/when-molecules-feel-each-other.html",
+      "anchor": "scoring-random-arrangements",
+      "title": "Scoring random arrangements",
+      "description": "Write the effect of forces as an average over random placements."
+    },
+    "pairs-and-the-virial-expansion": {
+      "kind": "concept",
+      "page": "concepts/pairs-and-the-virial-expansion.html"
+    },
+    "second-virial-coefficient": {
+      "kind": "concept",
+      "page": "concepts/pairs-and-the-virial-expansion.html",
+      "anchor": "one-pair-at-a-time",
+      "title": "Second virial coefficient",
+      "description": "Compare the room molecules deny each other with their tendency to linger."
+    },
+    "from-crowding-and-attraction-to-an-equation-of-state": {
+      "kind": "concept",
+      "page": "concepts/from-crowding-and-attraction-to-an-equation-of-state.html"
+    },
+    "van-der-waals-equation": {
+      "kind": "concept",
+      "page": "concepts/from-crowding-and-attraction-to-an-equation-of-state.html",
+      "anchor": "the-van-der-waals-equation",
+      "title": "Van der Waals equation",
+      "description": "Combine reduced room and average attraction in one equation of state."
+    },
+    "critical-softening": {
+      "kind": "concept",
+      "page": "concepts/from-crowding-and-attraction-to-an-equation-of-state.html",
+      "anchor": "cool-it-down-and-it-becomes-soft",
+      "title": "Critical point as loss of stiffness",
+      "description": "Find where crowding and attraction balance and the fluid becomes soft."
+    },
+    "corresponding-states": {
+      "kind": "concept",
+      "page": "concepts/from-crowding-and-attraction-to-an-equation-of-state.html",
+      "anchor": "one-equation-for-many-fluids",
+      "title": "Corresponding states",
+      "description": "Explain why simple fluids agree when measured in critical units."
+    },
+    "equations-of-state-for-real-fluids": {
+      "kind": "concept",
+      "page": "concepts/equations-of-state-for-real-fluids.html"
+    },
+    "cubic-equations-of-state": {
+      "kind": "concept",
+      "page": "concepts/equations-of-state-for-real-fluids.html",
+      "anchor": "two-repairs",
+      "title": "Cubic equations of state",
+      "description": "Repair the attraction and density dependence of the van der Waals equation."
+    },
+    "energy-entropy-and-fugacity-of-real-fluids": {
+      "kind": "concept",
+      "page": "concepts/energy-entropy-and-fugacity-of-real-fluids.html"
+    },
+    "residual-properties": {
+      "kind": "concept",
+      "page": "concepts/energy-entropy-and-fugacity-of-real-fluids.html",
+      "anchor": "turn-on-the-density-gradually",
+      "title": "Residual properties",
+      "description": "Obtain energy and entropy of a real fluid from its equation of state."
+    },
+    "throttling": {
+      "kind": "concept",
+      "page": "concepts/energy-entropy-and-fugacity-of-real-fluids.html",
+      "anchor": "flow-through-a-valve",
+      "title": "Throttling and the Joule–Thomson effect",
+      "description": "Explain heating and cooling in a valve by attraction and crowding."
+    },
+    "fugacity": {
+      "kind": "concept",
+      "page": "concepts/energy-entropy-and-fugacity-of-real-fluids.html",
+      "anchor": "fugacity-the-eagerness-to-leave",
+      "title": "Fugacity",
+      "description": "Express the chemical potential of a real fluid as an effective pressure."
+    },
+    "two-molecules-at-a-distance": {
+      "kind": "experiment",
+      "page": "lab/real-fluids.html",
+      "anchor": "two-molecules-at-a-distance",
+      "title": "Two molecules at a distance",
+      "description": "Compare the pair energy with the chance of finding a neighbor.",
+      "theory": "pair-energy",
+      "collection": "fluids"
+    },
+    "crowding-against-lingering": {
+      "kind": "experiment",
+      "page": "lab/real-fluids.html",
+      "anchor": "crowding-against-lingering",
+      "title": "Crowding against lingering",
+      "description": "Watch two effects compete for the sign of the second virial coefficient.",
+      "theory": "second-virial-coefficient",
+      "collection": "fluids"
+    },
+    "room-and-attraction": {
+      "kind": "experiment",
+      "page": "lab/real-fluids.html",
+      "anchor": "room-and-attraction",
+      "title": "Room and attraction",
+      "description": "Split the pressure of a dense fluid into two parts and cool it until it goes soft.",
+      "theory": "van-der-waals-equation",
+      "collection": "fluids"
+    },
+    "compressibility-of-real-gases": {
+      "kind": "experiment",
+      "page": "lab/real-fluids.html",
+      "anchor": "compressibility-of-real-gases",
+      "title": "Compressibility of real gases",
+      "description": "Predict how real gases depart from ideal behavior and test two equations of state.",
+      "theory": "cubic-equations-of-state",
+      "collection": "fluids"
+    },
+    "throttling-a-real-gas": {
+      "kind": "experiment",
+      "page": "lab/real-fluids.html",
+      "anchor": "throttling-a-real-gas",
+      "title": "Throttling a real gas",
+      "description": "Predict whether a gas cools or warms in a valve.",
+      "theory": "throttling",
+      "collection": "fluids"
     }
   },
   "browse": {
@@ -1303,6 +1438,62 @@
       "label": "Let molecules leave the box",
       "reverse": "Fixed number of molecules",
       "description": "The last fixed quantity of the gas model becomes free to change."
+    },
+    {
+      "from": "matter-crossing-a-boundary",
+      "to": "when-molecules-feel-each-other",
+      "label": "Add forces between molecules",
+      "reverse": "Independent particles",
+      "description": "The last assumption of the ideal gas is removed."
+    },
+    {
+      "from": "ideal-gas",
+      "to": "when-molecules-feel-each-other",
+      "label": "Where the model breaks down",
+      "reverse": "Limit of large separation",
+      "description": "Attraction and crowding explain departures from the ideal-gas law."
+    },
+    {
+      "from": "configurational-average",
+      "to": "second-virial-coefficient",
+      "label": "Score one pair at a time",
+      "reverse": "General average",
+      "description": "In a dilute gas only pairs contribute to the average."
+    },
+    {
+      "from": "second-virial-coefficient",
+      "to": "van-der-waals-equation",
+      "label": "From pairs to a crowd",
+      "reverse": "Dilute limit",
+      "description": "The constants of the dense fluid appear in the warm-gas form of the pair result."
+    },
+    {
+      "from": "number-fluctuations",
+      "to": "critical-softening",
+      "label": "Fluctuations of a soft fluid",
+      "reverse": "Ideal-gas case",
+      "description": "The number of molecules in an open region fluctuates strongly when the fluid is soft."
+    },
+    {
+      "from": "van-der-waals-equation",
+      "to": "cubic-equations-of-state",
+      "label": "Repair the averages",
+      "reverse": "Physical structure",
+      "description": "Engineering equations keep the two terms and improve their form."
+    },
+    {
+      "from": "equations-of-state-for-real-fluids",
+      "to": "energy-entropy-and-fugacity-of-real-fluids",
+      "label": "Extract all properties",
+      "reverse": "Source of the pressure",
+      "description": "Integrating the equation of state over density gives energy, entropy, and fugacity."
+    },
+    {
+      "from": "ideal-gas-chemical-potential",
+      "to": "fugacity",
+      "label": "Extend to real fluids",
+      "reverse": "Ideal limit",
+      "description": "Fugacity keeps the form of the ideal-gas chemical potential."
     }
   ],
   "associations": {
@@ -1452,6 +1643,21 @@
     ],
     "number-fluctuations": [
       "a-window-in-a-gas"
+    ],
+    "pair-energy": [
+      "two-molecules-at-a-distance"
+    ],
+    "second-virial-coefficient": [
+      "crowding-against-lingering"
+    ],
+    "van-der-waals-equation": [
+      "room-and-attraction"
+    ],
+    "cubic-equations-of-state": [
+      "compressibility-of-real-gases"
+    ],
+    "throttling": [
+      "throttling-a-real-gas"
     ]
   }
 }
