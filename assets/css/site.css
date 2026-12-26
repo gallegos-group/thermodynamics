@@ -376,3 +376,15 @@ a.person { color: inherit; text-decoration-color: var(--crimson); text-decoratio
 .self-check-result { padding: 18px 22px; background: var(--panel); border: 1px solid var(--line); border-left: 3px solid var(--accent); border-radius: var(--radius); }
 .self-check [hidden], .self-check-result[hidden] { display: none; }
 @media print { .self-check-actions { display: none; } }
+
+/* Course pages */
+.course-weeks { margin: 0 0 2rem; padding: 0; list-style: none; }
+.course-weeks > li { padding: 12px 0; border-top: 1px solid var(--line); }
+.course-weeks h3 { margin: 0 0 .35rem; }
+.course-weeks dl { margin: 0; }
+.course-weeks dl div { display: grid; grid-template-columns: 2.7rem 1fr; gap: 6px; }
+.course-weeks dt, .course-day h2 span { color: var(--muted); font-weight: 600; }
+.course-weeks dd { margin: 0; }
+.course-day { margin-top: 2rem; padding-top: .25rem; border-top: 1px solid var(--line); }
+.course-day h2 span { display: block; font: 600 .95rem var(--sans); }
+.course-decision { padding: 12px 16px; border-left: 3px solid var(--accent); background: var(--panel); }

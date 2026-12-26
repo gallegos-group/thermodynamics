@@ -1,0 +1,498 @@
+{
+  "units": [
+    {
+      "title": "Unit 1 — Chance becomes law",
+      "text": "You start with coins and end with the first and second laws. Nothing is handed to you. You count, and the laws appear.",
+      "weeks": [
+        {
+          "title": "Why are large things calm?",
+          "opening": "Molecules move at random, and yet a glass of water behaves the same way every day. This week you find out why, and how to tell a good explanation from a lucky one.",
+          "explain": [
+            "Why a thousand coins are more predictable than ten.",
+            "The difference between a detailed arrangement (a microstate) and its summary (a macrostate).",
+            "Why the scatter shrinks like one over the square root of the number."
+          ],
+          "decision": "A sensor looks at a very small volume of gas. How many molecules must it see before you trust its reading to one percent?",
+          "repair": "[[mathematics-you-will-use#chance|Chance]] and [[mathematics-you-will-use#logarithms|logarithms]]",
+          "tuesday": {
+            "question": "What do you believe, and how would you test it?",
+            "before": "Do the [[ready-for-thermodynamics|self-check]] and answer the [[before-you-begin#six-puzzles|six puzzles]] on paper. Keep the paper. You need it again in the last week.",
+            "class": "Guess what a sealed box does, and find two explanations that both fit. Then toss coins, list the arrangements of four of them by hand, and see why the middle wins.",
+            "after": "Read [[thinking-like-a-researcher]] and [[counting-and-fluctuations]] up to “Counting is not probability”. Then try [[biased-population-probability]]."
+          },
+          "thursday": {
+            "question": "How sure can you be about something random?",
+            "before": "Read [[counting-and-fluctuations#in-plain-words|the plain words]] of the article once more. Guess: with 100 coins, how often do you see more than 60 heads?",
+            "class": "Add up independent accidents and derive the $1/\\sqrt N$ rule. Test it with [[macroscopic-predictability]]. Then scale it up to a glass of water.",
+            "after": "Finish [[counting-and-fluctuations]], and work through [[when-is-density-a-property]] up to the point where you can decide about the sensor."
+          },
+          "friday": {
+            "work": "a-box-you-can-shake",
+            "do": "Shake a box of molecules, measure the scatter yourself, and choose between three explanations. This Friday also shows how discussions work: a guess on paper comes first, every time.",
+            "leave": "Two sentences: why can you drink from a glass of water without worrying about its left half?"
+          },
+          "more": ["are-atoms-real", "why-large-things-are-calm", "macroscopic-fluctuation-probability"]
+        },
+        {
+          "title": "Why does heat stop?",
+          "opening": "A hot body and a cold body touch. Energy flows, and then it stops. No molecule knows what a temperature is, so who tells the energy to stop?",
+          "explain": [
+            "Why energy settles where the number of arrangements is largest.",
+            "Why we use the logarithm and call it entropy.",
+            "What temperature is, without the word “hot”."
+          ],
+          "decision": "Body A holds less energy than body B, and you may touch them together only once. Which one will give, and what do you need to know to decide?",
+          "repair": "[[mathematics-you-will-use#slopes|Slopes]]",
+          "tuesday": {
+            "question": "Where does the energy go when only chance decides?",
+            "before": "Read [[energy-and-statistical-equilibrium#in-plain-words|the plain words]] on sharing energy. Guess: two equal tiny crystals share six quanta of energy at random. Which way of sharing will you find most often, and how often?",
+            "class": "Count every way in which two tiny crystals can share six quanta. Multiply, find the peak, and watch chance find it too with [[monte-carlo-exchange]].",
+            "after": "Read [[energy-and-statistical-equilibrium]] and work through [[why-heat-runs-downhill]]."
+          },
+          "thursday": {
+            "question": "What is it that becomes equal?",
+            "before": "Read [[logarithmic-multiplicity-and-entropy#in-plain-words|the plain words]] on entropy. Write down a rule for when the flow stops. You will try to break it.",
+            "class": "Take logarithms, so that the counts of two bodies add. Set the two slopes equal, and call the slope $1/T$. Then test the popular rule “equal energy for each unit” with [[thermal-contact]] and see it fail.",
+            "after": "Read [[thermal-equilibrium-and-temperature]] up to the zeroth law, and [[entropy-and-statistical-irreversibility#in-plain-words|the plain words]] on why things do not run backward. Then try [[zeroth-law-unequal-gaps]]."
+          },
+          "friday": {
+            "work": "why-does-heat-stop",
+            "do": "Let packets hop between two bodies, predict where they settle, and count the arrangements for a small case by hand. Then ask why it never runs backward.",
+            "leave": "Explain to a friend why heat flows from hot to cold, without the words “wants” and “tries”."
+          },
+          "more": ["running-backward", "which-way-does-the-heat-go", "macroscopic-reversal"]
+        },
+        {
+          "title": "One weight for everything",
+          "opening": "Most systems sit in surroundings that you do not want to describe. This week you remove the surroundings from the calculation. One factor remains, and it carries you through the rest of the course.",
+          "explain": [
+            "Where the Boltzmann factor comes from, and what $k_BT$ means as an allowance.",
+            "How to list states, weigh them, and add the weights.",
+            "Why a heat capacity rises, peaks, and falls when energy comes in steps."
+          ],
+          "decision": "You want a material that takes up a lot of heat near 100 K. How large should the steps between its energy levels be?",
+          "repair": "[[mathematics-you-will-use#one-knob-at-a-time|One knob at a time]] (partial derivatives)",
+          "tuesday": {
+            "question": "What do the surroundings do to a small system?",
+            "before": "Read [[finite-reservoir-and-canonical-ensemble#in-plain-words|the plain words]] on reservoirs. Guess: the air at 5 km is thinner than at sea level. By a fixed amount for each kilometer, or by a fixed factor?",
+            "class": "Give one quantum to a small unit and ask what it costs the reservoir in arrangements. The answer is $e^{-E/k_BT}$. Use it at once for the air on a mountain and for a molecule with two shapes.",
+            "after": "Read [[finite-reservoir-and-canonical-ensemble]] up to the partition function, and work through [[one-weight-for-everything]]."
+          },
+          "thursday": {
+            "question": "What can you ask a sum?",
+            "before": "Read [[partition-function-and-thermal-response#in-plain-words|the plain words]] on the partition function. Sketch the energy of a two-level unit against temperature, from very cold to very hot.",
+            "class": "Take the derivative of $\\ln Z$ and get the energy. Take another and get the heat capacity and the fluctuations. Build ladders with [[build-a-ladder]] and predict each curve before you look.",
+            "after": "Work through [[ask-the-sum]]. Then read [[partition-function-and-thermal-response#worked-example-the-odd-heat-capacity-of-nitric-oxide|the worked example on nitric oxide]]."
+          },
+          "friday": {
+            "work": "copper-in-the-cold",
+            "do": "Follow real measurements on copper down to 1 K. The simplest model fails, a better one works, and then that one fails too. Say each time what was missing.",
+            "leave": "Which solid freezes its vibrations first when it is cooled: soft, heavy lead, or hard, light beryllium? Give the reason."
+          },
+          "more": ["playing-with-probability", "the-crystal-that-would-not-warm", "how-many-states-can-you-afford"]
+        },
+        {
+          "title": "Heat, work, and no way back",
+          "opening": "The sum knows the laws of thermodynamics. This week you read them out of it, and then use them to judge machines that you have never seen.",
+          "explain": [
+            "Heat changes which levels are occupied. Work moves the levels.",
+            "What entropy that is created tells you about a process.",
+            "Why no engine can turn all of its heat into work, even without friction."
+          ],
+          "decision": "An inventor offers you a machine. You may ask for two numbers only. Which two?",
+          "repair": "[[matter-and-energy-you-will-use#energy|Energy]] and [[matter-and-energy-you-will-use#balances|balances]]",
+          "tuesday": {
+            "question": "What is the difference between heat and work for a molecule?",
+            "before": "Read [[microscopic-energy-transfer#in-plain-words|the plain words]] on energy transfer. Guess: you compress a gas quickly and it becomes hot. Did you heat it?",
+            "class": "Write $U$ as a sum of chances times levels and let both change. The two parts are heat and work, and $\\Delta U=Q+W$. In this course both are positive when they enter the system. Follow two paths between the same states with [[path-and-cycle-transfers]].",
+            "after": "Read [[microscopic-energy-transfer]] up to the section on cycles. Then try [[three-energy-transfer-paths]] and [[closed-system-total-energy-balance]]."
+          },
+          "thursday": {
+            "question": "What does a process cost that cannot be undone?",
+            "before": "Read [[reversibility-and-entropy-balances#in-plain-words|the plain words]] on entropy balances. Guess: an engine takes 1000 J at 500 K and rejects heat at 300 K. How much work can it deliver at best?",
+            "class": "Write the entropy balance and find what the cold side must receive. Carnot’s limit follows in two lines. Then ask what a system at fixed temperature does, and meet $F=U-TS$.",
+            "after": "Read [[reversibility-and-entropy-balances#8-entropy-balances-and-process-feasibility|entropy balances and what is feasible]], and [[engines-refrigeration-and-property-diagrams#in-plain-words|engines in plain words]]. Then try [[finite-body-thermal-entropy-balance]]."
+          },
+          "friday": {
+            "work": "three-machines-for-sale",
+            "do": "Play the examiner. Three machines come with big promises, and two balances decide. If you like, let an AI play the inventor.",
+            "leave": "Why must an engine give heat away, even when it has no friction?"
+          },
+          "more": ["what-is-heat", "the-demon-and-the-price-of-forgetting", "an-engine-made-of-rungs"]
+        }
+      ]
+    },
+    {
+      "title": "Unit 2 — From one molecule to real fluids",
+      "text": "The method stays the same. Now you fill the sum with atoms, then with molecules, and then you let them feel each other. The first designs become possible.",
+      "weeks": [
+        {
+          "title": "A gas law without a gas",
+          "opening": "One atom in a box is enough to find the gas law. A second look, at many atoms without name tags, gives the entropy of argon from its mass alone.",
+          "explain": [
+            "Why pressure is the response of energy levels to a moving wall.",
+            "Why identical atoms must not be counted twice.",
+            "What the chemical potential is, as the price of one more atom."
+          ],
+          "decision": "Two gases come in separate cylinders. You could mix them today and separate them later. What would the way back cost at least?",
+          "repair": "[[matter-and-energy-you-will-use#gas|Gases]] and [[matter-and-energy-you-will-use#moles|moles]]",
+          "tuesday": {
+            "question": "Can a single atom have a pressure?",
+            "before": "Read [[particle-in-a-box#in-plain-words|the plain words]] on one atom in a box. Guess: the box becomes smaller and the atom stays on its rung. What happens to its energy?",
+            "class": "Take the levels as given and move the wall. Find $P=\\tfrac23U/V$, then $PV=k_BT$, without ever working out the sum. The hot bicycle pump comes for free.",
+            "after": "Work through [[a-gas-law-without-a-gas]]. For a second route to the same law, read [[molecular-pressure#in-plain-words|pressure from collisions]]."
+          },
+          "thursday": {
+            "question": "What changes when atoms carry no names?",
+            "before": "Read [[gas-of-particles#in-plain-words|the plain words]] on identical atoms. Guess: you remove the wall between two halves of the same gas. Does the entropy rise? And with two different gases?",
+            "class": "Divide by $N!$ and see entropy become proportional to size. Calculate the entropy of argon and compare it with a measurement. Then open a door and ask what becomes equal: the chemical potential.",
+            "after": "Read [[gas-of-particles#an-absolute-entropy|an absolute entropy]] and [[matter-crossing-a-boundary#in-plain-words|the plain words on open systems]]. Then try [[removing-a-wall-between-gases]]."
+          },
+          "friday": {
+            "exam": "Midterm 1",
+            "do": "The midterm covers weeks 1 to 4. It asks for reasons as well as numbers. To prepare, explain the twelve points under “You can explain” of the first four weeks to another person, with everything closed.",
+            "leave": "Nothing. Have a good weekend."
+          },
+          "more": ["which-gases-does-a-planet-keep", "the-price-of-one-more", "how-cold-is-nothing"]
+        },
+        {
+          "title": "Molecules that turn and shake",
+          "opening": "Argon, nitrogen, and carbon dioxide push equally hard but take different amounts of heat. The reason lies in the steps of their energy. With heat capacities in hand you can calculate real processes.",
+          "explain": [
+            "Which motions of a molecule are awake at a given temperature.",
+            "Why $C_P$ is larger than $C_V$.",
+            "How to find heat, work, and entropy for a gas along four simple paths."
+          ],
+          "decision": "You must bring air to a high pressure. Would you use one compressor or two with a cooler in between?",
+          "repair": "[[mathematics-you-will-use#areas|Areas]] (integrals)",
+          "tuesday": {
+            "question": "How much heat can a molecule hide?",
+            "before": "Read [[molecular-rotation-and-vibration#in-plain-words|the plain words]] on rotation and vibration. Rank argon, nitrogen, and carbon dioxide by the heat that one mole takes for a kelvin, and give a reason.",
+            "class": "Compare each step with $k_BT$ and decide who is awake. Predict the heat capacity of nitrogen, then of carbon dioxide, and check with [[molecular-heat-capacity]]. Define enthalpy as the energy that includes the push against the surroundings.",
+            "after": "Read [[molecular-rotation-and-vibration#heat-capacity-of-a-real-gas|the heat capacity of a real gas]] and try [[heating-carbon-dioxide]]."
+          },
+          "thursday": {
+            "question": "What do you pay to squeeze a gas?",
+            "before": "Read [[isothermal-work]]. Guess: which needs more work, a slow compression at constant temperature or a fast one without heat?",
+            "class": "Do one gas through four paths: constant volume, constant pressure, constant temperature, and no heat. Fill a table of $Q$, $W$, $\\Delta U$, and $\\Delta S$. Then split a compression into two stages and see what cooling saves with [[squeezing-in-stages]].",
+            "after": "Try [[ideal-gas-compression]] and [[ideal-gas-expansion-work-and-irreversibility]]. Both use the table from class."
+          },
+          "friday": {
+            "work": "what-a-gas-can-hold",
+            "do": "Heat four gases on the bench, fit one step size, and find the molecule for which one step is not enough. The hour begins with the questions that remain from the midterm.",
+            "leave": "What would you tell Maxwell, who could not explain the heat capacity of nitrogen?"
+          },
+          "more": ["listen-to-a-molecule-bend", "argon-entropy-from-atomic-mass", "filling-the-empty-tank"]
+        },
+        {
+          "title": "When molecules feel each other",
+          "opening": "Squeeze a gas far enough and it stops being ideal. Two causes compete: molecules take up room, and they linger near each other. You will predict which one wins.",
+          "explain": [
+            "Why a pair of molecules attracts at a distance and repels up close.",
+            "What the sign of the second virial coefficient says.",
+            "Where the two constants of van der Waals come from."
+          ],
+          "decision": "A tank for natural gas is designed with the ideal-gas law. Will it hold more or less than the drawing says?",
+          "repair": "[[matter-and-energy-you-will-use#molecules|Molecules]]",
+          "tuesday": {
+            "question": "What does one pair of molecules do to the pressure?",
+            "before": "Read [[when-molecules-feel-each-other#in-plain-words|the plain words]] on molecular forces. Draw the energy of two argon atoms against their distance.",
+            "class": "Two facts fix the shape of the curve: liquids exist, and they resist compression. Weigh each distance with the Boltzmann factor, add up, and get $B(T)$ as crowding minus lingering. Look at both sides with [[crowding-against-lingering]].",
+            "after": "Read [[pairs-and-the-virial-expansion#in-plain-words|the plain words on pairs]] and [[pairs-and-the-virial-expansion#read-b-as-a-volume|how to read B as a volume]]. Then try [[who-wins-crowding-or-lingering]]."
+          },
+          "thursday": {
+            "question": "What if there are too many neighbors to count?",
+            "before": "Read [[from-crowding-and-attraction-to-an-equation-of-state#in-plain-words|the plain words]] on the van der Waals equation. Guess: you cool a dense gas. Which becomes more important, the room that molecules take up or their attraction?",
+            "class": "Give each molecule less room and an average pull. The van der Waals equation follows. Turn the two knobs with [[room-and-attraction]], cool the fluid, and find the temperature where it can no longer stay uniform.",
+            "after": "Read [[from-crowding-and-attraction-to-an-equation-of-state]] up to “One equation for many fluids”. Then work through [[fill-the-tank-with-methane]]."
+          },
+          "friday": {
+            "work": "squeezed-until-it-fights-back",
+            "do": "Compress methane to 400 bar, separate the two causes, and measure the size of a molecule with a pressure gauge.",
+            "leave": "Does a tank of methane at 200 bar and 300 K hold more or less than the ideal law says, and why?"
+          },
+          "more": ["the-last-gas", "a-world-without-attraction", "sizing-a-molecule-from-its-liquid"]
+        },
+        {
+          "title": "Equations you can design with",
+          "opening": "The van der Waals equation has the right causes and the wrong numbers. This week you repair it, and learn to ask what an equation already knew before you admire what it says.",
+          "explain": [
+            "What was repaired between van der Waals and Peng–Robinson.",
+            "Why a gas can cool in a valve although no work is done.",
+            "What fugacity measures."
+          ],
+          "decision": "A simulator offers eight equations of state. Which one do you choose for your substance, your property, and your temperatures?",
+          "repair": "[[mathematics-you-will-use#graphs|Graphs]]",
+          "tuesday": {
+            "question": "How do you repair an equation?",
+            "before": "Read [[equations-of-state-for-real-fluids#in-plain-words|the plain words]] on engineering equations. Guess which is harder to predict: a vapor pressure or the volume of a liquid?",
+            "class": "Find the two weak spots and repair them one at a time. Use reduced temperature and pressure to look before you calculate. Then work the natural-gas tank with Peng–Robinson and judge the error.",
+            "after": "Read [[equations-of-state-for-real-fluids]] up to “How much should you trust it?”. Then try [[a-tank-that-holds-more-than-expected]]."
+          },
+          "thursday": {
+            "question": "How do forces change energy and entropy?",
+            "before": "Read [[energy-entropy-and-fugacity-of-real-fluids#in-plain-words|the plain words]] on real-fluid properties. Guess: carbon dioxide leaves a fire extinguisher cold. Where did the heat go?",
+            "class": "Compare a real fluid with an ideal one at the same conditions and call the difference a residual property. Send a gas through a valve with [[throttling-a-real-gas]]. Then ask how eager a molecule is to leave, and define fugacity.",
+            "after": "Read [[energy-entropy-and-fugacity-of-real-fluids#worked-example-carbon-dioxide-at-320-k-and-60-bar|the worked example on carbon dioxide]] and [[energy-entropy-and-fugacity-of-real-fluids#fugacity-the-eagerness-to-leave|the section on fugacity]]. Then try [[where-does-the-cold-come-from]]."
+          },
+          "friday": {
+            "work": "eight-equations-one-substance",
+            "do": "Place a bet, run eight equations against data, and explain the ranking by what each equation was told. Then try to dethrone the winner.",
+            "leave": "Three questions for a salesperson who offers you a new equation of state."
+          },
+          "more": ["repair-an-equation", "a-program-you-can-trust", "assembling-saft"]
+        }
+      ]
+    },
+    {
+      "title": "Unit 3 — Who leaves, who stays, who changes",
+      "text": "Matter splits into phases, mixes, and reacts. One question runs through all of it: where does a molecule have more room for its energy? The answers become vessels with a size, a temperature, and a pressure.",
+      "weeks": [
+        {
+          "title": "A fluid splits in two",
+          "opening": "Cool a real fluid and it separates into liquid and vapor. This is the event behind every distillation column, every cloud, and every refrigerator.",
+          "explain": [
+            "Why a cold fluid lowers its free energy by splitting.",
+            "What the two parts share: temperature, pressure, and chemical potential.",
+            "Why vapor pressure rises so steeply with temperature."
+          ],
+          "decision": "How full may a propane cylinder be if it can lie in the sun?",
+          "repair": "[[mathematics-you-will-use#logarithms|Logarithms]]",
+          "tuesday": {
+            "question": "Why can a cold fluid not stay as it is?",
+            "before": "Read [[why-a-fluid-splits-in-two#in-plain-words|the plain words]] on phase separation. Guess: the pressure of a boiling liquid depends on the temperature. Does it also depend on how much liquid there is?",
+            "class": "Draw the free energy against volume, lay a line under it, and find that two phases beat one. The common tangent means equal pressure and equal chemical potential. Move it yourself with [[splitting-a-fluid]].",
+            "after": "Read [[why-a-fluid-splits-in-two]] up to “How much of each”. Then try [[which-state-will-you-find]]."
+          },
+          "thursday": {
+            "question": "What does a molecule pay to escape?",
+            "before": "Read [[why-a-fluid-splits-in-two#why-does-the-vapor-pressure-rise-so-steeply|the section on vapor pressure]]. Guess the boiling temperature of water on a mountain where the air pressure is 0.7 bar.",
+            "class": "Follow the balance of two phases along the temperature and find the Clapeyron equation. Read a heat of vaporization from a slope and an attraction from the heat. Then get a vapor pressure from Peng–Robinson with [[vapor-pressure-from-an-equation-of-state]].",
+            "after": "Work through [[from-a-kettle-to-a-molecule]], and try [[cooking-at-altitude]]."
+          },
+          "friday": {
+            "work": "a-cylinder-in-the-sun",
+            "do": "Your first full design. Choose how much propane goes into a cylinder, choose the equation that you trust with it, and sign your number.",
+            "leave": "Your filling, your equation, your margin, and one thing that you would still check."
+          },
+          "more": ["the-price-of-escape", "a-fluid-that-cannot-decide", "calculate-the-edge-of-a-liquid", "when-a-crack-fills-and-empties"]
+        },
+        {
+          "title": "The right energy for the job",
+          "opening": "A laboratory holds temperature and pressure, not entropy and volume. This week you change variables to match, and then share out the properties of a mixture among its members.",
+          "explain": [
+            "Why the Gibbs energy decides at fixed temperature and pressure.",
+            "How a Maxwell relation replaces a hard measurement with an easy one.",
+            "What a partial molar property is, and how many knobs a system has."
+          ],
+          "decision": "You need pure oxygen from air. What is the least work that anybody can ask you to pay for?",
+          "repair": "[[mathematics-you-will-use#one-knob-at-a-time|One knob at a time]]",
+          "tuesday": {
+            "question": "Which energy should an engineer watch?",
+            "before": "Read [[choosing-what-to-hold-fixed#in-plain-words|the plain words]] on changing variables. Guess: you pump water to a high pressure without heat. Does it become warmer, colder, or neither?",
+            "class": "Let a piston decide, and trade volume for pressure with [[trading-volume-for-pressure]]. Differentiate one surface in two orders and collect the Maxwell relations. Use one of them to answer the guess about the pump.",
+            "after": "Read [[choosing-what-to-hold-fixed]] and try [[squeezing-cold-water]]."
+          },
+          "thursday": {
+            "question": "What does each member of a mixture contribute?",
+            "before": "Read [[mixtures-and-the-phase-rule#in-plain-words|the plain words]] on mixtures. Guess: you mix 50 mL of water with 50 mL of ethanol. How much do you get?",
+            "class": "Add one more molecule and see what changes. Read partial properties from a tangent with [[reading-tangent-intercepts]]. Mix ideal gases, price the way back, and count the knobs with the phase rule.",
+            "after": "Read [[mixtures-and-the-phase-rule]] and try [[sharing-a-house]]."
+          },
+          "friday": {
+            "exam": "Midterm 2",
+            "do": "The midterm covers weeks 5 to 9, and builds on the first four. Bring the table of processes from week 6. To prepare, explain the points under “You can explain” of weeks 5 to 9 to another person.",
+            "leave": "Look at the [design projects](design-project.html) over the weekend and see which one makes you curious."
+          },
+          "more": ["a-spring-under-suspicion", "rubber-bands-and-entropy", "two-ways-to-dry-a-mixture"]
+        },
+        {
+          "title": "Who prefers whom?",
+          "opening": "Oil and water part, alcohol and water mix, and some pairs refuse to be distilled. All of it follows from seats, neighbors, and a preference.",
+          "explain": [
+            "Why mixing happens even without attraction between unlike molecules.",
+            "What an activity coefficient says about the neighbors of a molecule.",
+            "Why distillation stops at an azeotrope."
+          ],
+          "decision": "Two liquids must be separated. Can distillation do it, and how would you know before you build?",
+          "repair": "[[matter-and-energy-you-will-use#molecules|Molecules]] and [[mathematics-you-will-use#logarithms|logarithms]]",
+          "project": "**Choose.** Form a group, pick one of the [design projects](design-project.html), and write down your guess with a reason. No calculation yet.",
+          "tuesday": {
+            "question": "When do two liquids refuse to mix?",
+            "before": "Read [[liquids-on-a-lattice#in-plain-words|the plain words]] on the lattice. Guess: you warm a mixture that has separated into two layers. What happens to the layers?",
+            "class": "Seat molecules at random, count unlike neighbors, and put energy against freedom in one line. Raise the dislike with [[mixing-on-a-lattice]] until the mixture splits. The common tangent from week 9 comes back.",
+            "after": "Read [[liquids-on-a-lattice]] up to “When do two liquids separate?”. Then try [[sorting-plastics]]."
+          },
+          "thursday": {
+            "question": "Who leaves the pot first?",
+            "before": "Read [[boiling-a-mixture#in-plain-words|the plain words]] on boiling mixtures. Guess: a pot holds equal amounts of benzene and toluene. When it boils, is the vapor an equal mixture too?",
+            "class": "Count heads at the surface and get Raoult’s law. Let the neighbors matter and correct it with an activity coefficient. Draw the diagram with [[boiling-diagram]] and push it until an azeotrope appears.",
+            "after": "Read [[boiling-a-mixture]] up to the worked example, and [[local-composition-and-activity-models#in-plain-words|the plain words on activity models]]. Then try [[reading-an-activity-model]]."
+          },
+          "friday": {
+            "work": "two-liquids-one-vapor",
+            "do": "Mix three pairs of liquids on the bench, read their feelings from a pressure gauge, and find the pair for which one number is not enough.",
+            "leave": "How do you find out with one pressure gauge whether two liquids like each other?"
+          },
+          "more": ["a-diagram-that-looks-right", "one-boil-is-not-enough", "local-composition-and-activity-models"]
+        },
+        {
+          "title": "Splitting a stream",
+          "opening": "Now the diagrams become equipment. A flash drum is the simplest separator there is, and a wrong model can make you build a column in its place.",
+          "explain": [
+            "How to solve a flash with two balances and two equilibrium conditions.",
+            "Why a material balance cannot tell you that your model is wrong.",
+            "Why dissolved things pull on water, and why only their number counts."
+          ],
+          "decision": "At which temperature and pressure do you run the drum, and which measurement would you pay for before you order the steel?",
+          "repair": "[[matter-and-energy-you-will-use#balances|Balances]]",
+          "project": "**Choose your properties.** Name the property that your design depends on most. Pick a model for it and test it against at least one measured value that it was not fitted to.",
+          "tuesday": {
+            "question": "What comes out of the drum?",
+            "before": "Read [[boiling-a-mixture#worked-example-a-flash-of-benzene-and-toluene|the worked example of a flash]]. Guess: temperature and pressure of the drum stay fixed, and the feed becomes richer. Do the two products change their compositions, their amounts, or both?",
+            "class": "Count unknowns and equations with the phase rule. Solve one flash by hand with the lever rule. Then ask which model should supply the equilibrium, and what one fitted number does for an equation of state with [[fit-a-mixture]].",
+            "after": "Read [[choosing-a-model]] up to the worked example. Then try [[one-drum-or-many]]."
+          },
+          "thursday": {
+            "question": "What does a dissolved molecule do to its host?",
+            "before": "Read [[dilute-solutions#in-plain-words|the plain words]] on dilute solutions. Guess: how hard must you push on seawater before fresh water comes out, 5, 50, or 500 bar?",
+            "class": "Water among strangers has more arrangements, so it leaves less eagerly. One logarithm gives freezing, boiling, and osmosis. Test it with [[strangers-in-a-crowd]], and size the pressure of a desalination plant.",
+            "after": "Read [[dilute-solutions]] and work through [[why-salt-melts-ice]]."
+          },
+          "friday": {
+            "work": "a-drum-that-splits-a-stream",
+            "do": "Your second design. Meet a client’s demands for purity and recovery with one drum, and find out what a forgotten number would have cost.",
+            "leave": "Your temperature and pressure, and the sentence that you would write to the client about your margin."
+          },
+          "more": ["one-number-for-two-strangers", "a-refrigerant-that-cannot-drift", "fresh-water-from-the-sea"]
+        },
+        {
+          "title": "When molecules change partners",
+          "opening": "A reaction stops halfway although no atom is missing. With entropy and chemical potential you already know why. Now you can say where it stops, and how to move that point.",
+          "explain": [
+            "Why a reaction stops at a balance and not at the end.",
+            "How an equilibrium constant follows from the properties of single molecules.",
+            "How temperature, pressure, and recycle work together in a plant."
+          ],
+          "decision": "Ammonia likes it cold and the catalyst likes it hot. Where do you run the reactor?",
+          "repair": "[[matter-and-energy-you-will-use#moles|Moles]] and [[matter-and-energy-you-will-use#balances|balances]]",
+          "project": "**Balance a simple case by hand.** Take the ideal or the limiting case of your design and close its material and energy balances on one page.",
+          "tuesday": {
+            "question": "Why does a reaction stop halfway?",
+            "before": "Read [[when-molecules-react#in-plain-words|the plain words]] on reactions. Look at puzzle 6 on your paper from the first week. Do you still agree with yourself?",
+            "class": "Follow the Gibbs energy along the extent of reaction. Mixing puts a valley in the middle. At its bottom the chemical potentials balance, and $K$ appears. Find it for a real reaction with [[balance-of-a-reaction]].",
+            "after": "Read [[when-molecules-react]] and work through [[hydrogen-swaps-a-partner]]."
+          },
+          "thursday": {
+            "question": "How do you rescue a poor yield?",
+            "before": "Read [[heat-and-yield-of-reactions#in-plain-words|the plain words]] on heat and yield. Guess: a reaction gives off heat. Does warming help the yield or hurt it?",
+            "class": "Get the heat of a reaction from its bonds and the slope of $\\ln K$ from the heat. Then use both knobs, temperature and pressure, for ammonia, and see why every reactor is a compromise.",
+            "after": "Read [[heat-and-yield-of-reactions]] and try [[rescuing-a-poor-yield]]."
+          },
+          "friday": {
+            "work": "bread-from-air",
+            "do": "Your third design. Choose the conditions of an ammonia plant, send the gas around the loop, and deal with an uninvited guest.",
+            "leave": "Your temperature, your pressure, and the reason why nobody runs the reactor at 400 K."
+          },
+          "more": ["the-catalyst-that-cheated", "sites-that-fill", "the-pressure-that-went-missing"]
+        }
+      ]
+    },
+    {
+      "title": "Unit 4 — Design",
+      "text": "Matter now streams through machines. Two balances describe them, one number measures the waste, and you decide how much waste is worth paying for.",
+      "weeks": [
+        {
+          "title": "Matter on the move",
+          "opening": "Pumps, turbines, valves, and heat exchangers look like separate topics. They are one energy balance and one entropy balance with different terms crossed out.",
+          "explain": [
+            "Why enthalpy, and not energy, travels with a stream.",
+            "How to reduce the two balances to any single machine.",
+            "Why a refrigerator needs a fluid that boils."
+          ],
+          "decision": "A house needs heat in winter. Which fluid goes around your heat pump, and how warm do you make the radiators?",
+          "repair": "[[matter-and-energy-you-will-use#balances|Balances]] and [[matter-and-energy-you-will-use#energy|energy]]",
+          "project": "**Compare two choices.** Do the full calculation for two versions of your design that differ in one decision. Say which is better, and in which respect.",
+          "tuesday": {
+            "question": "What does a molecule bring through the door?",
+            "before": "Read [[energy-carried-by-flow#in-plain-words|the plain words]] on flow. Guess: an open refrigerator stands in a closed kitchen. Does the kitchen become cooler? Compare with puzzle 2 on your paper.",
+            "class": "Follow a small parcel through the door and find $U+PV$. Write both balances once, then cross out terms for a valve, a pump, a turbine, and a nozzle. Read a steam table for the turbine example.",
+            "after": "Read [[energy-carried-by-flow]] and finish reading a property table with its [[energy-carried-by-flow#worked-example-a-turbine|worked example of a turbine]]."
+          },
+          "thursday": {
+            "question": "Why boil water to move a train?",
+            "before": "Read [[power-and-cold#in-plain-words|the plain words]] on power and cold. Guess: which part of a steam plant wastes the most, the pump, the boiler, the turbine, or the condenser? Write it down. Next week decides.",
+            "class": "Close the ring: pump, boiler, turbine, condenser. Change the pressure and the condenser with [[steam-power-cycle]]. Then run the ring backward, choose a fluid, and move heat uphill with [[pumping-heat]].",
+            "after": "Read [[power-and-cold]] up to “Which molecule should do the job?”. Then try [[heating-a-house-honestly]]."
+          },
+          "friday": {
+            "work": "one-balance-many-machines",
+            "do": "Cross out terms, read a property table, and find which machines must create entropy. Then connect four of them into something useful. The last ten minutes belong to the projects.",
+            "leave": "A ring of four machines, with everything that crosses its boundary."
+          },
+          "more": ["more-heat-than-you-paid-for", "numbers-from-memory", "the-last-gas"]
+        },
+        {
+          "title": "What did we really lose?",
+          "opening": "Energy is conserved, so an energy balance can never show you what went wrong. Entropy can. This week you learn to find the machine that is worth repairing.",
+          "explain": [
+            "How to turn created entropy into lost work.",
+            "Why the largest flow of energy is not the largest loss.",
+            "What nature charges for a separation, and why real plants pay more."
+          ],
+          "decision": "You have money to improve one machine in the plant. Which one?",
+          "repair": "The entropy balance of [[reversibility-and-entropy-balances#in-plain-words|week 4]]",
+          "project": "**Find your leak.** Calculate the lost work or the least work of your design and name the step that wastes the most. Bring one page on Thursday.",
+          "tuesday": {
+            "question": "Where does the work disappear?",
+            "before": "Read [[lost-work-and-separation#in-plain-words|the plain words]] on lost work. Guess: an electric heater turns all of its electricity into heat. How much of the possible benefit does it waste?",
+            "class": "Combine the two balances and find $T_0S_{\\rm gen}$. Audit the steam plant from last week and compare the energy bill with the entropy bill. Then price an unmixing with [[price-of-separation]].",
+            "after": "Read [[lost-work-and-separation]] and work through [[find-the-leak]]."
+          },
+          "thursday": {
+            "question": "Would your design survive a critic?",
+            "before": "Bring one page: your decision, your model, the test that it passed, and the step that wastes the most.",
+            "class": "Design studio. Two groups trade pages. Each group looks for the weakest assumption of the other and proposes the measurement that would decide it. We end with the questions that came up more than once.",
+            "after": "Answer the critic in writing, in at most half a page. Changing your mind is a good answer."
+          },
+          "friday": {
+            "clinic": "Project clinic",
+            "do": "Bring your calculation. Each group gets a few minutes with the TA and explains one number from molecules to machine. The others test their own numbers: units, limits, and a second model.",
+            "leave": "A list of what still has to be done before Tuesday, with a name behind each point."
+          },
+          "more": ["a-sorbent-that-lets-go", "too-good-to-be-true", "diffusion-and-chemical-potential"]
+        },
+        {
+          "title": "Say it with everything closed",
+          "opening": "You began with coins. This week you defend a design, and then write the whole course on one page.",
+          "explain": [
+            "Your design, from the molecules to the decision.",
+            "What you would measure if somebody doubted it.",
+            "The road from counting to design, without notes."
+          ],
+          "decision": "Yours. Defend it.",
+          "repair": "Whichever [[ready-for-thermodynamics-again|second self-check]] topic still feels weak",
+          "project": "**Defend it.** Present your decision on Tuesday and answer the questions. Then hand in the final page.",
+          "tuesday": {
+            "question": "Why should anybody build it?",
+            "before": "Practice your presentation once with everything closed. Every member must be able to explain every step.",
+            "class": "Design review. Each group presents its decision, the physical reason behind it, and the test that could have proved it wrong. The class asks the questions.",
+            "after": "Write down the best question that you heard, and how you would answer it."
+          },
+          "thursday": {
+            "question": "What do you believe now?",
+            "before": "Answer the [[before-you-begin#six-puzzles|six puzzles]] again without looking at your old paper. Then compare the two.",
+            "class": "Write the course on one page from memory: list, weigh, add, ask. Fill in what goes into the sum for a gas, a liquid, a mixture, and a reaction, and what a machine does with it. We compare pages and fill the gaps together.",
+            "after": "Work through [[a-sum-of-your-own]]. If you can unzip a molecule that you have never met, you are ready."
+          },
+          "friday": {
+            "clinic": "Review with the TA",
+            "do": "Bring the point that you explain worst. Small groups teach each other, and the TA takes the points that nobody could explain.",
+            "leave": "One question that this course left open for you. It may become your first research project."
+          },
+          "more": ["what-the-average-hides", "a-question-of-your-own", "near-the-critical-point"]
+        }
+      ]
+    }
+  ]
+}

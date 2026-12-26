@@ -10,6 +10,8 @@ Repository structure reconciled with the completed R001 implementation in commit
 | content/book.json | Order of parts and articles, branches that leave an article (story, AI workbook, workbook with real data, side trail, depth, advanced), and names that link to biographies |
 | content/pathways.json | Ordered learning steps and objectives. `guided` on a pathway adds done marks and links between its stops. A step may carry a `leg` (opens a group), `notes` (pairs of label and Markdown), and `links` (pairs of label and resource IDs) |
 | content/pathways/ | Optional introductions, as HTML fragments, for pathways |
+| content/courses/chme-303.json | The sixteen weeks of CHME 303: questions, reading, class plan, Friday workbook, decision, and project step. Text is inline Markdown, and `[[id]]`, `[[id#section]]`, or `[[id#section\|label]]` links to a resource |
+| _build/course.py, pages/courses/chme-303/ | One page for each week and the list of weeks, the course overview, and the design project |
 | content/self-check.json | Questions, answers, and reasoning of the ungraded self-check, by skill. `first` and `again` are its two rounds, and `guide` names the section to review |
 | content/guides/ | Plain guide texts for the stops of the AI-guided tour |
 | content/learning/ | Canonical Markdown and metadata for problems, examples, workbooks, and investigations |

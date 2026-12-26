@@ -12,6 +12,7 @@ from markdown_it import MarkdownIt
 from mdit_py_plugins.dollarmath import dollarmath_plugin
 
 from book import Book
+from course import Course
 from knowledge import Knowledge, search_form, search_results
 from history import History
 from learning import catalog, learning_body, read_learning, register_learning
@@ -178,13 +179,14 @@ def render(page, body, has_math, layout, book):
     )
 
 
-def make_bodies(pages, lectures, articles, knowledge, history, learning, book):
+def make_bodies(pages, lectures, articles, knowledge, history, learning, book, course):
     tour = Tour(ROOT / "content", knowledge.pathways)
     values = knowledge.entries()
     values["book"] = book.contents(lambda key: knowledge.pathways[key]["title"])
     values["laboratory"] = book.laboratory(knowledge)
     values.update(history.entries(knowledge))
     values["search_form"] = search_form()
+    values["course_weeks"] = course.overview()
     topics = read_topics(ROOT / "content")
     for name in ROUNDS:
         values[f"self_check_{name}"] = self_check(topics, name, knowledge, MARKDOWN)
@@ -250,11 +252,13 @@ def main():
     if any(page.url in registry for page in knowledge.pathway_pages):
         raise ValueError("A generated pathway conflicts with an existing page")
     pages.extend(knowledge.pathway_pages)
+    course = Course(ROOT / "content" / "courses" / "chme-303.json", "CHME 303", knowledge, MARKDOWN, Page)
+    pages.extend(course.pages)
     book = Book(ROOT, registry, {
         key: [knowledge.resource(step["resource"])[0].url for step in pathway["steps"]]
         for key, pathway in knowledge.pathways.items()
     })
-    bodies = make_bodies(pages, lectures, articles, knowledge, history, learning, book)
+    bodies = make_bodies(pages, lectures, articles, knowledge, history, learning, book, course)
     for url, fragment in knowledge.fragments:
         if f'id="{html.escape(fragment)}"' not in bodies[url]:
             raise ValueError(f"Unknown fragment for resource: {url}#{fragment}")
