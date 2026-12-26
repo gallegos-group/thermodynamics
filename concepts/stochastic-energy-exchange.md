@@ -1,4 +1,6 @@
 <!-- Stochastic energy exchange | Connect the exact equilibrium distribution to the dynamics of a lazy energy-conserving swap model. -->
+**Play first.** Start with all of the energy on one side and let pairs of units swap at random. Will the energy flow evenly to the other side and stop, or will it do something else? Sketch the curve, noise included. Then run the [Monte Carlo exchange](../lab/monte-carlo-exchange.html). Watch what it does after it has "arrived".
+
 ## 13. Probability versus dynamics: watching energy redistribute
 
 Our equilibrium distribution says nothing by itself about how the system evolves. An initially atypical configuration does not become typical merely because we calculated a multiplicity.
@@ -52,7 +54,3 @@ At equilibrium there is still microscopic motion under this stochastic model. Th
 {{experiment:monte-carlo-exchange}}
 
 What general physical meaning should we assign to the additive logarithmic measure and its energy derivative? The next theoretical development will address this question.
-
-[Continue: Logarithmic multiplicity and entropy](logarithmic-multiplicity-and-entropy.html)
-
-[Previous: Energy constraints and statistical equilibrium](energy-and-statistical-equilibrium.html)

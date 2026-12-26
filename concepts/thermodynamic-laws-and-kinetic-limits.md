@@ -70,9 +70,3 @@ The two-state unit left several questions about matter unanswered:
 | Independent units | What do forces between molecules change? |
 
 Part II takes these questions in order and keeps the same method: list the states, weight them, sum them, and differentiate the logarithm. It starts with a single atom, because a cold atom in a small box turns out to be a two-state unit.
-
-[Previous: Third law and absolute entropy](third-law-and-absolute-entropy.html)
-
-[Continue to Part II: One atom in a box](particle-in-a-box.html)
-
-[Prepare the tools first: Mathematics for many particles](mathematics-for-many-particles.html)

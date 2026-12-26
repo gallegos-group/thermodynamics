@@ -1,4 +1,6 @@
 <!-- Maximum entropy and conjugate variables | Find the probability distribution that maximizes entropy at specified mean energy, and interpret the multiplier. -->
+**Play first.** If you have not done it yet, find the answer of this article with your hands first. [Bend a distribution](playing-with-probability.html#bend-it) with a known average and look at the shape on top of the entropy hill. Then come back. Here we prove that the shape is always there, that it is the only one, and what its steepness means.
+
 ## 1. From incomplete information to maximum entropy
 
 We previously [derived the canonical distribution](finite-reservoir-and-canonical-ensemble.html#11-the-canonical-distribution-and-partition-function) by embedding a system in a much larger isolated composite system. Can we recover the same distribution from a different question: given a specified mean energy, which statistical description is consistent with our knowledge without assigning additional unsupported constraints?
@@ -115,7 +117,3 @@ $$
 The Hessian is a covariance matrix, hence positive semidefinite: the quadratic form for any vector $v$ equals the variance of $\sum_r v_r A_r$. Redundant constraints can produce nonunique multipliers even if the maximizing probability distribution is unique. This result anticipates particle exchange and coupled response properties. The mathematical constraints need physical justification before being interpreted as thermodynamic control variables.
 
 The exact gap extends to several matched mean constraints because the average of each multiplier term cancels in the comparison. For minimization relative to a positive reference $r$ on the allowed support, the analogous gap is $D(p\Vert r)-D(q\Vert r)=D(p\Vert q)$, with $q$ the interior constrained minimizer. If the covariance matrix $C$ of the constrained observables is nonsingular, the response $\partial a_r/\partial\lambda_s=-C_{rs}$ can be inverted. The Hessian of $S_{\max}$ in mean coordinates is then $-k_BC^{-1}$. Affine dependencies or redundant observables can make $C$ singular, so this inverse requires independent mean coordinates.
-
-[Previous: Gibbs entropy and the Helmholtz identity](gibbs-entropy-and-helmholtz-identity.html)
-
-[Continue: Statistical information and correlated fluctuations](information-and-correlated-fluctuations.html)

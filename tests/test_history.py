@@ -63,7 +63,7 @@ class HistoricalResources(unittest.TestCase):
         directory = self.documents["people/index.html"]
         library = self.documents["references/index.html"]
         search = self.documents["search/index.html"]
-        self.assertEqual(len(self.people), 18)
+        self.assertGreaterEqual(len(self.people), 38)
         self.assertIn("timeline", directory.ids)
         for key, person in self.people.items():
             bio = self.documents[f"people/{key}.html"]
@@ -96,6 +96,18 @@ class HistoricalResources(unittest.TestCase):
                 self.assertTrue(image.get("alt"))
         for key in self.references:
             self.assertIn(key, library.ids)
+
+    def test_stories_link_both_ways(self):
+        directory = self.documents["people/index.html"]
+        self.assertIn("stories", directory.ids)
+        for key, story in registry("stories").items():
+            page = self.documents[f"people/{key}.html"]
+            self.assertIn(f"../people/{key}.html", directory.links)
+            for person in story["people"]:
+                self.assertIn(f"../people/{person}.html", page.links)
+                self.assertIn(f"../people/{key}.html", self.documents[f"people/{person}.html"].links)
+            for target in [*story["concepts"], *story.get("experiments", [])]:
+                self.assertIn(f"../people/{key}.html", self.documents[self.resources[target]["page"]].links)
 
     def test_templates_are_fully_resolved(self):
         for name in self.documents:

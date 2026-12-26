@@ -68,7 +68,7 @@ def portrait(person, caption=False):
     image = person.get("portrait")
     if not image:
         return '<span class="history-portrait portrait-fallback" aria-hidden="true">{}</span>'.format(
-            escape("".join(part[0] for part in person["name"].split()))
+            escape("".join(part[0] for part in person["name"].split() if part[0].isupper()))
         )
     photo = (f'<img class="history-portrait" src="{{{{root}}}}{escape(image["path"])}" '
              f'alt="{escape(image["alt"])}" width="96" height="120" loading="lazy">')
@@ -78,10 +78,14 @@ def portrait(person, caption=False):
 
 
 class History:
-    def __init__(self, root, page_factory):
+    def __init__(self, root, page_factory, stories):
         content = root / "content"
         self.people = registry(content / "people.json")
         self.references = registry(content / "references.json")
+        self.stories = registry(content / "stories.json")
+        self.story_pages = {page.url.stem: page for page in stories}
+        if self.stories.keys() != self.story_pages.keys():
+            raise ValueError("Every history story needs a record in content/stories.json and a page in people/")
         future = {item["id"]: item["title"] for item in registry(content / "future-investigations.json")}
         self.pages = []
         for key, person in self.people.items():
@@ -158,6 +162,10 @@ class History:
             if key in resources or page.url not in pages:
                 raise ValueError(f"Conflicting biography resource: {key}")
             resources[key] = {"kind": "person", "page": str(page.url)}
+        for key in self.stories:
+            if key in resources:
+                raise ValueError(f"Conflicting history story: {key}")
+            resources[key] = {"kind": "story", "page": str(self.story_pages[key].url)}
         for key, ref in self.references.items():
             if key in resources:
                 raise ValueError(f"Conflicting reference resource: {key}")
@@ -192,6 +200,15 @@ class History:
                 add(key, target, "concept", "Further reading on", "Further reading")
             for person in ref.get("people", []):
                 add(key, person, "person", "Discusses the work of", "Historical scholarship")
+        for key, story in self.stories.items():
+            for target in story["people"]:
+                add(key, target, "person", "In this story", "History story")
+            for target in story["concepts"]:
+                add(key, target, "concept", "The science behind it", "History story")
+            for target in story.get("experiments", []):
+                add(key, target, "experiment", "Try it", "History story")
+            for target in story["references"]:
+                add(key, target, "reference", "Source", "History story")
         for (source, target), (label, reverse, description) in edges.items():
             yield source, target, label, reverse, description
 
@@ -250,7 +267,14 @@ class History:
             for key, title in REFERENCE_TYPES.items() if library[key]
         )
         options = "".join(f'<option value="{key}">{value}</option>' for key, value in CATEGORIES.items())
-        return {"people_cards": "".join(cards), "people_categories": options,
+        stories = "".join(
+            f'<article class="card"><h3>{knowledge.resource_link(key)}</h3>'
+            f'<p>{escape(self.story_pages[key].description)}</p>'
+            f'<p class="person-categories">With {links(knowledge, story["people"])}</p></article>'
+            for key, story in self.stories.items()
+        )
+        return {"history_stories": stories,
+                "people_cards": "".join(cards), "people_categories": options,
                 "historical_timeline": "".join(timeline), "reference_library": groups,
                 "reference_categories": library_nav}
 

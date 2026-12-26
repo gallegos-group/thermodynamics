@@ -1,4 +1,6 @@
 <!-- Finite reservoirs and the canonical ensemble | Count the environment, derive canonical weights, and compare exact predictions with Metropolis sampling. -->
+**Play first.** One small unit touches a huge bath. Every arrangement of the whole is equally likely. So is the unit equally likely to have low and high energy? Guess the shape of the answer, then let the bath grow in the [first experiment](../lab/finite-environment.html). You may recognize the shape from [Playing with probability](playing-with-probability.html#why-an-exponential).
+
 ## 9. Making one system progressively larger
 
 Return to a system A exchanging energy with B. We may wish to study A without describing all of B. If A stays fixed and B grows, an energy exchange substantial for A can be negligible relative to B. A thermal reservoir is an environment whose inverse temperature changes negligibly over the relevant system energy exchanges. Weak coupling is essential to treating energy as additive. Merely being large is not enough near singular points or if the system's exchange range grows too rapidly.
@@ -168,7 +170,3 @@ $$
 which is symmetric under exchanging i and j. This proves detailed balance for the canonical distribution. For finite beta, single flips connect the binary state space. Introduce an independent probability 1/2 of doing nothing to ensure aperiodicity even at beta zero. Rejected proposals and lazy updates must be sampled as unchanged states. The algorithm thereby samples the target distribution in the long-run limit. It is a constructed sampling procedure, not physical kinetics. Other transition rules can have the same equilibrium distribution. The [canonical Monte Carlo lab](../lab/canonical-monte-carlo.html) displays microscopic states, energy trajectory, empirical distribution and exact canonical prediction. Energy of A fluctuates; the implicit bath accounts for the exchange. MC time is fictitious. Compare this experiment with [isolated energy exchange](../lab/monte-carlo-exchange.html).
 
 {{experiment:canonical-monte-carlo}}
-
-[Previous: Thermal equilibrium and temperature](thermal-equilibrium-and-temperature.html)
-
-[Continue: Partition functions and thermal response](partition-function-and-thermal-response.html)

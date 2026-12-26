@@ -1,4 +1,6 @@
 <!-- Entropy fluctuations and statistical irreversibility | Separate subsystem, allocation, and shell entropies and examine the statistical rarity of macroscopic reversals. -->
+**Play first.** If you film ten gas molecules, could you tell whether the film runs backward? And with a million? Write down the number at which you think you would begin to be sure. The experiment on [macroscopic reversals](../lab/macroscopic-reversal.html) lets you test it.
+
 ## 4. Three entropy descriptions during energy exchange
 
 Return to two subsystems, with $n_A+n_B=n$, identical gaps and fixed total energy. For a particular energy allocation k in A,
@@ -59,7 +61,3 @@ The ensemble entropy deficit measures departure from uniform equilibrium on the 
 A preliminary statistical interpretation of the second law is that the overwhelmingly dominant macroscopic equilibrium states maximize the relevant entropy for the given constraints. The exact relation between probability and entropy establishes equilibrium preference, not monotonicity of every trajectory and not a kinetic theorem. The initially constrained preparation matters. Large systems concentrate near the maximum under the usual stability and concentration conditions. Our model illustrates the emergence of effectively irreversible behavior from reversible-in-distribution stochastic rules. It does not constitute a general dynamical proof of the second law.
 
 {{experiment:macroscopic-reversal}}
-
-[Previous: Logarithmic multiplicity and entropy](logarithmic-multiplicity-and-entropy.html)
-
-[Continue: Thermal equilibrium and temperature](thermal-equilibrium-and-temperature.html)

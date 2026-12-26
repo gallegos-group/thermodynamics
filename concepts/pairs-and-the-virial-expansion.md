@@ -122,6 +122,14 @@ The curve does not determine everything. A narrow deep well and a wide shallow o
 
 The expansion assumes that $|B|/v$ is small. For carbon dioxide at $10\,\mathrm{bar}$ that is five percent. In a liquid a molecule touches about twelve neighbors at once, and adding three-body and four-body terms one at a time gets nowhere. A dense fluid needs a different idea. Instead of following a few neighbors exactly, we will treat many neighbors on average.
 
+## Right for the wrong reason?
+
+**You see:** at one pressure and temperature $\mathcal Z=1.000$.
+
+**A rival:** the gas is ideal.
+
+Crowding and attraction may have canceled. One number cannot tell. Change the pressure a little. An ideal gas stays at $\mathcal Z=1$. If $B=0$ but $C\neq0$, then $\mathcal Z$ bends away as the square of the density. Then change the temperature, and the balance is lost at once.
+
 ## Test your intuition
 
 Answer each question in words before opening the reply.
@@ -149,7 +157,3 @@ Fewer. Room temperature is far above the Boyle temperature of hydrogen, so crowd
 Gas X. Its molecules linger more. The core contribution is similar for both, so the difference comes from the well.
 
 </details>
-
-[Previous: When molecules feel each other](when-molecules-feel-each-other.html)
-
-[Continue: From crowding and attraction to an equation of state](from-crowding-and-attraction-to-an-equation-of-state.html)

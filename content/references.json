@@ -192,7 +192,10 @@
     "venue": "Transactions of the Connecticut Academy of Arts and Sciences 3, 108–248 and 343–524 (1876 and 1878)",
     "url": "https://archiv.ub.uni-heidelberg.de/volltextserver/22435/1/gibbs.pdf",
     "summary": "Extends equilibrium criteria to phases, composition, chemical reactions, and interfaces.",
-    "concepts": [],
+    "concepts": [
+      "phase-rule",
+      "gibbs-energy"
+    ],
     "type": "original",
     "level": "Advanced historical primary source",
     "access": "Open collected edition"
@@ -328,7 +331,9 @@
     "summary": "Develops equilibrium thermodynamics from postulates, then links potentials and equilibrium criteria to thermostatistics.",
     "concepts": [
       "equilibrium-relations-and-process-paths",
-      "helmholtz-variational-equilibrium"
+      "helmholtz-variational-equilibrium",
+      "legendre-transform",
+      "maxwell-relations"
     ],
     "type": "textbook",
     "level": "Advanced",
@@ -344,7 +349,14 @@
     "summary": "Covers the laws, property evaluation, and engineering applications including cycles and chemical equilibrium.",
     "concepts": [
       "engines-refrigeration-and-property-diagrams",
-      "energy-and-statistical-equilibrium"
+      "energy-and-statistical-equilibrium",
+      "partial-molar-properties",
+      "modified-raoult",
+      "flash-calculation",
+      "activity-models",
+      "reaction-balance",
+      "flame-temperature",
+      "vant-hoff-equation"
     ],
     "type": "textbook",
     "level": "Introductory engineering",
@@ -367,7 +379,19 @@
       "pairs-and-the-virial-expansion",
       "from-crowding-and-attraction-to-an-equation-of-state",
       "equations-of-state-for-real-fluids",
-      "energy-entropy-and-fugacity-of-real-fluids"
+      "energy-entropy-and-fugacity-of-real-fluids",
+      "why-a-fluid-splits-in-two",
+      "pair-distribution",
+      "perturbation-theory",
+      "carnahan-starling",
+      "chain-free-energy",
+      "association",
+      "saft",
+      "flory-huggins",
+      "debye-huckel",
+      "local-composition",
+      "langmuir-isotherm",
+      "reaction-balance"
     ],
     "type": "textbook",
     "level": "Advanced",
@@ -414,7 +438,10 @@
     "summary": "Develops ensembles and relates partition functions to measurable thermodynamic properties.",
     "concepts": [
       "finite-reservoir-and-canonical-ensemble",
-      "partition-function-and-thermal-response"
+      "partition-function-and-thermal-response",
+      "pair-distribution",
+      "perturbation-theory",
+      "regular-solution"
     ],
     "type": "textbook",
     "level": "Advanced",
@@ -435,7 +462,11 @@
       "molecular-rotation-and-vibration",
       "matter-crossing-a-boundary",
       "pairs-and-the-virial-expansion",
-      "from-crowding-and-attraction-to-an-equation-of-state"
+      "from-crowding-and-attraction-to-an-equation-of-state",
+      "why-a-fluid-splits-in-two",
+      "pair-distribution",
+      "perturbation-theory",
+      "debye-huckel"
     ],
     "type": "textbook",
     "level": "Advanced",
@@ -568,7 +599,9 @@
     "summary": "Tabulates heat capacity, entropy, and enthalpy of substances over wide temperature ranges.",
     "concepts": [
       "ideal-gas-heat-capacity",
-      "molecular-entropy"
+      "molecular-entropy",
+      "equilibrium-constant",
+      "heat-of-reaction"
     ],
     "type": "data",
     "level": "Research data",
@@ -628,7 +661,8 @@
       "pairs-and-the-virial-expansion",
       "from-crowding-and-attraction-to-an-equation-of-state",
       "equations-of-state-for-real-fluids",
-      "energy-entropy-and-fugacity-of-real-fluids"
+      "energy-entropy-and-fugacity-of-real-fluids",
+      "why-a-fluid-splits-in-two"
     ],
     "type": "data",
     "level": "Research paper",
@@ -645,7 +679,8 @@
       "pairs-and-the-virial-expansion",
       "from-crowding-and-attraction-to-an-equation-of-state",
       "equations-of-state-for-real-fluids",
-      "energy-entropy-and-fugacity-of-real-fluids"
+      "energy-entropy-and-fugacity-of-real-fluids",
+      "why-a-fluid-splits-in-two"
     ],
     "type": "data",
     "level": "Research paper",
@@ -662,7 +697,8 @@
       "pairs-and-the-virial-expansion",
       "from-crowding-and-attraction-to-an-equation-of-state",
       "equations-of-state-for-real-fluids",
-      "energy-entropy-and-fugacity-of-real-fluids"
+      "energy-entropy-and-fugacity-of-real-fluids",
+      "why-a-fluid-splits-in-two"
     ],
     "type": "data",
     "level": "Research paper",
@@ -678,7 +714,8 @@
     "concepts": [
       "pairs-and-the-virial-expansion",
       "from-crowding-and-attraction-to-an-equation-of-state",
-      "equations-of-state-for-real-fluids"
+      "equations-of-state-for-real-fluids",
+      "why-a-fluid-splits-in-two"
     ],
     "type": "data",
     "level": "Research paper",
@@ -706,7 +743,8 @@
     "url": "https://web.lemoyne.edu/GIUNTA/maxwell1.html",
     "summary": "Describes the conflict between the heat capacities of gases and classical equipartition.",
     "concepts": [
-      "molecular-rotation-and-vibration"
+      "molecular-rotation-and-vibration",
+      "why-a-fluid-splits-in-two"
     ],
     "type": "original",
     "level": "Advanced",
@@ -734,7 +772,9 @@
     "url": "https://arxiv.org/pdf/1002.2985",
     "summary": "Reviews critical points, density fluctuations, and the limits of mean-field theory.",
     "concepts": [
-      "critical-softening"
+      "critical-softening",
+      "why-a-fluid-splits-in-two",
+      "universality"
     ],
     "type": "history",
     "level": "Advanced",
@@ -767,5 +807,926 @@
     "type": "original",
     "level": "Advanced",
     "access": "Open lecture"
+  },
+  "pockman-1995": {
+    "authors": "W. T. Pockman, J. S. Sperry, and J. W. O’Leary",
+    "title": "Sustained and Significant Negative Water Pressure in Xylem",
+    "year": 1995,
+    "venue": "Nature 378, 715",
+    "url": "https://www.nature.com/articles/378715a0",
+    "summary": "Shows that water columns in plant stems survive large tensions.",
+    "concepts": [
+      "metastability"
+    ],
+    "type": "original",
+    "level": "Research paper",
+    "access": "Abstract open"
+  },
+  "wagner-pruss-2002": {
+    "authors": "W. Wagner and A. Pruß",
+    "title": "The IAPWS Formulation 1995 for the Thermodynamic Properties of Ordinary Water Substance for General and Scientific Use",
+    "year": 2002,
+    "venue": "Journal of Physical and Chemical Reference Data 31, 387",
+    "url": "https://ui.adsabs.harvard.edu/abs/2002JPCRD..31..387W/abstract",
+    "summary": "Reference equation of state for water used to test the vapor pressure and liquid volume here.",
+    "concepts": [
+      "why-a-fluid-splits-in-two"
+    ],
+    "type": "data",
+    "level": "Research paper",
+    "access": "Abstract open"
+  },
+  "yarnell-1973": {
+    "authors": "J. L. Yarnell, M. J. Katz, R. G. Wenzel, and S. H. Koenig",
+    "title": "Structure Factor and Radial Distribution Function for Liquid Argon at 85 °K",
+    "year": 1973,
+    "venue": "Physical Review A 7, 2130",
+    "url": "https://research.ibm.com/publications/structure-factor-and-radial-distribution-function-for-liquid-argon-at-85-ak",
+    "summary": "Neutron scattering measurement of the structure of liquid argon.",
+    "concepts": [
+      "pair-distribution"
+    ],
+    "type": "original",
+    "level": "Research paper",
+    "access": "Abstract open"
+  },
+  "pusey-1986": {
+    "authors": "P. N. Pusey and W. van Megen",
+    "title": "Phase behaviour of concentrated suspensions of nearly hard colloidal spheres",
+    "year": 1986,
+    "venue": "Nature 320, 340",
+    "url": "https://www.nature.com/articles/320340a0.pdf",
+    "summary": "Observes a fluid of hard colloidal spheres turn into a crystal.",
+    "concepts": [
+      "entropic-freezing"
+    ],
+    "type": "original",
+    "level": "Research paper",
+    "access": "Abstract open"
+  },
+  "chandler-2016": {
+    "authors": "D. Chandler",
+    "title": "From fifty years ago, the birth of modern liquid-state science",
+    "year": 2016,
+    "venue": "arXiv:1609.04837",
+    "url": "https://arxiv.org/pdf/1609.04837",
+    "summary": "Recalls how repulsion was recognized as the origin of liquid structure.",
+    "concepts": [
+      "carnahan-starling",
+      "perturbation-theory"
+    ],
+    "type": "history",
+    "level": "Review",
+    "access": "Open"
+  },
+  "finney-2013": {
+    "authors": "J. L. Finney",
+    "title": "Bernal’s road to random packing and the structure of liquids",
+    "year": 2013,
+    "venue": "Philosophical Magazine 93, 3940",
+    "url": "https://discovery-pp.ucl.ac.uk/1417421/1/10.1080-14786435.2013.770179.pdf",
+    "summary": "Describes models of liquids built from balls and rods.",
+    "concepts": [
+      "pair-distribution"
+    ],
+    "type": "history",
+    "level": "Review",
+    "access": "Open"
+  },
+  "nezbeda-2020": {
+    "authors": "I. Nezbeda",
+    "title": "On Molecular-Based Equations of State: Perturbation Theories, Simple Models, and SAFT Modeling",
+    "year": 2020,
+    "venue": "Frontiers in Physics 8, 287",
+    "url": "https://www.frontiersin.org/articles/10.3389/fphy.2020.00287/full",
+    "summary": "A critical review of perturbation theory and SAFT.",
+    "concepts": [
+      "perturbation-theory",
+      "saft",
+      "association"
+    ],
+    "type": "textbook",
+    "level": "Review",
+    "access": "Open"
+  },
+  "water-review": {
+    "authors": "E. Brini, C. J. Fennell, M. Fernandez-Serra, B. Hribar-Lee, M. Lukšič, and K. A. Dill",
+    "title": "How Water’s Properties Are Encoded in Its Molecular Structure and Energies",
+    "year": 2017,
+    "venue": "Chemical Reviews 117, 12385",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5639468",
+    "summary": "Connects hydrogen bonds with the unusual properties of water.",
+    "concepts": [
+      "association",
+      "pair-distribution"
+    ],
+    "type": "textbook",
+    "level": "Review",
+    "access": "Open"
+  },
+  "fredenslund-1975": {
+    "authors": "A. Fredenslund, R. L. Jones, and J. M. Prausnitz",
+    "title": "Group-Contribution Estimation of Activity Coefficients in Nonideal Liquid Mixtures",
+    "year": 1975,
+    "venue": "AIChE Journal 21, 1086",
+    "url": "https://scilit.com/publications/6eb9c6971fb73479997eb405c26dfdae",
+    "summary": "Introduces the UNIFAC method.",
+    "concepts": [
+      "activity-models"
+    ],
+    "type": "original",
+    "level": "Research paper",
+    "access": "Abstract open"
+  },
+  "lienhard-2018": {
+    "authors": "J. H. Lienhard",
+    "title": "Entropy Generation Minimization for Energy-Efficient Desalination",
+    "year": 2018,
+    "venue": "ASME IMECE",
+    "url": "https://dspace.mit.edu/bitstream/1721.1/121018/1/LIENHARD-Entropy-desalination-IMECE-2018-pdfA2b.pdf",
+    "summary": "Compares desalination plants with their thermodynamic limit.",
+    "concepts": [
+      "osmotic-pressure"
+    ],
+    "type": "textbook",
+    "level": "Review",
+    "access": "Open"
+  },
+  "sander-2023": {
+    "authors": "R. Sander",
+    "title": "Compilation of Henry’s law constants (version 5.0.0) for water as solvent",
+    "year": 2023,
+    "venue": "Atmospheric Chemistry and Physics 23, 10901",
+    "url": "https://acp.copernicus.org/articles/23/10901/2023/acp-23-10901-2023.html",
+    "summary": "Collects measured solubilities of gases in water.",
+    "concepts": [
+      "henrys-law"
+    ],
+    "type": "data",
+    "level": "Research paper",
+    "access": "Open"
+  },
+  "langmuir-1918": {
+    "authors": "I. Langmuir",
+    "title": "The Adsorption of Gases on Plane Surfaces of Glass, Mica and Platinum",
+    "year": 1918,
+    "venue": "Journal of the American Chemical Society 40, 1361",
+    "url": "https://zenodo.org/records/1429050",
+    "summary": "Derives the filling of independent sites by a gas.",
+    "concepts": [
+      "langmuir-isotherm"
+    ],
+    "type": "original",
+    "level": "Research paper",
+    "access": "Open"
+  },
+  "nobel-chemistry-1918": {
+    "authors": "Å. G. Ekstrand",
+    "title": "Award Ceremony Speech, Nobel Prize in Chemistry 1918",
+    "year": 1920,
+    "venue": "Nobel Foundation",
+    "url": "https://nobelprize.org/prizes/chemistry/1918/ceremony-speech",
+    "summary": "Describes the synthesis of ammonia under pressure.",
+    "concepts": [
+      "reaction-pressure"
+    ],
+    "type": "history",
+    "level": "General",
+    "access": "Open"
+  },
+  "hemoglobin-review": {
+    "authors": "M. H. Ahmed, M. S. Ghatge, and M. K. Safo",
+    "title": "Hemoglobin: Structure, Function and Allostery",
+    "year": 2020,
+    "venue": "Subcellular Biochemistry 94, 345",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7370311/",
+    "summary": "Reviews oxygen binding and its regulation.",
+    "concepts": [
+      "cooperative-binding"
+    ],
+    "type": "textbook",
+    "level": "Review",
+    "access": "Open"
+  },
+  "house-2011": {
+    "authors": "K. Z. House and coworkers",
+    "title": "Economic and energetic analysis of capturing CO2 from ambient air",
+    "year": 2011,
+    "venue": "Proceedings of the National Academy of Sciences",
+    "url": "https://dspace.mit.edu/handle/1721.1/71854",
+    "summary": "Compares practical separations of dilute gases with the least work.",
+    "concepts": [
+      "minimum-work-of-separation"
+    ],
+    "type": "original",
+    "level": "Research paper",
+    "access": "Open"
+  },
+  "sholl-lively-2016": {
+    "authors": "D. S. Sholl and R. P. Lively",
+    "title": "Seven chemical separations to change the world",
+    "year": 2016,
+    "venue": "Nature 532, 435",
+    "url": "https://www.nature.com/articles/532437a.pdf",
+    "summary": "Estimates the energy used by separations and names important targets.",
+    "concepts": [
+      "minimum-work-of-separation"
+    ],
+    "type": "textbook",
+    "level": "General",
+    "access": "Open"
+  },
+  "linde-hampson-history": {
+    "authors": "C. Flavell-While",
+    "title": "Carl von Linde and William Hampson: Cool inventions",
+    "year": 2010,
+    "venue": "The Chemical Engineer",
+    "url": "https://www.thechemicalengineer.com/features/cewctw-carl-von-linde-and-william-hampson-cool-inventions/",
+    "summary": "Tells how air was first liquefied on a large scale.",
+    "concepts": [
+      "gas-liquefaction"
+    ],
+    "type": "history",
+    "level": "General",
+    "access": "Open"
+  },
+  "nobel-chemistry-1968": {
+    "authors": "Nobel Foundation",
+    "title": "Award Ceremony Speech, Nobel Prize in Chemistry 1968",
+    "year": 1968,
+    "venue": "Nobel Foundation",
+    "url": "https://nobelprize.org/prizes/chemistry/1968/ceremony-speech",
+    "summary": "Explains the reciprocal relations of Lars Onsager.",
+    "concepts": [
+      "chemical-potential-gradient"
+    ],
+    "type": "history",
+    "level": "General",
+    "access": "Open"
+  },
+  "cahn-hilliard-1958": {
+    "authors": "J. W. Cahn and J. E. Hilliard",
+    "title": "Free Energy of a Nonuniform System. I. Interfacial Free Energy",
+    "year": 1958,
+    "venue": "Journal of Chemical Physics 28, 258",
+    "url": "https://ui.adsabs.harvard.edu/abs/1958JChPh..28..258C/abstract",
+    "summary": "Derives the energy and thickness of an interface from a gradient term.",
+    "concepts": [
+      "surface-tension"
+    ],
+    "type": "original",
+    "level": "Research paper",
+    "access": "Abstract open"
+  },
+  "wilson-1927-lecture": {
+    "authors": "C. T. R. Wilson",
+    "title": "On the Cloud Method of Making Visible Ions and the Tracks of Ionizing Particles",
+    "year": 1927,
+    "venue": "Nobel lecture",
+    "url": "https://nobelprize.org/prizes/physics/1927/wilson/lecture",
+    "summary": "Describes condensation on ions and the cloud chamber.",
+    "concepts": [
+      "nucleation"
+    ],
+    "type": "original",
+    "level": "Nobel lecture",
+    "access": "Open"
+  },
+  "thomson-1871": {
+    "authors": "J. Thomson",
+    "title": "Continuity of the Fluid and Gaseous States of Matter",
+    "year": 1871,
+    "venue": "Nature 5, 106",
+    "url": "https://www.nature.com/articles/005106a0.pdf",
+    "summary": "Discusses the critical point found by Andrews and a continuous curve between liquid and gas.",
+    "concepts": [
+      "critical-fluctuations"
+    ],
+    "type": "original",
+    "level": "Research paper",
+    "access": "Open"
+  },
+  "levelt-sengers-1977": {
+    "authors": "A. Levelt Sengers, R. Hocken, and J. V. Sengers",
+    "title": "Critical-point universality and fluids",
+    "year": 1977,
+    "venue": "Physics Today, December 1977",
+    "url": "https://aip.brightspotcdn.com/PTO.v30.i12.42_1.online.pdf",
+    "summary": "Compares measured exponents of fluids with theory.",
+    "concepts": [
+      "universality"
+    ],
+    "type": "data",
+    "level": "General",
+    "access": "Open"
+  },
+  "nobel-physics-1982": {
+    "authors": "Royal Swedish Academy of Sciences",
+    "title": "Press release, Nobel Prize in Physics 1982",
+    "year": 1982,
+    "venue": "Nobel Foundation",
+    "url": "https://nobelprize.org/prizes/physics/1982/press-release",
+    "summary": "Explains the renormalization group of Kenneth Wilson.",
+    "concepts": [
+      "universality"
+    ],
+    "type": "history",
+    "level": "General",
+    "access": "Open"
+  },
+  "van-enk-2014": {
+    "authors": "S. J. van Enk",
+    "title": "The Brandeis Dice Problem and Statistical Mechanics",
+    "year": 2014,
+    "venue": "arXiv:1408.6803",
+    "url": "https://arxiv.org/abs/1408.6803",
+    "summary": "Discusses the loaded die of Jaynes and what it does and does not say about statistical mechanics.",
+    "concepts": [
+      "maximum-entropy-by-play"
+    ],
+    "type": "original",
+    "level": "Research paper",
+    "access": "Open"
+  },
+  "furukawa-1968": {
+    "authors": "G. T. Furukawa, W. G. Saba, and M. L. Reilly",
+    "title": "Critical Analysis of the Heat-Capacity Data of the Literature and Evaluation of Thermodynamic Properties of Copper, Silver, and Gold from 0 to 300 K",
+    "year": 1968,
+    "venue": "NSRDS-NBS 18",
+    "url": "https://nvlpubs.nist.gov/nistpubs/Legacy/NSRDS/nbsnsrds18.pdf",
+    "summary": "Tables of evaluated heat capacities, used for copper in the crystal experiment.",
+    "concepts": [
+      "debye-waves",
+      "electron-heat-capacity"
+    ],
+    "type": "data",
+    "level": "Data",
+    "access": "Open"
+  },
+  "berut-2015": {
+    "authors": "A. Bérut, A. Petrosyan, and S. Ciliberto",
+    "title": "Information and thermodynamics: Experimental verification of Landauer’s erasure principle",
+    "year": 2015,
+    "venue": "arXiv:1503.06537",
+    "url": "https://arxiv.org/abs/1503.06537",
+    "summary": "Measures the heat released when a bit stored by a colloidal particle is erased.",
+    "concepts": [
+      "landauer-principle"
+    ],
+    "type": "original",
+    "level": "Research paper",
+    "access": "Open"
+  },
+  "planck-physics-world": {
+    "authors": "H. Kragh",
+    "title": "Max Planck: the reluctant revolutionary",
+    "year": 2000,
+    "venue": "Physics World",
+    "url": "https://physicsworld.com/a/max-planck-the-reluctant-revolutionary/",
+    "summary": "Tells how Planck arrived at his radiation law and what he thought of it.",
+    "concepts": [
+      "planck-law"
+    ],
+    "type": "history",
+    "level": "General",
+    "access": "Open"
+  },
+  "rozenblit-keil-2002": {
+    "authors": "L. Rozenblit and F. Keil",
+    "title": "The misunderstood limits of folk science: an illusion of explanatory depth",
+    "year": 2002,
+    "venue": "Cognitive Science 26, 521–562",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3062901",
+    "summary": "Shows that people rate their understanding lower after they try to explain something in detail.",
+    "concepts": [
+      "understanding-with-everything-closed"
+    ],
+    "type": "original",
+    "level": "Research paper",
+    "access": "Open"
+  },
+  "bastani-2025": {
+    "authors": "H. Bastani, O. Bastani, A. Sungu, H. Ge, Ö. Kabakcı, and R. Mariman",
+    "title": "Generative AI without guardrails can harm learning: Evidence from high school mathematics",
+    "year": 2025,
+    "venue": "Proceedings of the National Academy of Sciences 122, e2422633122",
+    "url": "https://ideas.repec.org/a/nas/journl/v122y2025pe2422633122.html",
+    "summary": "Compares students who practice with an open AI, with a guarded AI tutor, and without either.",
+    "concepts": [
+      "learning-with-an-ai"
+    ],
+    "type": "original",
+    "level": "Research paper",
+    "access": "Abstract open"
+  },
+  "kestin-2025": {
+    "authors": "G. Kestin, K. Miller, A. Klales, T. Milbourne, and G. Ponti",
+    "title": "AI tutoring outperforms in-class active learning: an RCT introducing a novel research-based design in an authentic educational setting",
+    "year": 2025,
+    "venue": "Scientific Reports 15, 17458",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12179260/",
+    "summary": "Tests a carefully designed AI tutor in a university physics course.",
+    "concepts": [
+      "learning-with-an-ai"
+    ],
+    "type": "original",
+    "level": "Research paper",
+    "access": "Open"
+  },
+  "emmett-memoir": {
+    "authors": "National Academy of Sciences",
+    "title": "Paul Hugh Emmett, in Biographical Memoirs 67",
+    "year": 1995,
+    "venue": "National Academies Press",
+    "url": "https://www.nationalacademies.org/read/4894/chapter/7",
+    "summary": "Describes how the search for the surface area of ammonia catalysts led to the BET method.",
+    "concepts": [
+      "bet-isotherm"
+    ],
+    "type": "history",
+    "level": "General reader",
+    "access": "Open"
+  },
+  "bet-reproducibility-2022": {
+    "authors": "J. W. M. Osterrieth and coauthors",
+    "title": "How Reproducible are Surface Areas Calculated from the BET Equation?",
+    "year": 2022,
+    "venue": "Advanced Materials 34, 2201502",
+    "url": "https://collaborate.princeton.edu/en/publications/how-reproducible-are-surface-areas-calculated-from-the-bet-equati/",
+    "summary": "Sixty-one laboratories analyze the same isotherms and obtain different areas.",
+    "concepts": [
+      "bet-area"
+    ],
+    "type": "original",
+    "level": "Research paper",
+    "access": "Abstract open"
+  },
+  "evans-1979": {
+    "authors": "R. Evans",
+    "title": "The nature of the liquid-vapour interface and other topics in the statistical mechanics of non-uniform, classical fluids",
+    "year": 1979,
+    "venue": "Advances in Physics 28, 143–200",
+    "url": "https://scilit.com/publications/9d1e3e3f99a90ac8a9cd7ad5ed39336f",
+    "summary": "A review that established density functional methods for classical fluids.",
+    "concepts": [
+      "classical-density-functional"
+    ],
+    "type": "original",
+    "level": "Research paper",
+    "access": "Abstract open"
+  },
+  "ornstein-zernike-1916": {
+    "authors": "L. S. Ornstein and F. Zernike",
+    "title": "The influence of accidental deviations of density on the equation of state",
+    "year": 1917,
+    "venue": "Proceedings of the KNAW 19 II, 1312–1315",
+    "url": "https://dwc.knaw.nl/DL/publications/PU00012463.pdf",
+    "summary": "Applies the correlation function of their work on critical opalescence to the equation of state.",
+    "concepts": [
+      "ornstein-zernike"
+    ],
+    "type": "original",
+    "level": "Research paper",
+    "access": "Open"
+  },
+  "rosenfeld-1989": {
+    "authors": "Y. Rosenfeld",
+    "title": "Free-energy model for the inhomogeneous hard-sphere fluid mixture and density-functional theory of freezing",
+    "year": 1989,
+    "venue": "Physical Review Letters 63, 980–983",
+    "url": "https://scilit.com/publications/13094ec90781fc19c95cab56b43010ad",
+    "summary": "Builds the free energy of hard spheres from the geometry of a sphere.",
+    "concepts": [
+      "fundamental-measure-theory"
+    ],
+    "type": "original",
+    "level": "Research paper",
+    "access": "Abstract open"
+  },
+  "white-bear-ii-2006": {
+    "authors": "H. Hansen-Goos and R. Roth",
+    "title": "Density functional theory for hard-sphere mixtures: the White-Bear version Mark II",
+    "year": 2006,
+    "venue": "Preprint cond-mat/0606658",
+    "url": "https://arxiv.org/pdf/cond-mat/0606658",
+    "summary": "Reviews and refines the version of fundamental measure theory used in our experiments.",
+    "concepts": [
+      "fundamental-measure-theory"
+    ],
+    "type": "original",
+    "level": "Research paper",
+    "access": "Open"
+  },
+  "machin-2002": {
+    "authors": "W. D. Machin",
+    "title": "Capillary condensation of hexafluoroethane in an ordered mesoporous silica",
+    "year": 2002,
+    "venue": "Physical Chemistry Chemical Physics",
+    "url": "https://pubs.rsc.org/en/content/articlehtml/2003/cp/b207515f",
+    "summary": "Measures how confinement lowers the critical temperature.",
+    "concepts": [
+      "capillary-condensation"
+    ],
+    "type": "original",
+    "level": "Research paper",
+    "access": "Open"
+  },
+  "kilic-bazant-ajdari-2007": {
+    "authors": "M. S. Kilic, M. Z. Bazant, and A. Ajdari",
+    "title": "Steric effects in the dynamics of electrolytes at large applied voltages. I. Double-layer charging",
+    "year": 2007,
+    "venue": "Physical Review E 75, 021502",
+    "url": "https://www.mit.edu/~bazant/papers/pdf/Kilic_2007_Phys_Rev_E_DD3.pdf",
+    "summary": "Shows where point ions fail and how their size limits the double layer.",
+    "concepts": [
+      "crowded-double-layer"
+    ],
+    "type": "original",
+    "level": "Research paper",
+    "access": "Open"
+  },
+  "coacervate-salt-2018": {
+    "authors": "L. Li, S. Srivastava, M. Andreev, A. B. Marciel, J. J. de Pablo, and M. V. Tirrell",
+    "title": "Phase Behavior and Salt Partitioning in Polyelectrolyte Complex Coacervates",
+    "year": 2018,
+    "venue": "Macromolecules 51, 2988–2995",
+    "url": "https://experts.umn.edu/en/publications/phase-behavior-and-salt-partitioning-in-polyelectrolyte-complex-c/",
+    "summary": "Finds that salt prefers the dilute phase, against the classic theory.",
+    "concepts": [
+      "voorn-overbeek"
+    ],
+    "type": "original",
+    "level": "Research paper",
+    "access": "Abstract open"
+  },
+  "coacervate-salt-theory-2018": {
+    "authors": "P. Zhang, K. Shen, N. M. Alsaifi, and Z.-G. Wang",
+    "title": "Salt Partitioning in Complex Coacervation of Symmetric Polyelectrolytes",
+    "year": 2018,
+    "venue": "Macromolecules 51, 5586–5593",
+    "url": "https://authors.library.caltech.edu/records/s6egs-mce48",
+    "summary": "Traces the wrong salt prediction to the missing connection of charges along a chain.",
+    "concepts": [
+      "voorn-overbeek"
+    ],
+    "type": "original",
+    "level": "Research paper",
+    "access": "Abstract open"
+  },
+  "coacervate-driving-force-2022": {
+    "authors": "S. Chen and Z.-G. Wang",
+    "title": "Driving force and pathway in polyelectrolyte complex coacervation",
+    "year": 2022,
+    "venue": "Proceedings of the National Academy of Sciences 119, e2209975119",
+    "url": "https://authors.library.caltech.edu/records/vxjm8-vmf10",
+    "summary": "Separates the entropy of water from that of released ions.",
+    "concepts": [
+      "counterion-release"
+    ],
+    "type": "original",
+    "level": "Research paper",
+    "access": "Abstract open"
+  },
+  "coacervate-wetting-2022": {
+    "authors": "C. Balzer, P. Zhang, and Z.-G. Wang",
+    "title": "Wetting behavior of polyelectrolyte complex coacervates on solid surfaces",
+    "year": 2022,
+    "venue": "Soft Matter 18",
+    "url": "https://www.osti.gov/biblio/1978914",
+    "summary": "Studies when a coacervate spreads on a wall.",
+    "concepts": [
+      "confined-coacervate"
+    ],
+    "type": "original",
+    "level": "Research paper",
+    "access": "Abstract open"
+  },
+  "scheutjens-fleer-thesis": {
+    "authors": "J. van Male",
+    "title": "Self-consistent-field theory for chain molecules: extensions, computational aspects, and applications",
+    "year": 2003,
+    "venue": "Wageningen University",
+    "url": "https://edepot.wur.nl/192211",
+    "summary": "Explains the lattice theory of Scheutjens and Fleer and its extensions.",
+    "concepts": [
+      "chain-walks"
+    ],
+    "type": "research",
+    "level": "Graduate thesis",
+    "access": "Open"
+  },
+  "bernoulli-1738": {
+    "authors": "Daniel Bernoulli",
+    "title": "Hydrodynamica, Section 10: On the Properties and Motions of Elastic Fluids",
+    "year": 1738,
+    "venue": "Strasbourg",
+    "url": "https://www.17centurymaths.com/contents/danielbernoulli/hydrodynamics10.pdf",
+    "summary": "Explains the pressure of air by the impacts of many small, fast particles on a movable lid.",
+    "concepts": [],
+    "type": "original",
+    "level": "Historical primary source",
+    "access": "Modern English translation"
+  },
+  "rumford-1798": {
+    "authors": "Benjamin Thompson, Count of Rumford",
+    "title": "An Inquiry concerning the Source of the Heat which is Excited by Friction",
+    "year": 1798,
+    "venue": "Philosophical Transactions of the Royal Society 88, 80–102",
+    "url": "https://doi.org/10.1098/rstl.1798.0006",
+    "summary": "Reports how boring a cannon under water brought the water to a boil.",
+    "concepts": [],
+    "type": "original",
+    "level": "Historical primary source"
+  },
+  "avogadro-1811": {
+    "authors": "Amedeo Avogadro",
+    "title": "Essay on a Manner of Determining the Relative Masses of the Elementary Molecules of Bodies",
+    "year": 1811,
+    "venue": "Journal de Physique 73, 58–76",
+    "url": "https://web.lemoyne.edu/GIUNTA/avogadro.html",
+    "summary": "Proposes that equal volumes of gases contain equal numbers of molecules.",
+    "concepts": [],
+    "type": "original",
+    "level": "Historical primary source",
+    "access": "Open English translation"
+  },
+  "waterston-1892": {
+    "authors": "John James Waterston",
+    "title": "On the Physics of Media that are Composed of Free and Perfectly Elastic Molecules in a State of Motion",
+    "year": 1892,
+    "venue": "Philosophical Transactions of the Royal Society A 183; manuscript received in 1845",
+    "url": "https://makingscience.royalsociety.org/items/hs_19_265/paper-on-the-physics-of-media-that-are-composed-of-free-and-perfectly-elastic-molecules-and-a-state-of-motion-by-john-james-waterston",
+    "summary": "A kinetic theory of gases left unpublished for 47 years.",
+    "concepts": [],
+    "type": "original",
+    "level": "Historical primary source",
+    "access": "Manuscript record"
+  },
+  "flamm-1997": {
+    "authors": "Dieter Flamm",
+    "title": "Four Papers by Loschmidt on the State of Thermal Equilibrium",
+    "year": 1997,
+    "venue": "In Pioneering Ideas for the Physical and Chemical Sciences, Springer",
+    "url": "https://doi.org/10.1007/978-1-4899-0268-9_19",
+    "summary": "Discusses Loschmidt’s estimate of molecular size and his papers on thermal equilibrium.",
+    "concepts": [
+      "entropy-and-statistical-irreversibility"
+    ],
+    "type": "history",
+    "level": "Advanced",
+    "people": [
+      "josef-loschmidt"
+    ]
+  },
+  "andrews-1869": {
+    "authors": "Thomas Andrews",
+    "title": "The Bakerian Lecture: On the Continuity of the Gaseous and Liquid States of Matter",
+    "year": 1869,
+    "venue": "Philosophical Transactions of the Royal Society 159",
+    "url": "https://doi.org/10.1098/rstl.1869.0021",
+    "summary": "Follows carbon dioxide from gas to liquid without any abrupt change and names the critical point.",
+    "concepts": [],
+    "type": "original",
+    "level": "Historical primary source"
+  },
+  "einstein-1905": {
+    "authors": "Albert Einstein",
+    "title": "Über die von der molekularkinetischen Theorie der Wärme geforderte Bewegung von in ruhenden Flüssigkeiten suspendierten Teilchen",
+    "year": 1905,
+    "venue": "Annalen der Physik 17, 549–560",
+    "url": "https://doi.org/10.1002/andp.19053220806",
+    "summary": "Predicts how far suspended particles wander because molecules strike them.",
+    "concepts": [],
+    "type": "original",
+    "level": "Historical primary source"
+  },
+  "peliti-rechtman-2016": {
+    "authors": "Luca Peliti and Raúl Rechtman",
+    "title": "Einstein’s Approach to Statistical Mechanics: The 1902–04 Papers",
+    "year": 2016,
+    "venue": "arXiv:1606.04890",
+    "url": "https://arxiv.org/abs/1606.04890",
+    "summary": "Compares Einstein’s early route to the canonical ensemble with those of Boltzmann and Gibbs.",
+    "concepts": [
+      "finite-reservoir-and-canonical-ensemble"
+    ],
+    "type": "history",
+    "level": "Advanced",
+    "access": "Open access",
+    "people": [
+      "albert-einstein"
+    ]
+  },
+  "smoluchowski-1906": {
+    "authors": "Marian von Smoluchowski",
+    "title": "Zur kinetischen Theorie der Brownschen Molekularbewegung und der Suspensionen",
+    "year": 1906,
+    "venue": "Annalen der Physik 21, 756–780",
+    "url": "https://doi.org/10.1002/andp.19063261405",
+    "summary": "Explains Brownian motion by adding up many random molecular impacts.",
+    "concepts": [],
+    "type": "original",
+    "level": "Historical primary source"
+  },
+  "smoluchowski-1908": {
+    "authors": "Marian von Smoluchowski",
+    "title": "Molekular-kinetische Theorie der Opaleszenz von Gasen im kritischen Zustande, sowie einiger verwandter Erscheinungen",
+    "year": 1908,
+    "venue": "Annalen der Physik 25, 205–226",
+    "url": "https://www.physik.uni-augsburg.de/theo1/hanggi/Smoluchowski_1908.pdf",
+    "summary": "Attributes the cloudiness of a fluid near its critical point to density fluctuations.",
+    "concepts": [],
+    "type": "original",
+    "level": "Historical primary source",
+    "access": "Open scan"
+  },
+  "ehrenfest-1911": {
+    "authors": "Paul Ehrenfest and Tatiana Ehrenfest",
+    "title": "Begriffliche Grundlagen der statistischen Auffassung in der Mechanik",
+    "year": 1911,
+    "venue": "Encyklopädie der mathematischen Wissenschaften, volume 4, article 32; English edition 1959",
+    "url": "https://ci.nii.ac.jp/ncid/BA22047001",
+    "summary": "Separates what Boltzmann’s theory proves from what it assumes.",
+    "concepts": [],
+    "type": "original",
+    "level": "Historical primary source",
+    "access": "Library record of the English edition"
+  },
+  "sackur-1911": {
+    "authors": "Otto Sackur",
+    "title": "Die Anwendung der kinetischen Theorie der Gase auf chemische Probleme",
+    "year": 1911,
+    "venue": "Annalen der Physik 36, 958",
+    "url": "https://doi.org/10.1002/andp.19113411505",
+    "summary": "Relates the entropy constant of a gas to the size of an elementary cell of states.",
+    "concepts": [],
+    "type": "original",
+    "level": "Historical primary source"
+  },
+  "tetrode-1912": {
+    "authors": "Hugo Tetrode",
+    "title": "Die chemische Konstante der Gase und das elementare Wirkungsquantum",
+    "year": 1912,
+    "venue": "Annalen der Physik 38, 434–442",
+    "url": "https://doi.org/10.1002/andp.19123430708",
+    "summary": "Finds Planck’s constant in the vapor pressure of mercury.",
+    "concepts": [],
+    "type": "original",
+    "level": "Historical primary source"
+  },
+  "lewis-1901": {
+    "authors": "Gilbert Newton Lewis",
+    "title": "The Law of Physico-Chemical Change",
+    "year": 1901,
+    "venue": "Proceedings of the American Academy of Arts and Sciences 37, 49",
+    "url": "https://doi.org/10.2307/20021635",
+    "summary": "Introduces fugacity as a measure of the tendency of a substance to escape from a phase.",
+    "concepts": [],
+    "type": "original",
+    "level": "Historical primary source"
+  },
+  "lennard-jones-1924": {
+    "authors": "John Edward Jones",
+    "title": "On the Determination of Molecular Fields. II. From the Equation of State of a Gas",
+    "year": 1924,
+    "venue": "Proceedings of the Royal Society A 106, 463–477",
+    "url": "https://doi.org/10.1098/rspa.1924.0082",
+    "summary": "Infers the forces between molecules from measured departures from the ideal gas law.",
+    "concepts": [],
+    "type": "original",
+    "level": "Historical primary source"
+  },
+  "london-1930": {
+    "authors": "Fritz London",
+    "title": "Zur Theorie und Systematik der Molekularkräfte",
+    "year": 1930,
+    "venue": "Zeitschrift für Physik 63, 245–279",
+    "url": "https://physics.duke.edu/publications-fritz-london",
+    "summary": "Develops the quantum theory of the attraction between neutral molecules.",
+    "concepts": [],
+    "type": "original",
+    "level": "Historical primary source",
+    "access": "Publication list"
+  },
+  "mayer-mayer-1940": {
+    "authors": "Joseph Edward Mayer and Maria Goeppert Mayer",
+    "title": "Statistical Mechanics",
+    "year": 1940,
+    "venue": "New York: Wiley",
+    "url": "https://archive.org/details/in.ernet.dli.2015.460487",
+    "summary": "A textbook of statistical mechanics that grew from teaching chemists.",
+    "concepts": [],
+    "type": "textbook",
+    "level": "Advanced",
+    "access": "Digitized edition"
+  },
+  "szilard-1929": {
+    "authors": "Leo Szilard",
+    "title": "Über die Entropieverminderung in einem thermodynamischen System bei Eingriffen intelligenter Wesen",
+    "year": 1929,
+    "venue": "Zeitschrift für Physik 53, 840–856",
+    "url": "https://www.informationphilosopher.com/solutions/scientists/szilard/Szilard_Entropy_1964.pdf",
+    "summary": "Reduces Maxwell’s demon to one molecule and asks what a measurement must cost.",
+    "concepts": [],
+    "type": "original",
+    "level": "Historical primary source",
+    "access": "English translation of 1964"
+  },
+  "landauer-1961": {
+    "authors": "Rolf Landauer",
+    "title": "Irreversibility and Heat Generation in the Computing Process",
+    "year": 1961,
+    "venue": "IBM Journal of Research and Development 5, 183–191",
+    "url": "https://doi.org/10.1147/rd.53.0183",
+    "summary": "Argues that logically irreversible operations such as erasing a bit must release heat.",
+    "concepts": [],
+    "type": "original",
+    "level": "Historical primary source"
+  },
+  "berut-2012": {
+    "authors": "Antoine Bérut and coauthors",
+    "title": "Experimental verification of Landauer’s principle linking information and thermodynamics",
+    "year": 2012,
+    "venue": "Nature 483, 187–189",
+    "url": "https://doi.org/10.1038/nature10872",
+    "summary": "Measures the heat released when a one-bit memory made from a trapped bead is erased.",
+    "concepts": [
+      "conditional-entropy"
+    ],
+    "type": "research",
+    "level": "Advanced",
+    "people": [
+      "rolf-landauer"
+    ]
+  },
+  "maroney-sep": {
+    "authors": "Owen Maroney",
+    "title": "Information Processing and Thermodynamic Entropy",
+    "year": 2009,
+    "venue": "Stanford Encyclopedia of Philosophy",
+    "url": "https://plato.stanford.edu/archives/win2009/entries/information-entropy/",
+    "summary": "Reviews Maxwell’s demon, Szilard’s engine, Landauer’s principle, and the continuing debate.",
+    "concepts": [
+      "conditional-entropy"
+    ],
+    "type": "history",
+    "level": "Advanced",
+    "access": "Open access",
+    "people": [
+      "leo-szilard",
+      "rolf-landauer"
+    ]
+  },
+  "uffink-sep": {
+    "authors": "Jos Uffink",
+    "title": "Boltzmann’s Work in Statistical Physics",
+    "year": 2004,
+    "venue": "Stanford Encyclopedia of Philosophy",
+    "url": "https://plato.stanford.edu/entries/statphys-boltzmann/",
+    "summary": "Follows Boltzmann’s changing arguments and the objections of Loschmidt and Zermelo.",
+    "concepts": [
+      "entropy-and-statistical-irreversibility"
+    ],
+    "type": "history",
+    "level": "Advanced",
+    "access": "Open access",
+    "people": [
+      "ludwig-boltzmann",
+      "josef-loschmidt"
+    ]
+  },
+  "van-delft-2008": {
+    "authors": "Dirk van Delft",
+    "title": "Little Cup of Helium, Big Science",
+    "year": 2008,
+    "venue": "Physics Today 61(3), 36",
+    "url": "https://physicstoday.aip.org/features/little-cup-of-helium-big-science",
+    "summary": "Reconstructs the day in 1908 when helium was first liquefied.",
+    "concepts": [
+      "corresponding-states"
+    ],
+    "type": "history",
+    "level": "Introductory",
+    "access": "Open article",
+    "people": [
+      "heike-kamerlingh-onnes"
+    ]
+  },
+  "young-2015": {
+    "authors": "John Young",
+    "title": "Heat, work and subtle fluids: a commentary on Joule (1850)",
+    "year": 2015,
+    "venue": "Philosophical Transactions of the Royal Society A",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4360093",
+    "summary": "Examines Joule’s measurements, their precision, and their cool reception.",
+    "concepts": [
+      "path-dependent-transfers"
+    ],
+    "type": "history",
+    "level": "Introductory",
+    "access": "Open access",
+    "people": [
+      "james-prescott-joule"
+    ]
   }
 }

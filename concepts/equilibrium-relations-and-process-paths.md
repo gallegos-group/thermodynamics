@@ -129,7 +129,3 @@ These processes are not automatically isothermal or adiabatic. The process lab c
 In isothermal mode, compare the reversible work to the work for a [sudden gap change followed by relaxation](reversibility-and-entropy-balances.html#7-statistical-origin-of-entropy-production-in-relaxation) between the same equilibrium states. The comparison uses the initial state and selected point on the path as endpoints.
 
 {{experiment:two-state-process-paths}}
-
-[Previous: Reversible heat and entropy balances](reversibility-and-entropy-balances.html)
-
-[Continue: Engines, refrigeration, and property diagrams](engines-refrigeration-and-property-diagrams.html)

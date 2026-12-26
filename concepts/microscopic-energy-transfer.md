@@ -1,4 +1,6 @@
 <!-- Microscopic energy transfer and generalized forces | Separate changes of energy levels and populations, compare paths, and derive canonical forces. -->
+**Play first.** There are two ways to raise the energy of a crowd on a ladder. You can lift people to higher rungs, or you can stretch the ladder with everybody standing where they are. Which one is heat, and which one is work? Try both in the [first experiment](../lab/energy-transfers-and-paths.html#energy-level-and-population-controls), and watch which of them changes the entropy.
+
 Heat and work are positive **into** the system, so $\Delta U=Q+W$. Symbols $W_{\rm out}$, $W_{\rm in}$, $Q_H$ and $Q_C$ denote positive magnitudes when explicitly identified. Unless stated otherwise, the model is a stationary closed system of fixed composition with weak thermal coupling and positive absolute temperature. We use $F$ for Helmholtz free energy (also denoted $A$ in engineering texts). Laboratory quantities use a fixed energy reference $E_*$: $e=\epsilon/E_*$, $t=k_BT/E_*$, $u=U/(NE_*)$, $s=S/(Nk_B)$, $q=Q/(NE_*)$, and $w=W/(NE_*)$. At fixed gap some labs instead use $\tau=k_BT/\epsilon$. The binary entropy is $h(x)=-x\ln x-(1-x)\ln(1-x)$, with $0\ln0=0$.
 
 ## 1. Two mechanisms for changing internal energy
@@ -115,7 +117,3 @@ $$
 $$
 
 The explicit and fluctuation terms need not give a total response of either fixed sign. For $N$ independent binary units with $E=\epsilon n$, the force conjugate to the gap is $y=-n$ and $Y=-Nx$. The explicit force derivative vanishes, so $(\partial Y/\partial\epsilon)_T=N\beta x(1-x)$. This is the parameter-response counterpart of the [canonical thermal fluctuation relation](partition-function-and-thermal-response.html#15-heat-capacity-and-fluctuation-response). The fixed-measure calculation does not by itself account for a changing volume domain.
-
-[Previous: Helmholtz free energy and variational equilibrium](helmholtz-variational-equilibrium.html)
-
-[Continue: Reversible heat and entropy balances](reversibility-and-entropy-balances.html)

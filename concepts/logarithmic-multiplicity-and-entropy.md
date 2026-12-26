@@ -1,4 +1,6 @@
 <!-- Logarithmic multiplicity and entropy | Develop entropy from the additivity of logarithmic multiplicity and compare exact and limiting shell counts. -->
+**Play first.** You double a system. What happens to the number of arrangements, and what happens to its logarithm? Guess, then add units one by one in the [first experiment](../lab/logarithmic-multiplicity.html). If you want to see how entropy measures freedom before you meet the formulas, spend ten minutes [bending a distribution](playing-with-probability.html#bend-it).
+
 ## 1. A more useful measure of multiplicity
 
 We began with coins to understand why a macroscopic description can be predictable despite microscopic uncertainty. Then we gave the states physical energies, constrained the energy, and allowed two systems to exchange excitations. We found that the probability of an energy allocation in two weakly coupled isolated systems is
@@ -74,7 +76,3 @@ $$
 Use the continuous limiting convention $0\ln0=0$. The [finite shell entropy lab](../lab/finite-shell-entropy.html) compares exact finite-system values at discrete populations with the smooth leading extensive approximation. At x=0 and x=1 there is only one microstate and entropy is zero. Near x=1/2 the multiplicity is maximal (two tied populations for odd N); the limiting entropy per unit is $k_B\ln2$. The exact entropy at the maximum is generally smaller than $Nk_B\ln2$: the latter counts the entire unconstrained state space. The entropy of a bounded energy shell need not increase with energy. Energy and entropy are fundamentally different properties.
 
 {{experiment:finite-shell-entropy}}
-
-[Previous: Stochastic energy exchange](stochastic-energy-exchange.html)
-
-[Continue: Entropy fluctuations and statistical irreversibility](entropy-and-statistical-irreversibility.html)

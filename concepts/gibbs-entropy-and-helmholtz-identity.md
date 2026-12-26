@@ -1,4 +1,6 @@
 <!-- Gibbs entropy and the Helmholtz identity | Generalize entropy to unequal probabilities and derive the canonical free-energy identity. -->
+**Play first.** Four states are open to a system. In one case it visits all of them equally. In another it spends nearly all of its time in one of them. Are both "four states"? Invent a number that says how many states are really in use, then compare it with the [experiment](../lab/gibbs-entropy.html).
+
 ## 17. Generalizing entropy beyond equal probabilities
 
 A canonical system does not have equiprobable microscopic states except in special cases. Simply counting all possible states would assign the same entropy at every temperature to a two-state system, even when almost all weight is concentrated in its ground state. We need a broader definition.
@@ -74,7 +76,3 @@ $$
 For our two-state model it also gives $S/Nk_B=h(x)$ exactly in the canonical ensemble: insert $\ln z=\ln(1+e^{-b})$ and $U/N\epsilon=x$, or use independent binary probabilities. Compare this with the *leading large-N* shell entropy per unit derived in Section 3, not an exact finite-N equality of ensemble entropies.
 
 The combination $U-TS$ has emerged without introducing classical work or Legendre transformations. It will become the Helmholtz free energy. A variational interpretation requires care about the sign of temperature. The next question is why this combination governs equilibrium when a system can exchange energy with a reservoir. We will investigate arbitrary trial probability distributions and the entropy of the surroundings, then establish the appropriate variational principle and its temperature-sign qualifications. See [Helmholtz free energy and variational equilibrium](helmholtz-variational-equilibrium.html#5-why-helmholtz-free-energy-governs-equilibrium) for the derivation.
-
-[Previous: Partition functions and thermal response](partition-function-and-thermal-response.html)
-
-[Continue: Maximum entropy and conjugate variables](maximum-entropy-and-conjugate-variables.html)

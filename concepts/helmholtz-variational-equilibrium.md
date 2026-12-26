@@ -1,4 +1,6 @@
 <!-- Helmholtz free energy and variational equilibrium | Derive the canonical variational principle and its sign qualifications from relative entropy. -->
+**Play first.** A ball in a valley wants low energy. A gas wants many states. A molecule in contact with a warm room wants both. Guess what happens to the balance when the room becomes warmer, then move the point in the [free-energy landscape](../lab/free-energy-landscape.html). The lowest place of the curve is where nature will be found.
+
 ## 5. Why Helmholtz free energy governs equilibrium
 
 For a fixed Hamiltonian in contact with a reservoir at fixed finite inverse temperature $\beta$, the canonical distribution is $q_i=e^{-\beta E_i}/Z$. For an arbitrary normalized trial distribution $p$, define
@@ -79,5 +81,3 @@ D(Kp\Vert q)=D(Kp\Vert Kq)\le D(p\Vert q).
 $$
 
 For each output state $i$, the log-sum inequality applied to $K_{ij}p_j$ and $K_{ij}q_j$ bounds its contribution by the sum over inputs $j$. Summing over outputs uses the unit column sums. This is the same relative-entropy contraction discussed for the [uniform shell](entropy-of-coarse-graining.html#deterministic-motion-stochastic-motion-and-coarse-graining), now with a canonical stationary reference. The dimensionless functional is nonincreasing at any finite $\beta$. At fixed positive $T$ the trial free energy is nonincreasing, while at fixed negative $T$ it is nondecreasing. Stationarity alone gives neither strict decrease of the divergence nor convergence to $q$. These are statements about ensemble distributions after updates. A physical kinetic model is needed to connect update counts to elapsed time or to study individual trajectories.
-
-[Previous: Statistical information and correlated fluctuations](information-and-correlated-fluctuations.html)

@@ -1,4 +1,6 @@
 <!-- Energy constraints and statistical equilibrium | Introduce energy in two-state systems and derive the equilibrium probabilities of energy allocations. -->
+**Play first.** Two groups of units share ten portions of energy. One group is three times as large. Guess the most likely split, and guess whether you would ever see all ten portions in the small group. Then try it in [Coupled equilibrium](../lab/coupled-equilibrium.html). If your guess was "in proportion to size", ask yourself which rule told you so. The article finds the rule.
+
 ## 7. From configurations to physical states
 
 Replace the coins with N distinguishable two-state units, such as idealized localized spins with two allowed energy levels in a fixed external field. Take the lower energy to be zero and the upper energy to be a positive constant $\epsilon$. The choice of zero is a reference convention.
@@ -226,7 +228,3 @@ $$
 The logarithm of the total count after summing over allocations is not exactly the logarithm of the largest product. The latter may dominate in an appropriate large-system limit. Do not conflate them in finite systems.
 
 The additive logarithmic measure and its energy derivative give us a starting point for the next theoretical development. First, we examine how a system can explore the allocations we have counted.
-
-[Previous: Microscopic configurations and macroscopic predictability](counting-and-fluctuations.html)
-
-[Continue: Stochastic energy exchange](stochastic-energy-exchange.html)

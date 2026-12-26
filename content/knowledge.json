@@ -953,21 +953,1273 @@
       "anchor": "when-can-a-sum-become-an-integral",
       "title": "Sums and integrals",
       "description": "Decide when many separate levels act like a smooth curve."
+    },
+    "why-a-fluid-splits-in-two": {
+      "kind": "concept",
+      "page": "concepts/why-a-fluid-splits-in-two.html"
+    },
+    "common-tangent": {
+      "kind": "concept",
+      "page": "concepts/why-a-fluid-splits-in-two.html",
+      "anchor": "a-splitting-that-lowers-the-free-energy",
+      "title": "Common tangent and phase coexistence",
+      "description": "See when a fluid lowers its free energy by separating into two parts."
+    },
+    "phase-coexistence-conditions": {
+      "kind": "concept",
+      "page": "concepts/why-a-fluid-splits-in-two.html",
+      "anchor": "what-do-the-two-parts-share",
+      "title": "Conditions for coexistence",
+      "description": "Find why liquid and vapor share temperature, pressure, and chemical potential."
+    },
+    "vapor-pressure": {
+      "kind": "concept",
+      "page": "concepts/why-a-fluid-splits-in-two.html",
+      "anchor": "why-does-the-vapor-pressure-rise-so-steeply",
+      "title": "Vapor pressure and the Clapeyron equation",
+      "description": "Relate the steepness of a vapor pressure curve to the energy of escape."
+    },
+    "metastability": {
+      "kind": "concept",
+      "page": "concepts/why-a-fluid-splits-in-two.html",
+      "anchor": "living-on-the-wrong-side-of-the-line",
+      "title": "Metastable fluids",
+      "description": "Explain how a fluid can outlive its own stability."
+    },
+    "splitting-a-fluid": {
+      "kind": "experiment",
+      "page": "lab/phase-equilibrium.html",
+      "anchor": "splitting-a-fluid",
+      "title": "Splitting a fluid",
+      "description": "Watch a cold fluid trade uniformity for a liquid and a vapor.",
+      "theory": "common-tangent",
+      "collection": "fluids"
+    },
+    "vapor-pressure-from-an-equation-of-state": {
+      "kind": "experiment",
+      "page": "lab/phase-equilibrium.html",
+      "anchor": "vapor-pressure-from-an-equation-of-state",
+      "title": "Vapor pressure from an equation of state",
+      "description": "Test what an equation fitted to the critical point knows about liquids.",
+      "theory": "vapor-pressure",
+      "collection": "fluids"
+    },
+    "what-a-liquid-looks-like": {
+      "kind": "concept",
+      "page": "concepts/what-a-liquid-looks-like.html"
+    },
+    "pair-distribution": {
+      "kind": "concept",
+      "page": "concepts/what-a-liquid-looks-like.html",
+      "anchor": "a-function-that-describes-the-view",
+      "title": "Pair distribution function",
+      "description": "Describe the neighborhood of a molecule in a fluid."
+    },
+    "structure-to-properties": {
+      "kind": "concept",
+      "page": "concepts/what-a-liquid-looks-like.html",
+      "anchor": "three-roads-from-structure-to-properties",
+      "title": "From structure to properties",
+      "description": "Obtain energy, pressure, and compressibility from the pair distribution."
+    },
+    "hard-spheres-the-skeleton-of-liquids": {
+      "kind": "concept",
+      "page": "concepts/hard-spheres-the-skeleton-of-liquids.html"
+    },
+    "carnahan-starling": {
+      "kind": "concept",
+      "page": "concepts/hard-spheres-the-skeleton-of-liquids.html",
+      "anchor": "an-equation-from-a-pattern",
+      "title": "Carnahan–Starling equation",
+      "description": "Describe the pressure of a hard-sphere fluid."
+    },
+    "entropic-freezing": {
+      "kind": "concept",
+      "page": "concepts/hard-spheres-the-skeleton-of-liquids.html",
+      "anchor": "order-without-attraction",
+      "title": "Freezing driven by entropy",
+      "description": "Explain why spheres without attraction form a crystal."
+    },
+    "attraction-as-a-perturbation": {
+      "kind": "concept",
+      "page": "concepts/attraction-as-a-perturbation.html"
+    },
+    "perturbation-theory": {
+      "kind": "concept",
+      "page": "concepts/attraction-as-a-perturbation.html",
+      "anchor": "the-second-correction-let-them-respond",
+      "title": "Perturbation theory of liquids",
+      "description": "Add attraction to a hard-sphere fluid in ordered corrections."
+    },
+    "molecules-that-are-chains": {
+      "kind": "concept",
+      "page": "concepts/molecules-that-are-chains.html"
+    },
+    "chain-free-energy": {
+      "kind": "concept",
+      "page": "concepts/molecules-that-are-chains.html",
+      "anchor": "the-price-of-a-bond-in-a-crowd",
+      "title": "Free energy of chain formation",
+      "description": "Find what it costs to connect beads inside a dense fluid."
+    },
+    "sticky-spots-and-association": {
+      "kind": "concept",
+      "page": "concepts/sticky-spots-and-association.html"
+    },
+    "association": {
+      "kind": "concept",
+      "page": "concepts/sticky-spots-and-association.html",
+      "anchor": "a-bond-is-a-two-state-unit",
+      "title": "Association through sticky spots",
+      "description": "Treat a hydrogen bond as a two-state equilibrium."
+    },
+    "assembling-saft": {
+      "kind": "concept",
+      "page": "concepts/assembling-saft.html"
+    },
+    "saft": {
+      "kind": "concept",
+      "page": "concepts/assembling-saft.html",
+      "anchor": "four-ideas-one-sum",
+      "title": "Statistical associating fluid theory",
+      "description": "Combine crowding, attraction, chains, and bonds in one free energy."
+    },
+    "looking-around-a-molecule": {
+      "kind": "experiment",
+      "page": "lab/liquid-state.html",
+      "anchor": "looking-around-a-molecule",
+      "title": "Looking around a molecule",
+      "description": "Move molecules at random and measure how neighbors arrange themselves.",
+      "theory": "pair-distribution",
+      "collection": "fluids"
+    },
+    "hard-spheres-under-pressure": {
+      "kind": "experiment",
+      "page": "lab/liquid-state.html",
+      "anchor": "hard-spheres-under-pressure",
+      "title": "Hard spheres under pressure",
+      "description": "Compare three estimates of the pressure caused by crowding.",
+      "theory": "carnahan-starling",
+      "collection": "fluids"
+    },
+    "attraction-on-a-skeleton": {
+      "kind": "experiment",
+      "page": "lab/liquid-state.html",
+      "anchor": "attraction-on-a-skeleton",
+      "title": "Attraction on a skeleton",
+      "description": "Add attraction to hard spheres one correction at a time.",
+      "theory": "perturbation-theory",
+      "collection": "fluids"
+    },
+    "build-a-molecule": {
+      "kind": "experiment",
+      "page": "lab/liquid-state.html",
+      "anchor": "build-a-molecule",
+      "title": "Build a molecule",
+      "description": "Join beads and add sticky spots, and see what they do to boiling.",
+      "theory": "chain-free-energy",
+      "collection": "fluids"
+    },
+    "test-a-molecular-equation-of-state": {
+      "kind": "experiment",
+      "page": "lab/liquid-state.html",
+      "anchor": "test-a-molecular-equation-of-state",
+      "title": "Test a molecular equation of state",
+      "description": "Compare PC-SAFT with reference data for five fluids.",
+      "theory": "saft",
+      "collection": "fluids"
+    },
+    "choosing-what-to-hold-fixed": {
+      "kind": "concept",
+      "page": "concepts/choosing-what-to-hold-fixed.html"
+    },
+    "gibbs-energy": {
+      "kind": "concept",
+      "page": "concepts/choosing-what-to-hold-fixed.html",
+      "anchor": "which-free-energy-should-an-engineer-use",
+      "title": "Gibbs energy",
+      "description": "Decide which free energy has a minimum at fixed temperature and pressure."
+    },
+    "legendre-transform": {
+      "kind": "concept",
+      "page": "concepts/choosing-what-to-hold-fixed.html",
+      "anchor": "the-same-information-in-a-new-variable",
+      "title": "Legendre transforms",
+      "description": "Replace a variable by the slope of a curve without losing information."
+    },
+    "maxwell-relations": {
+      "kind": "concept",
+      "page": "concepts/choosing-what-to-hold-fixed.html",
+      "anchor": "one-surface-two-orders-of-measurement",
+      "title": "Maxwell relations",
+      "description": "Obtain an entropy change from a volume measurement."
+    },
+    "mixtures-and-the-phase-rule": {
+      "kind": "concept",
+      "page": "concepts/mixtures-and-the-phase-rule.html"
+    },
+    "partial-molar-properties": {
+      "kind": "concept",
+      "page": "concepts/mixtures-and-the-phase-rule.html",
+      "anchor": "partial-molar-properties",
+      "title": "Partial molar properties",
+      "description": "Assign to each species its share of a property of the mixture."
+    },
+    "ideal-mixing": {
+      "kind": "concept",
+      "page": "concepts/mixtures-and-the-phase-rule.html",
+      "anchor": "mixing-without-interactions",
+      "title": "Ideal mixing",
+      "description": "Find the chemical potential in a mixture without preferences."
+    },
+    "phase-rule": {
+      "kind": "concept",
+      "page": "concepts/mixtures-and-the-phase-rule.html",
+      "anchor": "how-many-knobs-do-you-have",
+      "title": "Gibbs phase rule",
+      "description": "Count the variables that can be chosen freely."
+    },
+    "liquids-on-a-lattice": {
+      "kind": "concept",
+      "page": "concepts/liquids-on-a-lattice.html"
+    },
+    "regular-solution": {
+      "kind": "concept",
+      "page": "concepts/liquids-on-a-lattice.html",
+      "anchor": "the-energy-of-company",
+      "title": "Regular solution",
+      "description": "Balance the cost of unlike neighbors against the entropy of mixing."
+    },
+    "flory-huggins": {
+      "kind": "concept",
+      "page": "concepts/liquids-on-a-lattice.html",
+      "anchor": "long-molecules",
+      "title": "Flory–Huggins theory",
+      "description": "Describe solutions of chains by volume fractions."
+    },
+    "local-composition-and-activity-models": {
+      "kind": "concept",
+      "page": "concepts/local-composition-and-activity-models.html"
+    },
+    "local-composition": {
+      "kind": "concept",
+      "page": "concepts/local-composition-and-activity-models.html",
+      "anchor": "do-molecules-sit-at-random",
+      "title": "Local composition",
+      "description": "Let molecules choose their neighbors with Boltzmann factors."
+    },
+    "activity-models": {
+      "kind": "concept",
+      "page": "concepts/local-composition-and-activity-models.html",
+      "anchor": "three-models-from-one-idea",
+      "title": "Wilson, NRTL, UNIQUAC, and UNIFAC",
+      "description": "Compare activity models by their assumptions."
+    },
+    "boiling-a-mixture": {
+      "kind": "concept",
+      "page": "concepts/boiling-a-mixture.html"
+    },
+    "modified-raoult": {
+      "kind": "concept",
+      "page": "concepts/boiling-a-mixture.html",
+      "anchor": "raoult-s-law-from-counting",
+      "title": "Raoult’s law and its correction",
+      "description": "Relate the compositions of a boiling liquid and its vapor."
+    },
+    "flash-calculation": {
+      "kind": "concept",
+      "page": "concepts/boiling-a-mixture.html",
+      "anchor": "four-questions-one-set-of-equations",
+      "title": "Bubble points and flashes",
+      "description": "Calculate the amounts and compositions of coexisting phases."
+    },
+    "azeotrope": {
+      "kind": "concept",
+      "page": "concepts/boiling-a-mixture.html",
+      "anchor": "where-distillation-gets-stuck",
+      "title": "Azeotropes",
+      "description": "Explain mixtures that boil without changing composition."
+    },
+    "dilute-solutions": {
+      "kind": "concept",
+      "page": "concepts/dilute-solutions.html"
+    },
+    "henrys-law": {
+      "kind": "concept",
+      "page": "concepts/dilute-solutions.html",
+      "anchor": "two-simple-limits",
+      "title": "Henry’s law",
+      "description": "Describe a dissolved gas or a trace of solute."
+    },
+    "osmotic-pressure": {
+      "kind": "concept",
+      "page": "concepts/dilute-solutions.html",
+      "anchor": "properties-that-only-count-heads",
+      "title": "Osmotic pressure and colligative properties",
+      "description": "Predict effects that depend only on the number of dissolved particles."
+    },
+    "ions-in-solution": {
+      "kind": "concept",
+      "page": "concepts/ions-in-solution.html"
+    },
+    "debye-length": {
+      "kind": "concept",
+      "page": "concepts/ions-in-solution.html",
+      "anchor": "every-ion-has-a-cloud",
+      "title": "Debye length",
+      "description": "Find how far the influence of an ion reaches."
+    },
+    "debye-huckel": {
+      "kind": "concept",
+      "page": "concepts/ions-in-solution.html",
+      "anchor": "the-cloud-lowers-the-free-energy",
+      "title": "Debye–Hückel limiting law",
+      "description": "Derive the activity coefficient of ions in a dilute solution."
+    },
+    "choosing-a-model": {
+      "kind": "concept",
+      "page": "concepts/choosing-a-model.html"
+    },
+    "trading-volume-for-pressure": {
+      "kind": "experiment",
+      "page": "lab/mixtures.html",
+      "anchor": "trading-volume-for-pressure",
+      "title": "Trading volume for pressure",
+      "description": "Turn a curve of A against V into a curve of G against P.",
+      "theory": "legendre-transform",
+      "collection": "mixtures"
+    },
+    "reading-tangent-intercepts": {
+      "kind": "experiment",
+      "page": "lab/mixtures.html",
+      "anchor": "reading-tangent-intercepts",
+      "title": "Reading tangent intercepts",
+      "description": "Read both chemical potentials of a mixture from one tangent.",
+      "theory": "partial-molar-properties",
+      "collection": "mixtures"
+    },
+    "mixing-on-a-lattice": {
+      "kind": "experiment",
+      "page": "lab/mixtures.html",
+      "anchor": "mixing-on-a-lattice",
+      "title": "Mixing on a lattice",
+      "description": "Find when small and long molecules refuse to mix.",
+      "theory": "flory-huggins",
+      "collection": "mixtures"
+    },
+    "three-models-one-solution": {
+      "kind": "experiment",
+      "page": "lab/mixtures.html",
+      "anchor": "three-models-one-solution",
+      "title": "Three models, one solution",
+      "description": "Compare activity models with data for ethanol and water.",
+      "theory": "activity-models",
+      "collection": "mixtures"
+    },
+    "boiling-diagram": {
+      "kind": "experiment",
+      "page": "lab/mixtures.html",
+      "anchor": "boiling-diagram",
+      "title": "Boiling diagram",
+      "description": "Follow a flash through the boiling diagram of two mixtures.",
+      "theory": "modified-raoult",
+      "collection": "mixtures"
+    },
+    "strangers-in-a-crowd": {
+      "kind": "experiment",
+      "page": "lab/mixtures.html",
+      "anchor": "strangers-in-a-crowd",
+      "title": "Strangers in a crowd",
+      "description": "Turn a number of dissolved particles into pressure, freezing, and work.",
+      "theory": "osmotic-pressure",
+      "collection": "mixtures"
+    },
+    "ions-and-their-clouds": {
+      "kind": "experiment",
+      "page": "lab/mixtures.html",
+      "anchor": "ions-and-their-clouds",
+      "title": "Ions and their clouds",
+      "description": "Change the salt concentration and watch the screening cloud.",
+      "theory": "debye-length",
+      "collection": "mixtures"
+    },
+    "when-molecules-react": {
+      "kind": "concept",
+      "page": "concepts/when-molecules-react.html"
+    },
+    "reaction-balance": {
+      "kind": "concept",
+      "page": "concepts/when-molecules-react.html",
+      "anchor": "the-condition-for-balance",
+      "title": "Balance of a reaction",
+      "description": "Express reaction equilibrium with chemical potentials."
+    },
+    "equilibrium-constant": {
+      "kind": "concept",
+      "page": "concepts/when-molecules-react.html",
+      "anchor": "an-equilibrium-constant-without-a-chemical-experiment",
+      "title": "Equilibrium constant from molecules",
+      "description": "Calculate an equilibrium constant from masses, shapes, and vibrations."
+    },
+    "reaction-pressure": {
+      "kind": "concept",
+      "page": "concepts/when-molecules-react.html",
+      "anchor": "pressure-is-a-tool",
+      "title": "Effect of pressure on a reaction",
+      "description": "Predict how pressure and dilution change the yield."
+    },
+    "heat-and-yield-of-reactions": {
+      "kind": "concept",
+      "page": "concepts/heat-and-yield-of-reactions.html"
+    },
+    "heat-of-reaction": {
+      "kind": "concept",
+      "page": "concepts/heat-and-yield-of-reactions.html",
+      "anchor": "where-does-the-heat-of-a-fire-come-from",
+      "title": "Heat of reaction",
+      "description": "Obtain the heat of a reaction from enthalpies of formation."
+    },
+    "flame-temperature": {
+      "kind": "concept",
+      "page": "concepts/heat-and-yield-of-reactions.html",
+      "anchor": "how-hot-is-a-flame",
+      "title": "Flame temperature",
+      "description": "Find the highest temperature that a flame can reach."
+    },
+    "vant-hoff-equation": {
+      "kind": "concept",
+      "page": "concepts/heat-and-yield-of-reactions.html",
+      "anchor": "how-k-moves-with-temperature",
+      "title": "Van ’t Hoff equation",
+      "description": "Relate the temperature dependence of equilibrium to the heat of reaction."
+    },
+    "sites-that-fill": {
+      "kind": "concept",
+      "page": "concepts/sites-that-fill.html"
+    },
+    "langmuir-isotherm": {
+      "kind": "concept",
+      "page": "concepts/sites-that-fill.html",
+      "anchor": "one-guest-per-site",
+      "title": "Langmuir isotherm",
+      "description": "Describe sites that hold one molecule each."
+    },
+    "weak-acid": {
+      "kind": "concept",
+      "page": "concepts/sites-that-fill.html",
+      "anchor": "an-acid-is-a-site-for-a-proton",
+      "title": "Weak acids and pH",
+      "description": "Treat an acid group as a site for a proton."
+    },
+    "cooperative-binding": {
+      "kind": "concept",
+      "page": "concepts/sites-that-fill.html",
+      "anchor": "sites-that-help-each-other",
+      "title": "Cooperative binding",
+      "description": "Explain steep binding curves by sites that act together."
+    },
+    "balance-of-a-reaction": {
+      "kind": "experiment",
+      "page": "lab/reactions.html",
+      "anchor": "balance-of-a-reaction",
+      "title": "Balance of a reaction",
+      "description": "Predict the yield of three industrial reactions from molecular data.",
+      "theory": "equilibrium-constant",
+      "collection": "reactions"
+    },
+    "how-hot-is-a-flame": {
+      "kind": "experiment",
+      "page": "lab/reactions.html",
+      "anchor": "how-hot-is-a-flame",
+      "title": "How hot is a flame?",
+      "description": "Change the air supply of a methane flame.",
+      "theory": "flame-temperature",
+      "collection": "reactions"
+    },
+    "filling-sites-together": {
+      "kind": "experiment",
+      "page": "lab/reactions.html",
+      "anchor": "filling-sites-together",
+      "title": "Filling sites together",
+      "description": "Let binding sites help each other and compare the delivery of oxygen.",
+      "theory": "cooperative-binding",
+      "collection": "reactions"
+    },
+    "energy-carried-by-flow": {
+      "kind": "concept",
+      "page": "concepts/energy-carried-by-flow.html"
+    },
+    "flow-energy-balance": {
+      "kind": "concept",
+      "page": "concepts/energy-carried-by-flow.html",
+      "anchor": "two-balances-for-every-machine",
+      "title": "Balances for flowing matter",
+      "description": "Follow energy and entropy through a machine in steady flow."
+    },
+    "nozzle-flow": {
+      "kind": "concept",
+      "page": "concepts/energy-carried-by-flow.html",
+      "anchor": "speed-from-disorder-the-nozzle",
+      "title": "Nozzles and choked flow",
+      "description": "Turn random molecular motion into directed speed."
+    },
+    "compression-work": {
+      "kind": "concept",
+      "page": "concepts/energy-carried-by-flow.html",
+      "anchor": "squeezing-a-gas",
+      "title": "Work of compression",
+      "description": "Explain why cooling between stages saves work."
+    },
+    "steam-tables": {
+      "kind": "concept",
+      "page": "concepts/energy-carried-by-flow.html",
+      "anchor": "reading-a-property-table",
+      "title": "Property tables",
+      "description": "Read and check a table of enthalpy and entropy."
+    },
+    "power-and-cold": {
+      "kind": "concept",
+      "page": "concepts/power-and-cold.html"
+    },
+    "rankine-cycle": {
+      "kind": "concept",
+      "page": "concepts/power-and-cold.html",
+      "anchor": "the-steam-cycle",
+      "title": "Steam power cycle",
+      "description": "Explain the efficiency of a steam plant by the average temperature of heating."
+    },
+    "vapor-compression": {
+      "kind": "concept",
+      "page": "concepts/power-and-cold.html",
+      "anchor": "pumping-heat-uphill",
+      "title": "Refrigerators and heat pumps",
+      "description": "Lift heat with a fluid that evaporates and condenses."
+    },
+    "gas-liquefaction": {
+      "kind": "concept",
+      "page": "concepts/power-and-cold.html",
+      "anchor": "cold-enough-to-liquefy-air",
+      "title": "Liquefaction of gases",
+      "description": "Use molecular attraction to liquefy air."
+    },
+    "lost-work-and-separation": {
+      "kind": "concept",
+      "page": "concepts/lost-work-and-separation.html"
+    },
+    "exergy": {
+      "kind": "concept",
+      "page": "concepts/lost-work-and-separation.html",
+      "anchor": "how-much-work-is-hidden-in-a-stream",
+      "title": "Exergy and lost work",
+      "description": "Relate the entropy created to the work that is lost."
+    },
+    "minimum-work-of-separation": {
+      "kind": "concept",
+      "page": "concepts/lost-work-and-separation.html",
+      "anchor": "the-least-work-to-unmix",
+      "title": "Least work of separation",
+      "description": "Calculate the price of unmixing."
+    },
+    "gas-through-a-nozzle": {
+      "kind": "experiment",
+      "page": "lab/flow-and-cycles.html",
+      "anchor": "gas-through-a-nozzle",
+      "title": "Gas through a nozzle",
+      "description": "Follow the speed of a gas and find the shape of the channel.",
+      "theory": "nozzle-flow",
+      "collection": "flows"
+    },
+    "squeezing-in-stages": {
+      "kind": "experiment",
+      "page": "lab/flow-and-cycles.html",
+      "anchor": "squeezing-in-stages",
+      "title": "Squeezing in stages",
+      "description": "Compress a gas in steps and cool it in between.",
+      "theory": "compression-work",
+      "collection": "flows"
+    },
+    "steam-power-cycle": {
+      "kind": "experiment",
+      "page": "lab/flow-and-cycles.html",
+      "anchor": "steam-power-cycle",
+      "title": "Steam power cycle",
+      "description": "Choose pressure and temperatures of a steam plant.",
+      "theory": "rankine-cycle",
+      "collection": "flows"
+    },
+    "pumping-heat": {
+      "kind": "experiment",
+      "page": "lab/flow-and-cycles.html",
+      "anchor": "pumping-heat",
+      "title": "Pumping heat",
+      "description": "Lift heat with three working fluids.",
+      "theory": "vapor-compression",
+      "collection": "flows"
+    },
+    "price-of-separation": {
+      "kind": "experiment",
+      "page": "lab/flow-and-cycles.html",
+      "anchor": "price-of-separation",
+      "title": "Price of separation",
+      "description": "Find the least work to capture a dilute substance.",
+      "theory": "minimum-work-of-separation",
+      "collection": "flows"
+    },
+    "diffusion-and-chemical-potential": {
+      "kind": "concept",
+      "page": "concepts/diffusion-and-chemical-potential.html"
+    },
+    "random-walk-diffusion": {
+      "kind": "concept",
+      "page": "concepts/diffusion-and-chemical-potential.html",
+      "anchor": "why-is-diffusion-so-slow",
+      "title": "Random walks and diffusion",
+      "description": "Relate distance and time for blind walkers."
+    },
+    "einstein-relation": {
+      "kind": "concept",
+      "page": "concepts/diffusion-and-chemical-potential.html",
+      "anchor": "einstein-s-argument",
+      "title": "Einstein relation",
+      "description": "Connect wandering and friction through equilibrium."
+    },
+    "chemical-potential-gradient": {
+      "kind": "concept",
+      "page": "concepts/diffusion-and-chemical-potential.html",
+      "anchor": "what-really-pushes-a-molecule",
+      "title": "Diffusion from chemical potential",
+      "description": "Predict flow from differences in chemical potential."
+    },
+    "spinodal-decomposition": {
+      "kind": "concept",
+      "page": "concepts/diffusion-and-chemical-potential.html",
+      "anchor": "worked-example-carbon-that-climbed-uphill",
+      "title": "Uphill diffusion",
+      "description": "Explain flow from low to high concentration."
+    },
+    "interfaces-and-nucleation": {
+      "kind": "concept",
+      "page": "concepts/interfaces-and-nucleation.html"
+    },
+    "surface-tension": {
+      "kind": "concept",
+      "page": "concepts/interfaces-and-nucleation.html",
+      "anchor": "how-thick-is-the-edge",
+      "title": "Surface tension and the shape of an interface",
+      "description": "Obtain surface tension from the free energy between two phases."
+    },
+    "kelvin-equation": {
+      "kind": "concept",
+      "page": "concepts/interfaces-and-nucleation.html",
+      "anchor": "pressure-inside-a-small-drop",
+      "title": "Small droplets",
+      "description": "Relate the curvature of a drop to its pressure and vapor pressure."
+    },
+    "nucleation": {
+      "kind": "concept",
+      "page": "concepts/interfaces-and-nucleation.html",
+      "anchor": "why-clouds-need-dust",
+      "title": "Nucleation",
+      "description": "Explain why a new phase needs a rare fluctuation or a surface."
+    },
+    "near-the-critical-point": {
+      "kind": "concept",
+      "page": "concepts/near-the-critical-point.html"
+    },
+    "critical-fluctuations": {
+      "kind": "concept",
+      "page": "concepts/near-the-critical-point.html",
+      "anchor": "molecules-that-agree-over-long-distances",
+      "title": "Critical fluctuations",
+      "description": "Explain why a critical fluid turns milky."
+    },
+    "universality": {
+      "kind": "concept",
+      "page": "concepts/near-the-critical-point.html",
+      "anchor": "why-do-different-substances-agree",
+      "title": "Universality",
+      "description": "Explain why different fluids share an exponent."
+    },
+    "a-crowd-of-walkers": {
+      "kind": "experiment",
+      "page": "lab/beyond-averages.html",
+      "anchor": "a-crowd-of-walkers",
+      "title": "A crowd of walkers",
+      "description": "Let blind walkers spread and push them toward the floor.",
+      "theory": "random-walk-diffusion",
+      "collection": "patterns"
+    },
+    "fade-or-grow": {
+      "kind": "experiment",
+      "page": "lab/beyond-averages.html",
+      "anchor": "fade-or-grow",
+      "title": "Fade or grow",
+      "description": "Watch a wave in composition fade or grow.",
+      "theory": "chemical-potential-gradient",
+      "collection": "patterns"
+    },
+    "the-edge-of-a-liquid": {
+      "kind": "experiment",
+      "page": "lab/beyond-averages.html",
+      "anchor": "the-edge-of-a-liquid",
+      "title": "The edge of a liquid",
+      "description": "Look across the surface between liquid and vapor.",
+      "theory": "surface-tension",
+      "collection": "patterns"
+    },
+    "birth-of-a-droplet": {
+      "kind": "experiment",
+      "page": "lab/beyond-averages.html",
+      "anchor": "birth-of-a-droplet",
+      "title": "Birth of a droplet",
+      "description": "Find the barrier and the rate of condensation.",
+      "theory": "nucleation",
+      "collection": "patterns"
+    },
+    "at-every-scale": {
+      "kind": "experiment",
+      "page": "lab/beyond-averages.html",
+      "anchor": "at-every-scale",
+      "title": "At every scale",
+      "description": "Compare a fluid near its critical point from close by and from far away.",
+      "theory": "critical-fluctuations",
+      "collection": "patterns"
+    },
+    "one-curve-for-many-fluids": {
+      "kind": "experiment",
+      "page": "lab/beyond-averages.html",
+      "anchor": "one-curve-for-many-fluids",
+      "title": "One curve for many fluids",
+      "description": "Test the exponent of the density gap.",
+      "theory": "universality",
+      "collection": "patterns"
+    },
+    "thinking-like-a-researcher": {
+      "kind": "concept",
+      "page": "concepts/thinking-like-a-researcher.html"
+    },
+    "the-research-loop": {
+      "kind": "concept",
+      "page": "concepts/thinking-like-a-researcher.html",
+      "anchor": "the-loop",
+      "title": "The research loop",
+      "description": "Guess, predict, look, build, and attack."
+    },
+    "rival-explanations": {
+      "kind": "concept",
+      "page": "concepts/thinking-like-a-researcher.html",
+      "anchor": "a-sealed-box",
+      "title": "Rival explanations",
+      "description": "Find the measurement on which two explanations disagree."
+    },
+    "ways-to-be-wrong": {
+      "kind": "concept",
+      "page": "concepts/thinking-like-a-researcher.html",
+      "anchor": "four-ways-to-be-wrong",
+      "title": "Four ways to be wrong",
+      "description": "Tell a missing piece from a false idea and from a lucky fit."
+    },
+    "playing-with-probability": {
+      "kind": "concept",
+      "page": "concepts/playing-with-probability.html"
+    },
+    "entropy-as-freedom": {
+      "kind": "concept",
+      "page": "concepts/playing-with-probability.html",
+      "anchor": "count-the-ways",
+      "title": "Entropy as freedom",
+      "description": "Measure how little a distribution claims."
+    },
+    "maximum-entropy-by-play": {
+      "kind": "concept",
+      "page": "concepts/playing-with-probability.html",
+      "anchor": "bend-it",
+      "title": "The top of the entropy hill",
+      "description": "Bend a distribution and find the shape with the most entropy."
+    },
+    "chance-climbs-the-hill": {
+      "kind": "concept",
+      "page": "concepts/playing-with-probability.html",
+      "anchor": "nobody-maximizes-anything",
+      "title": "Chance climbs the hill",
+      "description": "Watch blind events lead to the most likely shape."
+    },
+    "the-crystal-that-would-not-warm": {
+      "kind": "concept",
+      "page": "concepts/the-crystal-that-would-not-warm.html"
+    },
+    "einstein-crystal": {
+      "kind": "concept",
+      "page": "concepts/the-crystal-that-would-not-warm.html",
+      "anchor": "second-guess-vibrations-have-steps",
+      "title": "Einstein crystal",
+      "description": "Explain why diamond has a small heat capacity."
+    },
+    "debye-waves": {
+      "kind": "concept",
+      "page": "concepts/the-crystal-that-would-not-warm.html",
+      "anchor": "third-guess-atoms-vibrate-together",
+      "title": "Debye waves",
+      "description": "Explain the cube law of cold crystals."
+    },
+    "electron-heat-capacity": {
+      "kind": "concept",
+      "page": "concepts/the-crystal-that-would-not-warm.html",
+      "anchor": "fourth-guess-something-else-is-inside",
+      "title": "Electrons in a cold metal",
+      "description": "Find the electrons with a thermometer."
+    },
+    "rubber-bands-and-entropy": {
+      "kind": "concept",
+      "page": "concepts/rubber-bands-and-entropy.html"
+    },
+    "entropic-spring": {
+      "kind": "concept",
+      "page": "concepts/rubber-bands-and-entropy.html",
+      "anchor": "how-strong-is-a-chain",
+      "title": "A spring made of entropy",
+      "description": "Derive the pull of a folded chain."
+    },
+    "energy-or-entropy-in-a-force": {
+      "kind": "concept",
+      "page": "concepts/rubber-bands-and-entropy.html",
+      "anchor": "two-explanations",
+      "title": "Energy or entropy in a force",
+      "description": "Decide with a heater what makes a spring pull."
+    },
+    "the-demon-and-the-price-of-forgetting": {
+      "kind": "concept",
+      "page": "concepts/the-demon-and-the-price-of-forgetting.html"
+    },
+    "maxwell-demon": {
+      "kind": "concept",
+      "page": "concepts/the-demon-and-the-price-of-forgetting.html",
+      "anchor": "three-guesses",
+      "title": "Maxwell’s demon",
+      "description": "Ask what stops a being that sorts molecules."
+    },
+    "information-and-work": {
+      "kind": "concept",
+      "page": "concepts/the-demon-and-the-price-of-forgetting.html",
+      "anchor": "an-engine-with-one-molecule",
+      "title": "Information and work",
+      "description": "Turn one bit into work."
+    },
+    "landauer-principle": {
+      "kind": "concept",
+      "page": "concepts/the-demon-and-the-price-of-forgetting.html",
+      "anchor": "the-price-of-forgetting",
+      "title": "Landauer’s principle",
+      "description": "Find the least heat of erasing a bit."
+    },
+    "light-as-a-gas": {
+      "kind": "concept",
+      "page": "concepts/light-as-a-gas.html"
+    },
+    "planck-law": {
+      "kind": "concept",
+      "page": "concepts/light-as-a-gas.html",
+      "anchor": "what-is-missing",
+      "title": "Planck’s law",
+      "description": "Explain the color of hot objects."
+    },
+    "photon-gas": {
+      "kind": "concept",
+      "page": "concepts/light-as-a-gas.html",
+      "anchor": "a-gas-with-a-changing-number-of-particles",
+      "title": "Photon gas",
+      "description": "Find the energy and pressure of light."
+    },
+    "planetary-energy-balance": {
+      "kind": "concept",
+      "page": "concepts/light-as-a-gas.html",
+      "anchor": "the-temperature-of-a-planet",
+      "title": "Temperature of a planet",
+      "description": "Balance sunlight against infrared light."
+    },
+    "shape-a-distribution": {
+      "kind": "experiment",
+      "page": "lab/playground.html",
+      "anchor": "shape-a-distribution",
+      "title": "Shape a distribution",
+      "description": "Bend the bars and watch the entropy fall or rise.",
+      "theory": "maximum-entropy-by-play",
+      "collection": "explorations"
+    },
+    "let-chance-decide": {
+      "kind": "experiment",
+      "page": "lab/playground.html",
+      "anchor": "let-chance-decide",
+      "title": "Let chance decide",
+      "description": "Let blind events act on a crowd and see which shape appears.",
+      "theory": "chance-climbs-the-hill",
+      "collection": "explorations"
+    },
+    "two-stories-one-curve": {
+      "kind": "experiment",
+      "page": "lab/playground.html",
+      "anchor": "two-stories-one-curve",
+      "title": "Two stories, one curve",
+      "description": "Choose between rival explanations of a sealed sample.",
+      "theory": "rival-explanations",
+      "collection": "explorations"
+    },
+    "which-model-of-a-crystal": {
+      "kind": "experiment",
+      "page": "lab/side-trails.html",
+      "anchor": "which-model-of-a-crystal",
+      "title": "Which model of a crystal?",
+      "description": "Break four models with real data for copper and diamond.",
+      "theory": "debye-waves",
+      "collection": "explorations"
+    },
+    "pull-a-chain": {
+      "kind": "experiment",
+      "page": "lab/side-trails.html",
+      "anchor": "pull-a-chain",
+      "title": "Pull a chain",
+      "description": "Pull and heat a chain of freely turning links.",
+      "theory": "entropic-spring",
+      "collection": "explorations"
+    },
+    "a-demon-at-the-door": {
+      "kind": "experiment",
+      "page": "lab/side-trails.html",
+      "anchor": "a-demon-at-the-door",
+      "title": "A demon at the door",
+      "description": "Try to beat the second law, with and without blank paper.",
+      "theory": "landauer-principle",
+      "collection": "explorations"
+    },
+    "the-color-of-heat": {
+      "kind": "experiment",
+      "page": "lab/side-trails.html",
+      "anchor": "the-color-of-heat",
+      "title": "The color of heat",
+      "description": "Heat a black object and compare Planck with equal shares.",
+      "theory": "planck-law",
+      "collection": "explorations"
+    },
+    "a-planet-in-balance": {
+      "kind": "experiment",
+      "page": "lab/side-trails.html",
+      "anchor": "a-planet-in-balance",
+      "title": "A planet in balance",
+      "description": "Predict the temperature of a planet and find what is missing.",
+      "theory": "planetary-energy-balance",
+      "collection": "explorations"
+    },
+    "learning-with-an-ai": {
+      "kind": "concept",
+      "page": "concepts/learning-with-an-ai.html"
+    },
+    "understanding-with-everything-closed": {
+      "kind": "concept",
+      "page": "concepts/learning-with-an-ai.html",
+      "anchor": "three-questions",
+      "title": "Three questions with everything closed",
+      "description": "Find out whether you understand an idea or only repeat it."
+    },
+    "testing-an-ai": {
+      "kind": "concept",
+      "page": "concepts/learning-with-an-ai.html",
+      "anchor": "five-moves",
+      "title": "Working with an AI in five moves",
+      "description": "Guess, brief, test, question, and close."
+    },
+    "two-histograms": {
+      "kind": "concept",
+      "page": "concepts/learning-with-an-ai.html",
+      "anchor": "try-it-two-programs",
+      "title": "Testing on a case you can count",
+      "description": "Find a hidden mistake with a small example."
+    },
+    "compare-two-programs": {
+      "kind": "experiment",
+      "page": "lab/working-with-ai.html",
+      "anchor": "compare-two-programs",
+      "title": "Compare two programs",
+      "description": "Find out which of two programs to believe.",
+      "theory": "two-histograms",
+      "collection": "explorations"
+    },
+    "layers-upon-layers": {
+      "kind": "concept",
+      "page": "concepts/layers-upon-layers.html"
+    },
+    "fluids-in-an-external-field": {
+      "kind": "concept",
+      "page": "concepts/fluids-in-an-external-field.html"
+    },
+    "how-influence-spreads": {
+      "kind": "concept",
+      "page": "concepts/how-influence-spreads.html"
+    },
+    "crowds-against-a-wall": {
+      "kind": "concept",
+      "page": "concepts/crowds-against-a-wall.html"
+    },
+    "condensation-in-a-pore": {
+      "kind": "concept",
+      "page": "concepts/condensation-in-a-pore.html"
+    },
+    "charged-walls": {
+      "kind": "concept",
+      "page": "concepts/charged-walls.html"
+    },
+    "chains-that-attract-by-charge": {
+      "kind": "concept",
+      "page": "concepts/chains-that-attract-by-charge.html"
+    },
+    "coacervates-in-a-pore": {
+      "kind": "concept",
+      "page": "concepts/coacervates-in-a-pore.html"
+    },
+    "bet-isotherm": {
+      "kind": "concept",
+      "page": "concepts/layers-upon-layers.html",
+      "anchor": "add-up-all-piles",
+      "title": "BET isotherm",
+      "description": "Sum piles of molecules on a surface."
+    },
+    "bet-area": {
+      "kind": "concept",
+      "page": "concepts/layers-upon-layers.html",
+      "anchor": "the-same-equation-on-trial",
+      "title": "What a BET area means",
+      "description": "Test the measured area of a surface that is known."
+    },
+    "external-potential": {
+      "kind": "concept",
+      "page": "concepts/fluids-in-an-external-field.html",
+      "anchor": "why-is-the-air-thinner-on-a-mountain",
+      "title": "Fluids in an external potential",
+      "description": "Balance a field against the chemical potential."
+    },
+    "wall-potential": {
+      "kind": "concept",
+      "page": "concepts/fluids-in-an-external-field.html",
+      "anchor": "the-landscape-near-a-wall",
+      "title": "Potential of a solid wall",
+      "description": "Add up the forces of all atoms of a solid."
+    },
+    "classical-density-functional": {
+      "kind": "concept",
+      "page": "concepts/fluids-in-an-external-field.html",
+      "anchor": "one-quantity-that-knows-everything",
+      "title": "Classical density functional theory",
+      "description": "Minimize a free energy that depends on a whole density profile."
+    },
+    "ornstein-zernike": {
+      "kind": "concept",
+      "page": "concepts/how-influence-spreads.html",
+      "anchor": "direct-and-total-influence",
+      "title": "Ornstein–Zernike equation",
+      "description": "Split correlations into direct and passed-on influence."
+    },
+    "closure-relation": {
+      "kind": "concept",
+      "page": "concepts/how-influence-spreads.html",
+      "anchor": "a-second-equation",
+      "title": "Closures for liquids",
+      "description": "Obtain structure from the Percus–Yevick and hypernetted-chain guesses."
+    },
+    "layering-at-a-wall": {
+      "kind": "concept",
+      "page": "concepts/crowds-against-a-wall.html",
+      "anchor": "a-line-that-can-be-solved-exactly",
+      "title": "Layering at a wall",
+      "description": "Find order next to a wall without attraction."
+    },
+    "contact-theorem": {
+      "kind": "concept",
+      "page": "concepts/crowds-against-a-wall.html",
+      "anchor": "the-wall-feels-the-pressure",
+      "title": "Contact theorem",
+      "description": "Read the pressure from the density at a hard wall."
+    },
+    "fundamental-measure-theory": {
+      "kind": "concept",
+      "page": "concepts/crowds-against-a-wall.html",
+      "anchor": "from-rods-to-spheres",
+      "title": "Fundamental measure theory",
+      "description": "Describe crowding with averages over a sphere."
+    },
+    "depletion": {
+      "kind": "concept",
+      "page": "concepts/crowds-against-a-wall.html",
+      "anchor": "a-force-that-swings",
+      "title": "Solvation and depletion forces",
+      "description": "Find forces between walls that come from crowding."
+    },
+    "capillary-condensation": {
+      "kind": "concept",
+      "page": "concepts/condensation-in-a-pore.html",
+      "anchor": "what-the-pore-does",
+      "title": "Capillary condensation",
+      "description": "See a gas condense in a pore below its saturation pressure."
+    },
+    "adsorption-hysteresis": {
+      "kind": "concept",
+      "page": "concepts/condensation-in-a-pore.html",
+      "anchor": "a-pore-that-remembers",
+      "title": "Adsorption hysteresis",
+      "description": "Explain why filling and emptying follow different paths."
+    },
+    "poisson-boltzmann": {
+      "kind": "concept",
+      "page": "concepts/charged-walls.html",
+      "anchor": "the-same-functional-with-a-long-range-force",
+      "title": "Poisson–Boltzmann equation",
+      "description": "Find the ion layer at a strongly charged wall."
+    },
+    "crowded-double-layer": {
+      "kind": "concept",
+      "page": "concepts/charged-walls.html",
+      "anchor": "watch-the-theory-leave-the-world",
+      "title": "Ion size in the double layer",
+      "description": "Limit the number of ions that fit at a wall."
+    },
+    "complex-coacervation": {
+      "kind": "concept",
+      "page": "concepts/chains-that-attract-by-charge.html",
+      "anchor": "what-do-the-chains-gain",
+      "title": "Complex coacervation",
+      "description": "Explain why oppositely charged chains form a liquid."
+    },
+    "voorn-overbeek": {
+      "kind": "concept",
+      "page": "concepts/chains-that-attract-by-charge.html",
+      "anchor": "the-free-energy-of-voorn-and-overbeek",
+      "title": "Voorn–Overbeek theory",
+      "description": "Combine chain mixing with clouds of charge."
+    },
+    "counterion-release": {
+      "kind": "concept",
+      "page": "concepts/chains-that-attract-by-charge.html",
+      "anchor": "two-stories-and-evidence",
+      "title": "Released ions and clouds",
+      "description": "Compare two explanations for the same droplets."
+    },
+    "chain-walks": {
+      "kind": "concept",
+      "page": "concepts/coacervates-in-a-pore.html",
+      "anchor": "build-the-functional",
+      "title": "Self-consistent field theory of chains",
+      "description": "Count all walks of a chain in the field of the others."
+    },
+    "confined-coacervate": {
+      "kind": "concept",
+      "page": "concepts/coacervates-in-a-pore.html",
+      "anchor": "what-you-find",
+      "title": "Coacervates in confinement",
+      "description": "See charged chains condense in a narrow crack."
+    },
+    "one-layer-or-many": {
+      "kind": "experiment",
+      "page": "lab/surfaces.html",
+      "anchor": "one-layer-or-many",
+      "title": "One layer or many",
+      "description": "Let molecules pile up on a surface and read the laboratory plot.",
+      "theory": "bet-isotherm",
+      "collection": "advanced"
+    },
+    "is-the-area-true": {
+      "kind": "experiment",
+      "page": "lab/surfaces.html",
+      "anchor": "is-the-area-true",
+      "title": "Is the area true?",
+      "description": "Test the BET method on a surface of known area.",
+      "theory": "bet-area",
+      "collection": "advanced"
+    },
+    "a-gas-in-a-field": {
+      "kind": "experiment",
+      "page": "lab/surfaces.html",
+      "anchor": "a-gas-in-a-field",
+      "title": "A gas in a field",
+      "description": "Move two walls together and watch the gas gather.",
+      "theory": "external-potential",
+      "collection": "advanced"
+    },
+    "how-influence-spreads-lab": {
+      "kind": "experiment",
+      "page": "lab/surfaces.html",
+      "anchor": "how-influence-spreads-lab",
+      "title": "How far does influence reach?",
+      "description": "Solve for the structure of a liquid and test two guesses against each other.",
+      "theory": "ornstein-zernike",
+      "collection": "advanced"
+    },
+    "a-crowd-in-a-corridor": {
+      "kind": "experiment",
+      "page": "lab/surfaces.html",
+      "anchor": "a-crowd-in-a-corridor",
+      "title": "A crowd in a corridor",
+      "description": "Find layers and forces that come from crowding alone.",
+      "theory": "layering-at-a-wall",
+      "collection": "advanced"
+    },
+    "fill-a-pore": {
+      "kind": "experiment",
+      "page": "lab/surfaces.html",
+      "anchor": "fill-a-pore",
+      "title": "Fill a pore",
+      "description": "Fill and empty a carbon slit with nitrogen.",
+      "theory": "capillary-condensation",
+      "collection": "advanced"
+    },
+    "a-tank-full-of-holes": {
+      "kind": "experiment",
+      "page": "lab/surfaces.html",
+      "anchor": "a-tank-full-of-holes",
+      "title": "A tank full of holes",
+      "description": "Choose the pore that gives back the most methane.",
+      "theory": "capillary-condensation",
+      "collection": "advanced"
+    },
+    "ions-at-a-charged-wall": {
+      "kind": "experiment",
+      "page": "lab/charges-and-chains.html",
+      "anchor": "ions-at-a-charged-wall",
+      "title": "Ions at a charged wall",
+      "description": "Charge a wall until the theory puts ions inside each other.",
+      "theory": "poisson-boltzmann",
+      "collection": "advanced"
+    },
+    "when-opposite-chains-meet": {
+      "kind": "experiment",
+      "page": "lab/charges-and-chains.html",
+      "anchor": "when-opposite-chains-meet",
+      "title": "When opposite chains meet",
+      "description": "Draw the phase diagram of a coacervate and dissolve it with salt.",
+      "theory": "voorn-overbeek",
+      "collection": "advanced"
+    },
+    "a-coacervate-in-a-crack": {
+      "kind": "experiment",
+      "page": "lab/charges-and-chains.html",
+      "anchor": "a-coacervate-in-a-crack",
+      "title": "A coacervate in a crack",
+      "description": "Fill a crack with charged chains and look for a loop.",
+      "theory": "confined-coacervate",
+      "collection": "advanced"
     }
   },
   "browse": {
     "map": [
+      "playing-with-probability",
       "counting-and-fluctuations",
-      "microcanonical-ensemble",
-      "stochastic-energy-exchange",
-      "logarithmic-multiplicity-and-entropy",
-      "thermal-equilibrium-and-temperature",
-      "finite-reservoir-and-canonical-ensemble"
-    ],
-    "reading": [
-      "molecular-pressure",
-      "ideal-gas",
-      "isothermal-work"
+      "finite-reservoir-and-canonical-ensemble",
+      "the-demon-and-the-price-of-forgetting",
+      "gas-of-particles",
+      "matter-crossing-a-boundary",
+      "why-a-fluid-splits-in-two",
+      "liquids-on-a-lattice",
+      "diffusion-and-chemical-potential",
+      "sites-that-fill",
+      "condensation-in-a-pore",
+      "coacervates-in-a-pore"
     ]
   },
   "connections": [
@@ -1558,6 +2810,643 @@
       "label": "Source of the mean square speed",
       "reverse": "Pressure from collisions",
       "description": "The distribution of speeds supplies the average that the collision argument needs."
+    },
+    {
+      "from": "critical-softening",
+      "to": "common-tangent",
+      "label": "What an unstable fluid becomes",
+      "reverse": "Onset of instability",
+      "description": "Below the critical temperature the soft fluid separates."
+    },
+    {
+      "from": "helmholtz-variational-equilibrium",
+      "to": "common-tangent",
+      "label": "Minimize over split states",
+      "reverse": "Minimum principle",
+      "description": "The same minimum principle decides between uniform and separated fluids."
+    },
+    {
+      "from": "chemical-equilibrium-of-matter",
+      "to": "phase-coexistence-conditions",
+      "label": "Apply to two phases",
+      "reverse": "General condition",
+      "description": "The interface acts as a door that molecules can cross."
+    },
+    {
+      "from": "fugacity",
+      "to": "phase-coexistence-conditions",
+      "label": "Compare two phases",
+      "reverse": "Measure of escape",
+      "description": "Equal fugacity marks coexistence and the lower fugacity marks the stable phase."
+    },
+    {
+      "from": "corresponding-states",
+      "to": "vapor-pressure",
+      "label": "Scaled boiling of simple fluids",
+      "reverse": "Scaling principle",
+      "description": "Simple fluids gain nearly the same entropy when they boil."
+    },
+    {
+      "from": "second-virial-coefficient",
+      "to": "pair-distribution",
+      "label": "Extend to dense fluids",
+      "reverse": "One pair alone",
+      "description": "In a dilute gas the pair distribution is the Boltzmann factor of one pair."
+    },
+    {
+      "from": "number-fluctuations",
+      "to": "structure-to-properties",
+      "label": "Fluctuations measure compressibility",
+      "reverse": "Statistical origin",
+      "description": "Number fluctuations connect structure with compressibility."
+    },
+    {
+      "from": "van-der-waals-equation",
+      "to": "carnahan-starling",
+      "label": "Correct the lost room",
+      "reverse": "Earlier estimate",
+      "description": "Shared forbidden regions leave more room than van der Waals assumed."
+    },
+    {
+      "from": "carnahan-starling",
+      "to": "perturbation-theory",
+      "label": "Add attraction",
+      "reverse": "Reference fluid",
+      "description": "Hard spheres provide the structure on which attraction acts."
+    },
+    {
+      "from": "pair-distribution",
+      "to": "chain-free-energy",
+      "label": "Work to bring beads together",
+      "reverse": "Structural origin",
+      "description": "The contact value of the pair distribution gives the price of a bond."
+    },
+    {
+      "from": "chain-free-energy",
+      "to": "association",
+      "label": "Bonds that can break",
+      "reverse": "Permanent limit",
+      "description": "Permanent chains are the limit of infinitely strong bonds."
+    },
+    {
+      "from": "association",
+      "to": "saft",
+      "label": "One term of the sum",
+      "reverse": "Complete model",
+      "description": "Bonding completes the free energy of a real molecule."
+    },
+    {
+      "from": "helmholtz-variational-equilibrium",
+      "to": "gibbs-energy",
+      "label": "Fix the pressure instead",
+      "reverse": "Fixed volume",
+      "description": "At constant pressure the surroundings add a term to the free energy."
+    },
+    {
+      "from": "common-tangent",
+      "to": "legendre-transform",
+      "label": "A corner in G",
+      "reverse": "Two phases in volume",
+      "description": "A common tangent becomes a corner in the Gibbs energy."
+    },
+    {
+      "from": "sackur-tetrode-entropy",
+      "to": "ideal-mixing",
+      "label": "Mix different molecules",
+      "reverse": "Counting without labels",
+      "description": "Counting arrangements gives the entropy of mixing."
+    },
+    {
+      "from": "phase-coexistence-conditions",
+      "to": "phase-rule",
+      "label": "Count the conditions",
+      "reverse": "One substance",
+      "description": "Equal chemical potentials for every species limit the free variables."
+    },
+    {
+      "from": "common-tangent",
+      "to": "regular-solution",
+      "label": "Two liquids instead of liquid and vapor",
+      "reverse": "Same construction",
+      "description": "A mixture splits when a line lies below its free energy curve."
+    },
+    {
+      "from": "chain-free-energy",
+      "to": "flory-huggins",
+      "label": "Chains in a solvent",
+      "reverse": "Chains in a pure liquid",
+      "description": "A chain has the freedom of one molecule and the contacts of many."
+    },
+    {
+      "from": "regular-solution",
+      "to": "local-composition",
+      "label": "Drop random seating",
+      "reverse": "Random mixture",
+      "description": "Preferences for neighbors change the surroundings of a molecule."
+    },
+    {
+      "from": "activity-models",
+      "to": "modified-raoult",
+      "label": "Use the activity coefficient",
+      "reverse": "Origin of the correction",
+      "description": "Discomfort in the liquid raises the tendency to escape."
+    },
+    {
+      "from": "fugacity",
+      "to": "modified-raoult",
+      "label": "Equal for every species",
+      "reverse": "Pure fluid",
+      "description": "Each species has equal fugacity in liquid and vapor."
+    },
+    {
+      "from": "modified-raoult",
+      "to": "henrys-law",
+      "label": "The dilute limit",
+      "reverse": "General case",
+      "description": "Henry’s constant contains the activity coefficient at infinite dilution."
+    },
+    {
+      "from": "second-virial-coefficient",
+      "to": "osmotic-pressure",
+      "label": "Particles in a solvent",
+      "reverse": "Particles in a vacuum",
+      "description": "Dilute solute particles behave like a gas."
+    },
+    {
+      "from": "osmotic-pressure",
+      "to": "debye-huckel",
+      "label": "When particles are charged",
+      "reverse": "Independent particles",
+      "description": "Ions feel each other even in dilute solution."
+    },
+    {
+      "from": "saft",
+      "to": "choosing-a-model",
+      "label": "Decide when it is worth it",
+      "reverse": "Molecular option",
+      "description": "SAFT is one choice among several with different strengths."
+    },
+    {
+      "from": "activity-models",
+      "to": "choosing-a-model",
+      "label": "Decide when to interpolate",
+      "reverse": "Fitted option",
+      "description": "Activity models interpolate measurements at low pressure."
+    },
+    {
+      "from": "chemical-equilibrium-of-matter",
+      "to": "reaction-balance",
+      "label": "Atoms change partners",
+      "reverse": "A door for molecules",
+      "description": "A reaction equalizes the comfort of atoms in two arrangements."
+    },
+    {
+      "from": "molecular-entropy",
+      "to": "equilibrium-constant",
+      "label": "Use the state counts",
+      "reverse": "Source of the numbers",
+      "description": "Accessible states of the molecules determine the equilibrium constant."
+    },
+    {
+      "from": "association",
+      "to": "reaction-balance",
+      "label": "The general case",
+      "reverse": "A single bond",
+      "description": "Bonding of sticky spots is the simplest reaction."
+    },
+    {
+      "from": "ideal-gas-heat-capacity",
+      "to": "flame-temperature",
+      "label": "Heat the products",
+      "reverse": "Stored energy",
+      "description": "Heat capacities of the products limit the temperature of a flame."
+    },
+    {
+      "from": "vapor-pressure",
+      "to": "vant-hoff-equation",
+      "label": "Evaporation as a reaction",
+      "reverse": "Reaction as evaporation",
+      "description": "The Clapeyron equation at low pressure is a special case."
+    },
+    {
+      "from": "grand-canonical-ensemble",
+      "to": "langmuir-isotherm",
+      "label": "One site in a reservoir",
+      "reverse": "General weights",
+      "description": "The open system gives the weights of an empty and a full site."
+    },
+    {
+      "from": "langmuir-isotherm",
+      "to": "weak-acid",
+      "label": "Protons as guests",
+      "reverse": "Molecules as guests",
+      "description": "An acid group follows the same curve with pH as the control."
+    },
+    {
+      "from": "number-fluctuations",
+      "to": "cooperative-binding",
+      "label": "Teams fluctuate together",
+      "reverse": "General rule",
+      "description": "The steepness of binding equals a fluctuation in the number of guests."
+    },
+    {
+      "from": "common-tangent",
+      "to": "cooperative-binding",
+      "label": "A team without limit",
+      "reverse": "A small team",
+      "description": "Cooperation of infinitely many sites becomes condensation."
+    },
+    {
+      "from": "matter-crossing-a-boundary",
+      "to": "flow-energy-balance",
+      "label": "Matter brings energy",
+      "reverse": "Counting at the door",
+      "description": "Every molecule that crosses a boundary carries enthalpy and entropy."
+    },
+    {
+      "from": "throttling",
+      "to": "flow-energy-balance",
+      "label": "All machines at once",
+      "reverse": "One machine",
+      "description": "The valve is one case of the general balance."
+    },
+    {
+      "from": "reversibility-and-entropy-balances",
+      "to": "flow-energy-balance",
+      "label": "A balance for a place",
+      "reverse": "A balance for a system",
+      "description": "The entropy balance is extended to flowing matter."
+    },
+    {
+      "from": "speeds-of-molecules",
+      "to": "nozzle-flow",
+      "label": "Order from disorder",
+      "reverse": "The random speeds",
+      "description": "A nozzle turns random motion into directed motion."
+    },
+    {
+      "from": "pressure-from-levels",
+      "to": "compression-work",
+      "label": "Levels move up",
+      "reverse": "The microscopic picture",
+      "description": "Compression without heat raises the levels and warms the gas."
+    },
+    {
+      "from": "vapor-pressure",
+      "to": "steam-tables",
+      "label": "From theory to a table",
+      "reverse": "The rule behind it",
+      "description": "The two columns of a table have equal Gibbs energy."
+    },
+    {
+      "from": "carnot-bound",
+      "to": "rankine-cycle",
+      "label": "A real machine",
+      "reverse": "The limit",
+      "description": "A steam plant approaches the limit through its average temperature."
+    },
+    {
+      "from": "phase-coexistence-conditions",
+      "to": "rankine-cycle",
+      "label": "Splitting makes power",
+      "reverse": "Why it splits",
+      "description": "Condensation makes compression cheap."
+    },
+    {
+      "from": "residual-properties",
+      "to": "gas-liquefaction",
+      "label": "Attraction at work",
+      "reverse": "Source of the numbers",
+      "description": "Only the residual enthalpy produces liquid in a Linde machine."
+    },
+    {
+      "from": "kl-entropy-production",
+      "to": "exergy",
+      "label": "Entropy has a price",
+      "reverse": "Origin of entropy production",
+      "description": "Created entropy times the outside temperature is lost work."
+    },
+    {
+      "from": "gibbs-energy",
+      "to": "exergy",
+      "label": "Surroundings set the scale",
+      "reverse": "At constant temperature",
+      "description": "Exergy resembles the Gibbs energy at the temperature of the surroundings."
+    },
+    {
+      "from": "ideal-mixing",
+      "to": "minimum-work-of-separation",
+      "label": "Undo the mixing",
+      "reverse": "Why mixing happens",
+      "description": "The least work of separation cancels the entropy of mixing."
+    },
+    {
+      "from": "osmotic-pressure",
+      "to": "minimum-work-of-separation",
+      "label": "All separations",
+      "reverse": "Water and salt",
+      "description": "Desalination is one example of the least work."
+    },
+    {
+      "from": "counting-and-fluctuations",
+      "to": "random-walk-diffusion",
+      "label": "Counting becomes motion",
+      "reverse": "Counting without time",
+      "description": "Random steps lead toward the most likely arrangement."
+    },
+    {
+      "from": "molecular-pressure",
+      "to": "einstein-relation",
+      "label": "Balance in motion",
+      "reverse": "The final state",
+      "description": "The Boltzmann law fixes the ratio of diffusion and mobility."
+    },
+    {
+      "from": "ideal-gas-chemical-potential",
+      "to": "chemical-potential-gradient",
+      "label": "Differences drive flow",
+      "reverse": "Meaning of μ",
+      "description": "Differences in chemical potential drive diffusion."
+    },
+    {
+      "from": "regular-solution",
+      "to": "spinodal-decomposition",
+      "label": "Unmixing in time",
+      "reverse": "Unmixing at equilibrium",
+      "description": "Dislike between molecules can reverse diffusion."
+    },
+    {
+      "from": "exergy",
+      "to": "chemical-potential-gradient",
+      "label": "Gradients cost work",
+      "reverse": "Total loss",
+      "description": "Flow down a gradient creates entropy."
+    },
+    {
+      "from": "common-tangent",
+      "to": "surface-tension",
+      "label": "The barrier has a price",
+      "reverse": "The barrier in the bulk",
+      "description": "The height above the common tangent sets the surface tension."
+    },
+    {
+      "from": "metastability",
+      "to": "nucleation",
+      "label": "Climb the hill",
+      "reverse": "States that wait",
+      "description": "A metastable phase waits for a critical droplet."
+    },
+    {
+      "from": "number-fluctuations",
+      "to": "critical-fluctuations",
+      "label": "Without limit",
+      "reverse": "The rule",
+      "description": "Number fluctuations diverge at the critical point."
+    },
+    {
+      "from": "pair-distribution",
+      "to": "critical-fluctuations",
+      "label": "Long reach",
+      "reverse": "Near neighbors",
+      "description": "Correlations reach far near the critical point."
+    },
+    {
+      "from": "critical-softening",
+      "to": "universality",
+      "label": "Beyond the average",
+      "reverse": "Average theory",
+      "description": "Fluctuations change the exponent that average theories predict."
+    },
+    {
+      "from": "saft",
+      "to": "surface-tension",
+      "label": "Molecules at an edge",
+      "reverse": "Molecules in bulk",
+      "description": "A molecular free energy can be used inside an interface."
+    },
+    {
+      "from": "osmotic-pressure",
+      "to": "einstein-relation",
+      "label": "Einstein’s starting point",
+      "reverse": "Pressure of a solute",
+      "description": "Einstein began his argument with osmotic pressure."
+    },
+    {
+      "from": "the-research-loop",
+      "to": "counting-and-fluctuations",
+      "label": "A first prediction",
+      "reverse": "How to test it",
+      "description": "Use the loop on the first model of the book."
+    },
+    {
+      "from": "maximum-entropy-by-play",
+      "to": "maximum-entropy-and-conjugate-variables",
+      "label": "The proof",
+      "reverse": "By hand",
+      "description": "Prove what the bent bars show."
+    },
+    {
+      "from": "entropy-as-freedom",
+      "to": "gibbs-entropy-and-helmholtz-identity",
+      "label": "The derivation",
+      "reverse": "In pictures",
+      "description": "Derive the entropy formula from counting."
+    },
+    {
+      "from": "chance-climbs-the-hill",
+      "to": "stochastic-energy-exchange",
+      "label": "With exact rates",
+      "reverse": "With a crowd",
+      "description": "Study a swap rule that conserves energy."
+    },
+    {
+      "from": "rival-explanations",
+      "to": "debye-waves",
+      "label": "A real case",
+      "reverse": "The method",
+      "description": "Crystals show how rival models are separated."
+    },
+    {
+      "from": "molecular-rotation-and-vibration",
+      "to": "einstein-crystal",
+      "label": "Vibrations in a solid",
+      "reverse": "Vibrations in a molecule",
+      "description": "The same energy steps explain cold crystals."
+    },
+    {
+      "from": "particle-in-a-box",
+      "to": "debye-waves",
+      "label": "Counting waves",
+      "reverse": "Counting states",
+      "description": "Sound waves are counted like states in a box."
+    },
+    {
+      "from": "molecules-that-are-chains",
+      "to": "entropic-spring",
+      "label": "A chain that pulls",
+      "reverse": "A chain in solution",
+      "description": "The freedom of links makes rubber elastic."
+    },
+    {
+      "from": "molecular-pressure",
+      "to": "entropic-spring",
+      "label": "Pull instead of push",
+      "reverse": "Push of a gas",
+      "description": "Entropy gives both forces."
+    },
+    {
+      "from": "entropy-as-freedom",
+      "to": "information-and-work",
+      "label": "Knowledge at work",
+      "reverse": "Counting freedom",
+      "description": "The same formula measures messages and heat."
+    },
+    {
+      "from": "exergy",
+      "to": "landauer-principle",
+      "label": "The smallest payment",
+      "reverse": "Lost work",
+      "description": "Erasing a bit has a least cost."
+    },
+    {
+      "from": "einstein-crystal",
+      "to": "planck-law",
+      "label": "Where steps began",
+      "reverse": "Steps in matter",
+      "description": "Light needed energy steps first."
+    },
+    {
+      "from": "photon-gas",
+      "to": "planetary-energy-balance",
+      "label": "Planets",
+      "reverse": "Light in an oven",
+      "description": "A planet balances sunlight against its own light."
+    },
+    {
+      "from": "the-research-loop",
+      "to": "testing-an-ai",
+      "label": "The loop with a helper",
+      "reverse": "The loop on its own",
+      "description": "An AI can help with some steps of the loop, and others stay yours."
+    },
+    {
+      "from": "ways-to-be-wrong",
+      "to": "understanding-with-everything-closed",
+      "label": "Wrong reasons",
+      "reverse": "Lucky fits",
+      "description": "A changed question exposes a right answer with a wrong reason."
+    },
+    {
+      "from": "stochastic-energy-exchange",
+      "to": "two-histograms",
+      "label": "Test the program",
+      "reverse": "Rules of exchange",
+      "description": "A small change of the rule changes the equilibrium."
+    },
+    {
+      "from": "langmuir-isotherm",
+      "to": "bet-isotherm",
+      "label": "Let them pile up",
+      "reverse": "One layer only",
+      "description": "Allowing more than one molecule per site turns the Langmuir curve into the BET curve."
+    },
+    {
+      "from": "grand-canonical-ensemble",
+      "to": "external-potential",
+      "label": "Add a field",
+      "reverse": "No field",
+      "description": "A field shifts the chemical potential from place to place."
+    },
+    {
+      "from": "second-virial-coefficient",
+      "to": "external-potential",
+      "label": "A wall as partner",
+      "reverse": "A molecule as partner",
+      "description": "The same integral counts pairs of molecules and molecules at a wall."
+    },
+    {
+      "from": "pair-distribution",
+      "to": "ornstein-zernike",
+      "label": "Where the shells come from",
+      "reverse": "The measured pattern",
+      "description": "Direct influence and messengers build up the pair distribution."
+    },
+    {
+      "from": "critical-fluctuations",
+      "to": "ornstein-zernike",
+      "label": "Explained by a series",
+      "reverse": "When the series diverges",
+      "description": "Influence that is passed on without loss makes a fluid milky."
+    },
+    {
+      "from": "carnahan-starling",
+      "to": "fundamental-measure-theory",
+      "label": "Near a wall",
+      "reverse": "In the bulk",
+      "description": "The theory of neighborhoods contains the equation of the uniform fluid."
+    },
+    {
+      "from": "surface-tension",
+      "to": "classical-density-functional",
+      "label": "The full functional",
+      "reverse": "The simplest functional",
+      "description": "Square-gradient theory is the first step toward density functional theory."
+    },
+    {
+      "from": "kelvin-equation",
+      "to": "capillary-condensation",
+      "label": "Down to molecules",
+      "reverse": "For wide pores",
+      "description": "The Kelvin equation fails when a pore is a few molecules wide."
+    },
+    {
+      "from": "metastability",
+      "to": "adsorption-hysteresis",
+      "label": "In a pore",
+      "reverse": "In the bulk",
+      "description": "A pore can stay full or empty beyond the point of equal grand potential."
+    },
+    {
+      "from": "debye-length",
+      "to": "poisson-boltzmann",
+      "label": "Strong charges",
+      "reverse": "Weak charges",
+      "description": "At a strongly charged wall the exponential cannot be replaced by a line."
+    },
+    {
+      "from": "debye-huckel",
+      "to": "voorn-overbeek",
+      "label": "Charges on a string",
+      "reverse": "Free charges",
+      "description": "The cloud term of dilute salt is used for the charges on chains."
+    },
+    {
+      "from": "flory-huggins",
+      "to": "voorn-overbeek",
+      "label": "Add charges",
+      "reverse": "Neutral chains",
+      "description": "Chain mixing on a lattice is combined with the energy of clouds."
+    },
+    {
+      "from": "capillary-condensation",
+      "to": "confined-coacervate",
+      "label": "Same picture, new fluid",
+      "reverse": "The simplest fluid",
+      "description": "A coacervate fills a crack as nitrogen fills a pore."
+    },
+    {
+      "from": "random-walk-diffusion",
+      "to": "chain-walks",
+      "label": "A chain is a walk",
+      "reverse": "A walker in time",
+      "description": "Counting chain shapes uses the equation of a random walker."
+    },
+    {
+      "from": "saft",
+      "to": "classical-density-functional",
+      "label": "Molecules near a wall",
+      "reverse": "Molecules in bulk",
+      "description": "The molecular free energy of the bulk can be used in a functional."
     }
   ],
   "associations": {
@@ -1728,6 +3617,145 @@
     ],
     "sums-and-integrals": [
       "from-a-sum-to-an-integral"
+    ],
+    "common-tangent": [
+      "splitting-a-fluid"
+    ],
+    "vapor-pressure": [
+      "vapor-pressure-from-an-equation-of-state"
+    ],
+    "pair-distribution": [
+      "looking-around-a-molecule"
+    ],
+    "carnahan-starling": [
+      "hard-spheres-under-pressure"
+    ],
+    "perturbation-theory": [
+      "attraction-on-a-skeleton"
+    ],
+    "chain-free-energy": [
+      "build-a-molecule"
+    ],
+    "saft": [
+      "test-a-molecular-equation-of-state"
+    ],
+    "legendre-transform": [
+      "trading-volume-for-pressure"
+    ],
+    "partial-molar-properties": [
+      "reading-tangent-intercepts"
+    ],
+    "flory-huggins": [
+      "mixing-on-a-lattice"
+    ],
+    "activity-models": [
+      "three-models-one-solution"
+    ],
+    "modified-raoult": [
+      "boiling-diagram"
+    ],
+    "osmotic-pressure": [
+      "strangers-in-a-crowd"
+    ],
+    "debye-length": [
+      "ions-and-their-clouds"
+    ],
+    "equilibrium-constant": [
+      "balance-of-a-reaction"
+    ],
+    "flame-temperature": [
+      "how-hot-is-a-flame"
+    ],
+    "cooperative-binding": [
+      "filling-sites-together"
+    ],
+    "nozzle-flow": [
+      "gas-through-a-nozzle"
+    ],
+    "compression-work": [
+      "squeezing-in-stages"
+    ],
+    "rankine-cycle": [
+      "steam-power-cycle"
+    ],
+    "vapor-compression": [
+      "pumping-heat"
+    ],
+    "minimum-work-of-separation": [
+      "price-of-separation"
+    ],
+    "random-walk-diffusion": [
+      "a-crowd-of-walkers"
+    ],
+    "chemical-potential-gradient": [
+      "fade-or-grow"
+    ],
+    "surface-tension": [
+      "the-edge-of-a-liquid"
+    ],
+    "nucleation": [
+      "birth-of-a-droplet"
+    ],
+    "critical-fluctuations": [
+      "at-every-scale"
+    ],
+    "universality": [
+      "one-curve-for-many-fluids"
+    ],
+    "maximum-entropy-by-play": [
+      "shape-a-distribution"
+    ],
+    "chance-climbs-the-hill": [
+      "let-chance-decide"
+    ],
+    "rival-explanations": [
+      "two-stories-one-curve"
+    ],
+    "debye-waves": [
+      "which-model-of-a-crystal"
+    ],
+    "entropic-spring": [
+      "pull-a-chain"
+    ],
+    "landauer-principle": [
+      "a-demon-at-the-door"
+    ],
+    "planck-law": [
+      "the-color-of-heat"
+    ],
+    "planetary-energy-balance": [
+      "a-planet-in-balance"
+    ],
+    "two-histograms": [
+      "compare-two-programs"
+    ],
+    "bet-isotherm": [
+      "one-layer-or-many"
+    ],
+    "bet-area": [
+      "is-the-area-true"
+    ],
+    "external-potential": [
+      "a-gas-in-a-field"
+    ],
+    "ornstein-zernike": [
+      "how-influence-spreads-lab"
+    ],
+    "layering-at-a-wall": [
+      "a-crowd-in-a-corridor"
+    ],
+    "capillary-condensation": [
+      "fill-a-pore",
+      "a-tank-full-of-holes"
+    ],
+    "poisson-boltzmann": [
+      "ions-at-a-charged-wall"
+    ],
+    "voorn-overbeek": [
+      "when-opposite-chains-meet"
+    ],
+    "confined-coacervate": [
+      "a-coacervate-in-a-crack"
     ]
   }
 }

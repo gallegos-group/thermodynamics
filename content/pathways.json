@@ -272,7 +272,8 @@
           "molecular-heat-capacity",
           "when-does-a-bond-start-to-vibrate",
           "heating-carbon-dioxide",
-          "entropy-of-nitrogen-and-carbon-monoxide"
+          "entropy-of-nitrogen-and-carbon-monoxide",
+          "the-missing-entropy-of-oxygen"
         ]
       },
       {
@@ -283,7 +284,8 @@
           "atoms-choosing-between-two-boxes",
           "how-strongly-must-a-pore-attract",
           "a-window-in-a-gas",
-          "when-is-density-a-property"
+          "when-is-density-a-property",
+          "one-breath-shared-by-all"
         ]
       }
     ]
@@ -316,7 +318,8 @@
         "resource": "from-crowding-and-attraction-to-an-equation-of-state",
         "prompt": "Explain each term of the van der Waals equation in words and find where the fluid goes soft.",
         "excursions": [
-          "room-and-attraction"
+          "room-and-attraction",
+          "a-world-without-attraction"
         ]
       },
       {
@@ -325,7 +328,8 @@
         "prompt": "Predict the compressibility factor from reduced conditions, then judge an equation of state.",
         "excursions": [
           "compressibility-of-real-gases",
-          "a-tank-that-holds-more-than-expected"
+          "a-tank-that-holds-more-than-expected",
+          "fill-the-tank-with-methane"
         ]
       },
       {
@@ -335,6 +339,667 @@
         "excursions": [
           "throttling-a-real-gas",
           "where-does-the-cold-come-from"
+        ]
+      }
+    ]
+  },
+  "liquids-and-phases": {
+    "title": "Phase equilibrium from the liquid state",
+    "objective": "Explain why fluids separate, and build models of coexisting phases from the structure of liquids.",
+    "prerequisites": "Chemical potential, the van der Waals equation, and fugacity.",
+    "steps": [
+      {
+        "id": "splitting",
+        "resource": "why-a-fluid-splits-in-two",
+        "prompt": "Use one curve to decide whether a fluid splits, and explain what its two parts share.",
+        "excursions": [
+          "splitting-a-fluid",
+          "which-state-will-you-find",
+          "vapor-pressure-from-an-equation-of-state",
+          "cooking-at-altitude",
+          "listening-to-a-heat-of-boiling"
+        ]
+      },
+      {
+        "id": "structure",
+        "resource": "what-a-liquid-looks-like",
+        "prompt": "Describe what a molecule sees and turn it into an energy.",
+        "excursions": [
+          "looking-around-a-molecule",
+          "counting-the-neighbors"
+        ]
+      },
+      {
+        "id": "hard-spheres",
+        "resource": "hard-spheres-the-skeleton-of-liquids",
+        "prompt": "Explain why repulsion alone orders a dense fluid.",
+        "excursions": [
+          "hard-spheres-under-pressure",
+          "room-in-a-crowd",
+          "attraction-from-nothing"
+        ]
+      },
+      {
+        "id": "attraction",
+        "resource": "attraction-as-a-perturbation",
+        "prompt": "Say why a small correction is enough in a liquid.",
+        "excursions": [
+          "attraction-on-a-skeleton"
+        ]
+      },
+      {
+        "id": "chains",
+        "resource": "molecules-that-are-chains",
+        "prompt": "Predict how volatility changes with chain length.",
+        "excursions": [
+          "build-a-molecule"
+        ]
+      },
+      {
+        "id": "bonds",
+        "resource": "sticky-spots-and-association",
+        "prompt": "Decide how many bonds survive heating or dilution.",
+        "excursions": [
+          "designing-a-molecule",
+          "from-a-kettle-to-a-molecule"
+        ]
+      },
+      {
+        "id": "saft",
+        "resource": "assembling-saft",
+        "prompt": "Name the physical meaning of every term.",
+        "excursions": [
+          "test-a-molecular-equation-of-state"
+        ]
+      }
+    ]
+  },
+  "mixtures-and-solutions": {
+    "title": "Mixtures and solutions",
+    "objective": "Predict what mixes, what leaves a mixture first, and which model to trust.",
+    "prerequisites": "Chemical potential, the common tangent, and equations of state.",
+    "steps": [
+      {
+        "id": "variables",
+        "resource": "choosing-what-to-hold-fixed",
+        "prompt": "Choose the free energy that fits an experiment.",
+        "excursions": [
+          "trading-volume-for-pressure",
+          "squeezing-cold-water"
+        ]
+      },
+      {
+        "id": "mixtures",
+        "resource": "mixtures-and-the-phase-rule",
+        "prompt": "Say what one species contributes to a mixture.",
+        "excursions": [
+          "reading-tangent-intercepts",
+          "sharing-a-house"
+        ]
+      },
+      {
+        "id": "lattice",
+        "resource": "liquids-on-a-lattice",
+        "prompt": "Predict whether two liquids mix from their contacts.",
+        "excursions": [
+          "mixing-on-a-lattice",
+          "sorting-plastics"
+        ]
+      },
+      {
+        "id": "local",
+        "resource": "local-composition-and-activity-models",
+        "prompt": "State what an activity model assumes.",
+        "excursions": [
+          "three-models-one-solution",
+          "reading-an-activity-model"
+        ]
+      },
+      {
+        "id": "boiling",
+        "resource": "boiling-a-mixture",
+        "prompt": "Predict what leaves a boiling mixture first.",
+        "excursions": [
+          "boiling-diagram",
+          "one-drum-or-many",
+          "one-boil-is-not-enough"
+        ]
+      },
+      {
+        "id": "dilute",
+        "resource": "dilute-solutions",
+        "prompt": "Count particles to predict osmotic pressure and freezing.",
+        "excursions": [
+          "strangers-in-a-crowd",
+          "drinking-the-sea",
+          "a-pipe-into-the-deep-sea"
+        ]
+      },
+      {
+        "id": "ions",
+        "resource": "ions-in-solution",
+        "prompt": "Explain how a solution hides its charges.",
+        "excursions": [
+          "ions-and-their-clouds",
+          "salt-in-the-river"
+        ]
+      },
+      {
+        "id": "choice",
+        "resource": "choosing-a-model",
+        "prompt": "Defend a property model with physical reasons.",
+        "excursions": [
+          "defend-your-model"
+        ]
+      }
+    ]
+  },
+  "reactions-and-binding": {
+    "title": "Reactions and binding",
+    "objective": "Predict where a reaction stops and how sites fill, starting from molecules.",
+    "prerequisites": "Chemical potential, entropy of gases, and mixtures.",
+    "steps": [
+      {
+        "id": "balance",
+        "resource": "when-molecules-react",
+        "prompt": "Predict a yield from movers and energy.",
+        "excursions": [
+          "balance-of-a-reaction",
+          "rescuing-a-poor-yield",
+          "the-catalyst-that-cheated",
+          "bread-from-air"
+        ]
+      },
+      {
+        "id": "heat",
+        "resource": "heat-and-yield-of-reactions",
+        "prompt": "Follow the heat and explain the compromise in a reactor.",
+        "excursions": [
+          "how-hot-is-a-flame",
+          "taming-a-hot-reactor"
+        ]
+      },
+      {
+        "id": "sites",
+        "resource": "sites-that-fill",
+        "prompt": "Use one curve for a surface, an acid, and a protein.",
+        "excursions": [
+          "filling-sites-together",
+          "a-sorbent-that-lets-go"
+        ]
+      }
+    ]
+  },
+  "flow-power-and-separation": {
+    "title": "Flow, power, and separation",
+    "objective": "Analyze machines and cycles with two balances, and judge a process by the work it wastes.",
+    "prerequisites": "Enthalpy, entropy, phase equilibrium, and mixing.",
+    "steps": [
+      {
+        "id": "flow",
+        "resource": "energy-carried-by-flow",
+        "prompt": "Cross out the terms that vanish for each machine.",
+        "excursions": [
+          "gas-through-a-nozzle",
+          "squeezing-in-stages",
+          "one-balance-many-machines",
+          "filling-the-empty-tank"
+        ]
+      },
+      {
+        "id": "cycles",
+        "resource": "power-and-cold",
+        "prompt": "Find the average temperature of heating and explain what limits each cycle.",
+        "excursions": [
+          "steam-power-cycle",
+          "pumping-heat",
+          "heating-a-house-honestly"
+        ]
+      },
+      {
+        "id": "price",
+        "resource": "lost-work-and-separation",
+        "prompt": "Locate lost work and calculate the least work of a separation.",
+        "excursions": [
+          "price-of-separation",
+          "two-ways-to-dry-a-mixture"
+        ]
+      }
+    ]
+  },
+  "beyond-averages": {
+    "title": "Diffusion, interfaces, and the critical point",
+    "objective": "Use chemical potential and fluctuations where a system is not uniform.",
+    "prerequisites": "Mixtures, phase equilibrium, and fluctuations in open systems.",
+    "steps": [
+      {
+        "id": "diffusion",
+        "resource": "diffusion-and-chemical-potential",
+        "prompt": "Predict a flow from chemical potential.",
+        "excursions": [
+          "a-crowd-of-walkers",
+          "fade-or-grow",
+          "the-breath-of-a-cell",
+          "uphill-or-downhill"
+        ]
+      },
+      {
+        "id": "edges",
+        "resource": "interfaces-and-nucleation",
+        "prompt": "Explain why a new phase has difficulty being born.",
+        "excursions": [
+          "the-edge-of-a-liquid",
+          "birth-of-a-droplet",
+          "a-cloud-in-a-bottle"
+        ]
+      },
+      {
+        "id": "critical",
+        "resource": "near-the-critical-point",
+        "prompt": "Decide where theories of averages fail.",
+        "excursions": [
+          "at-every-scale",
+          "one-curve-for-many-fluids",
+          "stepping-back"
+        ]
+      }
+    ]
+  },
+  "core-for-chemical-engineers": {
+    "title": "A core path for chemical engineers",
+    "objective": "Read the shortest route from counting to equations of state, phase and reaction equilibrium, flow processes, and separations. Articles that are not listed go deeper and can wait.",
+    "prerequisites": "Calculus, general chemistry, and curiosity about molecules.",
+    "steps": [
+      {
+        "id": "counting-and-fluctuations",
+        "resource": "counting-and-fluctuations",
+        "prompt": "See why large numbers make matter predictable.",
+        "excursions": [
+          "macroscopic-predictability"
+        ]
+      },
+      {
+        "id": "finite-reservoir-and-canonical-ensemble",
+        "resource": "finite-reservoir-and-canonical-ensemble",
+        "prompt": "Learn the one weight that is used in every later article.",
+        "excursions": []
+      },
+      {
+        "id": "reversibility-and-entropy-balances",
+        "resource": "reversibility-and-entropy-balances",
+        "prompt": "Separate heat from work and entropy flow from entropy creation.",
+        "excursions": []
+      },
+      {
+        "id": "gas-of-particles",
+        "resource": "gas-of-particles",
+        "prompt": "Obtain the entropy and chemical potential of a gas from its atoms.",
+        "excursions": [
+          "argon-entropy-from-atomic-mass"
+        ]
+      },
+      {
+        "id": "molecular-rotation-and-vibration",
+        "resource": "molecular-rotation-and-vibration",
+        "prompt": "Explain heat capacities by the motions that are open.",
+        "excursions": [
+          "the-missing-entropy-of-oxygen"
+        ]
+      },
+      {
+        "id": "from-crowding-and-attraction-to-an-equation-of-state",
+        "resource": "from-crowding-and-attraction-to-an-equation-of-state",
+        "prompt": "Turn crowding and attraction into an equation.",
+        "excursions": [
+          "a-world-without-attraction"
+        ]
+      },
+      {
+        "id": "equations-of-state-for-real-fluids",
+        "resource": "equations-of-state-for-real-fluids",
+        "prompt": "Choose and test an engineering equation.",
+        "excursions": [
+          "fill-the-tank-with-methane"
+        ]
+      },
+      {
+        "id": "energy-entropy-and-fugacity-of-real-fluids",
+        "resource": "energy-entropy-and-fugacity-of-real-fluids",
+        "prompt": "Correct energy, entropy, and escaping tendency for interactions.",
+        "excursions": [
+          "throttling-a-real-gas"
+        ]
+      },
+      {
+        "id": "why-a-fluid-splits-in-two",
+        "resource": "why-a-fluid-splits-in-two",
+        "prompt": "Derive the conditions of phase equilibrium.",
+        "excursions": [
+          "from-a-kettle-to-a-molecule"
+        ]
+      },
+      {
+        "id": "assembling-saft",
+        "resource": "assembling-saft",
+        "prompt": "See what a molecular model adds. Read the summary and the test, and skip the construction on a first reading.",
+        "excursions": [
+          "test-a-molecular-equation-of-state"
+        ]
+      },
+      {
+        "id": "choosing-what-to-hold-fixed",
+        "resource": "choosing-what-to-hold-fixed",
+        "prompt": "Move between the energies and use the Maxwell relations.",
+        "excursions": [
+          "trading-volume-for-pressure"
+        ]
+      },
+      {
+        "id": "mixtures-and-the-phase-rule",
+        "resource": "mixtures-and-the-phase-rule",
+        "prompt": "Say what one component contributes to a mixture.",
+        "excursions": [
+          "reading-tangent-intercepts"
+        ]
+      },
+      {
+        "id": "liquids-on-a-lattice",
+        "resource": "liquids-on-a-lattice",
+        "prompt": "Predict who mixes with whom.",
+        "excursions": [
+          "mixing-on-a-lattice"
+        ]
+      },
+      {
+        "id": "boiling-a-mixture",
+        "resource": "boiling-a-mixture",
+        "prompt": "Calculate vapor–liquid equilibrium and one stage of a separation.",
+        "excursions": [
+          "one-boil-is-not-enough"
+        ]
+      },
+      {
+        "id": "dilute-solutions",
+        "resource": "dilute-solutions",
+        "prompt": "Use Henry’s law and osmotic pressure.",
+        "excursions": [
+          "drinking-the-sea",
+          "a-pipe-into-the-deep-sea"
+        ]
+      },
+      {
+        "id": "choosing-a-model",
+        "resource": "choosing-a-model",
+        "prompt": "Defend the choice of a property model.",
+        "excursions": [
+          "defend-your-model"
+        ]
+      },
+      {
+        "id": "when-molecules-react",
+        "resource": "when-molecules-react",
+        "prompt": "Predict where a reaction stops.",
+        "excursions": [
+          "bread-from-air",
+          "the-catalyst-that-cheated"
+        ]
+      },
+      {
+        "id": "heat-and-yield-of-reactions",
+        "resource": "heat-and-yield-of-reactions",
+        "prompt": "Follow the heat of a reaction and its effect on the yield.",
+        "excursions": [
+          "taming-a-hot-reactor"
+        ]
+      },
+      {
+        "id": "energy-carried-by-flow",
+        "resource": "energy-carried-by-flow",
+        "prompt": "Write the balances of energy and entropy for any machine.",
+        "excursions": [
+          "one-balance-many-machines",
+          "filling-the-empty-tank"
+        ]
+      },
+      {
+        "id": "power-and-cold",
+        "resource": "power-and-cold",
+        "prompt": "Analyze power plants, heat pumps, and liquefaction.",
+        "excursions": [
+          "steam-power-cycle",
+          "heating-a-house-honestly"
+        ]
+      },
+      {
+        "id": "lost-work-and-separation",
+        "resource": "lost-work-and-separation",
+        "prompt": "Judge a process, including carbon capture, by its lost work.",
+        "excursions": [
+          "price-of-separation"
+        ]
+      },
+      {
+        "id": "diffusion-and-chemical-potential",
+        "resource": "diffusion-and-chemical-potential",
+        "prompt": "Connect equilibrium with the rate of approach.",
+        "excursions": [
+          "a-crowd-of-walkers"
+        ]
+      }
+    ]
+  },
+  "playing-and-research": {
+    "title": "Start by playing",
+    "objective": "Learn to guess, test, and doubt, and see where Boltzmann’s law comes from.",
+    "prerequisites": "None.",
+    "steps": [
+      {
+        "id": "loop",
+        "resource": "thinking-like-a-researcher",
+        "prompt": "Learn the loop and use it on a sealed sample.",
+        "excursions": [
+          "two-stories-one-curve",
+          "the-sealed-samples"
+        ]
+      },
+      {
+        "id": "play",
+        "resource": "playing-with-probability",
+        "prompt": "Bend distributions until you can predict the shape at the top.",
+        "excursions": [
+          "shape-a-distribution",
+          "let-chance-decide",
+          "the-loaded-die"
+        ]
+      },
+      {
+        "id": "helper",
+        "resource": "learning-with-an-ai",
+        "prompt": "Let an AI help you, and check that the understanding is yours.",
+        "excursions": [
+          "compare-two-programs",
+          "two-programs-one-histogram",
+          "three-fluent-answers"
+        ]
+      }
+    ]
+  },
+  "side-trails": {
+    "title": "Side trails",
+    "objective": "Follow one idea, that energy has steps and that ways can be counted, into crystals, rubber, information, and light.",
+    "prerequisites": "Boltzmann’s law and entropy. Each trail can be read alone.",
+    "steps": [
+      {
+        "id": "crystal",
+        "resource": "the-crystal-that-would-not-warm",
+        "prompt": "Repair a model four times.",
+        "excursions": [
+          "which-model-of-a-crystal",
+          "crystal-detective"
+        ]
+      },
+      {
+        "id": "rubber",
+        "resource": "rubber-bands-and-entropy",
+        "prompt": "Decide between a spring of bonds and a spring of entropy.",
+        "excursions": [
+          "pull-a-chain",
+          "a-spring-under-suspicion"
+        ]
+      },
+      {
+        "id": "demon",
+        "resource": "the-demon-and-the-price-of-forgetting",
+        "prompt": "Try to beat the second law.",
+        "excursions": [
+          "a-demon-at-the-door",
+          "hire-a-demon"
+        ]
+      },
+      {
+        "id": "light",
+        "resource": "light-as-a-gas",
+        "prompt": "Give light a temperature and a pressure.",
+        "excursions": [
+          "the-color-of-heat",
+          "a-planet-in-balance",
+          "too-good-to-be-true"
+        ]
+      }
+    ]
+  },
+  "from-a-parking-lot-to-a-pore": {
+    "title": "From a parking lot to a fluid in a pore",
+    "objective": "Start from molecules that occupy sites and arrive at the density functional theory of a confined fluid. The first four steps are the articles you need from the main road.",
+    "prerequisites": "Part I and an idea of what a chemical potential is. Every other tool is listed as a step.",
+    "steps": [
+      {
+        "id": "matter-crossing-a-boundary",
+        "resource": "matter-crossing-a-boundary",
+        "prompt": "Learn how a reservoir decides how many molecules a small system holds.",
+        "excursions": []
+      },
+      {
+        "id": "sites-that-fill",
+        "resource": "sites-that-fill",
+        "prompt": "Fill independent sites and find the Langmuir curve.",
+        "excursions": [
+          "filling-sites-together"
+        ]
+      },
+      {
+        "id": "hard-spheres-the-skeleton-of-liquids",
+        "resource": "hard-spheres-the-skeleton-of-liquids",
+        "prompt": "See what crowding does before any attraction acts.",
+        "excursions": [
+          "hard-spheres-under-pressure"
+        ]
+      },
+      {
+        "id": "why-a-fluid-splits-in-two",
+        "resource": "why-a-fluid-splits-in-two",
+        "prompt": "Understand why a fluid condenses and why it can hesitate.",
+        "excursions": []
+      },
+      {
+        "id": "layers-upon-layers",
+        "resource": "layers-upon-layers",
+        "prompt": "Let molecules pile up, and put a famous measuring method on trial.",
+        "excursions": [
+          "is-the-area-true",
+          "a-surface-you-already-know"
+        ]
+      },
+      {
+        "id": "fluids-in-an-external-field",
+        "resource": "fluids-in-an-external-field",
+        "prompt": "Replace sites by a landscape and meet the density functional.",
+        "excursions": [
+          "a-gas-in-a-field"
+        ]
+      },
+      {
+        "id": "how-influence-spreads",
+        "resource": "how-influence-spreads",
+        "prompt": "Find the structure of a liquid from direct and passed-on influence.",
+        "excursions": [
+          "two-roads-to-one-pressure"
+        ]
+      },
+      {
+        "id": "crowds-against-a-wall",
+        "resource": "crowds-against-a-wall",
+        "prompt": "Solve a crowded line exactly and find order without attraction.",
+        "excursions": [
+          "a-crowd-in-a-corridor",
+          "two-rods-in-a-corridor"
+        ]
+      },
+      {
+        "id": "condensation-in-a-pore",
+        "resource": "condensation-in-a-pore",
+        "prompt": "Combine everything, fill a pore, and design a fuel tank.",
+        "excursions": [
+          "fill-a-pore",
+          "a-sponge-for-methane"
+        ]
+      }
+    ]
+  },
+  "charge-chains-and-confinement": {
+    "title": "Charge, chains, and confinement",
+    "objective": "Walk from the cloud around one ion to a liquid of charged polymers inside a crack, and arrive at questions that are still open.",
+    "prerequisites": "The pathway from a parking lot to a pore helps for the last step.",
+    "steps": [
+      {
+        "id": "ions-in-solution",
+        "resource": "ions-in-solution",
+        "prompt": "Meet the cloud that hides a charge.",
+        "excursions": [
+          "ions-and-their-clouds"
+        ]
+      },
+      {
+        "id": "liquids-on-a-lattice",
+        "resource": "liquids-on-a-lattice",
+        "prompt": "Learn why long chains hardly care for mixing.",
+        "excursions": [
+          "mixing-on-a-lattice"
+        ]
+      },
+      {
+        "id": "charged-walls",
+        "resource": "charged-walls",
+        "prompt": "Charge a wall and find where the theory leaves the physical world.",
+        "excursions": [
+          "ions-at-a-charged-wall",
+          "ghost-ions"
+        ]
+      },
+      {
+        "id": "chains-that-attract-by-charge",
+        "resource": "chains-that-attract-by-charge",
+        "prompt": "Form a liquid from two charged polymers and test two stories about it.",
+        "excursions": [
+          "when-opposite-chains-meet",
+          "which-way-does-the-salt-go"
+        ]
+      },
+      {
+        "id": "condensation-in-a-pore",
+        "resource": "condensation-in-a-pore",
+        "prompt": "See how walls move a phase transition.",
+        "excursions": [
+          "fill-a-pore"
+        ]
+      },
+      {
+        "id": "coacervates-in-a-pore",
+        "resource": "coacervates-in-a-pore",
+        "prompt": "Join both roads, test an analogy, and choose your own question.",
+        "excursions": [
+          "a-coacervate-in-a-crack",
+          "a-crack-that-collects-chains"
         ]
       }
     ]

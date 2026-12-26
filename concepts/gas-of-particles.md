@@ -173,6 +173,14 @@ This logarithm is the starting point for much of chemical engineering thermodyna
 
 Each omission is a separate correction to the same partition function. The ideal gas is the reference from which real behavior is measured.
 
+## Right for the wrong reason?
+
+**You see:** the predicted entropy of argon agrees with calorimetry.
+
+**A rival:** we chose the factor $1/N!$ because it repairs the answer, and it means nothing.
+
+The rival is worth a test, since a repair can always be fitted once. So ask for something that was not used to find it. The same $1/N!$ predicts that mixing argon with argon changes nothing, while mixing argon with neon does. The same formula gives the entropies of neon, krypton, and xenon from their atomic masses, without another constant. One factor that is right in several unrelated places is hard to explain as a repair.
+
 ## Test your intuition
 
 Answer each question in words before opening the reply.
@@ -200,7 +208,3 @@ Divide a gas with a wall and then remove the wall. Nothing happens to the gas, b
 You did work, but its energy is unchanged. The same amount left as heat. What the compression used up was room, not energy.
 
 </details>
-
-[Previous: One atom in a box](particle-in-a-box.html)
-
-[Continue: Molecules that rotate and vibrate](molecular-rotation-and-vibration.html)

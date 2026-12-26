@@ -209,6 +209,14 @@ Within these limits, a few spectroscopic numbers supply the ideal-gas heat capac
 
 The glass of water that opened Part I held molecules that were moving, rotating, and interacting. We have now counted the first two motions. Interactions remain, and so does a question that comes first: what happens when molecules can leave the box? Letting energy cross a boundary led to temperature. Letting molecules cross will give the [chemical potential](gas-of-particles.html#chemical-potential-the-cost-of-adding-an-atom) its full meaning.
 
+## Right for the wrong reason?
+
+**You see:** the heat capacity of a gas rises slowly with temperature.
+
+**A rival:** the molecules begin to attract each other or to break apart.
+
+Three different causes give a rising curve. They respond differently to pressure. A vibration belongs to one molecule, so it does not care about its neighbors. Attraction disappears when the gas is diluted. Breaking apart becomes *more* important when the gas is diluted, because separate pieces have more room. Measure at three pressures, and extend to zero.
+
 ## Test your intuition
 
 Answer each question in words before opening the reply.
@@ -236,7 +244,3 @@ Argon. All of its energy goes into moving through the box, and that motion is wh
 Ask how many ladders the molecule has and whether they are all open. Once they are, the heat capacity levels off, apart from smaller corrections. A polynomial does not know this and may rise or fall without limit.
 
 </details>
-
-[Previous: A gas of identical atoms](gas-of-particles.html)
-
-[Continue: Matter crossing a boundary](matter-crossing-a-boundary.html)

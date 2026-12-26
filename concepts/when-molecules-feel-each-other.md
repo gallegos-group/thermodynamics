@@ -115,6 +115,14 @@ where $v$ is the molar volume. Many books write it as $Z$. The script letter avo
 
 The average score is easy to state and hard to calculate for $10^{23}$ molecules. The way in is to start with a gas so dilute that only two molecules ever meet at once.
 
+## Right for the wrong reason?
+
+**You see:** a gas has a lower pressure than the ideal gas.
+
+**A rival:** some molecules stick together in pairs. There are fewer particles, and each still behaves ideally.
+
+This story gives the right sign too, and even the right first correction. At low density you cannot separate "attract each other" from "form a few pairs". For argon the two are nearly two names for one thing. For acetic acid they are not, since its pairs are held by strong bonds. Look at the temperature. Pairs with a strong bond disappear over a narrow range, in the way that a [reaction](when-molecules-react.html) does.
+
 ## Test your intuition
 
 Answer each question in words before opening the reply.
@@ -142,7 +150,3 @@ Helium's well must be roughly twenty times shallower. Room temperature is then e
 It falls by about half. The chance of finding a neighbor in the nearby region is proportional to density. This is why every gas approaches ideal behavior at low pressure.
 
 </details>
-
-[Previous: Matter crossing a boundary](matter-crossing-a-boundary.html)
-
-[Continue: Pairs of molecules and the first correction](pairs-and-the-virial-expansion.html)

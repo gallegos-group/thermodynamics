@@ -1,21 +1,41 @@
 import { runExchangeChecks } from "./exchange-model.mjs";
 import { runFiniteBathChecks } from "./finite-bath-model.mjs";
 import { runGasChecks } from "./gas-models.mjs";
+import { runLiquidChecks } from "./liquid-models.mjs";
 import { runMatterExchangeChecks } from "./matter-exchange-models.mjs";
+import { runMixtureChecks } from "./mixture-models.mjs";
 import { runMoleculeChecks } from "./molecule-models.mjs";
+import { runPhaseChecks } from "./phase-models.mjs";
 import { runProcessChecks } from "./process-models.mjs";
+import { runTransportChecks } from "./transport-models.mjs";
+import { runExplorationChecks } from "./exploration-models.mjs";
+import { runAssistantChecks } from "./assistant-models.mjs";
+import { runFlowChecks } from "./flow-models.mjs";
+import { runReactionChecks } from "./reaction-models.mjs";
 import { runRealFluidChecks } from "./real-fluid-models.mjs";
 import { runVariationalChecks } from "./variational-models.mjs";
+import { runSurfaceChecks } from "./surface-models.mjs";
+import { runChargeChecks } from "./charge-models.mjs";
 
 const suites = {
+  assistant: runAssistantChecks,
   exchange: runExchangeChecks,
   finiteBath: runFiniteBathChecks,
   gas: runGasChecks,
+  liquid: runLiquidChecks,
   matterExchange: runMatterExchangeChecks,
+  mixture: runMixtureChecks,
   molecule: runMoleculeChecks,
+  phase: runPhaseChecks,
   process: runProcessChecks,
+  transport: runTransportChecks,
+  exploration: runExplorationChecks,
+  flow: runFlowChecks,
+  reaction: runReactionChecks,
   realFluid: runRealFluidChecks,
   variational: runVariationalChecks,
+  surface: runSurfaceChecks,
+  charge: runChargeChecks,
 };
 
 export const results = {};
