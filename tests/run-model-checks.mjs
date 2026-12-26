@@ -18,6 +18,7 @@ import { runSurfaceChecks } from "./surface-models.mjs";
 import { runChargeChecks } from "./charge-models.mjs";
 import { runScaleChecks } from "./scale-models.mjs";
 import { runChainFilmChecks } from "./chain-film-models.mjs";
+import { runLayerChecks } from "./layer-models.mjs";
 import { runBenchChecks } from "./bench-models.mjs";
 import { runOneSumChecks } from "./one-sum-models.mjs";
 import { runSelfChecks } from "./self-check.mjs";
@@ -43,6 +44,7 @@ const suites = {
   charge: runChargeChecks,
   scale: runScaleChecks,
   chainFilm: runChainFilmChecks,
+  layer: runLayerChecks,
   bench: runBenchChecks,
   oneSum: runOneSumChecks,
   selfCheck: runSelfChecks,

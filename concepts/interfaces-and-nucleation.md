@@ -66,7 +66,7 @@ To find the best profile, note that the problem has the form of a ball rolling o
 
 For argon at $85\,\mathrm K$ the van der Waals fluid gives $6\,\mathrm{mN/m}$, and measurements give $13$. That is no surprise. We know that this equation makes a poor liquid. The trends are right: the edge is a few molecules thick when the liquid is cold. It broadens on heating, and the tension vanishes at the critical point.
 
-**The modern version.** Here the free energy depends on the whole *function* $\rho(z)$, not on one number. Such an expression is called a functional, and the method is **density functional theory** of liquids. Replace our simple terms by hard spheres, chains, and bonds, as in [SAFT](assembling-saft.html), and the same idea describes liquids in pores, at electrodes, and around proteins. Minimize the total and the structure comes out. Even the layers near a wall appear.
+**The modern version.** Here the free energy depends on the whole *function* $\rho(z)$, not on one number. Such an expression is called a functional, and the method is **density functional theory** of liquids. Replace our simple terms by hard spheres, chains, and bonds, as in [SAFT](assembling-saft.html), and the same idea describes liquids in pores, at electrodes, and around proteins. Minimize the total and the structure comes out. Even the layers near a wall appear. The [next article](calculate-the-edge-of-a-liquid.html) lets you do such a calculation yourself, with a pencil and a spreadsheet.
 
 ## Pressure inside a small drop
 

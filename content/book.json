@@ -192,6 +192,8 @@
           "articles": [
             "diffusion-and-chemical-potential",
             "interfaces-and-nucleation",
+            "calculate-the-edge-of-a-liquid",
+            "when-a-crack-fills-and-empties",
             "near-the-critical-point",
             "what-stays-the-same-when-you-step-back"
           ]
@@ -605,6 +607,25 @@
         "kind": "ai",
         "to": "a-question-of-your-own",
         "text": "Carry your own question through, with an AI as the critic."
+      }
+    ],
+    "calculate-the-edge-of-a-liquid": [
+      {
+        "kind": "further",
+        "to": "crowds-against-a-wall",
+        "text": "Replace the grid by hard spheres that line up against a wall."
+      },
+      {
+        "kind": "further",
+        "to": "fluids-in-an-external-field",
+        "text": "Write the cost of any density in any field."
+      }
+    ],
+    "when-a-crack-fills-and-empties": [
+      {
+        "kind": "further",
+        "to": "condensation-in-a-pore",
+        "text": "Nitrogen and methane in carbon pores, with molecules that may sit anywhere."
       }
     ]
   },

@@ -1,5 +1,5 @@
 <!-- Condensation in a pore | Combine crowding, attraction, and a wall in one functional. Watch a gas condense too early, refuse to leave, and fill a fuel tank. -->
-**What to bring.** [Why a fluid splits in two](why-a-fluid-splits-in-two.html), [the edge of a liquid](interfaces-and-nucleation.html), and [crowds against a wall](crowds-against-a-wall.html).
+**What to bring.** [When a crack fills and empties](when-a-crack-fills-and-empties.html) tells this story with a spreadsheet, and is a good place to start. You also need [why a fluid splits in two](why-a-fluid-splits-in-two.html), [the edge of a liquid](interfaces-and-nucleation.html), and [crowds against a wall](crowds-against-a-wall.html).
 
 ## In plain words
 
