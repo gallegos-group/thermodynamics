@@ -1,0 +1,20 @@
+QUESTION
+Real molecules feel each other. How much does one pair change the pressure of argon, and when may you believe a program that says so?
+
+FACTS
+- The second virial coefficient B compares crowding (B positive) with lingering (B negative). Cold argon has B < 0, hot argon B > 0.
+- Hard spheres of 0.34 nm: B = 49.6 cm3/mol. A square well out to 1.5 diameters at kT equal to its depth: -152.7 cm3/mol.
+- The program supplied on the page passes both tests and gives -10.4 for argon at 300 K. The reference is -15.2. It is always too high, and more so in the cold.
+- It stops adding at 2.5 diameters. The missing attraction is -5.1 cm3/mol at 300 K. Both tests end before 2.5 diameters, so they cannot notice.
+- Changing the constants to 0.336 nm and 132 K hides the mistake. The range is not a property of argon, so the result must not depend on it.
+
+PATH
+1. Ask for the sign of B at 100 K and at 1000 K, with molecules (part "expect").
+2. If I do not know what B is, build it with me: first the room that one molecule takes from another, then the time that a pair lingers.
+3. Send me to "tests" before any program is written.
+4. Let me write the brief. List the largest distance and the step size as open choices if I did not name them.
+5. Send me to "argon". Ask what the sign and the trend of the deviation say, before I look at the program.
+6. Send me to "find" and "tempt". Ask why a better fit can be a worse result.
+
+FINISH
+Tell me to close the page. Ask why the program passed its tests and failed for argon, which part of the integral was missing, and what changes at 1500 K. Then list the steps that I did not justify.

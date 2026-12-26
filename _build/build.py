@@ -15,6 +15,7 @@ from book import Book
 from knowledge import Knowledge, search_form, search_results
 from history import History
 from learning import catalog, learning_body, read_learning, register_learning
+from tour import Tour
 
 BUILD = Path(__file__).resolve().parent
 ROOT = BUILD.parent
@@ -155,8 +156,6 @@ def render(page, body, has_math, layout, book):
         navigation.append(f'<li><a href="{href}"{current}>{label}</a></li>')
 
     scripts = f'<script defer src="{root}assets/js/pathway.js"></script>'
-    if "data-progress" in body:
-        scripts += f'<script defer src="{root}assets/js/progress.js"></script>'
     if has_math:
         scripts += MATH_SCRIPTS.format(root=root)
     if "data-statistical-experiment=" in body:
@@ -179,6 +178,7 @@ def render(page, body, has_math, layout, book):
 
 
 def make_bodies(pages, lectures, articles, knowledge, history, learning, book):
+    tour = Tour(ROOT / "content", knowledge.pathways)
     values = knowledge.entries()
     values["book"] = book.contents(lambda key: knowledge.pathways[key]["title"])
     values["laboratory"] = book.laboratory(knowledge)
@@ -192,7 +192,7 @@ def make_bodies(pages, lectures, articles, knowledge, history, learning, book):
     for page in pages:
         body = page.body
         if page.url in learning:
-            body = book.came_from(page) + learning_body(learning[page.url], MARKDOWN, knowledge)
+            body = book.came_from(page) + learning_body(learning[page.url], MARKDOWN, knowledge, tour)
         elif page.url in articles:
             backlink = ('<a href="index.html">← People of Thermodynamics</a>' if page.section == "people" else
                         '<a href="index.html">← Lecture Library</a>' if page in lectures else
@@ -262,7 +262,7 @@ def main():
         for page in pages:
             path = destination / page.url
             path.parent.mkdir(parents=True, exist_ok=True)
-            body = bodies[page.url] + knowledge.stop_navigation(page) + knowledge.context(page)
+            body = bodies[page.url] + knowledge.context(page)
             if page in lectures:
                 body += lecture_navigation(page, lectures)
             path.write_text(render(page, body, page.url in articles or page.url in learning or 'class="math' in body, layout, book),

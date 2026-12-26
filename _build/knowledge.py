@@ -71,9 +71,12 @@ class Knowledge:
     def __init__(self, content, pages, page_factory, history, register, markdown):
         data = json.loads((content / "knowledge.json").read_text(encoding="utf-8"))
         self.pathways = json.loads((content / "pathways.json").read_text(encoding="utf-8"))
+        # A pathway may begin with a page of its own, content/pathways/<id>.html.
+        self.openings = {path.stem: path.read_text(encoding="utf-8") for path in (content / "pathways").glob("*.html")}
+        if not self.openings.keys() <= self.pathways.keys():
+            raise ValueError("Each file in content/pathways must belong to a pathway")
         self.pages = pages
         self.markdown = markdown
-        self.stops = defaultdict(list)
         self.resources = data["resources"]
         history.register(self.resources, pages)
         self.connections = data["connections"]
@@ -157,8 +160,7 @@ class Knowledge:
         title = pathway["title"]
         sections = []
         used_ids = set()
-        guided = pathway.get("guided", False)
-        for number, step in enumerate(pathway["steps"]):
+        for step in pathway["steps"]:
             anchor = step["id"]
             if not SLUG.fullmatch(anchor) or anchor in used_ids or anchor == "main":
                 raise ValueError(f"Invalid or duplicate pathway step ID: {key}/{anchor}")
@@ -166,60 +168,47 @@ class Knowledge:
             groups = [(label, step[field]) for field, label in
                       (("excursions", "Optional excursions"), ("branches", "Alternative practice"))
                       if step.get(field)] + step.get("links", [])
-            for reference in [step["resource"], *(ref for _, refs in groups for ref in refs)]:
+            for reference in [step["resource"], *(reference for _, group in groups for reference in group)]:
                 destination, _ = self.resource(reference)
                 if (url, anchor, title) not in self.returns[destination.url]:
                     self.returns[destination.url].append((url, anchor, title))
-            if guided:
-                self.stops[self.resource(step["resource"])[0].url].append((key, url, number))
             link = self.resource_link(step["resource"])
             optional = "".join(
                 f'<div class="pathway-option"><strong>{escape(label)}</strong>'
-                + link_list(self.resource_link(ref) for ref in refs) + '</div>'
-                for label, refs in groups
+                + link_list(self.resource_link(reference) for reference in group) + '</div>'
+                for label, group in groups
             )
             notes = "".join(
                 f'<div><dt>{escape(label)}</dt><dd>{self.markdown.renderInline(text)}</dd></div>'
                 for label, text in step.get("notes", [])
             )
-            if step.get("stage"):
-                sections.append(("</ol>" if number else "") + f'<h3 class="pathway-stage">{escape(step["stage"])}</h3>'
-                                f'<ol class="pathway-steps" start="{number + 1}">')
-            elif not number:
-                sections.append('<ol class="pathway-steps">')
-            heading = "h4" if any("stage" in item for item in pathway["steps"]) else "h3"
+            if notes:
+                optional = f'<dl class="pathway-notes">{notes}</dl>' + optional
+            # A leg opens a new part of a long pathway. The numbers of the steps continue.
+            if leg := step.get("leg"):
+                sections.append(f'</ol><h2>{escape(leg["title"])}</h2><p>{escape(leg["text"])}</p>'
+                                f'<ol class="pathway-steps" start="{len(used_ids)}">')
             sections.append(
-                f'<li id="{anchor}" data-pathway-step><{heading}>{link}</{heading}>'
-                f'<p>{escape(step["prompt"])}</p>'
-                + (f'<dl class="pathway-notes">{notes}</dl>' if notes else "") + f'{optional}</li>'
+                f'<li id="{anchor}" data-pathway-step data-stop="{escape(step["resource"])}"><h3>{link}</h3>'
+                f'<p>{escape(step["prompt"])}</p>{optional}</li>'
             )
         prerequisites = pathway.get("prerequisites")
         intro = f'<h2>Suggested preparation</h2><p>{escape(prerequisites)}</p>' if prerequisites else ""
-        opening = self.markdown.render(pathway.get("opening", ""))
-        progress = f' data-progress="{key}"' if guided else ""
+        heading = "" if "leg" in pathway["steps"][0] else "<h2>Pathway steps</h2>"
+        steps = f'{heading}<ol class="pathway-steps">{"".join(sections)}</ol>'.replace('<ol class="pathway-steps"></ol>', "")
+        # Done marks are kept by the browser. See tour.py for the marks on the stops themselves.
+        progress = ('<p class="tour-progress" data-tour-progress hidden><span></span> <a href="#main"></a></p>'
+                    '<script defer src="{{root}}assets/js/tour.js"></script>') if pathway.get("guided") else ""
         body = f"""
-        <div class="prose" data-pathway="{escape(title)}"{progress}>
+        <div class="prose" data-pathway="{escape(title)}">
           <p class="backlink"><a href="index.html">← Learning Pathways</a></p>
-          {opening}{intro}
-          <h2>Pathway steps</h2>{"".join(sections)}</ol>
+          {intro}
+          {self.openings.get(key, "").replace("{{stops}}", str(len(used_ids)))}
+          {progress}
+          {steps}
         </div>
         """
         return page_factory(url, title, pathway["objective"], body)
-
-    def stop_navigation(self, page):
-        """Lead a reader of a guided pathway to the neighboring stops."""
-        output = ""
-        for key, url, number in self.stops.get(page.url, []):
-            pathway = self.pathways[key]
-            steps = pathway["steps"]
-            links = f'<div><span>Stop {number + 1} of {len(steps)}</span><a href="{{{{root}}}}{url}#{steps[number]["id"]}">{escape(pathway["title"])}</a></div>'
-            for label, other in (("Previous stop", number - 1), ("Next stop", number + 1)):
-                if 0 <= other < len(steps):
-                    link = f'<div><span>{label}</span>{self.resource_link(steps[other]["resource"])}</div>'
-                    links = link + links if other < number else links + link
-            output += (f'<nav class="book-nav prose" data-progress-stop="{key}" data-stop="{steps[number]["id"]}" '
-                       f'aria-label="{escape(pathway["title"])}">{links}</nav>')
-        return output
 
     def context(self, page):
         resources = [

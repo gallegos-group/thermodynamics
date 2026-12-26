@@ -8,7 +8,9 @@ Repository structure reconciled with the completed R001 implementation in commit
 | pages/ | HTML fragments; paths relative to pages/ become public paths |
 | content/knowledge.json | Resource IDs, page/anchor targets, connections, associations, browse orders |
 | content/book.json | Order of parts and articles, branches that leave an article (story, AI workbook, side trail, depth, advanced), and names that link to biographies |
-| content/pathways.json | Ordered learning steps and objectives |
+| content/pathways.json | Ordered learning steps and objectives. `guided` on a pathway adds done marks and links between its stops. A step may carry a `leg` (opens a group), `notes` (pairs of label and Markdown), and `links` (pairs of label and resource IDs) |
+| content/pathways/ | Optional introductions, as HTML fragments, for pathways |
+| content/guides/ | Plain guide texts for the stops of the AI-guided tour |
 | content/learning/ | Canonical Markdown and metadata for problems, examples, workbooks, and investigations |
 | content/future-investigations.json | Source-only backlog |
 | content/people.json, content/references.json | Authoritative biography and bibliography records |
@@ -19,6 +21,7 @@ Repository structure reconciled with the completed R001 implementation in commit
 | _build/book.py | Contents page, previous and next links, branches, biography links, and the order of the laboratory and activity catalogs |
 | _build/knowledge.py | Registry resolution, context, search, pathways, experiment embeds |
 | _build/learning.py, assets/js/workbook.js | Learning-source validation and rendering, catalog and prompt-only search content, shared numerical feedback |
+| _build/tour.py, assets/js/tour.js | Position, navigation, and done marks of all guided pathways, and the guide texts of the AI-guided tour |
 | _build/layout.html, assets/css/site.css | Shared layout and visual styles |
 | assets/js/statistical/ | Pure models, UI, experiment dispatcher |
 | tests/ | Numerical regression modules, numerical feedback checks, built-site link, history, and learning checks, and source-check tests |

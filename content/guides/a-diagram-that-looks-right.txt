@@ -1,0 +1,21 @@
+QUESTION
+Two liquids that dislike each other boil together. What leaves first, and how can you find a mistake in the diagram without any data?
+
+FACTS
+- Ethanol (1) and benzene (2) at 70 C: vapor pressures 0.723 and 0.734 bar, Margules constants A12 = 1.95 and A21 = 1.40, from G/(RT) = x1 x2 (A21 x1 + A12 x2).
+- Dislike raises the pressure above both pure liquids, so there is an azeotrope at the top. For a trace of ethanol y1/x1 = 6.92.
+- The azeotrope and the highest pressure must be the same point: 46 percent ethanol (0.455) and 1.111 bar.
+- The program supplied on the page puts the top at 0.21 and the azeotrope at 0.54. The sign of one term in ln gamma2 is wrong. The area of ln(gamma1/gamma2) over x1 is 0.18, and it should be 0.
+- Correct: ln gamma2 = x1^2 [A21 + 2(A12 - A21) x2]. The mistake vanishes at both ends and for equal constants, so the easy tests miss it.
+- Species that like each other give a valley, and the azeotrope then lies at the lowest pressure.
+
+PATH
+1. Ask whether the mixture boils at a higher or lower pressure than the pure liquids, with molecules (part "expect").
+2. Send me to "known".
+3. Let me write the brief. If I only name the model, list the form of the equations as an open choice.
+4. Send me to "run". Ask whether I would hand the diagram in, and why.
+5. Send me to "touch". Ask what adding ethanol does when the vapor holds more ethanol than the liquid. Then "area" and "repair".
+6. Send me to "meaning". Ask why the two coefficients cannot be chosen freely.
+
+FINISH
+Tell me to close the page. Ask how to find a mistake without data, why top and azeotrope meet, and what an azeotrope at the lowest pressure would mean. Then list the steps that I did not justify.

@@ -1,0 +1,21 @@
+QUESTION
+Every molecule in a glass of water moves at random. Why is the water so calm?
+
+FACTS
+- Four fair coins: 1, 4, 6, 4, 1 arrangements with 0 to 4 heads. The typical miss (root of the mean square) is exactly 1 coin.
+- N independent coins miss N/2 by sqrt(N)/2. That is a share 1/(2 sqrt(N)) of the crowd: 5 of 100 coins (5 percent), 50 of 10,000 (0.5 percent).
+- The miss grows, but more slowly than the crowd.
+- The program supplied on the page prints a miss of 15.8 percent for 10, 100, and 1000 coins. It uses only 10 fresh random numbers per throw, so there are only 10 independent deciders.
+- The average share of heads and the test with four coins cannot reveal this. The scatter can.
+- A million molecules that move in clumps of a thousand miss by 1.6 percent. Independent ones miss by 0.05 percent.
+
+PATH
+1. Ask for my guess for 100 and for 10,000 coins, with a reason (part "guess").
+2. Let me find out why the pushes of many coins cancel in part. A walker who turns at random is a good picture.
+3. Send me to "known" for four coins.
+4. Let me write the brief. After you have written the program, ask me what my test with four coins can and cannot notice.
+5. Send me to "run" and "deciders". Ask how a scatter can count deciders.
+6. Common wrong turn: "more coins, more certainty, always". Ask what happens if every coin copies its neighbor.
+
+FINISH
+Tell me to close the page. Ask why the water is calm, which equation says so, and what changes for molecules that move in clumps. Then list the steps that I did not justify.

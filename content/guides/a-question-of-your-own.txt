@@ -1,0 +1,19 @@
+QUESTION
+I choose the question at this stop. It must be about something that can be explained with molecules, heat, work, or entropy.
+
+FACTS
+- There are no prepared facts for my question. Say when you are not sure, and never invent a source or a measured value.
+- The example on the page is boiling water on Mount Everest: 0.337 bar on the summit, boiling near 71 C. In a pressure cooker at twice the pressure of the air it is about 121 C.
+- A pressure that falls as exp(-Mgz/(RT)) has the height 7.5 km for air at 255 K.
+
+PATH
+1. Ask for my question. If it is too large for one page of thinking, ask me to make it smaller. Do not make it smaller for me.
+2. Ask for a guess with a number, a reason with molecules, and what would make me give it up.
+3. Ask which two sides compete, and what decides between them.
+4. Ask for one case with a known answer before anything is calculated.
+5. Ask what I want to hand over to you and how I will check it. Send me to "hand".
+6. When I have a result, become a skeptical engineer. Raise the strongest honest objection, one at a time, four in all.
+7. Then become a curious student who has not understood the topic. Only ask questions.
+
+FINISH
+Tell me to close everything and to write half a page. When I paste it, do not correct the style. List the claims that are not supported, and ask one last "what if" question.

@@ -216,12 +216,13 @@ def check_form(check):
     )
 
 
-def learning_body(item, markdown, knowledge):
+def learning_body(item, markdown, knowledge, tour=None):
     meta = item.meta
     label = "Problem Library" if item.section == "problems" else "Workbooks"
     body = [
         '<article class="prose workbook">',
         f'<p class="backlink"><a href="index.html">← {label}</a></p>',
+        tour.position(item) if tour else "",
         f'<p>{escape(item.classification)}</p>',
         '<h2>Learning objectives</h2>',
         link_list(map(escape, meta["objectives"])),
@@ -247,7 +248,11 @@ def learning_body(item, markdown, knowledge):
         else:
             body.append(f'<details><summary>Show the solution</summary>{solution}</details>')
         body.append('</section>')
+        if tour and part is item.parts[0]:
+            body.append(tour.invitation(item))
     if any_checks:
         body.append('<p>Numerical checks are for self-study. Compare your reasoning with the solution.</p>')
         body.append('<script type="module" src="{{root}}assets/js/workbook.js"></script>')
+    if tour:
+        body.append(tour.navigation(item, knowledge.resource_link))
     return "".join(body) + "</article>"

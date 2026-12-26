@@ -115,16 +115,13 @@ Say openly what an AI did in work that you hand in, and follow the rules of your
 
 ## Practice
 
+The [AI-guided tour](../pathways/ai-guided-tour.html) leads you through thermodynamics in this way, from tossed coins to a question of your own. Every stop has a text that turns your AI into a guide that asks questions. Start there if you want to learn the whole subject with an AI at your side.
+
+If you only want to try the moves, begin with these three.
+
 - [Two programs, one histogram](../workbooks/two-programs-one-histogram.html): two programs agree, and only one is right.
 - [A program you can trust](../workbooks/a-program-you-can-trust.html): a program passes its tests and still misses real argon.
 - [Three fluent answers](../workbooks/three-fluent-answers.html): a wrong answer, a right answer with a wrong reason, and a right one.
-
-Four more wait in later parts of the book. Take them when you get there.
-
-- [A simulation that remembers](../workbooks/a-simulation-that-remembers.html): hard spheres that have not forgotten where they started.
-- [A diagram that looks right](../workbooks/a-diagram-that-looks-right.html): a boiling mixture with a mistake that no end point shows.
-- [The pressure that went missing](../workbooks/the-pressure-that-went-missing.html): an ammonia yield that answers another question.
-- [Room for one rod](../workbooks/room-for-one-rod.html): a consistent theory of the wrong particles.
 
 ## Test your intuition
 

@@ -1,0 +1,21 @@
+QUESTION
+A molecule can fly, tumble, and vibrate. Which of these takes up heat at a given temperature, and why?
+
+FACTS
+- A state with energy E counts with exp(-E/kT). The sum Z of these factors tells how many states are within reach.
+- Two states at kT equal to the step: Z = 1.368, chance to be up 0.27, heat capacity 0.197 k.
+- A two-state unit has a peak of 0.44 k at kT = 0.42 steps. Its heat capacity then falls, because there is nothing left to climb.
+- A vibration has a ladder of equal steps with no practical end. Its heat capacity rises to 1 k and stays there.
+- The program supplied on the page adds up only 10 rungs. So it shows a false fall in great heat: 0.809 k at kT = 2 steps and 0.273 k at 5. With 40 rungs the values are 0.979 and 0.975.
+- Formula for the endless ladder: C/k = x^2 e^x/(e^x - 1)^2 with x = step/kT. Steps in kelvin: nitrogen about 3390, chlorine 805, iodine 308. At 300 K: 0.0016, 0.567, 0.92.
+
+PATH
+1. Ask for a sketch in words: cold, warm, very hot (part "guess").
+2. Let me discover why a step much larger than kT is out of reach. Coins and prices are a good picture.
+3. Send me to "known". Ask what Z = 1.368 says in words.
+4. Let me write the brief. If I do not say how many rungs to add up, list it as an open choice and ask me.
+5. Send me to "run" and "test". When I explain the fall with filled rungs, ask me how many rungs a vibration has.
+6. Send me to "chlorine". Ask why heavy atoms and weak bonds give small steps.
+
+FINISH
+Tell me to close the page. Ask why nitrogen does not store energy in its vibration at room temperature, which ratio decides, and how a spin with two states differs from a vibration. Then list the steps that I did not justify.
