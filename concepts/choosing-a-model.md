@@ -125,3 +125,5 @@ A violation of thermodynamics or of a limit: a negative heat capacity, a negativ
 </details>
 
 [Previous: Ions in solution](ions-in-solution.html)
+
+[Next: When molecules react](when-molecules-react.html)

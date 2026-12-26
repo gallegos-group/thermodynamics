@@ -7,6 +7,7 @@ import { runMixtureChecks } from "./mixture-models.mjs";
 import { runMoleculeChecks } from "./molecule-models.mjs";
 import { runPhaseChecks } from "./phase-models.mjs";
 import { runProcessChecks } from "./process-models.mjs";
+import { runReactionChecks } from "./reaction-models.mjs";
 import { runRealFluidChecks } from "./real-fluid-models.mjs";
 import { runVariationalChecks } from "./variational-models.mjs";
 
@@ -20,6 +21,7 @@ const suites = {
   molecule: runMoleculeChecks,
   phase: runPhaseChecks,
   process: runProcessChecks,
+  reaction: runReactionChecks,
   realFluid: runRealFluidChecks,
   variational: runVariationalChecks,
 };

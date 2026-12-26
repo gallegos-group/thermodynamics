@@ -278,6 +278,9 @@ class Knowledge:
             "mixture_experiments": self.listing(
                 key for key, resource in self.resources.items() if resource.get("collection") == "mixtures"
             ),
+            "reaction_experiments": self.listing(
+                key for key, resource in self.resources.items() if resource.get("collection") == "reactions"
+            ),
             "thermal_experiments": self.listing(
                 key for key, resource in self.resources.items() if resource.get("collection") == "thermal"
             ),

@@ -1342,6 +1342,108 @@
       "description": "Change the salt concentration and watch the screening cloud.",
       "theory": "debye-length",
       "collection": "mixtures"
+    },
+    "when-molecules-react": {
+      "kind": "concept",
+      "page": "concepts/when-molecules-react.html"
+    },
+    "reaction-balance": {
+      "kind": "concept",
+      "page": "concepts/when-molecules-react.html",
+      "anchor": "the-condition-for-balance",
+      "title": "Balance of a reaction",
+      "description": "Express reaction equilibrium with chemical potentials."
+    },
+    "equilibrium-constant": {
+      "kind": "concept",
+      "page": "concepts/when-molecules-react.html",
+      "anchor": "an-equilibrium-constant-without-a-chemical-experiment",
+      "title": "Equilibrium constant from molecules",
+      "description": "Calculate an equilibrium constant from masses, shapes, and vibrations."
+    },
+    "reaction-pressure": {
+      "kind": "concept",
+      "page": "concepts/when-molecules-react.html",
+      "anchor": "pressure-is-a-tool",
+      "title": "Effect of pressure on a reaction",
+      "description": "Predict how pressure and dilution change the yield."
+    },
+    "heat-and-yield-of-reactions": {
+      "kind": "concept",
+      "page": "concepts/heat-and-yield-of-reactions.html"
+    },
+    "heat-of-reaction": {
+      "kind": "concept",
+      "page": "concepts/heat-and-yield-of-reactions.html",
+      "anchor": "where-does-the-heat-of-a-fire-come-from",
+      "title": "Heat of reaction",
+      "description": "Obtain the heat of a reaction from enthalpies of formation."
+    },
+    "flame-temperature": {
+      "kind": "concept",
+      "page": "concepts/heat-and-yield-of-reactions.html",
+      "anchor": "how-hot-is-a-flame",
+      "title": "Flame temperature",
+      "description": "Find the highest temperature that a flame can reach."
+    },
+    "vant-hoff-equation": {
+      "kind": "concept",
+      "page": "concepts/heat-and-yield-of-reactions.html",
+      "anchor": "how-k-moves-with-temperature",
+      "title": "Van ’t Hoff equation",
+      "description": "Relate the temperature dependence of equilibrium to the heat of reaction."
+    },
+    "sites-that-fill": {
+      "kind": "concept",
+      "page": "concepts/sites-that-fill.html"
+    },
+    "langmuir-isotherm": {
+      "kind": "concept",
+      "page": "concepts/sites-that-fill.html",
+      "anchor": "one-guest-per-site",
+      "title": "Langmuir isotherm",
+      "description": "Describe sites that hold one molecule each."
+    },
+    "weak-acid": {
+      "kind": "concept",
+      "page": "concepts/sites-that-fill.html",
+      "anchor": "an-acid-is-a-site-for-a-proton",
+      "title": "Weak acids and pH",
+      "description": "Treat an acid group as a site for a proton."
+    },
+    "cooperative-binding": {
+      "kind": "concept",
+      "page": "concepts/sites-that-fill.html",
+      "anchor": "sites-that-help-each-other",
+      "title": "Cooperative binding",
+      "description": "Explain steep binding curves by sites that act together."
+    },
+    "balance-of-a-reaction": {
+      "kind": "experiment",
+      "page": "lab/reactions.html",
+      "anchor": "balance-of-a-reaction",
+      "title": "Balance of a reaction",
+      "description": "Predict the yield of three industrial reactions from molecular data.",
+      "theory": "equilibrium-constant",
+      "collection": "reactions"
+    },
+    "how-hot-is-a-flame": {
+      "kind": "experiment",
+      "page": "lab/reactions.html",
+      "anchor": "how-hot-is-a-flame",
+      "title": "How hot is a flame?",
+      "description": "Change the air supply of a methane flame.",
+      "theory": "flame-temperature",
+      "collection": "reactions"
+    },
+    "filling-sites-together": {
+      "kind": "experiment",
+      "page": "lab/reactions.html",
+      "anchor": "filling-sites-together",
+      "title": "Filling sites together",
+      "description": "Let binding sites help each other and compare the delivery of oxygen.",
+      "theory": "cooperative-binding",
+      "collection": "reactions"
     }
   },
   "browse": {
@@ -2129,6 +2231,69 @@
       "label": "Decide when to interpolate",
       "reverse": "Fitted option",
       "description": "Activity models interpolate measurements at low pressure."
+    },
+    {
+      "from": "chemical-equilibrium-of-matter",
+      "to": "reaction-balance",
+      "label": "Atoms change partners",
+      "reverse": "A door for molecules",
+      "description": "A reaction equalizes the comfort of atoms in two arrangements."
+    },
+    {
+      "from": "molecular-entropy",
+      "to": "equilibrium-constant",
+      "label": "Use the state counts",
+      "reverse": "Source of the numbers",
+      "description": "Accessible states of the molecules determine the equilibrium constant."
+    },
+    {
+      "from": "association",
+      "to": "reaction-balance",
+      "label": "The general case",
+      "reverse": "A single bond",
+      "description": "Bonding of sticky spots is the simplest reaction."
+    },
+    {
+      "from": "ideal-gas-heat-capacity",
+      "to": "flame-temperature",
+      "label": "Heat the products",
+      "reverse": "Stored energy",
+      "description": "Heat capacities of the products limit the temperature of a flame."
+    },
+    {
+      "from": "vapor-pressure",
+      "to": "vant-hoff-equation",
+      "label": "Evaporation as a reaction",
+      "reverse": "Reaction as evaporation",
+      "description": "The Clapeyron equation at low pressure is a special case."
+    },
+    {
+      "from": "grand-canonical-ensemble",
+      "to": "langmuir-isotherm",
+      "label": "One site in a reservoir",
+      "reverse": "General weights",
+      "description": "The open system gives the weights of an empty and a full site."
+    },
+    {
+      "from": "langmuir-isotherm",
+      "to": "weak-acid",
+      "label": "Protons as guests",
+      "reverse": "Molecules as guests",
+      "description": "An acid group follows the same curve with pH as the control."
+    },
+    {
+      "from": "number-fluctuations",
+      "to": "cooperative-binding",
+      "label": "Teams fluctuate together",
+      "reverse": "General rule",
+      "description": "The steepness of binding equals a fluctuation in the number of guests."
+    },
+    {
+      "from": "common-tangent",
+      "to": "cooperative-binding",
+      "label": "A team without limit",
+      "reverse": "A small team",
+      "description": "Cooperation of infinitely many sites becomes condensation."
     }
   ],
   "associations": {
@@ -2341,6 +2506,15 @@
     ],
     "debye-length": [
       "ions-and-their-clouds"
+    ],
+    "equilibrium-constant": [
+      "balance-of-a-reaction"
+    ],
+    "flame-temperature": [
+      "how-hot-is-a-flame"
+    ],
+    "cooperative-binding": [
+      "filling-sites-together"
     ]
   }
 }

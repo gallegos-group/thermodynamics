@@ -353,7 +353,10 @@
       "partial-molar-properties",
       "modified-raoult",
       "flash-calculation",
-      "activity-models"
+      "activity-models",
+      "reaction-balance",
+      "flame-temperature",
+      "vant-hoff-equation"
     ],
     "type": "textbook",
     "level": "Introductory engineering",
@@ -386,7 +389,9 @@
       "saft",
       "flory-huggins",
       "debye-huckel",
-      "local-composition"
+      "local-composition",
+      "langmuir-isotherm",
+      "reaction-balance"
     ],
     "type": "textbook",
     "level": "Advanced",
@@ -594,7 +599,9 @@
     "summary": "Tabulates heat capacity, entropy, and enthalpy of substances over wide temperature ranges.",
     "concepts": [
       "ideal-gas-heat-capacity",
-      "molecular-entropy"
+      "molecular-entropy",
+      "equilibrium-constant",
+      "heat-of-reaction"
     ],
     "type": "data",
     "level": "Research data",
@@ -956,6 +963,48 @@
     ],
     "type": "data",
     "level": "Research paper",
+    "access": "Open"
+  },
+  "langmuir-1918": {
+    "authors": "I. Langmuir",
+    "title": "The Adsorption of Gases on Plane Surfaces of Glass, Mica and Platinum",
+    "year": 1918,
+    "venue": "Journal of the American Chemical Society 40, 1361",
+    "url": "https://zenodo.org/records/1429050",
+    "summary": "Derives the filling of independent sites by a gas.",
+    "concepts": [
+      "langmuir-isotherm"
+    ],
+    "type": "original",
+    "level": "Research paper",
+    "access": "Open"
+  },
+  "nobel-chemistry-1918": {
+    "authors": "Å. G. Ekstrand",
+    "title": "Award Ceremony Speech, Nobel Prize in Chemistry 1918",
+    "year": 1920,
+    "venue": "Nobel Foundation",
+    "url": "https://nobelprize.org/prizes/chemistry/1918/ceremony-speech",
+    "summary": "Describes the synthesis of ammonia under pressure.",
+    "concepts": [
+      "reaction-pressure"
+    ],
+    "type": "history",
+    "level": "General",
+    "access": "Open"
+  },
+  "hemoglobin-review": {
+    "authors": "M. H. Ahmed, M. S. Ghatge, and M. K. Safo",
+    "title": "Hemoglobin: Structure, Function and Allostery",
+    "year": 2020,
+    "venue": "Subcellular Biochemistry 94, 345",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7370311/",
+    "summary": "Reviews oxygen binding and its regulation.",
+    "concepts": [
+      "cooperative-binding"
+    ],
+    "type": "textbook",
+    "level": "Review",
     "access": "Open"
   }
 }

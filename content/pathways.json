@@ -485,5 +485,39 @@
         ]
       }
     ]
+  },
+  "reactions-and-binding": {
+    "title": "Reactions and binding",
+    "objective": "Predict where a reaction stops and how sites fill, starting from molecules.",
+    "prerequisites": "Chemical potential, entropy of gases, and mixtures.",
+    "steps": [
+      {
+        "id": "balance",
+        "resource": "when-molecules-react",
+        "prompt": "Predict a yield from movers and energy.",
+        "excursions": [
+          "balance-of-a-reaction",
+          "rescuing-a-poor-yield"
+        ]
+      },
+      {
+        "id": "heat",
+        "resource": "heat-and-yield-of-reactions",
+        "prompt": "Follow the heat and explain the compromise in a reactor.",
+        "excursions": [
+          "how-hot-is-a-flame",
+          "taming-a-hot-reactor"
+        ]
+      },
+      {
+        "id": "sites",
+        "resource": "sites-that-fill",
+        "prompt": "Use one curve for a surface, an acid, and a protein.",
+        "excursions": [
+          "filling-sites-together",
+          "a-sorbent-that-lets-go"
+        ]
+      }
+    ]
   }
 }
