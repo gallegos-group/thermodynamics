@@ -368,7 +368,13 @@
       "from-crowding-and-attraction-to-an-equation-of-state",
       "equations-of-state-for-real-fluids",
       "energy-entropy-and-fugacity-of-real-fluids",
-      "why-a-fluid-splits-in-two"
+      "why-a-fluid-splits-in-two",
+      "pair-distribution",
+      "perturbation-theory",
+      "carnahan-starling",
+      "chain-free-energy",
+      "association",
+      "saft"
     ],
     "type": "textbook",
     "level": "Advanced",
@@ -415,7 +421,9 @@
     "summary": "Develops ensembles and relates partition functions to measurable thermodynamic properties.",
     "concepts": [
       "finite-reservoir-and-canonical-ensemble",
-      "partition-function-and-thermal-response"
+      "partition-function-and-thermal-response",
+      "pair-distribution",
+      "perturbation-theory"
     ],
     "type": "textbook",
     "level": "Advanced",
@@ -437,7 +445,9 @@
       "matter-crossing-a-boundary",
       "pairs-and-the-virial-expansion",
       "from-crowding-and-attraction-to-an-equation-of-state",
-      "why-a-fluid-splits-in-two"
+      "why-a-fluid-splits-in-two",
+      "pair-distribution",
+      "perturbation-theory"
     ],
     "type": "textbook",
     "level": "Advanced",
@@ -803,5 +813,93 @@
     "type": "data",
     "level": "Research paper",
     "access": "Abstract open"
+  },
+  "yarnell-1973": {
+    "authors": "J. L. Yarnell, M. J. Katz, R. G. Wenzel, and S. H. Koenig",
+    "title": "Structure Factor and Radial Distribution Function for Liquid Argon at 85 °K",
+    "year": 1973,
+    "venue": "Physical Review A 7, 2130",
+    "url": "https://research.ibm.com/publications/structure-factor-and-radial-distribution-function-for-liquid-argon-at-85-ak",
+    "summary": "Neutron scattering measurement of the structure of liquid argon.",
+    "concepts": [
+      "pair-distribution"
+    ],
+    "type": "original",
+    "level": "Research paper",
+    "access": "Abstract open"
+  },
+  "pusey-1986": {
+    "authors": "P. N. Pusey and W. van Megen",
+    "title": "Phase behaviour of concentrated suspensions of nearly hard colloidal spheres",
+    "year": 1986,
+    "venue": "Nature 320, 340",
+    "url": "https://www.nature.com/articles/320340a0.pdf",
+    "summary": "Observes a fluid of hard colloidal spheres turn into a crystal.",
+    "concepts": [
+      "entropic-freezing"
+    ],
+    "type": "original",
+    "level": "Research paper",
+    "access": "Abstract open"
+  },
+  "chandler-2016": {
+    "authors": "D. Chandler",
+    "title": "From fifty years ago, the birth of modern liquid-state science",
+    "year": 2016,
+    "venue": "arXiv:1609.04837",
+    "url": "https://arxiv.org/pdf/1609.04837",
+    "summary": "Recalls how repulsion was recognized as the origin of liquid structure.",
+    "concepts": [
+      "carnahan-starling",
+      "perturbation-theory"
+    ],
+    "type": "history",
+    "level": "Review",
+    "access": "Open"
+  },
+  "finney-2013": {
+    "authors": "J. L. Finney",
+    "title": "Bernal’s road to random packing and the structure of liquids",
+    "year": 2013,
+    "venue": "Philosophical Magazine 93, 3940",
+    "url": "https://discovery-pp.ucl.ac.uk/1417421/1/10.1080-14786435.2013.770179.pdf",
+    "summary": "Describes models of liquids built from balls and rods.",
+    "concepts": [
+      "pair-distribution"
+    ],
+    "type": "history",
+    "level": "Review",
+    "access": "Open"
+  },
+  "nezbeda-2020": {
+    "authors": "I. Nezbeda",
+    "title": "On Molecular-Based Equations of State: Perturbation Theories, Simple Models, and SAFT Modeling",
+    "year": 2020,
+    "venue": "Frontiers in Physics 8, 287",
+    "url": "https://www.frontiersin.org/articles/10.3389/fphy.2020.00287/full",
+    "summary": "A critical review of perturbation theory and SAFT.",
+    "concepts": [
+      "perturbation-theory",
+      "saft",
+      "association"
+    ],
+    "type": "textbook",
+    "level": "Review",
+    "access": "Open"
+  },
+  "water-review": {
+    "authors": "E. Brini, C. J. Fennell, M. Fernandez-Serra, B. Hribar-Lee, M. Lukšič, and K. A. Dill",
+    "title": "How Water’s Properties Are Encoded in Its Molecular Structure and Energies",
+    "year": 2017,
+    "venue": "Chemical Reviews 117, 12385",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5639468",
+    "summary": "Connects hydrogen bonds with the unusual properties of water.",
+    "concepts": [
+      "association",
+      "pair-distribution"
+    ],
+    "type": "textbook",
+    "level": "Review",
+    "access": "Open"
   }
 }

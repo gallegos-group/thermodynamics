@@ -355,6 +355,56 @@
           "cooking-at-altitude",
           "listening-to-a-heat-of-boiling"
         ]
+      },
+      {
+        "id": "structure",
+        "resource": "what-a-liquid-looks-like",
+        "prompt": "Describe what a molecule sees and turn it into an energy.",
+        "excursions": [
+          "looking-around-a-molecule",
+          "counting-the-neighbors"
+        ]
+      },
+      {
+        "id": "hard-spheres",
+        "resource": "hard-spheres-the-skeleton-of-liquids",
+        "prompt": "Explain why repulsion alone orders a dense fluid.",
+        "excursions": [
+          "hard-spheres-under-pressure",
+          "room-in-a-crowd"
+        ]
+      },
+      {
+        "id": "attraction",
+        "resource": "attraction-as-a-perturbation",
+        "prompt": "Say why a small correction is enough in a liquid.",
+        "excursions": [
+          "attraction-on-a-skeleton"
+        ]
+      },
+      {
+        "id": "chains",
+        "resource": "molecules-that-are-chains",
+        "prompt": "Predict how volatility changes with chain length.",
+        "excursions": [
+          "build-a-molecule"
+        ]
+      },
+      {
+        "id": "bonds",
+        "resource": "sticky-spots-and-association",
+        "prompt": "Decide how many bonds survive heating or dilution.",
+        "excursions": [
+          "designing-a-molecule"
+        ]
+      },
+      {
+        "id": "saft",
+        "resource": "assembling-saft",
+        "prompt": "Name the physical meaning of every term.",
+        "excursions": [
+          "test-a-molecular-equation-of-state"
+        ]
       }
     ]
   }

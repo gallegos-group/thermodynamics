@@ -190,3 +190,5 @@ The water is metastable and has no easy place to start a bubble. A spoon or a gr
 </details>
 
 [Previous: Energy, entropy, and fugacity of real fluids](energy-entropy-and-fugacity-of-real-fluids.html)
+
+[Next: What a liquid looks like](what-a-liquid-looks-like.html)

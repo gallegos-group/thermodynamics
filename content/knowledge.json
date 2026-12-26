@@ -1003,6 +1003,131 @@
       "description": "Test what an equation fitted to the critical point knows about liquids.",
       "theory": "vapor-pressure",
       "collection": "fluids"
+    },
+    "what-a-liquid-looks-like": {
+      "kind": "concept",
+      "page": "concepts/what-a-liquid-looks-like.html"
+    },
+    "pair-distribution": {
+      "kind": "concept",
+      "page": "concepts/what-a-liquid-looks-like.html",
+      "anchor": "a-function-that-describes-the-view",
+      "title": "Pair distribution function",
+      "description": "Describe the neighborhood of a molecule in a fluid."
+    },
+    "structure-to-properties": {
+      "kind": "concept",
+      "page": "concepts/what-a-liquid-looks-like.html",
+      "anchor": "three-roads-from-structure-to-properties",
+      "title": "From structure to properties",
+      "description": "Obtain energy, pressure, and compressibility from the pair distribution."
+    },
+    "hard-spheres-the-skeleton-of-liquids": {
+      "kind": "concept",
+      "page": "concepts/hard-spheres-the-skeleton-of-liquids.html"
+    },
+    "carnahan-starling": {
+      "kind": "concept",
+      "page": "concepts/hard-spheres-the-skeleton-of-liquids.html",
+      "anchor": "an-equation-from-a-pattern",
+      "title": "Carnahan–Starling equation",
+      "description": "Describe the pressure of a hard-sphere fluid."
+    },
+    "entropic-freezing": {
+      "kind": "concept",
+      "page": "concepts/hard-spheres-the-skeleton-of-liquids.html",
+      "anchor": "order-without-attraction",
+      "title": "Freezing driven by entropy",
+      "description": "Explain why spheres without attraction form a crystal."
+    },
+    "attraction-as-a-perturbation": {
+      "kind": "concept",
+      "page": "concepts/attraction-as-a-perturbation.html"
+    },
+    "perturbation-theory": {
+      "kind": "concept",
+      "page": "concepts/attraction-as-a-perturbation.html",
+      "anchor": "the-second-correction-let-them-respond",
+      "title": "Perturbation theory of liquids",
+      "description": "Add attraction to a hard-sphere fluid in ordered corrections."
+    },
+    "molecules-that-are-chains": {
+      "kind": "concept",
+      "page": "concepts/molecules-that-are-chains.html"
+    },
+    "chain-free-energy": {
+      "kind": "concept",
+      "page": "concepts/molecules-that-are-chains.html",
+      "anchor": "the-price-of-a-bond-in-a-crowd",
+      "title": "Free energy of chain formation",
+      "description": "Find what it costs to connect beads inside a dense fluid."
+    },
+    "sticky-spots-and-association": {
+      "kind": "concept",
+      "page": "concepts/sticky-spots-and-association.html"
+    },
+    "association": {
+      "kind": "concept",
+      "page": "concepts/sticky-spots-and-association.html",
+      "anchor": "a-bond-is-a-two-state-unit",
+      "title": "Association through sticky spots",
+      "description": "Treat a hydrogen bond as a two-state equilibrium."
+    },
+    "assembling-saft": {
+      "kind": "concept",
+      "page": "concepts/assembling-saft.html"
+    },
+    "saft": {
+      "kind": "concept",
+      "page": "concepts/assembling-saft.html",
+      "anchor": "four-ideas-one-sum",
+      "title": "Statistical associating fluid theory",
+      "description": "Combine crowding, attraction, chains, and bonds in one free energy."
+    },
+    "looking-around-a-molecule": {
+      "kind": "experiment",
+      "page": "lab/liquid-state.html",
+      "anchor": "looking-around-a-molecule",
+      "title": "Looking around a molecule",
+      "description": "Move molecules at random and measure how neighbors arrange themselves.",
+      "theory": "pair-distribution",
+      "collection": "fluids"
+    },
+    "hard-spheres-under-pressure": {
+      "kind": "experiment",
+      "page": "lab/liquid-state.html",
+      "anchor": "hard-spheres-under-pressure",
+      "title": "Hard spheres under pressure",
+      "description": "Compare three estimates of the pressure caused by crowding.",
+      "theory": "carnahan-starling",
+      "collection": "fluids"
+    },
+    "attraction-on-a-skeleton": {
+      "kind": "experiment",
+      "page": "lab/liquid-state.html",
+      "anchor": "attraction-on-a-skeleton",
+      "title": "Attraction on a skeleton",
+      "description": "Add attraction to hard spheres one correction at a time.",
+      "theory": "perturbation-theory",
+      "collection": "fluids"
+    },
+    "build-a-molecule": {
+      "kind": "experiment",
+      "page": "lab/liquid-state.html",
+      "anchor": "build-a-molecule",
+      "title": "Build a molecule",
+      "description": "Join beads and add sticky spots, and see what they do to boiling.",
+      "theory": "chain-free-energy",
+      "collection": "fluids"
+    },
+    "test-a-molecular-equation-of-state": {
+      "kind": "experiment",
+      "page": "lab/liquid-state.html",
+      "anchor": "test-a-molecular-equation-of-state",
+      "title": "Test a molecular equation of state",
+      "description": "Compare PC-SAFT with reference data for five fluids.",
+      "theory": "saft",
+      "collection": "fluids"
     }
   },
   "browse": {
@@ -1643,6 +1768,55 @@
       "label": "Scaled boiling of simple fluids",
       "reverse": "Scaling principle",
       "description": "Simple fluids gain nearly the same entropy when they boil."
+    },
+    {
+      "from": "second-virial-coefficient",
+      "to": "pair-distribution",
+      "label": "Extend to dense fluids",
+      "reverse": "One pair alone",
+      "description": "In a dilute gas the pair distribution is the Boltzmann factor of one pair."
+    },
+    {
+      "from": "number-fluctuations",
+      "to": "structure-to-properties",
+      "label": "Fluctuations measure compressibility",
+      "reverse": "Statistical origin",
+      "description": "Number fluctuations connect structure with compressibility."
+    },
+    {
+      "from": "van-der-waals-equation",
+      "to": "carnahan-starling",
+      "label": "Correct the lost room",
+      "reverse": "Earlier estimate",
+      "description": "Shared forbidden regions leave more room than van der Waals assumed."
+    },
+    {
+      "from": "carnahan-starling",
+      "to": "perturbation-theory",
+      "label": "Add attraction",
+      "reverse": "Reference fluid",
+      "description": "Hard spheres provide the structure on which attraction acts."
+    },
+    {
+      "from": "pair-distribution",
+      "to": "chain-free-energy",
+      "label": "Work to bring beads together",
+      "reverse": "Structural origin",
+      "description": "The contact value of the pair distribution gives the price of a bond."
+    },
+    {
+      "from": "chain-free-energy",
+      "to": "association",
+      "label": "Bonds that can break",
+      "reverse": "Permanent limit",
+      "description": "Permanent chains are the limit of infinitely strong bonds."
+    },
+    {
+      "from": "association",
+      "to": "saft",
+      "label": "One term of the sum",
+      "reverse": "Complete model",
+      "description": "Bonding completes the free energy of a real molecule."
     }
   ],
   "associations": {
@@ -1819,6 +1993,21 @@
     ],
     "vapor-pressure": [
       "vapor-pressure-from-an-equation-of-state"
+    ],
+    "pair-distribution": [
+      "looking-around-a-molecule"
+    ],
+    "carnahan-starling": [
+      "hard-spheres-under-pressure"
+    ],
+    "perturbation-theory": [
+      "attraction-on-a-skeleton"
+    ],
+    "chain-free-energy": [
+      "build-a-molecule"
+    ],
+    "saft": [
+      "test-a-molecular-equation-of-state"
     ]
   }
 }
