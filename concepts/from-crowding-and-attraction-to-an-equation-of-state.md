@@ -1,6 +1,29 @@
 <!-- From crowding and attraction to an equation of state | Replace many neighbors by an average, derive the van der Waals equation, and find the temperature below which a uniform fluid gives up. -->
 **Play first.** Squeeze a gas and it pushes back. Could there be a fluid that pushes back *less* the more you squeeze it? Look for one [with two sliders](../lab/real-fluids.html#room-and-attraction). Remember where you found it.
 
+## In plain words
+
+You stand in a full bus. You no longer notice single passengers. You notice two things: how little room you have, and how strongly the crowd as a whole pushes or pulls you.
+
+Do the same for a dense fluid. Use one number for the room that is lost, $b$, and one for the pull of the crowd, $a$. Then
+
+$$
+\text{pressure}=\text{push in the room that is left}-\text{pull of the crowd}.
+$$
+
+Try it with argon, one mole squeezed into $100\ \mathrm{cm^3}$ and then into $80\ \mathrm{cm^3}$. The numbers are in bar, rounded, from the equation that we derive below.
+
+| Temperature | Volume ($\mathrm{cm^3}$) | Push | Pull | Pressure |
+|---:|---:|---:|---:|---:|
+| 300 K | 100 | 367 | 136 | 231 |
+| 300 K | 80 | 520 | 213 | 307 |
+| 140 K | 100 | 171 | 136 | 35 |
+| 140 K | 80 | 242 | 213 | 30 |
+
+At 300 K everything is as you expect. You squeeze, and the fluid pushes back harder. At 140 K something absurd happens. **You squeeze, and the pressure goes down.** The pull has grown faster than the push. Such a fluid would help you to crush it. It would collapse by itself.
+
+Real argon does collapse. We call it condensation, and we have found it with two numbers and a subtraction.
+
 ## Too many neighbors to count
 
 In a dilute gas we could follow one pair at a time. In a dense fluid every molecule is surrounded, and its neighbors come and go constantly. Here the crowd becomes an advantage. With many neighbors, the push and pull that a molecule feels is nearly the same from moment to moment. Part I used the same idea when large numbers made averages predictable.
@@ -155,9 +178,11 @@ You already know the answer from boiling water. Working out exactly when it happ
 
 **You see:** the van der Waals equation predicts a liquid, a vapor, and a critical point.
 
-**A rival:** if it describes all this, its picture of the molecules must be right.
+**Your explanation:** its picture of the molecules must be right.
 
-Fit $a$ and $b$ to the critical point of argon, and then ask for $\mathcal Z_c$. The equation says $0.375$, and argon says $0.29$. Next, ask for the density of the liquid, which is also poor. The picture has the right *ideas*, crowding and attraction. The formula $V-Nb$ for crowding is wrong for a dense fluid, and [hard spheres](hard-spheres-the-skeleton-of-liquids.html) show it directly.
+**A rival:** any equation with a push that weakens and a pull that stays would give the same three things.
+
+**What would decide?** Look at numbers that were not used. Fit $a$ and $b$ to the critical point of argon, and then ask for $\mathcal Z_c$. The equation says $0.375$, and argon says $0.29$. Next, ask for the density of the liquid, which is also poor. The picture has the right *ideas*, crowding and attraction. The formula $V-Nb$ for crowding is wrong for a dense fluid, and [hard spheres](hard-spheres-the-skeleton-of-liquids.html) show it directly.
 
 ## Test your intuition
 

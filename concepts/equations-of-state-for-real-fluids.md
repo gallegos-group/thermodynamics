@@ -1,6 +1,19 @@
 <!-- Equations of state for real fluids | Repair the van der Waals equation where its physics is weakest, then choose and judge an equation for a real design. -->
 **Play first.** You buy two gas cylinders of the same size at $100\,\mathrm{bar}$ and $300\,\mathrm K$. One holds nitrogen and the other methane. Which one contains more molecules? Guess first, then [compare the gases](../lab/real-fluids.html#compressibility-of-real-gases).
 
+## In plain words
+
+A good suit is made for one person. That takes many measurements. Most of us buy one from the rack and tell the seller two or three numbers. It fits well enough at the shoulders, and less well elsewhere.
+
+Equations of state come in the same two kinds. A *reference equation* is made for one substance, from thousands of measurements. A *cubic equation*, such as Peng–Robinson, comes from the rack. It asks for three numbers: the critical temperature, the critical pressure, and one number for the shape of the molecule. With these it serves nearly every gas in a chemical plant.
+
+You can do much with the first number alone. Divide the temperature by the critical temperature.
+
+- Nitrogen at 300 K: $300/126=2.4$. For nitrogen, room temperature is hot. Attraction hardly counts.
+- Methane at 300 K: $300/191=1.6$. This is only warm. Attraction is still at work, so methane packs more tightly.
+
+So at the same pressure, the methane cylinder should hold more molecules. The accurate values at 100 bar are $\mathcal Z=1.01$ for nitrogen and $0.86$ for methane. The methane cylinder holds 17% more. One division has told you the direction, before any equation was solved.
+
 ## Right shape, wrong numbers
 
 The van der Waals equation explains why a gas can be softer or harder than ideal, why there is a critical point, and why simple fluids resemble each other. It is not accurate enough to design a tank. An engineer needs better numbers without losing the picture that makes them trustworthy.
@@ -132,9 +145,11 @@ An equation of state gives more than volume. It contains the energy, the entropy
 
 **You see:** Peng–Robinson gives good vapor pressures for hydrocarbons.
 
-**A rival to "it is a good theory":** the function $\alpha(T)$ was fitted to vapor pressures, so it had to.
+**Your explanation:** it is a good theory of molecules.
 
-Check something that was not fitted. The density of the liquid, the heat capacity, and the speed of sound were not used. They are noticeably worse. This does not make the equation useless. It tells you which questions to ask it.
+**A rival:** the function $\alpha(T)$ was fitted to vapor pressures, so it had to work.
+
+**What would decide?** Check something that was not fitted. The density of the liquid, the heat capacity, and the speed of sound were not used. They are noticeably worse. This does not make the equation useless. It tells you which questions to ask it.
 
 ## Test your intuition
 

@@ -1,6 +1,19 @@
 <!-- When molecules feel each other | Deduce the shape of molecular forces from familiar facts, estimate their size, and see how they enter the partition function. -->
 **Play first.** Two argon atoms drift about in a warm box. At what distance from each other will you find them most often: touching, a little apart, or anywhere at all? Make a guess, then [heat and cool the pair](../lab/real-fluids.html#two-molecules-at-a-distance). Which part of the curve does heat erase, and which part survives?
 
+## In plain words
+
+Watch people in a large square. When they are few, nobody cares about anybody. When two friends come near each other, they stop for a moment and talk. And no matter how good friends they are, two people cannot stand on the same spot.
+
+Molecules behave like this. **Far away, they ignore each other. Close by, they linger. Too close, they push.**
+
+How strong is the friendship? For two argon atoms it is worth about 120 K, in the units of temperature that we have used all along. Compare it with the restlessness of the atoms.
+
+- At room temperature, 298 K, the best distance is favored by a factor of $e^{120/298}=1.5$. The friends nod and walk on.
+- At 87 K, the factor is $e^{120/87}=4$. And each atom can have a dozen such friends at once. Now it is worth staying. Argon becomes a liquid at this temperature.
+
+You have just explained why argon condenses, and roughly where. The rest of the article finds the numbers and puts them into the partition function.
+
 ## What must be wrong with the ideal gas?
 
 Take the ideal gas seriously and follow it to its limits. Its molecules ignore each other, so nothing stops you from squeezing it into a thimble. Nothing makes it condense when you cool it. A world of ideal gases would have no water, no gasoline, and no solids.
@@ -86,7 +99,7 @@ Read the right side as a game. Throw $N$ molecules into the box at random and gi
 
 Try the smallest case. Two hard spheres are thrown into a box whose volume is $100$ times the region one sphere denies the other. One throw in a hundred overlaps and scores zero, and the rest score one. The average is $0.99$. Now add an attraction that gives a score of $1.5$ in a neighboring region five times as large as the core region. The average becomes $1+0.05\times0.5-0.01=1.015$. Attraction has won, although each pair in the well gains only a little.
 
- The whole theory of real gases and liquids is contained in that average.
+The whole theory of real gases and liquids is contained in that average.
 
 Pressure is $k_BT\,\partial\ln Z/\partial V$, so it depends on how the score changes with volume.
 
@@ -121,9 +134,11 @@ The average score is easy to state and hard to calculate for $10^{23}$ molecules
 
 **You see:** a gas has a lower pressure than the ideal gas.
 
+**Your explanation:** all molecules attract each other a little.
+
 **A rival:** some molecules stick together in pairs. There are fewer particles, and each still behaves ideally.
 
-This story gives the right sign too, and even the right first correction. At low density you cannot separate "attract each other" from "form a few pairs". For argon the two are nearly two names for one thing. For acetic acid they are not, since its pairs are held by strong bonds. Look at the temperature. Pairs with a strong bond disappear over a narrow range, in the way that a [reaction](when-molecules-react.html) does.
+**What would decide?** This is a hard one. The rival's story gives the right sign too, and even the right first correction. At low density you cannot separate "attract each other" from "form a few pairs". For argon the two are nearly two names for one thing. For acetic acid they are not, since its pairs are held by strong bonds. Look at the temperature. Pairs with a strong bond disappear over a narrow range, in the way that a [reaction](when-molecules-react.html) does.
 
 ## Test your intuition
 
