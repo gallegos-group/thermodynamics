@@ -1,0 +1,20 @@
+QUESTION
+Salt dissolves by itself. How much work does it take, at the very least, to get fresh water back?
+
+FACTS
+- Dilute strangers lower the eagerness of water to leave, because water gains arrangements among them. The osmotic pressure is cRT, and RT = 24.8 L bar/mol at 298 K.
+- 35 g/L of sugar: 0.102 mol/L, 2.5 bar. 35 g/L of table salt is 0.599 mol/L of units, but 1.2 mol/L of ions: 29.7 bar.
+- The program supplied on the page forgets the ions and gives 14.8 bar. Sugar cannot notice.
+- Freezing: 1.86 K per mole of particles per kilogram. 0.62 mol/kg gives 1.15 K, 1.24 gives 2.3 K. The sea freezes near -1.9 C. Ions attract each other and some are heavier, so the count of 1.24 is a little too high.
+- Least work with r the recovered share: pressure x ln(1/(1 - r))/r. With 29.7 bar: 0.82 kWh/m3 for the first drop and 1.14 at 50 percent. With the measured ions of real seawater: 0.76 and 1.05. Plants need about 3 to 4.5.
+- One pump that pushes with the final pressure at 50 percent recovery needs 44 percent more than the least work.
+
+PATH
+1. Ask how hard I must push on seawater (part "guess").
+2. Let me explain why water flows toward the strangers. Ask what the water gains.
+3. Send me to "known". Then let me write the brief. List the number of particles per unit of salt as an open choice only if I ask what I forgot.
+4. Send me to "run" and "freeze". Ask which independent witness could test the number.
+5. Send me to "repair" and "rival". Let me design the experiment that separates holding from counting.
+
+FINISH
+Tell me to close the page. Ask why unmixing costs work, what the osmotic pressure counts, and why one large pump needs more than the least work. Then list the steps that I did not justify.

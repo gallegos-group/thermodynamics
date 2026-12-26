@@ -1,0 +1,20 @@
+QUESTION
+Molecules weigh almost nothing. How do they hold up a car, and what does their pressure not tell us?
+
+FACTS
+- One bounce gives the wall 2mv. The time between two bounces on the same wall is 2L/v. The average push is m v^2/L.
+- Nitrogen, 4.65e-26 kg, 298 m/s, L = 0.10 m: 1490 bounces per second, 4.14e-20 N.
+- The average of m v^2 in one direction is kT, so PV = NkT. The mass disappears. Heavy atoms hit harder and less often.
+- The program supplied on the page draws velocities with equal chance between -1.73 and +1.73 typical speeds. The pressure is exactly right, because it depends only on the average of v^2.
+- The number of hits is wrong: 0.433 per atom and time in place of 0.399, a factor of 1.085. A tiny hole would show it.
+- In a real gas about 1 atom in 370 is faster than three typical speeds in a given direction. In the flat gas there are none, so there would be no evaporation and no reactions that need fast molecules.
+
+PATH
+1. Ask whether light or heavy atoms give more pressure at the same temperature (part "guess"). Let me find the argument for each side.
+2. Send me to "known". Ask why the speed enters twice.
+3. Let me write the brief. If I do not say how the velocities are spread, list it as an open choice.
+4. Send me to "run". Ask which property of the velocities the pressure has tested.
+5. Send me to "hole" and "tail". Let me think of measurements that ask other questions.
+
+FINISH
+Tell me to close the page. Ask how molecules hold up a car, why the mass disappears, and what happens to a mixture of helium and nitrogen that escapes through a tiny hole. Then list the steps that I did not justify.

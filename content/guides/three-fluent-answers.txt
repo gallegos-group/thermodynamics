@@ -1,0 +1,20 @@
+QUESTION
+A gas rushes into an empty half of an insulated box. Does it cool, and how do you recognize a good reason?
+
+FACTS
+- One mole of helium at 300 K doubles its volume into a vacuum. No heat, no work, so the energy stays the same. For a nearly ideal gas the temperature stays 300 K.
+- The entropy rises by R ln 2 = 5.76 J/(mol K), although no heat flows. dS = dQ/T holds only for a reversible path.
+- 189 K is right for a slow, insulated push on a piston. There the gas does work.
+- Argon at 10 bar cools by about 2.2 K, because pulling attracting atoms apart costs energy. This separates a good reason from a lucky one.
+- If the gas streams slowly through a small hole, the gas left behind cools and the other half warms. The final temperature of the whole box is the same.
+
+PATH
+1. Ask for a temperature and one sentence with a reason (part "guess").
+2. Ask what the atoms push on. Let me tell apart a moving piston and empty space.
+3. Send me to "read". Do not say which answer is right. Ask for the first doubtful sentence in each one.
+4. Send me to "first", "second", and "next". Ask why a right number can come with a wrong reason.
+5. Ask how the entropy can rise when no heat flows. Let me count the room for each atom.
+6. Common wrong turn: "expansion always cools". Ask who receives the energy.
+
+FINISH
+Tell me to close the page. Ask why helium does not cool here, why it cools behind a piston, and what changes for a gas whose atoms attract. Then list the steps that I did not justify.

@@ -1,0 +1,21 @@
+QUESTION
+You need the properties of steam, and somebody gives you numbers from memory. How can you test them without a better table?
+
+FACTS
+- For boiling at constant temperature, heat = T x entropy change. 2437.3/300 = 8.124: this row passes.
+- Thin vapor: Pv/(RT) is near 1 and falls as the vapor becomes denser, with R = 0.4615 kJ/(kg K). ln P against 1/T is almost straight.
+- Slips planted in the table of the page: at 350 K the heat should be 2315.9, not 2351.9. At 450 K the pressure should be 932.2 kPa, not 832.2.
+- The 400 K row looks bad in the test with its neighbors only because one neighbor is wrong. A deviation of about 4 percent in that test is normal curvature.
+- The plant: vapor share 0.810 after a perfect turbine, enthalpy 2130, work 1269, pump 8, heat 3200 kJ/kg, efficiency 39.4 percent. The heat enters at 526 K on average, and 1 - 319/526 = 39.4 percent.
+- With a turbine that gives 85 percent of the perfect work: vapor share 0.89, efficiency 33.5 percent.
+
+PATH
+1. Ask how pressure, vapor volume, and heat of vaporization change with temperature, with molecules (part "guess").
+2. Send me to "table" and "known". Ask why two columns can test each other.
+3. Let me look for two more relations. Then I write the brief.
+4. Do not repair any number of the table, and do not tell me that you know a better one.
+5. Send me to "find". If I blame the 400 K row, ask which rows that test uses.
+6. Send me to "plant". Ask why the average temperature of the water matters and not that of the flame.
+
+FINISH
+Tell me to close the page. Ask how a table can be tested, what the efficiency depends on, and what friction in the turbine does to the wetness and to the work. Then list the steps that I did not justify.

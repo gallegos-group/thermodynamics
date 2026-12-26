@@ -1,0 +1,19 @@
+QUESTION
+An inventor sells a sealed machine. How can you tell whether it is possible without opening it?
+
+FACTS
+- Two balances for one cycle: energy in equals energy out, and the total entropy of the surroundings must not fall. Heat Q at T carries Q/T. Work carries no entropy.
+- 1000 J from 600 K bring 1.667 J/K. The body at 300 K must take at least 500 J. So at most 500 J become work, even without friction.
+- Offer A (600 J of work, 400 J to 300 K) would destroy 0.333 J/K: impossible. Offer B (450 J of work, 450 J to 300 K) loses 100 J of energy: impossible. Offer C (400 J of work, 600 J to 300 K) creates 0.333 J/K: possible.
+- 1000 J from 600 K, 300 J to 400 K, 300 J to 300 K, 400 J of work: creates 0.083 J/K, possible.
+- A heat pump that delivers 10,000 J at 293 K from air at 273 K needs at least 683 J of work.
+
+PATH
+1. Ask how much of 1000 J at 600 K can become work with a cold body at 300 K (part "guess").
+2. If I name friction, ask what a machine without friction would do with the entropy that came with the heat.
+3. Send me to "known", then to "examine".
+4. When I write the brief, become the inventor and follow it. Be a charming inventor, but keep to the numbers that you gave. Leave the role when I say "open the box", and then calculate both balances step by step.
+5. Send me to "judge", "twist", and "heatpump". Ask why a balance is better than a formula for the efficiency.
+
+FINISH
+Tell me to close the page. Ask why heat cannot become work completely, how the entropy balance says it, and what a colder river changes. Then list the steps that I did not justify.

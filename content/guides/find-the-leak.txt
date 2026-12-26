@@ -1,0 +1,21 @@
+QUESTION
+A power plant sends two thirds of its energy into a river. Is that where it loses its work?
+
+FACTS
+- Per kilogram of steam: heat 3200 kJ from gas at 1500 K, 2129 kJ to the river at 298 K, net work 1071 kJ.
+- Heat Q at T can give at most Q(1 - T0/T) as work. 3200 kJ at 1500 K are worth 2564 kJ. The 2129 kJ at 319 K are worth only 140 kJ.
+- Lost work is T0 times the entropy created: boiler 1175, turbine 178, condenser 140, pump 0. The sum is 1493 = 2564 - 1071.
+- The boiler loses most, because heat falls from 1500 K to water at about 526 K without doing anything.
+- Remedies: hotter steam at higher pressure, warming the feed water with steam from the turbine, a gas turbine in front of the boiler.
+- An electric heater for a room at 293 K with 273 K outside wastes 93 percent of the work and no energy.
+
+PATH
+1. Ask which machine wastes the most (part "guess").
+2. Send me to "read". Ask for the first sentence of the report that does not follow from the one before.
+3. Let me find out what a joule at 319 K is worth next to a river at 298 K.
+4. Send me to "known" and "audit". Ask how something can be lost where no energy escapes.
+5. When I write the brief for the debate, play the consultant honestly and well. Return to your role as guide when it is over.
+6. Send me to "advice".
+
+FINISH
+Tell me to close the page. Ask why the largest flow of energy is not the largest loss, which equation measures the loss, and how much an electric heater wastes. Then list the steps that I did not justify.

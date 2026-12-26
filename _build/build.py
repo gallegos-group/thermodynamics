@@ -15,6 +15,7 @@ from book import Book
 from knowledge import Knowledge, search_form, search_results
 from history import History
 from learning import catalog, learning_body, read_learning, register_learning
+from tour import PATHWAY, Tour
 
 BUILD = Path(__file__).resolve().parent
 ROOT = BUILD.parent
@@ -177,6 +178,7 @@ def render(page, body, is_article, layout, book):
 
 
 def make_bodies(pages, lectures, articles, knowledge, history, learning, book):
+    tour = Tour(ROOT / "content", knowledge.pathways[PATHWAY])
     values = knowledge.entries()
     values["book"] = book.contents(lambda key: knowledge.pathways[key]["title"])
     values["laboratory"] = book.laboratory(knowledge)
@@ -190,7 +192,7 @@ def make_bodies(pages, lectures, articles, knowledge, history, learning, book):
     for page in pages:
         body = page.body
         if page.url in learning:
-            body = book.came_from(page) + learning_body(learning[page.url], MARKDOWN, knowledge)
+            body = book.came_from(page) + learning_body(learning[page.url], MARKDOWN, knowledge, tour)
         elif page.url in articles:
             backlink = ('<a href="index.html">← People of Thermodynamics</a>' if page.section == "people" else
                         '<a href="index.html">← Lecture Library</a>' if page in lectures else
