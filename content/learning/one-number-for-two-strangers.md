@@ -99,7 +99,7 @@ Move $k_{12}$ until the pressures at $273.15\,\mathrm K$ fit best. What does its
 
 About $0.13$ is best, with an error of $1.3\%$. A value of $0.12$ is nearly as good. It means that the unlike pair attracts about $13\%$ less than the geometric mean says. That agrees with the picture of the lost lock.
 
-The vapor compositions were *not* used in the fit. They improve from an error of $0.10$ to about $0.005$. This is a first independent sign that the repair is more than a trick.
+The vapor compositions were *not* used in the fit. Their mean error drops from $0.055$ to $0.005$. This is a first independent sign that the repair is more than a trick.
 
 ## [test] The real test
 

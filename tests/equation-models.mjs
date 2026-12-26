@@ -62,13 +62,13 @@ export function runEquationChecks() {
     for (const [t, x, pressure, vapor] of rows) {
       if (temperature && t !== temperature) continue;
       const state = bubble(m, t, x);
-      if (state) { p.push(100 * (state.pressure / pressure - 1)); if (vapor !== null) y.push(state.y - vapor); }
+      if (state) { p.push(100 * (state.pressure / pressure - 1)); y.push(state.y - vapor); }
     }
     return [mean(p), mean(y)];
   };
-  for (const [system, equation, k, t, p, y, tp, ty] of [["co2-propane", "peng-robinson", 0, 273.15, 24.2, .1, .1, .002], ["co2-propane", "pc-saft", 0, 273.15, 31.6, .142, .1, .002], ["co2-propane", "peng-robinson", .13, 273.15, 1.3, .0055, .1, .001],
-    ["co2-propane", "peng-robinson", .13, 253.15, 1.9, .007, .1, .001], ["co2-propane", "peng-robinson", .13, 303.15, .8, .0066, .1, .001], ["co2-propane", "peng-robinson", .13, 323.15, .5, .0017, .1, .001],
-    ["r32-propane", "peng-robinson", 0, 278.1, 31, .089, .2, .001], ["r32-propane", "peng-robinson", .19, 278.1, 1.4, .022, .1, .001], ["ethanol-water", "peng-robinson", 0, 0, 64, .165, .5, .001],
+  for (const [system, equation, k, t, p, y, tp, ty] of [["co2-propane", "peng-robinson", 0, 273.15, 24.2, .055, .1, .001], ["co2-propane", "pc-saft", 0, 273.15, 31.6, .078, .1, .001], ["co2-propane", "peng-robinson", .13, 273.15, 1.3, .0046, .1, .0005],
+    ["co2-propane", "peng-robinson", .13, 253.15, 1.9, .0044, .1, .0005], ["co2-propane", "peng-robinson", .13, 303.15, .8, .0052, .1, .0005], ["co2-propane", "peng-robinson", .13, 323.15, .5, .0015, .1, .0005],
+    ["r32-propane", "peng-robinson", 0, 278.1, 31, .096, .2, .001], ["r32-propane", "peng-robinson", .19, 278.1, 1.4, .018, .1, .001], ["ethanol-water", "peng-robinson", 0, 0, 64, .165, .5, .001],
     ["ethanol-water", "peng-robinson", -.09, 0, 3.2, .03, .1, .001], ["ethanol-water", "pc-saft", 0, 0, 7.4, .045, .1, .001], ["ethanol-water", "pc-saft", -.02, 0, 2.8, .022, .1, .001]]) {
     const [pressure, vapor] = mixture(system, equation, k, t);
     check(pressure, p, tp, `${system} ${equation} pressure`); check(vapor, y, ty, `${system} ${equation} vapor`);
