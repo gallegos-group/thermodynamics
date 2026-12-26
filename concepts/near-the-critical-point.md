@@ -1,4 +1,6 @@
 <!-- Where averages fail | Heat a fluid to its critical point, watch it turn milky, and learn why very different substances behave alike. -->
+**Play first.** Look at a picture of filled and empty places. Can you tell how far away the camera was? [Compare a cold, a hot, and a critical fluid](../lab/beyond-averages.html#at-every-scale), and step back from each. One of them keeps its secret.
+
 ## What happens at the end of the boiling line?
 
 Seal a liquid with its vapor in a strong glass tube and warm it. The liquid expands, and the vapor becomes denser. The line between them grows faint. At one temperature it is gone. There was no boiling. Two phases have become one.

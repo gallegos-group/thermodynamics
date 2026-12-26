@@ -1,4 +1,6 @@
 <!-- Ions in solution | Follow an ion and its cloud of opposite charge, derive the Debye length, and find why salt changes everything. -->
+**Play first.** Put one positive ion in salt water. How far away can another ion still feel it? Now add more salt. Does the ion reach farther or less far? Choose, then [add salt](../lab/mixtures.html#ions-and-their-clouds).
+
 ## A force that does not stop
 
 Neutral molecules feel each other over a diameter or two. Ions are different. Their energy falls only as $1/r$. A single ion acts on many shells of others at once, and a virial expansion in pairs fails: its integral does not converge. How can a salt solution have ordinary properties at all?
@@ -57,6 +59,8 @@ An ion likes its cloud. The cloud acts like an opposite charge at the distance $
 $$
 \boxed{\ln\gamma_\pm=-|z_+z_-|\,\frac{\ell_B}{2\lambda_D}\propto-\sqrt I}.
 $$
+
+**Check it by hand** for $0.01\,\mathrm{mol/L}$ of table salt. The cloud is $3.0\,\mathrm{nm}$ thick. An opposite charge at that distance is worth $0.71/3.0=0.23\,k_BT$. Take half of it, $0.12$, because the cloud had to be built. Then $\gamma=e^{-0.12}=0.89$. Measurements give $0.90$. The ion is held back by about ten percent.
 
 This is the limiting law of Peter Debye and Erich Hückel (1923). The square root was the surprise. No expansion in powers of concentration can produce it. It is the mark of a long-range force, in which each ion interacts with a whole cloud instead of single partners.
 

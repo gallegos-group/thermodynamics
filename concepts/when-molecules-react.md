@@ -1,4 +1,6 @@
 <!-- When molecules react | Let atoms change partners, find where a reaction stops, and calculate an equilibrium constant from molecules alone. -->
+**Play first.** Nitrogen and hydrogen release heat when they form ammonia. So does the reaction run until everything has reacted? Choose a temperature, write down your guess for the yield, and [look](../lab/reactions.html#balance-of-a-reaction). Then find two ways to raise it.
+
 ## Why does a reaction stop halfway?
 
 Nitrogen and hydrogen form ammonia and release energy. If energy were everything, the reaction would run until one of them is gone. At $450\,^\circ\mathrm C$ and one atmosphere it stops after less than one percent. Something resists. What?
@@ -40,6 +42,8 @@ The first factor is entropy, and the second is energy. Look at three examples.
 - **Swapping identical partners.** In ${\rm H_2+D_2\rightleftharpoons2HD}$ the bonds are almost the same. At high temperature $K\to4$. The number has nothing to do with bond strength. HD is not symmetric, so it has more distinct orientations than H₂ and D₂.
 - **One molecule becomes two.** The products have far more room. At high temperature they always win, however strong the bond.
 - **Two become one.** Low temperature is needed.
+
+**Toss coins for the first one.** Let heads be H and tails be D. Pair the coins at random. A quarter of the pairs are two heads, a quarter two tails, and half are mixed. So $K=(\tfrac12)^2/(\tfrac14\times\tfrac14)=4$. You have calculated an equilibrium constant with coins. It works because no arrangement has an advantage in energy.
 
 For ammonia the energy at absolute zero is $-38.9\,\mathrm{kJ}$ per mole. Everything else follows from the masses, shapes, and vibrations of three molecules. Compare the result with the [JANAF tables](https://janaf.nist.gov/tables/H-083.txt), which rest on calorimetry and spectroscopy.
 

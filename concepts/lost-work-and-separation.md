@@ -1,4 +1,6 @@
 <!-- Lost work and the price of separation | Measure what every irreversible step throws away and find the least work that nature charges for unmixing. -->
+**Play first.** Carbon dioxide is three hundred times rarer in air than in the smoke of a power plant. Must it cost three hundred times more work to collect it? Write down your factor, then [compare the two](../lab/flow-and-cycles.html#price-of-separation).
+
 ## If energy is conserved, what do we pay for?
 
 A power plant sends more energy into the river than into the grid. The river gains a huge amount of energy, and nobody wants to buy it. Energy is conserved, so it cannot be what we consume. What do we consume?

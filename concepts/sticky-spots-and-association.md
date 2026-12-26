@@ -1,4 +1,6 @@
 <!-- Sticky spots and association | Treat a hydrogen bond as a two-state unit, find how many are formed, and explain why alcohols boil so late. -->
+**Play first.** Take a round molecule that boils early. You may tie it to a second one, or glue two sticky spots on it. Which change raises the boiling point more? [Try both](../lab/liquid-state.html#build-a-molecule). Then weaken the glue until it no longer matters.
+
 ## Two molecules with nearly the same mass
 
 Propane has a molar mass of $44\,\mathrm{g/mol}$ and boils at $231\,\mathrm K$. Ethanol has $46\,\mathrm{g/mol}$ and boils at $351\,\mathrm K$. Both have a chain of similar size. Ethanol carries an OH group, and its hydrogen can bond to the oxygen of a neighbor.
@@ -24,6 +26,14 @@ $$
 \boxed{X=\frac{2}{1+\sqrt{1+4\rho\Delta}}}.
 $$
 
+**Solve one by hand.** Let $\rho\Delta=3$. If every partner were free, the bonded state would be three times as likely as the free one, and $75$ percent of the spots would be bonded. But partners can be taken too. So search for the balance $(1-X)/X=3X$:
+
+- Try $X=0.5$. The left side is $1.0$ and the right side $1.5$. There are too many free spots.
+- Try $X=0.4$. Now the left side is $1.5$ and the right side $1.2$. There are too few.
+- Try $X=0.43$. We get $1.33$ and $1.29$. That is close enough.
+
+About $43$ percent of the spots stay free. The formula gives $0.434$. Everybody looks for a partner, and that makes partners scarce.
+
 This equation has the form of a chemical equilibrium for the reaction free + free ⇌ bond, and $\Delta$ is its equilibrium constant. We will meet it again when molecules react.
 
 ## The free energy of bonding
@@ -35,6 +45,8 @@ $$
 $$
 
 When $X=1$ no bonds exist and the term is zero. When $X$ is small the term is close to $\ln X$, which is large and negative. The first part, $\ln X$, says that the free spot is one of many possible states. The remaining part corrects for counting each bond from both of its ends.
+
+In our example with $X=0.43$ each spot lowers the free energy by $0.55\,k_BT$. The logarithm alone would give $0.84$, because it counts every bond twice.
 
 <details class="scientific-extension">
 <summary>Mathematics: where the bonding free energy comes from</summary>

@@ -1,4 +1,6 @@
 <!-- Choosing what to hold fixed | Match the free energy to the experiment, and use one mixed derivative to replace a hard measurement with an easy one. -->
+**Play first.** Lay a ruler against a curve and note where it crosses the axis. Do this for every slope. Could a friend redraw the curve from your notes alone? [Move the tangent](../lab/mixtures.html#trading-volume-for-pressure) and think about it. The answer is the whole idea of this article.
+
 ## Which free energy should an engineer use?
 
 Our molecular theories hand us the Helmholtz free energy $A(T,V,N)$. It has its minimum at equilibrium when temperature and volume are fixed. But few processes run at fixed volume. A flask is open to the atmosphere. A distillation column runs at a set pressure. You control $T$ and $P$, and the volume adjusts itself.
@@ -10,6 +12,19 @@ $$
 $$
 
 This is the **Gibbs energy**. At fixed $T$, $P$, and amounts it can only fall, and it has its minimum at equilibrium. The term $PV$ is the price of making room in a world that pushes back. For the same reason heat supplied at constant pressure equals the change of the enthalpy $H=U+PV$. Part of the heat pays for making room.
+
+### Let a piston decide
+
+Take one mole of ideal gas under a piston. The outside pressure is fixed at $0.25\,RT$ per liter. The gas may choose its volume. Its Helmholtz energy falls as it spreads out, $A/RT=-\ln v$ plus a constant. Making room costs $Pv/RT=0.25\,v$.
+
+| Volume $v$ (L) | $A/RT$ | Price of the room | Sum, $G/RT$ |
+|---:|---:|---:|---:|
+| $1$ | $0$ | $0.25$ | $0.25$ |
+| $2$ | $-0.69$ | $0.50$ | $-0.19$ |
+| $4$ | $-1.39$ | $1.00$ | $-0.39$ |
+| $8$ | $-2.08$ | $2.00$ | $-0.08$ |
+
+Left to itself, $A$ would fall forever, and the gas would expand forever. The price stops it. The sum is lowest at $4$ liters. Check it with the ideal-gas law: $P=RT/v=0.25\,RT$ per liter. **The gas law is the place where the bargain ends.**
 
 ## The same information in a new variable
 
@@ -39,6 +54,8 @@ Think of $G$ as a landscape over $T$ and $P$. The slope toward higher $T$ is $-S
 $$
 \boxed{\left(\frac{\partial S}{\partial P}\right)_T=-\left(\frac{\partial V}{\partial T}\right)_P}.
 $$
+
+**Check it on four numbers.** Stand on a square patch of a hill. The heights at the corners are $10$ in the southwest, $7$ in the southeast, $14$ in the northwest, and $12$ in the northeast. Walking east changes the height by $-3$ along the south side and by $-2$ along the north side. So the eastward slope grew by $1$ when we moved north. Walking north changes the height by $+4$ on the west side and by $+5$ on the east side. The northward slope also grew by $1$. Try other numbers. It always works, because both ways add and subtract the same four heights.
 
 This is a **Maxwell relation**. The left side needs a calorimeter under high pressure. The right side needs a thermometer and a ruler.
 

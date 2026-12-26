@@ -1,4 +1,6 @@
 <!-- Pairs of molecules and the first correction | Predict whether a gas pushes harder or softer than ideal by letting crowding compete with lingering in one pair of molecules. -->
+**Play first.** Molecules take up room, and they also linger near each other. One effect makes a gas push harder, the other softer. Bet on the winner for argon at room temperature. Then [move the temperature](../lab/real-fluids.html#crowding-against-lingering) and find the point where neither wins.
+
 ## Harder or softer than ideal?
 
 Fill a tank with argon at room temperature and raise the pressure a little. Will the gas push on the walls slightly harder than an ideal gas or slightly softer? Try to decide before reading on.

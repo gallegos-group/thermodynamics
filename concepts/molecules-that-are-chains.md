@@ -1,4 +1,6 @@
 <!-- Molecules that are chains | Join spheres into chains and find what a permanent bond costs, what it saves, and why long molecules hardly evaporate. -->
+**Play first.** You have eight sticky balls. Leave them loose, or tie them into one string. Which fluid needs more heat to boil? [Build the string bead by bead](../lab/liquid-state.html#build-a-molecule) and watch the critical temperature.
+
 ## Beads on a string
 
 Methane is a round blob. Propane is not. Hexane is a short, flexible worm. How should a theory of round molecules treat them?
@@ -29,6 +31,8 @@ In a crowd $g(\sigma)>1$ and the work is negative. The crowd helps to push the b
 $$
 \boxed{\frac{A_{\rm chain}}{Nk_BT}=-(m-1)\ln g(\sigma)}.
 $$
+
+**Put a number on it.** In a liquid the beads fill about $40$ percent of the space. For [hard spheres](hard-spheres-the-skeleton-of-liquids.html#an-equation-from-a-pattern) the contact value is $g(\sigma)=(1-\eta/2)/(1-\eta)^3$, here $0.8/0.216=3.7$. A partner is found at contact $3.7$ times as often as in an empty box. The crowd has already done part of the work, and $\ln3.7=1.3$. Each bond costs $1.3\,k_BT$ less than it would in a thin gas. A chain of four beads has three bonds and saves $3.9\,k_BT$. In a gas that fills only $10$ percent, $g(\sigma)=1.3$ and a bond saves only $0.26\,k_BT$.
 
 Michael Wertheim obtained this result in the 1980s from a careful theory of bonding, as the limit in which bonds never break. It uses only the contact value of the unbonded fluid, which we already have. It is approximate because it treats each bond as if it did not know about the others.
 
@@ -80,6 +84,18 @@ Between its bonds a chain can fold in many ways. Stretch it, and few ways are le
 - **Stiffness and branches.** All chains with $m$ beads look the same to this theory. Real chains differ. Isobutane boils $11\,\mathrm K$ below butane.
 - **Overlapping beads.** Neighboring carbon atoms are closer together than one diameter. The number $m$ must therefore not be read as the number of carbon atoms. Propane behaves like a chain of about two beads.
 - **Long dilute chains.** Beads of the same chain meet each other even in a very dilute solution. The theory misses this.
+
+## Right for the wrong reason?
+
+**You see:** the critical temperature rises from methane to propane to hexane, as the chain model predicts.
+
+**Your explanation:** a longer chain has more beads that hold on to their neighbors.
+
+**A rival:** longer molecules are heavier, and heavy molecules are harder to lift out of a liquid.
+
+**What would decide?** Find a molecule that is heavy but not long. Sulfur hexafluoride has a molar mass of $146\,\mathrm{g/mol}$ and hexane only $86$. If mass decided, sulfur hexafluoride would have the higher critical temperature. It has $319\,\mathrm K$, and hexane has $508$. The rival fails. You could have known this from the theory: mass appears only in the kinetic part of the partition function, which is the same in the liquid and in the vapor.
+
+Now test your own explanation as hard. Pentane and neopentane contain the same atoms, but neopentane is nearly round. Its critical temperature is $434\,\mathrm K$ instead of $470$. So the number of atoms is not enough either. What counts is how much of each molecule its neighbors can touch.
 
 ## Test your intuition
 

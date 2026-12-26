@@ -1,4 +1,6 @@
 <!-- Liquids on a lattice | Seat molecules on a grid, count neighbors, and explain oil and water, polymers, and why like dissolves like. -->
+**Play first.** Two liquids barely dislike each other, and they still mix. Now join the molecules of one liquid into long chains, without changing the dislike. Will they still mix? Decide, then [make the chains longer](../lab/mixtures.html#mixing-on-a-lattice).
+
 ## Who prefers whom?
 
 Oil and water separate. Ethanol and water mix completely. Two different plastics almost never mix. The mixing entropy favors mixing in every case, so energy must decide.
@@ -14,6 +16,16 @@ $$
 $$
 
 Notice that the strength of attraction does not matter by itself. What matters is whether unlike neighbors are worse than the average of like ones. For ordinary attractions between round molecules $\varepsilon_{12}$ is close to the geometric mean $-\sqrt{\varepsilon_{11}\varepsilon_{22}}$. The geometric mean is never larger than the arithmetic mean, so unlike contacts are usually a little worse. The cost is smallest when the two substances attract equally. **Like dissolves like, because equals lose nothing by mixing.**
+
+### Four seats by hand
+
+Seat two red and two blue molecules on a square of four seats. There are six ways. In four of them the colors sit side by side, with two red–blue contacts. In the other two they sit on the diagonals, with four red–blue contacts.
+
+If nobody cares, all six ways are equally likely, and the colors sit side by side in $4$ of $6$ cases, or $67$ percent. Now let each red–blue contact cost $1\,k_BT$. The weights become $4e^{-2}=0.54$ and $2e^{-4}=0.04$. Side by side now takes $94$ percent.
+
+So a small dislike sorts the molecules, even among four. It also shows a weak spot. The next step pretends that the molecules do *not* sort themselves. We will use it, because it is simple, and repair it in the next article.
+
+### The random mixture
 
 Assume that the seats are filled at random. A molecule of species 1 has on average $zx_2$ neighbors of species 2. With
 

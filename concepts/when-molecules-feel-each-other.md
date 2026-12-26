@@ -1,4 +1,6 @@
 <!-- When molecules feel each other | Deduce the shape of molecular forces from familiar facts, estimate their size, and see how they enter the partition function. -->
+**Play first.** Two argon atoms drift about in a warm box. At what distance from each other will you find them most often: touching, a little apart, or anywhere at all? Make a guess, then [heat and cool the pair](../lab/real-fluids.html#two-molecules-at-a-distance). Which part of the curve does heat erase, and which part survives?
+
 ## What must be wrong with the ideal gas?
 
 Take the ideal gas seriously and follow it to its limits. Its molecules ignore each other, so nothing stops you from squeezing it into a thimble. Nothing makes it condense when you cool it. A world of ideal gases would have no water, no gasoline, and no solids.

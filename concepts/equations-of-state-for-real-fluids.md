@@ -1,4 +1,6 @@
 <!-- Equations of state for real fluids | Repair the van der Waals equation where its physics is weakest, then choose and judge an equation for a real design. -->
+**Play first.** You buy two gas cylinders of the same size at $100\,\mathrm{bar}$ and $300\,\mathrm K$. One holds nitrogen and the other methane. Which one contains more molecules? Guess first, then [compare the gases](../lab/real-fluids.html#compressibility-of-real-gases).
+
 ## Right shape, wrong numbers
 
 The van der Waals equation explains why a gas can be softer or harder than ideal, why there is a critical point, and why simple fluids resemble each other. It is not accurate enough to design a tank. An engineer needs better numbers without losing the picture that makes them trustworthy.

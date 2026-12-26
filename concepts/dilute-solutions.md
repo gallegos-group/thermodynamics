@@ -1,4 +1,6 @@
 <!-- Dilute solutions | Explain fizzy drinks, salted roads, kidneys, and desalination with one logarithm. -->
+**Play first.** One glass of water holds sugar, another the same number of moles of table salt. Which one freezes at the lower temperature? Would a different sugar change anything? [Try it](../lab/mixtures.html#strangers-in-a-crowd) before you read why.
+
 ## A few strangers in a crowd
 
 A liter of seawater contains about $35\,\mathrm g$ of salt. That is about two salt particles for every hundred water molecules. How much can so few strangers do?
