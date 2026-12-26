@@ -107,7 +107,3 @@ $$
 Independent fluctuations vanish as $N^{-1/2}$ in standard deviation; persistent positive correlation gives a nonzero limiting standard deviation $\sigma\sqrt c$. For arbitrary $N$, a fixed negative common correlation is not admissible: covariance positivity requires $c\ge-1/(N-1)$, and particular marginal distributions can restrict it further. The [collective fluctuations lab](../lab/collective-fluctuations.html) restricts $c$ to $[0,1]$. Persistent common correlation is an idealization. A concrete realization for binary states is to give every unit the same fair random bit with probability $c$, and independent fair bits otherwise. Every pair then has correlation $c$, while all individual marginals remain fair. If the sum of absolute covariances per constituent stays uniformly bounded, the variance of the average is at most order $1/N$. This is the bounded-covariance condition discussed in [finite-size fluctuation scaling](size-and-ensemble-limits.html#absolute-and-relative-fluctuations).
 
 {{experiment:collective-fluctuations}}
-
-[Previous: Maximum entropy and conjugate variables](maximum-entropy-and-conjugate-variables.html)
-
-[Continue: Helmholtz free energy and variational equilibrium](helmholtz-variational-equilibrium.html)

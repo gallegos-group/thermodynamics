@@ -5,3 +5,5 @@
 - Link contributions to real resource IDs and generate reverse links; future connections remain nonclickable until content exists. Preserve the biography's stable published URL.
 - Write history stories as Markdown in `people/` and list their people, concepts, experiments and references in `content/stories.json`. A story follows one question through the evidence available at the time. Put each decision to the reader before the reply, and keep replies in `<details>`.
 - Add a person when a published article uses their idea, and link each contribution to that article.
+- Set `death` to null for a living person, and update it when that changes.
+- Tell deaths, war work, and politics from sources, and say where the evidence is unclear.

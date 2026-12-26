@@ -129,7 +129,3 @@ The Helmholtz free energy, because $T$ and $V$ are fixed. The Gibbs energy decid
 Stretching lowers the entropy of its chains. By the matching Maxwell relation, the tension must rise with temperature.
 
 </details>
-
-[Previous: Assembling a molecular equation of state](assembling-saft.html)
-
-[Next: Mixtures and the phase rule](mixtures-and-the-phase-rule.html)

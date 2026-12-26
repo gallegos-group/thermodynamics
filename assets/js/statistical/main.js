@@ -22,6 +22,8 @@ import { phaseDefinitions } from "./phase-experiments.js";
 import { realFluidDefinitions } from "./real-fluid-experiments.js";
 import { surfaceDefinitions } from "./surface-experiments.js";
 import { chargeDefinitions } from "./charge-experiments.js";
+import { scaleDefinitions } from "./scale-experiments.js";
+import { chainFilmDefinitions } from "./chain-film-experiments.js";
 
 const experiments = {
   "microstate-explorer": microstates,
@@ -35,7 +37,7 @@ const experiments = {
   "canonical-monte-carlo": canonicalMonteCarlo,
   ...foundationLabs,
   ...variationalLabs,
-  ...Object.fromEntries(Object.entries({ ...transferDefinitions, ...cycleDefinitions, ...limitDefinitions, ...gasDefinitions, ...moleculeDefinitions, ...exchangeDefinitions, ...realFluidDefinitions, ...phaseDefinitions, ...liquidDefinitions, ...mixtureDefinitions, ...reactionDefinitions, ...flowDefinitions, ...transportDefinitions, ...explorationDefinitions, ...assistantDefinitions, ...surfaceDefinitions, ...chargeDefinitions })
+  ...Object.fromEntries(Object.entries({ ...transferDefinitions, ...cycleDefinitions, ...limitDefinitions, ...gasDefinitions, ...moleculeDefinitions, ...exchangeDefinitions, ...realFluidDefinitions, ...phaseDefinitions, ...liquidDefinitions, ...mixtureDefinitions, ...reactionDefinitions, ...flowDefinitions, ...transportDefinitions, ...explorationDefinitions, ...assistantDefinitions, ...surfaceDefinitions, ...chargeDefinitions, ...scaleDefinitions, ...chainFilmDefinitions })
     .map(([name, definition]) => [name, root => makeLab(root, definition)]))
 };
 

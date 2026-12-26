@@ -305,3 +305,23 @@ img { max-width: 100%; height: auto; }
   cursor: pointer;
   font-weight: 600;
 }
+
+/* The road through the textbook and the branches that leave it. */
+.core-mark { padding: 1px 7px; border: 1px solid var(--accent); border-radius: 999px; color: var(--accent); font-size: .72rem; font-weight: 600; letter-spacing: .04em; white-space: nowrap; }
+.book-part { margin-top: 2.4rem; padding-top: .4rem; border-top: 1px solid var(--line); }
+.book-part .reading-list > li { margin-bottom: .35rem; }
+.part-branches { margin: 1.1rem 0; padding: 12px 18px; background: var(--soft); border-radius: var(--radius); font-size: .95rem; }
+.part-branches div { display: grid; grid-template-columns: 9.5rem minmax(0, 1fr); gap: 4px 14px; padding-block: 4px; }
+.part-branches dt { color: var(--muted); font-weight: 600; }
+.part-branches dd { margin: 0; }
+.came-from { padding: 8px 14px; background: var(--soft); border-radius: var(--radius); font-size: .95rem; }
+.branches { margin-top: 2.6rem; padding: 6px 22px 10px; background: var(--panel); border: 1px solid var(--line); border-left: 3px solid var(--accent); border-radius: var(--radius); }
+.branches h2 { margin-top: .7rem; font-size: 1.3rem; }
+.branches ul { margin: 0; padding: 0; list-style: none; }
+.branches li { padding-block: 10px; border-top: 1px solid var(--line); }
+.branches li a { font-weight: 600; }
+.branches li p { margin: 2px 0 0; }
+.branches li span, .book-nav span { display: block; color: var(--muted); font-size: .76rem; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; }
+.book-nav { display: grid; grid-template-columns: repeat(auto-fit, minmax(11rem, 1fr)); gap: 14px 26px; margin-top: 30px; padding-top: 16px; border-top: 1px solid var(--line); }
+@media (max-width: 640px) { .part-branches div { grid-template-columns: minmax(0, 1fr); } }
+a.person { color: inherit; text-decoration-color: var(--crimson); text-decoration-style: dotted; }

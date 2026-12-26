@@ -179,7 +179,3 @@ You did work. The ground energy rises by a factor of four because the wave must 
 Xenon has more states, because its thermal wavelength is shorter and more waves fit in the box. The mean energies are equal at $\tfrac32k_BT$. Mean energy depends on how fast states open with temperature, not on how many are open.
 
 </details>
-
-[Previous: The four laws and the limits of equilibrium predictions](thermodynamic-laws-and-kinetic-limits.html)
-
-[Continue: A gas of identical atoms](gas-of-particles.html)

@@ -155,7 +155,7 @@ You already know the answer from boiling water. Working out exactly when it happ
 
 **A rival:** if it describes all this, its picture of the molecules must be right.
 
-Fit $a$ and $b$ to the critical point of argon, and then ask for $Z_c$. The equation says $0.375$, and argon says $0.29$. Next, ask for the density of the liquid, which is also poor. The picture has the right *ideas*, crowding and attraction. The formula $V-Nb$ for crowding is wrong for a dense fluid, and [hard spheres](hard-spheres-the-skeleton-of-liquids.html) show it directly.
+Fit $a$ and $b$ to the critical point of argon, and then ask for $\mathcal Z_c$. The equation says $0.375$, and argon says $0.29$. Next, ask for the density of the liquid, which is also poor. The picture has the right *ideas*, crowding and attraction. The formula $V-Nb$ for crowding is wrong for a dense fluid, and [hard spheres](hard-spheres-the-skeleton-of-liquids.html) show it directly.
 
 ## Test your intuition
 
@@ -192,7 +192,3 @@ The gas with the stronger attraction is also at a higher actual temperature. Wha
 Its pressure would fall below that of its surroundings, so they would push more molecules into it. The dense region would grow. A uniform fluid cannot last there.
 
 </details>
-
-[Previous: Pairs of molecules and the first correction](pairs-and-the-virial-expansion.html)
-
-[Continue: Equations of state for real fluids](equations-of-state-for-real-fluids.html)

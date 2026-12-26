@@ -76,7 +76,3 @@ $$
 Use the continuous limiting convention $0\ln0=0$. The [finite shell entropy lab](../lab/finite-shell-entropy.html) compares exact finite-system values at discrete populations with the smooth leading extensive approximation. At x=0 and x=1 there is only one microstate and entropy is zero. Near x=1/2 the multiplicity is maximal (two tied populations for odd N); the limiting entropy per unit is $k_B\ln2$. The exact entropy at the maximum is generally smaller than $Nk_B\ln2$: the latter counts the entire unconstrained state space. The entropy of a bounded energy shell need not increase with energy. Energy and entropy are fundamentally different properties.
 
 {{experiment:finite-shell-entropy}}
-
-[Previous: Stochastic energy exchange](stochastic-energy-exchange.html)
-
-[Continue: Entropy fluctuations and statistical irreversibility](entropy-and-statistical-irreversibility.html)

@@ -51,15 +51,15 @@ How much work can one bit deliver at $300\,\mathrm K$?
 
 ### Solution
 
-$kT\ln2=2.87\times10^{-21}\,\mathrm J$.
+$k_BT\ln2=2.87\times10^{-21}\,\mathrm J$.
 
 ## [careless] A careless demon
 
-This demon decides wrongly in $10\%$ of the cases. What does it earn per molecule, in units of $kT$?
+This demon decides wrongly in $10\%$ of the cases. What does it earn per molecule, in units of $k_BT$?
 
 ### Solution
 
-The sorted gas still has the entropy $-0.9\ln0.9-0.1\ln0.1=0.325$ per molecule. The gain is $0.693-0.325=0.368\,kT$. A tenth of errors costs almost half of the wages.
+The sorted gas still has the entropy $-0.9\ln0.9-0.1\ln0.1=0.325$ per molecule. The gain is $0.693-0.325=0.368\,k_BT$. A tenth of errors costs almost half of the wages.
 
 ## [cost] The bill
 
@@ -67,7 +67,7 @@ It writes one bit per molecule. What does erasing cost, and what is the balance 
 
 ### Solution
 
-Erasing costs at least $0.693\,kT$. The balance is $-0.325\,kT$ per molecule. The loss is the entropy of its mistakes.
+Erasing costs at least $0.693\,k_BT$. The balance is $-0.325\,k_BT$ per molecule. The loss is the entropy of its mistakes.
 
 ## [clever] A clever clerk
 

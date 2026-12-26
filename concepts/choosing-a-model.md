@@ -123,7 +123,3 @@ A more complete picture helps when chains and bonds matter and when its paramete
 A violation of thermodynamics or of a limit: a negative heat capacity, a negative compressibility, activity coefficients that break the Gibbs–Duhem equation, or a gas that does not become ideal at low pressure.
 
 </details>
-
-[Previous: Ions in solution](ions-in-solution.html)
-
-[Next: When molecules react](when-molecules-react.html)

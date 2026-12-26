@@ -2414,6 +2414,14 @@
   "fritz-haber": {
     "name": "Fritz Haber",
     "sort": "Haber",
+    "portrait": {
+      "path": "assets/images/history/fritz-haber.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-S13651,_Fritz_Haber.jpg",
+      "creator": "Unidentified photographer",
+      "license": "CC BY-SA 3.0 Germany",
+      "alt": "Photograph of Fritz Haber in a white coat in his laboratory",
+      "attribution": "Bundesarchiv, Bild 183-S13651 · CC BY-SA 3.0 DE · resized"
+    },
     "birth": 1868,
     "death": 1934,
     "discipline": "Physical chemist",
@@ -2472,6 +2480,14 @@
   "clara-immerwahr": {
     "name": "Clara Immerwahr",
     "sort": "Immerwahr",
+    "portrait": {
+      "path": "assets/images/history/clara-immerwahr.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Clara_Immerwahr.jpg",
+      "creator": "Unidentified photographer",
+      "license": "Public domain",
+      "alt": "Photograph of Clara Immerwahr as a young woman, about 1890",
+      "attribution": "Unidentified photographer, about 1890 · public domain"
+    },
     "birth": 1870,
     "death": 1915,
     "discipline": "Physical chemist",
@@ -2517,6 +2533,14 @@
   "carl-bosch": {
     "name": "Carl Bosch",
     "sort": "Bosch",
+    "portrait": {
+      "path": "assets/images/history/carl-bosch.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:1908_Carl_Bosch_(1874-1940).jpg",
+      "creator": "BASF Corporate History",
+      "license": "CC BY-SA 3.0",
+      "alt": "Photograph of Carl Bosch in 1927",
+      "attribution": "BASF Corporate History, 1927 · CC BY-SA 3.0 · resized"
+    },
     "birth": 1874,
     "death": 1940,
     "discipline": "Chemist and engineer",
@@ -2571,6 +2595,14 @@
   "jacobus-vant-hoff": {
     "name": "Jacobus Henricus van ’t Hoff",
     "sort": "van ’t Hoff",
+    "portrait": {
+      "path": "assets/images/history/jacobus-vant-hoff.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Jacobus_Henricus_van't_Hoff._Photograph_by_W._H%C3%B6ffert,_1903._Wellcome_V0026563.jpg",
+      "creator": "W. Höffert",
+      "license": "Public domain",
+      "alt": "Photograph of Jacobus van ’t Hoff in 1903",
+      "attribution": "W. Höffert, 1903 · Wellcome Collection · public domain · cropped"
+    },
     "birth": 1852,
     "death": 1911,
     "discipline": "Physical chemist",
@@ -2626,6 +2658,14 @@
   "francois-marie-raoult": {
     "name": "François-Marie Raoult",
     "sort": "Raoult",
+    "portrait": {
+      "path": "assets/images/history/francois-marie-raoult.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Fran%C3%A7ois_Marie_Raoult._Photograph_by_Ch._Piccardy_%C3%A0_Grenoble_Wellcome_V0028190.jpg",
+      "creator": "Édouard d’Apvril, photographed by Ch. Piccardy",
+      "license": "CC BY 4.0",
+      "alt": "Painted portrait of François-Marie Raoult in academic robes",
+      "attribution": "Painting by Édouard d’Apvril, photograph by Ch. Piccardy · Wellcome Collection · CC BY 4.0 · resized"
+    },
     "birth": 1830,
     "death": 1901,
     "discipline": "Chemist",
@@ -2677,6 +2717,14 @@
   "william-henry": {
     "name": "William Henry",
     "sort": "Henry",
+    "portrait": {
+      "path": "assets/images/history/william-henry.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:William_Henry._Mezzotint_by_H._Cousins,_1838,_after_J._Lonsd_Wellcome_V0002692.jpg",
+      "creator": "H. Cousins after J. Lonsdale",
+      "license": "CC BY 4.0",
+      "alt": "Mezzotint of William Henry seated at a desk",
+      "attribution": "Mezzotint by H. Cousins after J. Lonsdale, 1838 · Wellcome Collection · CC BY 4.0 · cropped"
+    },
     "birth": 1774,
     "death": 1836,
     "discipline": "Chemist and physician",
@@ -2721,6 +2769,14 @@
   "irving-langmuir": {
     "name": "Irving Langmuir",
     "sort": "Langmuir",
+    "portrait": {
+      "path": "assets/images/history/irving-langmuir.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Irving_Langmuir.jpg",
+      "creator": "Unidentified photographer",
+      "license": "Public domain in the United States",
+      "alt": "Photograph of Irving Langmuir, about 1920",
+      "attribution": "Unidentified photographer · Edgar Fahs Smith Collection, University of Pennsylvania · public domain in the United States"
+    },
     "birth": 1881,
     "death": 1957,
     "discipline": "Chemist and physicist",
@@ -2784,6 +2840,14 @@
   "agnes-pockels": {
     "name": "Agnes Pockels",
     "sort": "Pockels",
+    "portrait": {
+      "path": "assets/images/history/agnes-pockels.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Agnes_Pockels_ca1892.jpg",
+      "creator": "Unidentified artist",
+      "license": "Public domain",
+      "alt": "Portrait of Agnes Pockels, about 1892",
+      "attribution": "Unidentified artist, about 1892 · public domain"
+    },
     "birth": 1862,
     "death": 1935,
     "discipline": "Self-taught physicist and chemist",
@@ -2994,6 +3058,14 @@
   "peter-debye": {
     "name": "Peter Debye",
     "sort": "Debye",
+    "portrait": {
+      "path": "assets/images/history/peter-debye.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Peter_Debye_ETH-Bib_Portr_00836.jpg",
+      "creator": "Schmelhaus",
+      "license": "CC BY-SA 3.0",
+      "alt": "Photograph of Peter Debye about 1911",
+      "attribution": "Schmelhaus · ETH-Bibliothek Zürich, Bildarchiv · CC BY-SA 3.0 · resized"
+    },
     "birth": 1884,
     "death": 1966,
     "discipline": "Physicist and chemist",
@@ -3223,6 +3295,14 @@
   "berni-alder": {
     "name": "Berni Julian Alder",
     "sort": "Alder",
+    "portrait": {
+      "path": "assets/images/history/berni-alder.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Berni_Alder.jpg",
+      "creator": "U.S. Department of Energy",
+      "license": "Public domain in the United States",
+      "alt": "Photograph of Berni Alder smiling",
+      "attribution": "U.S. Department of Energy · public domain in the United States"
+    },
     "birth": 1925,
     "death": 2020,
     "discipline": "Physicist and chemist",
@@ -3465,6 +3545,14 @@
   "carl-von-linde": {
     "name": "Carl von Linde",
     "sort": "Linde",
+    "portrait": {
+      "path": "assets/images/history/carl-von-linde.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Carl_von_Linde_1925.jpg",
+      "creator": "Unidentified photographer",
+      "license": "Public domain",
+      "alt": "Photograph of Carl von Linde at a desk in 1925",
+      "attribution": "Unidentified photographer, 1925 · public domain"
+    },
     "birth": 1842,
     "death": 1934,
     "discipline": "Mechanical engineer",
@@ -3692,6 +3780,7 @@
           "nobel-physics-1982"
         ],
         "concepts": {
+          "renormalization-group": "Built the method that removes one scale at a time",
           "universality": "Explained why critical exponents are shared",
           "critical-fluctuations": "Handled fluctuations on all scales"
         },
@@ -3706,6 +3795,14 @@
   "leonard-ornstein": {
     "name": "Leonard Salomon Ornstein",
     "sort": "Ornstein",
+    "portrait": {
+      "path": "assets/images/history/leonard-ornstein.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:L._S._Ornstein,_before_1909.jpg",
+      "creator": "Unidentified photographer",
+      "license": "Public domain",
+      "alt": "Photograph of Leonard Ornstein as a young man",
+      "attribution": "Unidentified photographer, before 1909 · Leiden University Libraries · public domain"
+    },
     "birth": 1880,
     "death": 1941,
     "discipline": "Physicist",
@@ -3754,6 +3851,14 @@
   "frits-zernike": {
     "name": "Frits Zernike",
     "sort": "Zernike",
+    "portrait": {
+      "path": "assets/images/history/frits-zernike.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Foto_Prof._Zernike_(F)_Groningen_Nobelprijswinnaar,_Bestanddeelnr_906-0833.jpg",
+      "creator": "Doka / Anefo",
+      "license": "CC0",
+      "alt": "Photograph of Frits Zernike with a chain of office",
+      "attribution": "Doka / Anefo, 1953 · Nationaal Archief · CC0 · cropped"
+    },
     "birth": 1888,
     "death": 1966,
     "discipline": "Physicist",
@@ -3900,6 +4005,14 @@
   "edward-teller": {
     "name": "Edward Teller",
     "sort": "Teller",
+    "portrait": {
+      "path": "assets/images/history/edward-teller.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:EdwardTeller1958.jpg",
+      "creator": "Lawrence Livermore National Laboratory",
+      "license": "Public domain in the United States",
+      "alt": "Photograph of Edward Teller at his desk in 1958",
+      "attribution": "Lawrence Livermore National Laboratory, 1958 · public domain in the United States · cropped"
+    },
     "birth": 1908,
     "death": 2003,
     "discipline": "Theoretical physicist",
@@ -3946,6 +4059,14 @@
   "georges-gouy": {
     "name": "Louis Georges Gouy",
     "sort": "Gouy",
+    "portrait": {
+      "path": "assets/images/history/georges-gouy.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Louis_georges_gouy.jpg",
+      "creator": "Unidentified photographer",
+      "license": "Public domain",
+      "alt": "Photograph of Georges Gouy among his instruments",
+      "attribution": "Unidentified photographer · La Nature, 1926 · public domain"
+    },
     "birth": 1854,
     "death": 1926,
     "discipline": "Physicist",
@@ -3967,7 +4088,7 @@
       ]
     ],
     "biography": [
-      "Gouy spent most of his career as a professor in Lyon. In the 1880s he studied the restless motion of tiny particles in water, and found that it has the same character whatever the outside conditions. Einstein’s calculation came nearly twenty years later.",
+      "Gouy spent most of his career as a professor in Lyon. In the 1880s he studied the restless motion of tiny particles in water, and found that it has the same character whatever the outside conditions. Einstein’s calculation came nearly twenty years later. The rule that lost work equals the created entropy times the temperature of the surroundings also carries his name.",
       "It was natural for him to ask what the same motion does to ions. Earlier pictures put them in one flat layer at the charged wall, like a second plate. Gouy argued in 1910 that ions are pulled toward the wall and thrown about by heat at the same time. The result is a cloud, dense at the wall and thinning out into the liquid."
     ],
     "contributions": [
@@ -4146,6 +4267,14 @@
   "pierre-louis-dulong": {
     "name": "Pierre Louis Dulong",
     "sort": "Dulong",
+    "portrait": {
+      "path": "assets/images/history/pierre-louis-dulong.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Pierre-Louis_Dulong._Stipple_engraving_by_A._Tardieu,_1825,_Wellcome_V0001696.jpg",
+      "creator": "A. Tardieu",
+      "license": "CC BY 4.0",
+      "alt": "Engraving of Pierre Louis Dulong in 1825",
+      "attribution": "Engraving by A. Tardieu, 1825 · Wellcome Collection · CC BY 4.0 · cropped"
+    },
     "birth": 1785,
     "death": 1838,
     "discipline": "Chemist and physicist",

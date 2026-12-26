@@ -150,7 +150,3 @@ Helium's well must be roughly twenty times shallower. Room temperature is then e
 It falls by about half. The chance of finding a neighbor in the nearby region is proportional to density. This is why every gas approaches ideal behavior at low pressure.
 
 </details>
-
-[Previous: Matter crossing a boundary](matter-crossing-a-boundary.html)
-
-[Continue: Pairs of molecules and the first correction](pairs-and-the-virial-expansion.html)

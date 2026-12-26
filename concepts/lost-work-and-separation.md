@@ -136,7 +136,3 @@ No. It grows by $RT\ln10^9\approx51\,\mathrm{kJ/mol}$, which is little for a pre
 No energy is lost in either. The valve leaves $h$ and $T$ unchanged and destroys exergy $RT_0\ln10$ per mole. The turbine hands a large part of it over as work and leaves cold gas.
 
 </details>
-
-[Previous: Power and cold from a fluid that boils](power-and-cold.html)
-
-[Next: How molecules find their way](diffusion-and-chemical-potential.html)

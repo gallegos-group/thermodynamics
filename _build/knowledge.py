@@ -89,7 +89,7 @@ class Knowledge:
         resource_urls = [(item["page"], item.get("anchor", "")) for item in self.resources.values()]
         if len(resource_urls) != len(set(resource_urls)):
             raise ValueError("Each registered resource must have a unique page or section")
-        for view in ("map", "reading"):
+        for view in ("map",):
             ids = self.browse[view]
             if not ids or len(ids) != len(set(ids)) or any(
                 self.kind(key) != "concept" for key in ids
@@ -225,18 +225,30 @@ class Knowledge:
                 f'<button type="button" data-node="{escape(key)}" aria-pressed="false">'
                 f'{escape(title)}</button>'
             )
+            # An article speaks for all of its sections. Show one connection to each other article.
+            others = {}
+            for member in self.resources:
+                if self.resource(member)[0] is not page:
+                    continue
+                for other, label, _ in self.related[member]:
+                    target = self.resource(other)[0]
+                    if self.kind(other) == "concept" and target is not page:
+                        others.setdefault(target.url, (other, label))
             relations = [
                 f'{self.resource_link(other)} <span class="network-relation">{escape(label)}</span>'
-                for other, label, _ in self.related[key] if self.kind(other) == "concept"
+                for other, label in list(others.values())[:6]
             ]
             details.append(
                 f'<div data-concept="{escape(key)}" hidden><h3>{escape(title)}</h3>'
                 f'<p>{escape(description)}</p><p>{self.resource_link(key)}</p>{link_list(relations)}</div>'
             )
-        edges = [
-            [item["from"], item["to"]] for item in self.connections
-            if item["from"] in keys and item["to"] in keys
-        ]
+        nodes = {self.resource(key)[0].url: key for key in keys}
+        edges = sorted({
+            (nodes[start], nodes[end])
+            for start, end in ((self.resource(item["from"])[0].url, self.resource(item["to"])[0].url)
+                               for item in self.connections)
+            if start in nodes and end in nodes and start != end
+        })
         return f"""
         <div class="concept-browser" data-network="{escape(json.dumps(edges))}" hidden>
           <div class="concept-graph" role="group" aria-label="Select a concept">
@@ -255,48 +267,7 @@ class Knowledge:
         )
         return {
             "network": self.network(),
-            "reading": self.listing(self.browse["reading"]),
             "pathways": f'<ul class="reading-list">{pathways}</ul>',
-            "statistical_experiments": self.listing(
-                key for key, resource in self.resources.items()
-                if "theory" in resource and "collection" not in resource
-            ),
-            "foundation_experiments": self.listing(
-                key for key, resource in self.resources.items() if resource.get("collection") == "foundations"
-            ),
-            "variational_experiments": self.listing(
-                key for key, resource in self.resources.items() if resource.get("collection") == "variational"
-            ),
-            "process_experiments": self.listing(
-                key for key, resource in self.resources.items() if resource.get("collection") == "processes"
-            ),
-            "gas_experiments": self.listing(
-                key for key, resource in self.resources.items() if resource.get("collection") == "gases"
-            ),
-            "fluid_experiments": self.listing(
-                key for key, resource in self.resources.items() if resource.get("collection") == "fluids"
-            ),
-            "mixture_experiments": self.listing(
-                key for key, resource in self.resources.items() if resource.get("collection") == "mixtures"
-            ),
-            "reaction_experiments": self.listing(
-                key for key, resource in self.resources.items() if resource.get("collection") == "reactions"
-            ),
-            "flow_experiments": self.listing(
-                key for key, resource in self.resources.items() if resource.get("collection") == "flows"
-            ),
-            "pattern_experiments": self.listing(
-                key for key, resource in self.resources.items() if resource.get("collection") == "patterns"
-            ),
-            "exploration_experiments": self.listing(
-                key for key, resource in self.resources.items() if resource.get("collection") == "explorations"
-            ),
-            "advanced_experiments": self.listing(
-                key for key, resource in self.resources.items() if resource.get("collection") == "advanced"
-            ),
-            "thermal_experiments": self.listing(
-                key for key, resource in self.resources.items() if resource.get("collection") == "thermal"
-            ),
         }
 
     def experiments(self, body, page):

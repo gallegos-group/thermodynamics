@@ -86,7 +86,9 @@ We began with units that had two levels. We counted arrangements and found entro
 - Which quantities are held, and which are free to adjust?
 - What does the average hide?
 
-If you can ask these three questions about a new material, a new process, or a new climate, you do not have to remember this book.
+If you can ask these three questions about a new material, a new process, or a new climate, you can begin to reason about it before you know any formula.
+
+One promise remains open. We said that details fade when you look from far away, but we did not calculate it. The next article steps back from a fluid, again and again, and finds an exponent that way.
 
 ## Right for the wrong reason?
 
@@ -131,5 +133,3 @@ Corresponding states says that whole curves agree after scaling with $T_c$ and $
 With more neighbors, the average describes each neighborhood better. In four or more dimensions the average-neighbor exponents even become exact.
 
 </details>
-
-[Previous: The edge of a liquid and the birth of a droplet](interfaces-and-nucleation.html)

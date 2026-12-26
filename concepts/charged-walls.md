@@ -108,7 +108,3 @@ For point ions the later step adds far more, because the charge grows as $\sinh(
 Yes, but only over about a micrometer. A strongly charged wall also gathers its own counterions close by, whatever the salt in the bulk.
 
 </details>
-
-[Previous: Condensation in a pore](condensation-in-a-pore.html)
-
-[Next: When opposite chains meet](chains-that-attract-by-charge.html)

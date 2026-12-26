@@ -1729,6 +1729,105 @@
       "james-prescott-joule"
     ]
   },
+  "wegner-kadanoff-2016": {
+    "authors": "F. J. Wegner",
+    "title": "In memory of Leo P. Kadanoff",
+    "year": 2016,
+    "venue": "Preprint arXiv:1609.02719",
+    "url": "https://ar5iv.labs.arxiv.org/html/1609.02719",
+    "summary": "Describes the block picture of 1966 and what Wilson built on it.",
+    "concepts": [
+      "renormalization-group"
+    ],
+    "type": "history",
+    "level": "Research paper",
+    "access": "Open"
+  },
+  "ferrenberg-xu-landau-2018": {
+    "authors": "A. M. Ferrenberg, J. Xu, and D. P. Landau",
+    "title": "Pushing the Limits of Monte Carlo Simulations for the 3d Ising Model",
+    "year": 2018,
+    "venue": "Preprint arXiv:1806.03558",
+    "url": "https://arxiv.org/pdf/1806.03558",
+    "summary": "Gives precise critical exponents and the critical coupling of the cubic lattice.",
+    "concepts": [
+      "renormalization-group"
+    ],
+    "type": "research",
+    "level": "Research paper",
+    "access": "Open"
+  },
+  "ron-brandt-swendsen-2017": {
+    "authors": "D. Ron, A. Brandt, and R. H. Swendsen",
+    "title": "The surprising convergence of the Monte Carlo renormalization group for the d=3 Ising Model",
+    "year": 2017,
+    "venue": "Preprint arXiv:1703.02430",
+    "url": "https://ar5iv.arxiv.org/html/1703.02430",
+    "summary": "Shows that the majority rule converges slowly in three dimensions and how to improve it.",
+    "concepts": [
+      "monte-carlo-renormalization"
+    ],
+    "type": "research",
+    "level": "Research paper",
+    "access": "Open"
+  },
+  "yu-wu-2002": {
+    "authors": "Y.-X. Yu and J. Wu",
+    "title": "Density functional theory for inhomogeneous mixtures of polymeric fluids",
+    "year": 2002,
+    "venue": "The Journal of Chemical Physics 117, 2368–2376",
+    "url": "https://data.zhenzhi.com/details/1/899479960",
+    "summary": "Combines fundamental measure theory with the chain term of perturbation theory. Our experiments use this chain term.",
+    "concepts": [
+      "inhomogeneous-saft"
+    ],
+    "type": "original",
+    "level": "Research paper",
+    "access": "Abstract open"
+  },
+  "tripathi-chapman-2005": {
+    "authors": "S. Tripathi and W. G. Chapman",
+    "title": "Microstructure of inhomogeneous polyatomic mixtures from a density functional formalism for atomic mixtures",
+    "year": 2005,
+    "venue": "The Journal of Chemical Physics 122",
+    "url": "https://ouci.dntb.gov.ua/works/452dqMDl",
+    "summary": "Builds a functional for chains from the bonding limit of associating atoms, the origin of interfacial SAFT.",
+    "concepts": [
+      "inhomogeneous-saft"
+    ],
+    "type": "original",
+    "level": "Research paper",
+    "access": "Abstract open"
+  },
+  "methane-pore-critical-point": {
+    "authors": "H. Yang, K. Jayaatmaja, M. Dejam, S. P. Tan, and H. Adidharma",
+    "title": "Phase Transition and Criticality of Methane Confined in Nanopores",
+    "year": 2022,
+    "venue": "Langmuir 38 (accepted manuscript)",
+    "url": "https://www.osti.gov/pages/servlets/purl/1865671",
+    "summary": "Measures the critical point of methane in silica pores.",
+    "concepts": [
+      "chain-condensation",
+      "capillary-condensation"
+    ],
+    "type": "research",
+    "level": "Research paper",
+    "access": "Open"
+  },
+  "propane-nanopores-2024": {
+    "authors": "R. M. Alloush, K. V. Sharma, and M. Piri",
+    "title": "The effect of confinement on the phase behavior of propane in nanoporous media: an experimental study probing capillary condensation, evaporation, and hysteresis at varying pore sizes and temperatures",
+    "year": 2024,
+    "venue": "Physical Chemistry Chemical Physics 26, 5978–5985",
+    "url": "https://pubs.rsc.org/en/content/articlehtml/2024/cp/d3cp04378a",
+    "summary": "Measures propane in silica pores of 6 to 10 nm.",
+    "concepts": [
+      "chain-condensation"
+    ],
+    "type": "research",
+    "level": "Research paper",
+    "access": "Open"
+  },
   "haber-1920": {
     "authors": "Fritz Haber",
     "title": "The Synthesis of Ammonia from Its Elements",

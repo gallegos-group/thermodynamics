@@ -18,12 +18,12 @@ Write down your answer before you read on. People argued about this for more tha
 Put one molecule in a box at temperature $T$. Slide a wall into the middle. The molecule is now on the left or on the right. Look where it is, and let it push the wall outward like a piston. The gas of one molecule expands to twice its volume and takes in heat from the surroundings:
 
 $$
-W=\int_{V/2}^{V}\frac{kT}{V}\,dV=kT\ln2 .
+W=\int_{V/2}^{V}\frac{k_BT}{V}\,dV=k_BT\ln2 .
 $$
 
 Remove the wall and repeat. Heat from a single source has become work, again and again. The only thing we used was one answer to a yes-or-no question, which we call one **bit**.
 
-So one bit is worth $kT\ln2$ of work. At room temperature this is $2.9\times10^{-21}\,\mathrm J$. It is a tiny amount, but the second law makes no exception for small thefts.
+So one bit is worth $k_BT\ln2$ of work. At room temperature this is $2.9\times10^{-21}\,\mathrm J$. It is a tiny amount, but the second law makes no exception for small thefts.
 
 ## Play the demon
 
@@ -37,10 +37,10 @@ You can win. It works as long as the demon has blank paper. Now take the paper a
 
 In 1961 Rolf Landauer looked at the other end of the machine. The demon must remember what it saw. Its memory was blank, and now it is full of zeros and ones in random order. To run again, it must be blank.
 
-Erasing means that two possible states, zero and one, become one state. That halves the number of ways. The number of ways for the whole world cannot shrink, so the surroundings must take up at least $k\ln2$ of entropy, which means heat of at least
+Erasing means that two possible states, zero and one, become one state. That halves the number of ways. The number of ways for the whole world cannot shrink, so the surroundings must take up at least $k_B\ln2$ of entropy, which means heat of at least
 
 $$
-Q=kT\ln2\quad\text{per bit}.
+Q=k_BT\ln2\quad\text{per bit}.
 $$
 
 This is exactly what the demon gained. Charles Bennett put the pieces together in 1982. The measurement itself can be free. **The demon pays when it forgets.**
@@ -49,7 +49,7 @@ A blank notebook is therefore like a compressed gas. It has low entropy, and you
 
 ## Worked example: how close are our computers?
 
-**Reason.** A computer that erases a bit must release at least $kT\ln2$. Real ones release more.
+**Reason.** A computer that erases a bit must release at least $k_BT\ln2$. Real ones release more.
 
 **Estimate.** One gigabyte is $8\times10^9$ bits, and a bit costs about $3\times10^{-21}\,\mathrm J$. The total must be very small.
 
@@ -102,7 +102,3 @@ If the molecules arrive evenly from both sides, the notes are random and cannot 
 No. You ate, and you turned food and oxygen into heat and carbon dioxide. That created far more entropy than the tidying removed.
 
 </details>
-
-[Previous: A spring made of disorder](rubber-bands-and-entropy.html)
-
-[Next: Light as a gas](light-as-a-gas.html)

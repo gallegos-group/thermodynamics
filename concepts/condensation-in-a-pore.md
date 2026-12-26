@@ -116,7 +116,3 @@ At low pressure ethane wins, because it is attracted more strongly. At high pres
 You have found a size that is consistent with the data if the model is right. Errors in the wall attraction can hide in the size. Test the prediction for another gas or temperature with the same size.
 
 </details>
-
-[Previous: Crowds against a wall](crowds-against-a-wall.html)
-
-[Next: Charged walls](charged-walls.html)

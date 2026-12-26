@@ -232,7 +232,3 @@ Thus $D$ has its unique minimum at $x=p$, where it is zero. Any fixed interior f
 Near $p$, Taylor expansion gives $D(x\Vert p)=(x-p)^2/[2p(1-p)]+O((x-p)^3)$ for fixed interior $p$. In the central fluctuation regime $x-p=O(N^{-1/2})$, the leading exponential is the Gaussian factor with variance $p(1-p)/N$. Farther from the mean, the full exponent describes the binomial probability more faithfully. This connects the familiar fluctuation scale to the suppression of atypical populations. The same logarithmic expression will reappear as [relative entropy](information-and-correlated-fluctuations.html#3-information-and-relative-entropy-a-focused-supporting-development).
 
 There remains a crucial limitation. We assigned p arbitrarily. In a physical system, can we derive statistical weights from physical information rather than prescribe them?
-
-[Continue: Energy constraints and statistical equilibrium](energy-and-statistical-equilibrium.html)
-
-[Previous: Learning with an AI](learning-with-an-ai.html)

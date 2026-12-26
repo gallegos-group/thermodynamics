@@ -21,7 +21,7 @@ $$
 H=-\sum_i p_i\ln p_i .
 $$
 
-This $H$ is the **entropy** of the distribution, in units of $k$. Read $e^{H}$ as the number of states that are really in play. A fair die has $e^H=6$. A die that shows only fours and fives has $e^H=2$. (The [article on Gibbs entropy](gibbs-entropy-and-helmholtz-identity.html) derives the formula by counting.)
+This $H$ is the **entropy** of the distribution, in units of $k_B$. Read $e^{H}$ as the number of states that are really in play. A fair die has $e^H=6$. A die that shows only fours and fives has $e^H=2$. (The [article on Gibbs entropy](gibbs-entropy-and-helmholtz-identity.html) derives the formula by counting.)
 
 ## Bend it
 
@@ -143,7 +143,3 @@ Flat. The average then tells you nothing that the flat shape did not already say
 Only by breaking one of the known facts. More freedom needs fewer constraints. When you remove a wall between two gases, you do exactly this.
 
 </details>
-
-[Previous: Thinking like a researcher](thinking-like-a-researcher.html)
-
-[Next: Learning with an AI](learning-with-an-ai.html)

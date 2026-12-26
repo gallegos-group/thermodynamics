@@ -117,7 +117,3 @@ $$
 $$
 
 The explicit and fluctuation terms need not give a total response of either fixed sign. For $N$ independent binary units with $E=\epsilon n$, the force conjugate to the gap is $y=-n$ and $Y=-Nx$. The explicit force derivative vanishes, so $(\partial Y/\partial\epsilon)_T=N\beta x(1-x)$. This is the parameter-response counterpart of the [canonical thermal fluctuation relation](partition-function-and-thermal-response.html#15-heat-capacity-and-fluctuation-response). The fixed-measure calculation does not by itself account for a changing volume domain.
-
-[Previous: Helmholtz free energy and variational equilibrium](helmholtz-variational-equilibrium.html)
-
-[Continue: Reversible heat and entropy balances](reversibility-and-entropy-balances.html)

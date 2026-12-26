@@ -602,6 +602,16 @@
           "one-curve-for-many-fluids",
           "stepping-back"
         ]
+      },
+      {
+        "id": "what-stays-the-same-when-you-step-back",
+        "resource": "what-stays-the-same-when-you-step-back",
+        "prompt": "Turn the idea of stepping back into a calculation of an exponent.",
+        "excursions": [
+          "three-fluids-from-far-away",
+          "remove-every-other-site",
+          "a-ruler-that-doubles"
+        ]
       }
     ]
   },
@@ -942,6 +952,16 @@
         "excursions": [
           "fill-a-pore",
           "a-sponge-for-methane"
+        ]
+      },
+      {
+        "id": "chains-in-a-narrow-place",
+        "resource": "chains-in-a-narrow-place",
+        "prompt": "Join the chains of SAFT with walls and pores.",
+        "excursions": [
+          "chains-at-a-wall",
+          "chains-fill-a-pore",
+          "three-beads-at-a-wall"
         ]
       }
     ]

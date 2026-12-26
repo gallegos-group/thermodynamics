@@ -16,6 +16,8 @@ import { runRealFluidChecks } from "./real-fluid-models.mjs";
 import { runVariationalChecks } from "./variational-models.mjs";
 import { runSurfaceChecks } from "./surface-models.mjs";
 import { runChargeChecks } from "./charge-models.mjs";
+import { runScaleChecks } from "./scale-models.mjs";
+import { runChainFilmChecks } from "./chain-film-models.mjs";
 
 const suites = {
   assistant: runAssistantChecks,
@@ -36,6 +38,8 @@ const suites = {
   variational: runVariationalChecks,
   surface: runSurfaceChecks,
   charge: runChargeChecks,
+  scale: runScaleChecks,
+  chainFilm: runChainFilmChecks,
 };
 
 export const results = {};

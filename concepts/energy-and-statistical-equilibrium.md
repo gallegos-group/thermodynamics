@@ -228,7 +228,3 @@ $$
 The logarithm of the total count after summing over allocations is not exactly the logarithm of the largest product. The latter may dominate in an appropriate large-system limit. Do not conflate them in finite systems.
 
 The additive logarithmic measure and its energy derivative give us a starting point for the next theoretical development. First, we examine how a system can explore the allocations we have counted.
-
-[Previous: Microscopic configurations and macroscopic predictability](counting-and-fluctuations.html)
-
-[Continue: Stochastic energy exchange](stochastic-energy-exchange.html)

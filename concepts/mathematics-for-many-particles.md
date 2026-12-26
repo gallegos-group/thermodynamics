@@ -151,5 +151,3 @@ They store the same energy, $\tfrac12k_BT$ for the stretch of each, as long as m
 The first. Its bars form a nearly smooth curve. In the second almost everything is in the first bar, and a smooth curve would misrepresent it.
 
 </details>
-
-[Continue: One atom in a box](particle-in-a-box.html)

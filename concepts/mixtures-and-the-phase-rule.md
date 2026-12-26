@@ -136,7 +136,3 @@ No. The phase rule gives $F=1-4+2=-1$. Four phases would need more conditions th
 No. The least work grows only slowly with purity. The price comes from handling many moles of material for every mole of impurity removed, and from equipment that can keep such a product clean.
 
 </details>
-
-[Previous: Choosing what to hold fixed](choosing-what-to-hold-fixed.html)
-
-[Next: Liquids on a lattice](liquids-on-a-lattice.html)
