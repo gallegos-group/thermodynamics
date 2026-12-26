@@ -2204,6 +2204,92 @@
       "description": "Fill a crack with charged chains and look for a loop.",
       "theory": "confined-coacervate",
       "collection": "advanced"
+    },
+    "what-stays-the-same-when-you-step-back": {
+      "kind": "concept",
+      "page": "concepts/what-stays-the-same-when-you-step-back.html"
+    },
+    "chains-in-a-narrow-place": {
+      "kind": "concept",
+      "page": "concepts/chains-in-a-narrow-place.html"
+    },
+    "decimation": {
+      "kind": "concept",
+      "page": "concepts/what-stays-the-same-when-you-step-back.html",
+      "anchor": "a-chain-that-we-can-do-exactly",
+      "title": "Removing every other site",
+      "description": "Sum over half of a chain and find a chain of the same kind."
+    },
+    "renormalization-group": {
+      "kind": "concept",
+      "page": "concepts/what-stays-the-same-when-you-step-back.html",
+      "anchor": "the-number-that-all-of-them-share",
+      "title": "Renormalization group",
+      "description": "Find critical exponents from the change of a system between two scales."
+    },
+    "monte-carlo-renormalization": {
+      "kind": "concept",
+      "page": "concepts/what-stays-the-same-when-you-step-back.html",
+      "anchor": "calculate-a-critical-exponent-yourself",
+      "title": "Exponents from simulated blocks",
+      "description": "Measure how a small change grows when blocks are replaced by their majority."
+    },
+    "chains-at-walls": {
+      "kind": "concept",
+      "page": "concepts/chains-in-a-narrow-place.html",
+      "anchor": "the-wall-counts-molecules",
+      "title": "Chains at a wall",
+      "description": "Explain why chains avoid a wall when thin and press on it when crowded."
+    },
+    "inhomogeneous-saft": {
+      "kind": "concept",
+      "page": "concepts/chains-in-a-narrow-place.html",
+      "anchor": "join-the-two-theories",
+      "title": "SAFT for fluids that are not uniform",
+      "description": "Join chain formation with a density functional."
+    },
+    "chain-condensation": {
+      "kind": "concept",
+      "page": "concepts/chains-in-a-narrow-place.html",
+      "anchor": "now-add-attraction-and-close-the-walls",
+      "title": "Condensation of chains in a pore",
+      "description": "Explain why long molecules fill a pore first."
+    },
+    "three-fluids-from-far-away": {
+      "kind": "experiment",
+      "page": "lab/scales-and-chains.html",
+      "anchor": "three-fluids-from-far-away",
+      "title": "Three fluids from far away",
+      "description": "Step back from three different lattice fluids until they agree.",
+      "theory": "renormalization-group",
+      "collection": "advanced"
+    },
+    "remove-every-other-site": {
+      "kind": "experiment",
+      "page": "lab/scales-and-chains.html",
+      "anchor": "remove-every-other-site",
+      "title": "Remove every other site",
+      "description": "Follow a coupling from scale to scale and look for one that stays.",
+      "theory": "decimation",
+      "collection": "advanced"
+    },
+    "chains-at-a-wall": {
+      "kind": "experiment",
+      "page": "lab/scales-and-chains.html",
+      "anchor": "chains-at-a-wall",
+      "title": "Chains at a wall",
+      "description": "Find out when chains avoid a wall and when they press on it.",
+      "theory": "chains-at-walls",
+      "collection": "advanced"
+    },
+    "chains-fill-a-pore": {
+      "kind": "experiment",
+      "page": "lab/scales-and-chains.html",
+      "anchor": "chains-fill-a-pore",
+      "title": "Chains fill a pore",
+      "description": "Compare how short and long chains fill a narrow slit.",
+      "theory": "chain-condensation",
+      "collection": "advanced"
     }
   },
   "browse": {
@@ -3447,6 +3533,76 @@
       "label": "Molecules near a wall",
       "reverse": "Molecules in bulk",
       "description": "The molecular free energy of the bulk can be used in a functional."
+    },
+    {
+      "from": "universality",
+      "to": "renormalization-group",
+      "label": "Calculated",
+      "reverse": "Seen in pictures",
+      "description": "The growth of small changes at a fixed point explains and predicts shared exponents."
+    },
+    {
+      "from": "critical-fluctuations",
+      "to": "decimation",
+      "label": "Step back",
+      "reverse": "Why the reach diverges",
+      "description": "At a critical point the reach is infinite and does not change when half of the sites are removed."
+    },
+    {
+      "from": "decimation",
+      "to": "renormalization-group",
+      "label": "Beyond the chain",
+      "reverse": "The exact case",
+      "description": "A chain can be renormalized exactly. Other lattices need approximations or simulations."
+    },
+    {
+      "from": "renormalization-group",
+      "to": "monte-carlo-renormalization",
+      "label": "Let the computer keep the couplings",
+      "reverse": "The idea behind it",
+      "description": "A simulation follows all couplings without naming them."
+    },
+    {
+      "from": "saft",
+      "to": "inhomogeneous-saft",
+      "label": "Bring it to a wall",
+      "reverse": "The uniform fluid",
+      "description": "The chain term of SAFT is evaluated with averages over the neighborhood of a bead."
+    },
+    {
+      "from": "chain-free-energy",
+      "to": "inhomogeneous-saft",
+      "label": "Near a wall",
+      "reverse": "In the bulk",
+      "description": "The cost of a bond in a crowd changes from place to place."
+    },
+    {
+      "from": "fundamental-measure-theory",
+      "to": "inhomogeneous-saft",
+      "label": "Connect the spheres",
+      "reverse": "Without bonds",
+      "description": "The same neighborhood averages describe crowding and bonding."
+    },
+    {
+      "from": "contact-theorem",
+      "to": "chains-at-walls",
+      "label": "Now with chains",
+      "reverse": "For single beads",
+      "description": "A wall counts beads, and a thin gas pushes with whole chains."
+    },
+    {
+      "from": "capillary-condensation",
+      "to": "chain-condensation",
+      "label": "Longer molecules",
+      "reverse": "Single beads",
+      "description": "Chains condense in a pore at a smaller share of their saturation pressure."
+    },
+    {
+      "from": "chain-walks",
+      "to": "inhomogeneous-saft",
+      "label": "Off the lattice",
+      "reverse": "On a lattice",
+      "description": "Both count the shapes of a chain in a field from its two ends."
     }
   ],
   "associations": {
@@ -3756,6 +3912,18 @@
     ],
     "confined-coacervate": [
       "a-coacervate-in-a-crack"
+    ],
+    "renormalization-group": [
+      "three-fluids-from-far-away"
+    ],
+    "decimation": [
+      "remove-every-other-site"
+    ],
+    "chains-at-walls": [
+      "chains-at-a-wall"
+    ],
+    "chain-condensation": [
+      "chains-fill-a-pore"
     ]
   }
 }

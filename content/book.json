@@ -174,7 +174,8 @@
           "articles": [
             "diffusion-and-chemical-potential",
             "interfaces-and-nucleation",
-            "near-the-critical-point"
+            "near-the-critical-point",
+            "what-stays-the-same-when-you-step-back"
           ]
         }
       ]
@@ -191,7 +192,8 @@
             "fluids-in-an-external-field",
             "how-influence-spreads",
             "crowds-against-a-wall",
-            "condensation-in-a-pore"
+            "condensation-in-a-pore",
+            "chains-in-a-narrow-place"
           ]
         },
         {
@@ -421,6 +423,11 @@
         "kind": "further",
         "to": "crowds-against-a-wall",
         "text": "Press the hard spheres against a wall, and layers appear without any attraction."
+      },
+      {
+        "kind": "ai",
+        "to": "a-simulation-that-remembers",
+        "text": "Let an AI simulate the crowd, and find out what the result has not forgotten."
       }
     ],
     "assembling-saft": [
@@ -428,6 +435,11 @@
         "kind": "further",
         "to": "fluids-in-an-external-field",
         "text": "A free energy for a uniform fluid is the first step to one for any arrangement."
+      },
+      {
+        "kind": "further",
+        "to": "chains-in-a-narrow-place",
+        "text": "Bring the chains of SAFT to a wall and into a pore. Do they like it there?"
       }
     ],
     "ions-in-solution": [
@@ -470,6 +482,34 @@
         "kind": "ai",
         "to": "a-program-you-can-trust",
         "text": "Let an AI write the integral for B, and decide whether you can trust it."
+      }
+    ],
+    "boiling-a-mixture": [
+      {
+        "kind": "ai",
+        "to": "a-diagram-that-looks-right",
+        "text": "A program draws a perfect azeotrope. Find out why it cannot be true."
+      }
+    ],
+    "when-molecules-react": [
+      {
+        "kind": "ai",
+        "to": "the-pressure-that-went-missing",
+        "text": "Every atom is accounted for, and the yield is still wrong."
+      }
+    ],
+    "crowds-against-a-wall": [
+      {
+        "kind": "ai",
+        "to": "room-for-one-rod",
+        "text": "A theory passes an exact test and fails in a corridor for one rod."
+      }
+    ],
+    "rubber-bands-and-entropy": [
+      {
+        "kind": "further",
+        "to": "chains-in-a-narrow-place",
+        "text": "A wall also takes freedom from a chain. What does the chain do about it?"
       }
     ]
   },
