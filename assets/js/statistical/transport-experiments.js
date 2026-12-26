@@ -75,7 +75,7 @@ export const transportDefinitions = {
         stats: [["Surface tension / (Pc σ)", here.tension], ["Thickness (molecular diameters)", here.width], ["Liquid density / critical", here.liquid], ["Vapor density / critical", here.gas]],
         note: here.width < 4 ? "Only a few molecular layers separate liquid and vapor." : "The two phases become alike. The boundary spreads out and costs almost nothing.",
         plots: [
-          { series: [line([[-12, here.liquid], ...here.profile, [12, here.gas]].filter(([z]) => Math.abs(z) <= 12))], domain: [-12, 12], xTicks: [-12, -6, 0, 6, 12], yMin: 0, yMax: 2.6, xLabel: "Position (molecular diameters)", yLabel: "Density / critical" },
+          { series: [line([[12, here.gas], ...here.profile, [-12, here.liquid]].filter(([z]) => Math.abs(z) <= 12))], domain: [-12, 12], xTicks: [-12, -6, 0, 6, 12], yMin: 0, yMax: 2.6, xLabel: "Position (molecular diameters)", yLabel: "Density / critical" },
           { series: [line([...grid.map(value => [value, interfaceProfile(value).tension]), [1, 0]]), dot(t, here.tension)], domain: [.55, 1], xTicks: [.6, .7, .8, .9, 1], yMin: 0, xLabel: "T / Tc", yLabel: "Tension" }
         ],
         rows: [.6, .7, .8, .9, .95].map(value => { const s = interfaceProfile(value); return [value, s.tension, s.width, s.liquid, s.gas]; })
