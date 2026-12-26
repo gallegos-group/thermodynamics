@@ -1414,5 +1414,319 @@
     "type": "research",
     "level": "Graduate thesis",
     "access": "Open"
+  },
+  "bernoulli-1738": {
+    "authors": "Daniel Bernoulli",
+    "title": "Hydrodynamica, Section 10: On the Properties and Motions of Elastic Fluids",
+    "year": 1738,
+    "venue": "Strasbourg",
+    "url": "https://www.17centurymaths.com/contents/danielbernoulli/hydrodynamics10.pdf",
+    "summary": "Explains the pressure of air by the impacts of many small, fast particles on a movable lid.",
+    "concepts": [],
+    "type": "original",
+    "level": "Historical primary source",
+    "access": "Modern English translation"
+  },
+  "rumford-1798": {
+    "authors": "Benjamin Thompson, Count of Rumford",
+    "title": "An Inquiry concerning the Source of the Heat which is Excited by Friction",
+    "year": 1798,
+    "venue": "Philosophical Transactions of the Royal Society 88, 80–102",
+    "url": "https://doi.org/10.1098/rstl.1798.0006",
+    "summary": "Reports how boring a cannon under water brought the water to a boil.",
+    "concepts": [],
+    "type": "original",
+    "level": "Historical primary source"
+  },
+  "avogadro-1811": {
+    "authors": "Amedeo Avogadro",
+    "title": "Essay on a Manner of Determining the Relative Masses of the Elementary Molecules of Bodies",
+    "year": 1811,
+    "venue": "Journal de Physique 73, 58–76",
+    "url": "https://web.lemoyne.edu/GIUNTA/avogadro.html",
+    "summary": "Proposes that equal volumes of gases contain equal numbers of molecules.",
+    "concepts": [],
+    "type": "original",
+    "level": "Historical primary source",
+    "access": "Open English translation"
+  },
+  "waterston-1892": {
+    "authors": "John James Waterston",
+    "title": "On the Physics of Media that are Composed of Free and Perfectly Elastic Molecules in a State of Motion",
+    "year": 1892,
+    "venue": "Philosophical Transactions of the Royal Society A 183; manuscript received in 1845",
+    "url": "https://makingscience.royalsociety.org/items/hs_19_265/paper-on-the-physics-of-media-that-are-composed-of-free-and-perfectly-elastic-molecules-and-a-state-of-motion-by-john-james-waterston",
+    "summary": "A kinetic theory of gases left unpublished for 47 years.",
+    "concepts": [],
+    "type": "original",
+    "level": "Historical primary source",
+    "access": "Manuscript record"
+  },
+  "flamm-1997": {
+    "authors": "Dieter Flamm",
+    "title": "Four Papers by Loschmidt on the State of Thermal Equilibrium",
+    "year": 1997,
+    "venue": "In Pioneering Ideas for the Physical and Chemical Sciences, Springer",
+    "url": "https://doi.org/10.1007/978-1-4899-0268-9_19",
+    "summary": "Discusses Loschmidt’s estimate of molecular size and his papers on thermal equilibrium.",
+    "concepts": [
+      "entropy-and-statistical-irreversibility"
+    ],
+    "type": "history",
+    "level": "Advanced",
+    "people": [
+      "josef-loschmidt"
+    ]
+  },
+  "andrews-1869": {
+    "authors": "Thomas Andrews",
+    "title": "The Bakerian Lecture: On the Continuity of the Gaseous and Liquid States of Matter",
+    "year": 1869,
+    "venue": "Philosophical Transactions of the Royal Society 159",
+    "url": "https://doi.org/10.1098/rstl.1869.0021",
+    "summary": "Follows carbon dioxide from gas to liquid without any abrupt change and names the critical point.",
+    "concepts": [],
+    "type": "original",
+    "level": "Historical primary source"
+  },
+  "einstein-1905": {
+    "authors": "Albert Einstein",
+    "title": "Über die von der molekularkinetischen Theorie der Wärme geforderte Bewegung von in ruhenden Flüssigkeiten suspendierten Teilchen",
+    "year": 1905,
+    "venue": "Annalen der Physik 17, 549–560",
+    "url": "https://doi.org/10.1002/andp.19053220806",
+    "summary": "Predicts how far suspended particles wander because molecules strike them.",
+    "concepts": [],
+    "type": "original",
+    "level": "Historical primary source"
+  },
+  "peliti-rechtman-2016": {
+    "authors": "Luca Peliti and Raúl Rechtman",
+    "title": "Einstein’s Approach to Statistical Mechanics: The 1902–04 Papers",
+    "year": 2016,
+    "venue": "arXiv:1606.04890",
+    "url": "https://arxiv.org/abs/1606.04890",
+    "summary": "Compares Einstein’s early route to the canonical ensemble with those of Boltzmann and Gibbs.",
+    "concepts": [
+      "finite-reservoir-and-canonical-ensemble"
+    ],
+    "type": "history",
+    "level": "Advanced",
+    "access": "Open access",
+    "people": [
+      "albert-einstein"
+    ]
+  },
+  "smoluchowski-1906": {
+    "authors": "Marian von Smoluchowski",
+    "title": "Zur kinetischen Theorie der Brownschen Molekularbewegung und der Suspensionen",
+    "year": 1906,
+    "venue": "Annalen der Physik 21, 756–780",
+    "url": "https://doi.org/10.1002/andp.19063261405",
+    "summary": "Explains Brownian motion by adding up many random molecular impacts.",
+    "concepts": [],
+    "type": "original",
+    "level": "Historical primary source"
+  },
+  "smoluchowski-1908": {
+    "authors": "Marian von Smoluchowski",
+    "title": "Molekular-kinetische Theorie der Opaleszenz von Gasen im kritischen Zustande, sowie einiger verwandter Erscheinungen",
+    "year": 1908,
+    "venue": "Annalen der Physik 25, 205–226",
+    "url": "https://www.physik.uni-augsburg.de/theo1/hanggi/Smoluchowski_1908.pdf",
+    "summary": "Attributes the cloudiness of a fluid near its critical point to density fluctuations.",
+    "concepts": [],
+    "type": "original",
+    "level": "Historical primary source",
+    "access": "Open scan"
+  },
+  "ehrenfest-1911": {
+    "authors": "Paul Ehrenfest and Tatiana Ehrenfest",
+    "title": "Begriffliche Grundlagen der statistischen Auffassung in der Mechanik",
+    "year": 1911,
+    "venue": "Encyklopädie der mathematischen Wissenschaften, volume 4, article 32; English edition 1959",
+    "url": "https://ci.nii.ac.jp/ncid/BA22047001",
+    "summary": "Separates what Boltzmann’s theory proves from what it assumes.",
+    "concepts": [],
+    "type": "original",
+    "level": "Historical primary source",
+    "access": "Library record of the English edition"
+  },
+  "sackur-1911": {
+    "authors": "Otto Sackur",
+    "title": "Die Anwendung der kinetischen Theorie der Gase auf chemische Probleme",
+    "year": 1911,
+    "venue": "Annalen der Physik 36, 958",
+    "url": "https://doi.org/10.1002/andp.19113411505",
+    "summary": "Relates the entropy constant of a gas to the size of an elementary cell of states.",
+    "concepts": [],
+    "type": "original",
+    "level": "Historical primary source"
+  },
+  "tetrode-1912": {
+    "authors": "Hugo Tetrode",
+    "title": "Die chemische Konstante der Gase und das elementare Wirkungsquantum",
+    "year": 1912,
+    "venue": "Annalen der Physik 38, 434–442",
+    "url": "https://doi.org/10.1002/andp.19123430708",
+    "summary": "Finds Planck’s constant in the vapor pressure of mercury.",
+    "concepts": [],
+    "type": "original",
+    "level": "Historical primary source"
+  },
+  "lewis-1901": {
+    "authors": "Gilbert Newton Lewis",
+    "title": "The Law of Physico-Chemical Change",
+    "year": 1901,
+    "venue": "Proceedings of the American Academy of Arts and Sciences 37, 49",
+    "url": "https://doi.org/10.2307/20021635",
+    "summary": "Introduces fugacity as a measure of the tendency of a substance to escape from a phase.",
+    "concepts": [],
+    "type": "original",
+    "level": "Historical primary source"
+  },
+  "lennard-jones-1924": {
+    "authors": "John Edward Jones",
+    "title": "On the Determination of Molecular Fields. II. From the Equation of State of a Gas",
+    "year": 1924,
+    "venue": "Proceedings of the Royal Society A 106, 463–477",
+    "url": "https://doi.org/10.1098/rspa.1924.0082",
+    "summary": "Infers the forces between molecules from measured departures from the ideal gas law.",
+    "concepts": [],
+    "type": "original",
+    "level": "Historical primary source"
+  },
+  "london-1930": {
+    "authors": "Fritz London",
+    "title": "Zur Theorie und Systematik der Molekularkräfte",
+    "year": 1930,
+    "venue": "Zeitschrift für Physik 63, 245–279",
+    "url": "https://physics.duke.edu/publications-fritz-london",
+    "summary": "Develops the quantum theory of the attraction between neutral molecules.",
+    "concepts": [],
+    "type": "original",
+    "level": "Historical primary source",
+    "access": "Publication list"
+  },
+  "mayer-mayer-1940": {
+    "authors": "Joseph Edward Mayer and Maria Goeppert Mayer",
+    "title": "Statistical Mechanics",
+    "year": 1940,
+    "venue": "New York: Wiley",
+    "url": "https://archive.org/details/in.ernet.dli.2015.460487",
+    "summary": "A textbook of statistical mechanics that grew from teaching chemists.",
+    "concepts": [],
+    "type": "textbook",
+    "level": "Advanced",
+    "access": "Digitized edition"
+  },
+  "szilard-1929": {
+    "authors": "Leo Szilard",
+    "title": "Über die Entropieverminderung in einem thermodynamischen System bei Eingriffen intelligenter Wesen",
+    "year": 1929,
+    "venue": "Zeitschrift für Physik 53, 840–856",
+    "url": "https://www.informationphilosopher.com/solutions/scientists/szilard/Szilard_Entropy_1964.pdf",
+    "summary": "Reduces Maxwell’s demon to one molecule and asks what a measurement must cost.",
+    "concepts": [],
+    "type": "original",
+    "level": "Historical primary source",
+    "access": "English translation of 1964"
+  },
+  "landauer-1961": {
+    "authors": "Rolf Landauer",
+    "title": "Irreversibility and Heat Generation in the Computing Process",
+    "year": 1961,
+    "venue": "IBM Journal of Research and Development 5, 183–191",
+    "url": "https://doi.org/10.1147/rd.53.0183",
+    "summary": "Argues that logically irreversible operations such as erasing a bit must release heat.",
+    "concepts": [],
+    "type": "original",
+    "level": "Historical primary source"
+  },
+  "berut-2012": {
+    "authors": "Antoine Bérut and coauthors",
+    "title": "Experimental verification of Landauer’s principle linking information and thermodynamics",
+    "year": 2012,
+    "venue": "Nature 483, 187–189",
+    "url": "https://doi.org/10.1038/nature10872",
+    "summary": "Measures the heat released when a one-bit memory made from a trapped bead is erased.",
+    "concepts": [
+      "conditional-entropy"
+    ],
+    "type": "research",
+    "level": "Advanced",
+    "people": [
+      "rolf-landauer"
+    ]
+  },
+  "maroney-sep": {
+    "authors": "Owen Maroney",
+    "title": "Information Processing and Thermodynamic Entropy",
+    "year": 2009,
+    "venue": "Stanford Encyclopedia of Philosophy",
+    "url": "https://plato.stanford.edu/archives/win2009/entries/information-entropy/",
+    "summary": "Reviews Maxwell’s demon, Szilard’s engine, Landauer’s principle, and the continuing debate.",
+    "concepts": [
+      "conditional-entropy"
+    ],
+    "type": "history",
+    "level": "Advanced",
+    "access": "Open access",
+    "people": [
+      "leo-szilard",
+      "rolf-landauer"
+    ]
+  },
+  "uffink-sep": {
+    "authors": "Jos Uffink",
+    "title": "Boltzmann’s Work in Statistical Physics",
+    "year": 2004,
+    "venue": "Stanford Encyclopedia of Philosophy",
+    "url": "https://plato.stanford.edu/entries/statphys-boltzmann/",
+    "summary": "Follows Boltzmann’s changing arguments and the objections of Loschmidt and Zermelo.",
+    "concepts": [
+      "entropy-and-statistical-irreversibility"
+    ],
+    "type": "history",
+    "level": "Advanced",
+    "access": "Open access",
+    "people": [
+      "ludwig-boltzmann",
+      "josef-loschmidt"
+    ]
+  },
+  "van-delft-2008": {
+    "authors": "Dirk van Delft",
+    "title": "Little Cup of Helium, Big Science",
+    "year": 2008,
+    "venue": "Physics Today 61(3), 36",
+    "url": "https://physicstoday.aip.org/features/little-cup-of-helium-big-science",
+    "summary": "Reconstructs the day in 1908 when helium was first liquefied.",
+    "concepts": [
+      "corresponding-states"
+    ],
+    "type": "history",
+    "level": "Introductory",
+    "access": "Open article",
+    "people": [
+      "heike-kamerlingh-onnes"
+    ]
+  },
+  "young-2015": {
+    "authors": "John Young",
+    "title": "Heat, work and subtle fluids: a commentary on Joule (1850)",
+    "year": 2015,
+    "venue": "Philosophical Transactions of the Royal Society A",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4360093",
+    "summary": "Examines Joule’s measurements, their precision, and their cool reception.",
+    "concepts": [
+      "path-dependent-transfers"
+    ],
+    "type": "history",
+    "level": "Introductory",
+    "access": "Open access",
+    "people": [
+      "james-prescott-joule"
+    ]
   }
 }

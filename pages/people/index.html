@@ -1,5 +1,11 @@
 <!-- People of Thermodynamics | Explore the scientists, engineers, publications, and experiments that shaped our understanding of energy, matter, and equilibrium. -->
-<p><a href="#timeline">Explore the historical timeline</a></p>
+<p>Read a <a href="#stories">history story</a>, browse the <a href="#people">people</a>, or follow the <a href="#timeline">timeline</a>.</p>
+<section aria-labelledby="stories">
+  <h2 id="stories">History stories</h2>
+  <p>Each story follows one question through the people who argued about it. You see the evidence they had and decide what you would have concluded before reading what happened.</p>
+  <div class="people-directory">{{history_stories}}</div>
+</section>
+<h2 id="people">People</h2>
 <form id="people-filters" class="people-filters" role="search" aria-label="Filter people" hidden>
   <label>Search people <input type="search" name="query"></label>
   <label>Contribution <select name="category"><option value="">All contributions</option>{{people_categories}}</select></label>

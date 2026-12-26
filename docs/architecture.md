@@ -11,6 +11,7 @@ Repository structure reconciled with the completed R001 implementation in commit
 | content/learning/ | Canonical Markdown and metadata for problems, examples, workbooks, and investigations |
 | content/future-investigations.json | Source-only backlog |
 | content/people.json, content/references.json | Authoritative biography and bibliography records |
+| people/, content/stories.json | History stories and the resources each one connects |
 | _build/history.py | Registers R001 resources and generates biographies, bibliography, timeline, notes, and reciprocal relationships |
 | pages/people/, pages/references/, assets/images/history/ | Directory and library fragments and attributed artwork |
 | _build/build.py | Discover, parse, render, stage full static build |
