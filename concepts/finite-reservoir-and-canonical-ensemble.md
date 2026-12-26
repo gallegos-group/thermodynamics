@@ -1,6 +1,18 @@
 <!-- Finite reservoirs and the canonical ensemble | Count the environment, derive canonical weights, and compare exact predictions with Metropolis sampling. -->
 **Play first.** One small unit touches a huge bath. Every arrangement of the whole is equally likely. So is the unit equally likely to have low and high energy? Guess the shape of the answer, then let the bath grow in the [first experiment](../lab/finite-environment.html). You may recognize the shape from [Playing with probability](playing-with-probability.html#why-an-exponential).
 
+## In plain words
+
+A small unit sits in a huge warm bath. To rise by one step it must take one portion from the bath. The unit does not care. The *bath* does.
+
+Take a bath of 1000 units with 100 portions of energy. If it gives away one portion, its number of arrangements shrinks by the factor $100/901=0.111$. If it gives away a second one, the factor is $99/902=0.110$. The bath is so large that it hardly notices the difference. Each portion costs *the same factor* again.
+
+A fixed factor for each step is a geometric series: $1,\ 0.11,\ 0.11^2,\ 0.11^3\dots$ Written with energy it is $e^{-E/k_BT}$. That is the Boltzmann factor, and you have just derived it.
+
+**So why are high states rare?** The small unit is not lazy, and it does not prefer to be low. A high state is rare because the energy would have to come from the bath, and the bath has far more ways to use it.
+
+**Learn one number by heart.** At room temperature $k_BT$ is about $0.026$ eV, or $2.5$ kJ/mol. A state that lies one $k_BT$ higher is 37% as likely. At ten $k_BT$ it is one in 22,000. Compare any energy with $k_BT$ first, and you know whether molecules can afford it.
+
 ## 9. Making one system progressively larger
 
 Return to a system A exchanging energy with B. We may wish to study A without describing all of B. If A stays fixed and B grows, an energy exchange substantial for A can be negligible relative to B. A thermal reservoir is an environment whose inverse temperature changes negligibly over the relevant system energy exchanges. Weak coupling is essential to treating energy as additive. Merely being large is not enough near singular points or if the system's exchange range grows too rapidly.
@@ -23,6 +35,9 @@ $$
 
 In the limit the finite population correction tends to one, giving the independent binomial variance. Indeed, any specified pattern in A with k excitations has probability $(n)_k(N-n)_{N_A-k}/(N)_{N_A}$, where $N=N_A+N_B$ and $(m)_j=m(m-1)\cdots(m-j+1)$. With fixed $N_A$ this tends to $x^k(1-x)^{N_A-k}$. Summing over patterns gives the binomial distribution. This provides an exact finite-to-infinite bridge, independent of a Taylor expansion. The [finite-environment lab](../lab/finite-environment.html) compares the hypergeometric and binomial distributions at the actual rounded total fraction. The mean at fixed x is unchanged; fluctuations increase as the environment's finite energy constraint weakens (for $N_A>1$ and interior x). There is no contradiction between greater fluctuations in A and a more nearly constant environment.
 
+<details class="scientific-extension">
+<summary>Optional: how good is the Gaussian estimate?</summary>
+
 For identical independent two-state units at a common interior fraction $x$, the smooth branch gives $k_BT^2C_j=N_j\epsilon^2x(1-x)$ at finite nonzero $T$. Applying the [thermal stability and fluctuation argument](thermal-equilibrium-and-temperature.html#8-what-does-hotter-mean-thermal-equilibrium-and-stability) gives
 
 $$
@@ -30,6 +45,8 @@ $$
 $$
 
 The same result at $\beta=0$ follows directly from the smooth entropy curvature. The Gaussian variance divided by the exact hypergeometric variance is $(N_A+N_B-1)/(N_A+N_B)$ for interior populations. This ratio measures the finite-size correction to the variance. Gaussian accuracy for the whole distribution still requires concentration, fine energy spacing relative to the width, and separation from the endpoints. For positive heat capacities the Gaussian variance relative to the canonical variance is $r/(1+r)$, where $r=C_B/C_A$. The experiment compares all three variances at the actual rounded fraction.
+
+</details>
 
 {{experiment:finite-environment}}
 
@@ -64,6 +81,9 @@ $$
 
 At fixed interior $x_B$, this curvature is of order $1/N_B$. Over a fixed exchange range the nonlinear correction vanishes as the environment grows. The [reservoir approximation lab](../lab/reservoir-approximation.html) compares the smooth entropy difference with its tangent over a fixed exchange window. The smooth curve approximates the discrete bath shell count.
 
+<details class="scientific-extension">
+<summary>Optional: how large must a reservoir be?</summary>
+
 At a regular reference state with finite nonzero temperature $T_*$, the quadratic coefficient before the Taylor factor of one half is $\partial\beta_B/\partial E_B=-1/(k_BT_*^2C_B)$. Keeping the quadratic term gives the approximate per-microstate weight
 
 $$
@@ -71,6 +91,8 @@ P_i\propto\exp\left[-\beta_B^*\Delta E_i-\frac{(\Delta E_i)^2}{2k_BT_*^2C_B}\rig
 $$
 
 Normalize these weights over accessible microstates. Energy-level probabilities also include degeneracy. For positive $C_B$ the correction suppresses excursions from $E_A^*$ relative to the linearized weight. To neglect it, require $(\Delta E_i)^2/(2k_BT_*^2C_B)\ll1$ across the appreciably occupied range, with higher-order terms small and negligible probability on levels excluded by the finite bath. For a reference energy $E_A^*$ near the canonical mean, a typical canonical fluctuation has $(\Delta E_i)^2$ of order $k_BT_*^2C_A$. This estimates the correction at order $C_A/(2C_B)$ without establishing a uniform error bound. Reservoir quality depends on the bath's thermal response over the exchange range. At $\beta=0$, use the entropy curvature directly.
+
+</details>
 
 In the reservoir limit,
 
@@ -170,3 +192,39 @@ $$
 which is symmetric under exchanging i and j. This proves detailed balance for the canonical distribution. For finite beta, single flips connect the binary state space. Introduce an independent probability 1/2 of doing nothing to ensure aperiodicity even at beta zero. Rejected proposals and lazy updates must be sampled as unchanged states. The algorithm thereby samples the target distribution in the long-run limit. It is a constructed sampling procedure, not physical kinetics. Other transition rules can have the same equilibrium distribution. The [canonical Monte Carlo lab](../lab/canonical-monte-carlo.html) displays microscopic states, energy trajectory, empirical distribution and exact canonical prediction. Energy of A fluctuates; the implicit bath accounts for the exchange. MC time is fictitious. Compare this experiment with [isolated energy exchange](../lab/monte-carlo-exchange.html).
 
 {{experiment:canonical-monte-carlo}}
+
+## Right for the wrong reason?
+
+**You see:** a histogram of the unit's energy falls exponentially.
+
+**Your explanation:** a force pulls the unit down toward low energy.
+
+**A rival:** nothing pulls. The bath simply has more arrangements when it keeps the energy.
+
+**What would decide?** Change the bath and leave the unit alone. With a small bath the histogram is no longer exponential. With a bath in which more than half of the units are excited, it even turns around, and *high* states become more likely. A force inside the unit would not know about any of this.
+
+## Test your intuition
+
+**Is the lowest energy always the most likely energy?**
+
+<details><summary>Compare your reasoning</summary>
+
+The lowest *state* is the most likely single state at any positive temperature. But an energy can have many states. If ten states lie one $k_BT$ up and only one lies at the bottom, you find the upper energy $10\times0.37=3.7$ times as often.
+
+</details>
+
+**At some temperature an upper state has the weight 0.01 relative to the lower one. You double the absolute temperature. What is the weight now?**
+
+<details><summary>Compare your reasoning</summary>
+
+It is $0.1$, the square root. The exponent $-\epsilon/k_BT$ is cut in half. This is why reactions wake up so suddenly when you heat them.
+
+</details>
+
+**You replace a bath of water with a bath of copper at the same temperature. What does the unit notice?**
+
+<details><summary>Compare your reasoning</summary>
+
+Nothing, on average. The only property of the bath that enters is the price of a portion, and that is the temperature.
+
+</details>

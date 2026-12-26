@@ -1,4 +1,16 @@
 <!-- Statistical information and correlated fluctuations | Use relative entropy to distinguish statistical preparations and connect correlations to energy fluctuations. -->
+**Play first.** Two coins lie in two closed boxes. Whenever you open one box, it shows heads half of the time. Does that tell you that the coins are independent? Guess how you could find out. Then try [correlated pairs](../lab/joint-correlations-and-entropy.html) and look at which quantity gives the secret away.
+
+## In plain words
+
+Think of twins who always vote alike. Ask one of them, and you are uncertain: yes or no, one full choice. Ask the other alone, and it is the same. But ask both together, and there is still only *one* choice. The pair has less freedom than two strangers, although each twin looks perfectly free.
+
+This is the message of the article: **you cannot see correlation by looking at one member. You must look at the pair.** The missing freedom, two choices minus one, measures how much the two know about each other.
+
+**Why should an engineer care?** Averaging works only because errors cancel. A hundred independent coins give a fraction that scatters by 5 percentage points. Now let every two coins share a correlation of only $0.1$. The scatter becomes 17 points. And it hardly improves with more coins, because the shared part never cancels. The same thing happens in a fluid near its critical point, where molecules begin to move in concert.
+
+To measure this we need a way to compare two distributions. It is called relative entropy. Read it as the *extra surprise* that you suffer when you believe one distribution and the world follows another.
+
 ## 3. Information and relative entropy: a focused supporting development
 
 An observation of an event with probability $p$ has logarithmic information $-\ln p$ in nats. Independent observations have multiplicative probabilities and additive information, motivating the logarithm under continuity and monotonicity, just as in our earlier multiplicity argument. A certain event has zero surprisal. The mean surprisal is Shannon entropy $H[p]$, whose dimensionless form is the same as discrete Gibbs entropy divided by $k_B$. This is a mathematical connection, not a claim that all Shannon entropy is a thermodynamic entropy.
@@ -107,3 +119,39 @@ $$
 Independent fluctuations vanish as $N^{-1/2}$ in standard deviation; persistent positive correlation gives a nonzero limiting standard deviation $\sigma\sqrt c$. For arbitrary $N$, a fixed negative common correlation is not admissible: covariance positivity requires $c\ge-1/(N-1)$, and particular marginal distributions can restrict it further. The [collective fluctuations lab](../lab/collective-fluctuations.html) restricts $c$ to $[0,1]$. Persistent common correlation is an idealization. A concrete realization for binary states is to give every unit the same fair random bit with probability $c$, and independent fair bits otherwise. Every pair then has correlation $c$, while all individual marginals remain fair. If the sum of absolute covariances per constituent stays uniformly bounded, the variance of the average is at most order $1/N$. This is the bounded-covariance condition discussed in [finite-size fluctuation scaling](size-and-ensemble-limits.html#absolute-and-relative-fluctuations).
 
 {{experiment:collective-fluctuations}}
+
+## Right for the wrong reason?
+
+**You see:** the average of a hundred sensors scatters by 17%, although you expected 5%.
+
+**Your explanation:** each sensor is noisier than the data sheet says.
+
+**A rival:** each sensor is fine, but all of them stand in the same draft of air. Their errors are correlated.
+
+**What would decide?** Look at one sensor alone, which tests its own noise. Then double the number of sensors. Independent noise falls by $\sqrt2$. A shared error stays. More data of the same kind cannot repair a common cause.
+
+## Test your intuition
+
+**Two units always do the same, and two others always do the opposite. Which pair has more entropy?**
+
+<details><summary>Compare your reasoning</summary>
+
+Neither. In both cases one choice settles everything. But their energies differ. The first pair swings between nothing and two portions, and the second always has exactly one. Entropy tells you how much they are tied, not how.
+
+</details>
+
+**Can three coins all be perfectly opposite to each other?**
+
+<details><summary>Compare your reasoning</summary>
+
+No. If A is opposite to B, and B to C, then A equals C. A crowd cannot all disagree. For three fair coins the common correlation cannot go below $-1/2$ from the variance bound, and with two faces only $-1/3$ can really be reached.
+
+</details>
+
+**Why is relative entropy not a distance?**
+
+<details><summary>Compare your reasoning</summary>
+
+Because it depends on who is surprised. If you expect a fair coin and get a biased one, you suffer a different surprise than somebody who expects the biased coin and gets the fair one.
+
+</details>

@@ -102,6 +102,12 @@ def article_body(page, opening="", closing="", polish=lambda text: text):
             anchor = f"{base}-{suffix}"
             suffix += 1
         token.attrSet("id", anchor)
+        # Old section numbers stay in the source because published anchors contain them.
+        numbered = re.match(r"\d+\. ", label)
+        if numbered:
+            first = next(child for child in inline.children if child.type == "text")
+            first.content = first.content[numbered.end():]
+            label = label[numbered.end():]
         sections[anchor] = (label, token.tag)
 
     toc = "".join(

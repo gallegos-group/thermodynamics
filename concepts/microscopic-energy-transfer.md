@@ -1,6 +1,19 @@
 <!-- Microscopic energy transfer and generalized forces | Separate changes of energy levels and populations, compare paths, and derive canonical forces. -->
 **Play first.** There are two ways to raise the energy of a crowd on a ladder. You can lift people to higher rungs, or you can stretch the ladder with everybody standing where they are. Which one is heat, and which one is work? Try both in the [first experiment](../lab/energy-transfers-and-paths.html#energy-level-and-population-controls), and watch which of them changes the entropy.
 
+## In plain words
+
+Ten people stand on a ladder with two rungs. Two of them are on the upper rung. There are two ways to raise the total height.
+
+- **Move people up.** Three more climb to the upper rung. The ladder stays the same, but the crowd is arranged differently. This is **heat**.
+- **Raise the rung.** Nobody climbs. The upper rung itself is lifted, and the two people on it go up with it. This is **work**.
+
+With a gap of 1, the first way costs 3 units of energy. If you double the gap instead, the second way costs 2.
+
+Now ask what an observer notices who only knows *who stands where*. In the first case the arrangement changed, so the entropy changed. In the second it did not. **Heat changes the populations. Work changes the levels.** This is the microscopic picture behind the first law.
+
+It also explains why nobody can say how much heat a body contains. When the crowd stands at a certain height, you cannot tell whether people climbed or rungs moved. You see it already in the order. Climb first and then stretch, or stretch first and then climb: the end is the same, but the shares of heat and work are not.
+
 Heat and work are positive **into** the system, so $\Delta U=Q+W$. Symbols $W_{\rm out}$, $W_{\rm in}$, $Q_H$ and $Q_C$ denote positive magnitudes when explicitly identified. Unless stated otherwise, the model is a stationary closed system of fixed composition with weak thermal coupling and positive absolute temperature. We use $F$ for Helmholtz free energy (also denoted $A$ in engineering texts). Laboratory quantities use a fixed energy reference $E_*$: $e=\epsilon/E_*$, $t=k_BT/E_*$, $u=U/(NE_*)$, $s=S/(Nk_B)$, $q=Q/(NE_*)$, and $w=W/(NE_*)$. At fixed gap some labs instead use $\tau=k_BT/\epsilon$. The binary entropy is $h(x)=-x\ln x-(1-x)\ln(1-x)$, with $0\ln0=0$.
 
 ## 1. Two mechanisms for changing internal energy
@@ -100,6 +113,9 @@ $$
 
 At finite nonzero $T$, $Y=k_BT(\partial\ln Z/\partial\lambda)_T=-(\partial F/\partial\lambda)_T$. This supplements the earlier statistical interpretation of $F=-k_BT\ln Z$: its derivatives predict physical forces. For $\lambda=V$ this previews $P=-(\partial F/\partial V)_{T,N}$. A changing integration domain or measure in continuous phase space needs a separate treatment. [One atom in a box](particle-in-a-box.html#moving-a-wall-is-work) shows how quantum levels avoid the difficulty.
 
+<details class="scientific-extension">
+<summary>Optional: how a force responds, and what its trembling tells</summary>
+
 With fixed state labels and measure, differentiate the canonical weights at fixed $T$. Write $E_i'=\partial_\lambda E_i$ for a differentiable, temperature-independent spectrum. For any differentiable microscopic observable $A_i(\lambda)$,
 
 $$
@@ -117,3 +133,41 @@ $$
 $$
 
 The explicit and fluctuation terms need not give a total response of either fixed sign. For $N$ independent binary units with $E=\epsilon n$, the force conjugate to the gap is $y=-n$ and $Y=-Nx$. The explicit force derivative vanishes, so $(\partial Y/\partial\epsilon)_T=N\beta x(1-x)$. This is the parameter-response counterpart of the [canonical thermal fluctuation relation](partition-function-and-thermal-response.html#15-heat-capacity-and-fluctuation-response). The fixed-measure calculation does not by itself account for a changing volume domain.
+
+</details>
+
+## Right for the wrong reason?
+
+**You see:** a gas has become warmer.
+
+**Your explanation:** somebody heated it.
+
+**A rival:** somebody pushed a piston. In an insulated cylinder the temperature rises, although no heat has entered.
+
+**What would decide?** The final state cannot tell you. Heat and work leave no label on the energy. You must watch the *boundary* during the process. Was there a temperature difference across it, or did a wall move against a force? A bicycle pump becomes warm for the second reason.
+
+## Test your intuition
+
+**You rub your hands, and they become warm. Heat or work?**
+
+<details><summary>Compare your reasoning</summary>
+
+Work. Your muscles move one surface against the other. No hotter body touched your hands. Friction then spreads the energy over many molecules, and that is where the entropy rises.
+
+</details>
+
+**A system goes around a loop and returns to its starting point. Is the total work zero?**
+
+<details><summary>Compare your reasoning</summary>
+
+Not in general. Only the change of its *energy* is zero. The loop can take in heat and give out the same amount of work. Every engine lives from this.
+
+</details>
+
+**The energy of a system stays exactly the same. Can its entropy change?**
+
+<details><summary>Compare your reasoning</summary>
+
+Yes. Let people climb while you lower the rungs by just enough. Heat comes in and work goes out. The energy is the same, but the arrangement is freer.
+
+</details>
