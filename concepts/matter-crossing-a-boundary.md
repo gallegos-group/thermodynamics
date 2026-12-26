@@ -278,7 +278,3 @@ No. The pores must offer energy in return for crowding. The factor of twenty tel
 Less. The energy benefit stays the same, but $k_BT$ grows, so the benefit matters less than the extra room outside. This is how adsorbents are regenerated.
 
 </details>
-
-[Previous: Molecules that rotate and vibrate](molecular-rotation-and-vibration.html)
-
-[Continue to Part III: When molecules feel each other](when-molecules-feel-each-other.html)

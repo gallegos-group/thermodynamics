@@ -137,7 +137,3 @@ The electric forces would be much stronger. Ions would pair tightly, and the res
 One option: change the charge spacing along the chain. Below a certain charge density chains hold no counterions, so nothing can be released, while clouds still exist. If droplets still form, released ions are not necessary. Another option is to measure the number of released ions directly.
 
 </details>
-
-[Previous: Charged walls](charged-walls.html)
-
-[Next: A coacervate in a pore](coacervates-in-a-pore.html)

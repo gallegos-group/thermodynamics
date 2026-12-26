@@ -89,7 +89,3 @@ The parameters interpolate data in a certain range. Hydrogen bonding changes wit
 NRTL or UNIQUAC. The Wilson equation cannot produce two liquid phases for any values of its parameters.
 
 </details>
-
-[Previous: Liquids on a lattice](liquids-on-a-lattice.html)
-
-[Next: Boiling a mixture](boiling-a-mixture.html)

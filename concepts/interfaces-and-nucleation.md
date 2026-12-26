@@ -161,7 +161,3 @@ By one quarter. The critical radius halves, and the barrier contains its square.
 The barrier contains $\gamma^3$, because $r^*$ contains $\gamma$ as well. It falls to one eighth.
 
 </details>
-
-[Previous: How molecules find their way](diffusion-and-chemical-potential.html)
-
-[Next: Where averages fail](near-the-critical-point.html)

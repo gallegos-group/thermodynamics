@@ -133,7 +133,3 @@ No. Helium at $300\,\mathrm K$ is above its inversion temperature. Its residual 
 By the first law, yes. A heat pump with the same electricity delivers three to five times as much. The heater wastes the chance to lift heat. The next article makes this precise.
 
 </details>
-
-[Previous: Energy carried by flow](energy-carried-by-flow.html)
-
-[Next: Lost work and the price of separation](lost-work-and-separation.html)

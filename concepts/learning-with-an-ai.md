@@ -153,7 +153,3 @@ Less than it seems. They may have learned from the same texts and share the same
 You followed a path that somebody else had chosen. You have not shown that you can find it. Close the page, start from the question, and see how far you get.
 
 </details>
-
-[Previous: Playing with probability](playing-with-probability.html)
-
-[Next: Microscopic configurations and macroscopic predictability](counting-and-fluctuations.html)

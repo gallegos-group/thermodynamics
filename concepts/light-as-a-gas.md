@@ -5,9 +5,9 @@ An empty oven at temperature $T$ is not empty. It is filled with light that has 
 
 ## First guess: equal shares
 
-Light in a box is a collection of standing waves. Each one is an oscillator, like the vibration of a molecule. A warm oscillator takes $kT$. So give $kT$ to each wave.
+Light in a box is a collection of standing waves. Each one is an oscillator, like the vibration of a molecule. A warm oscillator takes $k_BT$. So give $k_BT$ to each wave.
 
-How many waves are there? There is no shortest wavelength for light. The box holds infinitely many waves, and most of them are very short. If each takes $kT$, then an oven at room temperature contains infinite energy and shines in X-rays.
+How many waves are there? There is no shortest wavelength for light. The box holds infinitely many waves, and most of them are very short. If each takes $k_BT$, then an oven at room temperature contains infinite energy and shines in X-rays.
 
 We know without any measurement that this is wrong. But for long waves the guess agrees with the data. Look at the dashed curve.
 
@@ -15,10 +15,10 @@ We know without any measurement that this is wrong. But for long waves the guess
 
 ## What is missing?
 
-You have seen this failure before. In [the crystal that would not warm](the-crystal-that-would-not-warm.html), each vibration was given $kT$ even when it could not afford a step. The repair is the same. A wave of frequency $\nu$ accepts energy only in steps of $h\nu$, so its average energy is
+You have seen this failure before. In [the crystal that would not warm](the-crystal-that-would-not-warm.html), each vibration was given $k_BT$ even when it could not afford a step. The repair is the same. A wave of frequency $\nu$ accepts energy only in steps of $h\nu$, so its average energy is
 
 $$
-\frac{h\nu}{e^{h\nu/kT}-1}.
+\frac{h\nu}{e^{h\nu/k_BT}-1}.
 $$
 
 Short waves have large steps. They stay dark, and the infinity disappears.
@@ -30,12 +30,12 @@ Historically this came first. Light taught us about steps, and crystals followed
 Before 1900 there was already a good formula. Wilhelm Wien had proposed
 
 $$
-\text{energy per wave}=h\nu\,e^{-h\nu/kT}
+\text{energy per wave}=h\nu\,e^{-h\nu/k_BT}
 $$
 
-in modern notation. For visible light from a hot body it was excellent. The difference from Planck's formula is a single $-1$ in the denominator, which does not matter when $h\nu\gg kT$.
+in modern notation. For visible light from a hot body it was excellent. The difference from Planck's formula is a single $-1$ in the denominator, which does not matter when $h\nu\gg k_BT$.
 
-Then experiments in Berlin reached the far infrared, where $h\nu<kT$. There [Wien's law did not describe the spectrum](https://physicsworld.com/a/max-planck-the-reluctant-revolutionary/). Each of the two formulas, equal shares and Wien's, was right at one end. Agreement at one end had made each look like a law. Only the whole range showed that both were edges of something else.
+Then experiments in Berlin reached the far infrared, where $h\nu<k_BT$. There [Wien's law did not describe the spectrum](https://physicsworld.com/a/max-planck-the-reluctant-revolutionary/). Each of the two formulas, equal shares and Wien's, was right at one end. Agreement at one end had made each look like a law. Only the whole range showed that both were edges of something else.
 
 ## A gas with a changing number of particles
 
@@ -45,7 +45,7 @@ Think of each step as a particle, a **photon**. Then the light in an oven is a g
 
 **All photons have the same speed.** A hot photon is not faster. It is bluer.
 
-Now estimate. Waves with $h\nu\lesssim kT$ are awake. Their number per volume grows as $T^3$, as for the sound waves in a crystal, and each carries about $kT$. So the energy per volume must grow as $T^4$. Double the temperature, and the oven holds sixteen times as much light.
+Now estimate. Waves with $h\nu\lesssim k_BT$ are awake. Their number per volume grows as $T^3$, as for the sound waves in a crystal, and each carries about $k_BT$. So the energy per volume must grow as $T^4$. Double the temperature, and the oven holds sixteen times as much light.
 
 Counting carefully gives
 
@@ -61,10 +61,10 @@ and a hot black surface sends out the power $\sigma T^4$ per area, with $\sigma=
 The number of waves per volume between $\nu$ and $\nu+d\nu$, with two directions of polarization, is $8\pi\nu^2d\nu/c^3$. Thus
 
 $$
-\frac UV=\int_0^\infty\frac{8\pi\nu^2}{c^3}\frac{h\nu}{e^{h\nu/kT}-1}d\nu=\frac{8\pi(kT)^4}{(hc)^3}\int_0^\infty\frac{x^3dx}{e^x-1},
+\frac UV=\int_0^\infty\frac{8\pi\nu^2}{c^3}\frac{h\nu}{e^{h\nu/k_BT}-1}d\nu=\frac{8\pi(k_BT)^4}{(hc)^3}\int_0^\infty\frac{x^3dx}{e^x-1},
 $$
 
-and the integral is $\pi^4/15$. So $a=8\pi^5k^4/(15h^3c^3)$.
+and the integral is $\pi^4/15$. So $a=8\pi^5k_B^4/(15h^3c^3)$.
 
 Pressure: when a box shrinks, every wavelength shrinks in proportion to $V^{1/3}$, so $h\nu\propto V^{-1/3}$. With fixed numbers of photons the energy goes as $V^{-1/3}$, and $P=-\partial U/\partial V=U/(3V)$. For the atoms of an ideal gas the levels go as $V^{-2/3}$, which gives $P=2U/(3V)$.
 
@@ -108,7 +108,7 @@ So test it on Venus. Even if the air catches everything, one layer can raise the
 
 The Earth sends back as much energy as it receives. So what do we live on?
 
-Look at the photons. Sunlight carries energy in portions of about $k\times5772\,\mathrm K$, and the Earth returns it in portions of about $k\times255\,\mathrm K$. For each photon that arrives, about twenty leave. [Twenty times as many photons means about twenty times as much entropy.](https://www.discovermagazine.com/the-sciences/evolution-and-the-second-law) The Earth lives between a hot source and a cold sky, like an [engine](engines-refrigeration-and-property-diagrams.html). Weather, forests, and you are what this engine does.
+Look at the photons. Sunlight carries energy in portions of about $k_B\times5772\,\mathrm K$, and the Earth returns it in portions of about $k_B\times255\,\mathrm K$. For each photon that arrives, about twenty leave. [Twenty times as many photons means about twenty times as much entropy.](https://www.discovermagazine.com/the-sciences/evolution-and-the-second-law) The Earth lives between a hot source and a cold sky, like an [engine](engines-refrigeration-and-property-diagrams.html). Weather, forests, and you are what this engine does.
 
 ## The oldest light
 
@@ -147,5 +147,3 @@ The extra photons are absorbed by the walls. The pressure depends on temperature
 Clouds may return the infrared light of the ground, or cloudy nights may bring warm air from elsewhere. Point an infrared thermometer at the sky. If the first is right, a cloudy sky looks tens of degrees warmer than a clear one, also when there is no wind.
 
 </details>
-
-[Previous: A demon and the price of forgetting](the-demon-and-the-price-of-forgetting.html)

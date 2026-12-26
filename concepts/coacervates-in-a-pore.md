@@ -142,7 +142,3 @@ Probably not. Confinement lowers the critical point, as it does for nitrogen. Th
 No. A simple adsorbed layer also collects polymer in cracks, because a crack has more wall per volume. Look for a jump, for a loop, and for a dependence on the width of the crack that a layer alone cannot give.
 
 </details>
-
-[Previous: When opposite chains meet](chains-that-attract-by-charge.html)
-
-[Follow the whole trail: Charge, chains, and confinement](../pathways/charge-chains-and-confinement.html)

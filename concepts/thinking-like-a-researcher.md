@@ -17,7 +17,7 @@ Most courses stop at step 4. The last step separates a story that happens to fit
 
 Let us try the loop on something small. A sealed sample stores heat. You may measure its heat capacity at any temperature, but every measurement costs money, and hot measurements cost more.
 
-You do know something about matter. Energy at the molecular scale comes in steps, and $kT$ is the pocket money that the surroundings offer each molecule. When $kT$ is much smaller than the first step, nobody can afford it, and heating does nothing. So you guess that the heat capacity is almost zero when cold and rises when $kT$ becomes comparable with the step.
+You do know something about matter. Energy at the molecular scale comes in steps, and $k_BT$ is the pocket money that the surroundings offer each molecule. When $k_BT$ is much smaller than the first step, nobody can afford it, and heating does nothing. So you guess that the heat capacity is almost zero when cold and rises when $k_BT$ becomes comparable with the step.
 
 You measure up to $90\,\mathrm K$, and it is so. The curve rises exactly as you expected. Are you done?
 
@@ -33,17 +33,17 @@ Which one is in the box?
 
 With the cold data, A and B fit equally well. Look at why. A cold molecule almost never reaches the second rung of the ladder, so it cannot know whether a second rung exists. **The data are not wrong. They were taken where the two explanations agree.**
 
-Now use the explanations to choose the next measurement. When it is hot, a switch becomes half up and half down and then has nothing more to store, so its heat capacity falls again. A ladder never runs out of rungs, so its heat capacity levels off at $k$. One hot measurement is worth more than a hundred additional cold ones.
+Now use the explanations to choose the next measurement. When it is hot, a switch becomes half up and half down and then has nothing more to store, so its heat capacity falls again. A ladder never runs out of rungs, so its heat capacity levels off at $k_B$. One hot measurement is worth more than a hundred additional cold ones.
 
 <details class="scientific-extension">
 <summary>Mathematics: why the cold curves agree</summary>
 
-Let $x=\theta/T$, where $k\theta$ is the step. The heat capacity per molecule is
+Let $x=\theta/T$, where $k_B\theta$ is the step. The heat capacity per molecule is
 
 $$
-\frac{C_A}{k}=\frac{x^2e^{x}}{(e^{x}+1)^2},\qquad
-\frac{C_B}{k}=\frac{x^2e^{x}}{(e^{x}-1)^2},\qquad
-\frac{C_C}{k}=\frac{3x^2e^{x}}{(e^{x}+3)^2}.
+\frac{C_A}{k_B}=\frac{x^2e^{x}}{(e^{x}+1)^2},\qquad
+\frac{C_B}{k_B}=\frac{x^2e^{x}}{(e^{x}-1)^2},\qquad
+\frac{C_C}{k_B}=\frac{3x^2e^{x}}{(e^{x}+3)^2}.
 $$
 
 For large $x$ both A and B become $x^2e^{-x}$. Their ratio is $\tanh^2(x/2)$, which differs from one by less than $2\%$ when $x>5.3$. Story C becomes $3x^2e^{-x}$. The factor $3$ looks like a different $\theta$ over a narrow range, but not over a wide one.
@@ -65,7 +65,7 @@ The last row is the dangerous one, because nothing warns you. Here are cases fro
 
 | The observation | A tempting explanation | What decided |
 |---|---|---|
-| Copper stores $3R$ per mole at room temperature | Every vibration always takes $kT$ | [Cold crystals](the-crystal-that-would-not-warm.html) |
+| Copper stores $3R$ per mole at room temperature | Every vibration always takes $k_BT$ | [Cold crystals](the-crystal-that-would-not-warm.html) |
 | A stretched rubber band pulls back | Its bonds are stretched like a spring | [Warm it](rubber-bands-and-entropy.html) |
 | A gas obeys the ideal-gas law near one temperature | Its molecules ignore each other | [Change the temperature](pairs-and-the-virial-expansion.html), and the two effects no longer cancel |
 | Two large balls in a crowd of small ones stay together | They attract each other | [Take the small ones away](../workbooks/attraction-from-nothing.html) |
@@ -120,5 +120,3 @@ Yes, about 420 K. Both explanations agree on it, so this conclusion does not dep
 No. It has told you where something new begins. Use it where it works, and look at high pressure for the missing piece.
 
 </details>
-
-[Next: Playing with probability](playing-with-probability.html)

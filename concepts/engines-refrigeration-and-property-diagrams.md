@@ -168,7 +168,3 @@ In the property-diagram lab, the gap varies from $0.5E_*$ to $3E_*$ starting at 
 {{experiment:coordinated-property-diagrams}}
 
 For a reversible equilibrium cycle, the signed work output can be read either as $\oint Y\,d\lambda$ or as the net reversible heat $\oint T\,dS$. These are two representations of the same cycle balance.
-
-[Previous: Equilibrium relations and thermodynamic processes](equilibrium-relations-and-process-paths.html)
-
-[Continue: Third law and absolute entropy](third-law-and-absolute-entropy.html)

@@ -108,7 +108,3 @@ Oxygen is less soluble at higher temperature, because dissolving releases energy
 It is fixed by the chemical potentials on both sides. If two membranes gave different pressures, connecting them would create a flow that runs forever.
 
 </details>
-
-[Previous: Boiling a mixture](boiling-a-mixture.html)
-
-[Next: Ions in solution](ions-in-solution.html)

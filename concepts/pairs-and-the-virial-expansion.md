@@ -124,11 +124,11 @@ The expansion assumes that $|B|/v$ is small. For carbon dioxide at $10\,\mathrm{
 
 ## Right for the wrong reason?
 
-**You see:** at one pressure and temperature $Z=1.000$.
+**You see:** at one pressure and temperature $\mathcal Z=1.000$.
 
 **A rival:** the gas is ideal.
 
-Crowding and attraction may have canceled. One number cannot tell. Change the pressure a little. An ideal gas stays at $Z=1$. If $B=0$ but $C\neq0$, then $Z$ bends away as the square of the density. Then change the temperature, and the balance is lost at once.
+Crowding and attraction may have canceled. One number cannot tell. Change the pressure a little. An ideal gas stays at $\mathcal Z=1$. If $B=0$ but $C\neq0$, then $\mathcal Z$ bends away as the square of the density. Then change the temperature, and the balance is lost at once.
 
 ## Test your intuition
 
@@ -157,7 +157,3 @@ Fewer. Room temperature is far above the Boyle temperature of hydrogen, so crowd
 Gas X. Its molecules linger more. The core contribution is similar for both, so the difference comes from the well.
 
 </details>
-
-[Previous: When molecules feel each other](when-molecules-feel-each-other.html)
-
-[Continue: From crowding and attraction to an equation of state](from-crowding-and-attraction-to-an-equation-of-state.html)

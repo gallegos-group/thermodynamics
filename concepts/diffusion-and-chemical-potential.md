@@ -158,7 +158,3 @@ Yes. Equal concentration is not equilibrium. The hot side has a higher pressure 
 Small waves fade, because the curvature is still positive. The mixture can separate only if a large enough fluctuation appears. How large is the subject of the next article.
 
 </details>
-
-[Previous: Lost work and the price of separation](lost-work-and-separation.html)
-
-[Next: The edge of a liquid and the birth of a droplet](interfaces-and-nucleation.html)

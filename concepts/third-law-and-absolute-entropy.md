@@ -79,7 +79,3 @@ S(T)=S(0)+\int_{\rm single-phase\ regions}C_P(T')/T'\,dT'+\sum_j \Delta H_{{\rm 
 $$
 
 This applies to a specified equilibrium heating path and fixed composition. The single-phase integral excludes the latent heat already included in the sum. Shell counting specifies the entropy of a uniform accessible set, Gibbs entropy uses an ensemble distribution, and calorimetry determines equilibrium entropy changes along a reversible path.
-
-[Previous: Engines, refrigeration, and property diagrams](engines-refrigeration-and-property-diagrams.html)
-
-[Continue: The four laws and the limits of equilibrium predictions](thermodynamic-laws-and-kinetic-limits.html)

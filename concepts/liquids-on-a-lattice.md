@@ -122,7 +122,3 @@ The contacts stay the same, so $\chi$ does not change. The chain has far less mi
 No. The mixing entropy falls infinitely steeply near zero concentration. A little mixing always lowers the free energy.
 
 </details>
-
-[Previous: Mixtures and the phase rule](mixtures-and-the-phase-rule.html)
-
-[Next: Local composition and activity models](local-composition-and-activity-models.html)

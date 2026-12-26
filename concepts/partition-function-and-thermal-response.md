@@ -111,7 +111,3 @@ $$
 $$
 
 The peak occurs between low-temperature activation and high-temperature saturation, both limits where the population responds weakly to temperature. A smooth redistribution of population between discrete levels suffices to produce the peak without a phase transition. It offers an optional connection to experiments on materials with discrete internal levels. A full experimental or historical excursion is deferred rather than inventing citations or claiming a particular real material has exactly this model.
-
-[Previous: Finite reservoirs and the canonical ensemble](finite-reservoir-and-canonical-ensemble.html)
-
-[Continue: Gibbs entropy and the Helmholtz identity](gibbs-entropy-and-helmholtz-identity.html)

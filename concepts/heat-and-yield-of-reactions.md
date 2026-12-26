@@ -119,7 +119,3 @@ The slopes are equal, because they depend only on $\Delta H^\circ$. The curves a
 No. The equilibrium yield has risen, but the reaction has become too slow to reach it. Equilibrium tells where a mixture would go and not how fast.
 
 </details>
-
-[Previous: When molecules react](when-molecules-react.html)
-
-[Next: Sites that fill](sites-that-fill.html)

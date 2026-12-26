@@ -136,7 +136,3 @@ The number of atoms in a region fluctuates twenty times less, in variance, than 
 Change the state. Measure at another temperature or density, or compare the pressure. Many force laws can give nearly the same structure at one state, since structure is mostly set by packing.
 
 </details>
-
-[Previous: A gas in a field](fluids-in-an-external-field.html)
-
-[Next: Crowds against a wall](crowds-against-a-wall.html)

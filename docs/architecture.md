@@ -7,6 +7,7 @@ Repository structure reconciled with the completed R001 implementation in commit
 | concepts/, lectures/ | Markdown articles, title/description comment, H2/H3; published paths preserved |
 | pages/ | HTML fragments; paths relative to pages/ become public paths |
 | content/knowledge.json | Resource IDs, page/anchor targets, connections, associations, browse orders |
+| content/book.json | Order of parts and articles, branches that leave an article (story, AI workbook, side trail, depth, advanced), and names that link to biographies |
 | content/pathways.json | Ordered learning steps and objectives |
 | content/learning/ | Canonical Markdown and metadata for problems, examples, workbooks, and investigations |
 | content/future-investigations.json | Source-only backlog |
@@ -15,6 +16,7 @@ Repository structure reconciled with the completed R001 implementation in commit
 | _build/history.py | Registers R001 resources and generates biographies, bibliography, timeline, notes, and reciprocal relationships |
 | pages/people/, pages/references/, assets/images/history/ | Directory and library fragments and attributed artwork |
 | _build/build.py | Discover, parse, render, stage full static build |
+| _build/book.py | Contents page, previous and next links, branches, biography links, and the order of the laboratory and activity catalogs |
 | _build/knowledge.py | Registry resolution, context, search, pathways, experiment embeds |
 | _build/learning.py, assets/js/workbook.js | Learning-source validation and rendering, catalog and prompt-only search content, shared numerical feedback |
 | _build/layout.html, assets/css/site.css | Shared layout and visual styles |
@@ -24,6 +26,6 @@ Repository structure reconciled with the completed R001 implementation in commit
 | downloads/ | Educational downloadable artifacts |
 | _site/ | Generated, ignored; never edit |
 
-Current build: Python >=3.10, pinned markdown-it-py and mdit-py-plugins; MathJax and fonts via CDN. GitHub Actions builds and publishes on main. README contains runnable setup. Existing article anchors are derived from headings; preserve them until explicit anchor support is implemented. `{{experiment:resource-id}}` embeds shared widgets; `{{root}}` resolves relative paths in HTML. Search currently embeds body text in directory HTML. Current dispatcher imports all families.
+Current build: Python >=3.10, pinned markdown-it-py and mdit-py-plugins; MathJax and fonts via CDN. GitHub Actions builds and publishes on main. README contains runnable setup. Existing article anchors are derived from headings; preserve them until explicit anchor support is implemented. `{{experiment:resource-id}}` embeds shared widgets; `{{root}}` resolves relative paths in HTML. Every article must appear in `content/book.json`. Do not write previous and next links by hand. The build adds them, together with the branches and a link from the first mention of a person to the biography. Search currently embeds body text in directory HTML. Current dispatcher imports all families.
 
 M001 A1 adds repository-only guidance. M001 A2 adds the maintenance command in `tools/check.py`. CI changes, metadata migrations, explicit anchors, and selective loading are future work subject to separate approval. Benchmark concrete costs before changing the architecture.
