@@ -1,6 +1,18 @@
 <!-- When molecules react | Let atoms change partners, find where a reaction stops, and calculate an equilibrium constant from molecules alone. -->
 **Play first.** Nitrogen and hydrogen release heat when they form ammonia. So does the reaction run until everything has reacted? Choose a temperature, write down your guess for the yield, and [look](../lab/reactions.html#balance-of-a-reaction). Then find two ways to raise it.
 
+## In plain words
+
+Two atoms hold on to each other. Will they stay together?
+
+Ask what each side offers. Suppose the bond is worth $10\,k_BT$. Its Boltzmann factor is $e^{10}\approx22{,}000$ in favor of staying. But a free atom can be anywhere. Suppose that for each place it has in the molecule, there are 22,000 places in the box. Then the two sides offer the same, and you will find about as many pairs apart as together.
+
+Now squeeze the box to a tenth of its volume. The bond is as good as before, but a free atom has only 2,200 places. Staying together wins by ten to one. **Pressure helps the side with fewer movers.**
+
+Or heat it. At twice the temperature the same bond is worth only $5\,k_BT$, and the factor falls from 22,000 to 150. The atoms fly apart. **Heat helps the side with more freedom.**
+
+These two sentences are the principle of Le Chatelier, and they explain the ammonia factory. The rest is careful counting of places. That is what the famous constant $K$ does.
+
 ## Why does a reaction stop halfway?
 
 Nitrogen and hydrogen form ammonia and release energy. If energy were everything, the reaction would run until one of them is gone. At $450\,^\circ\mathrm C$ and one atmosphere it stops after less than one percent. Something resists. What?

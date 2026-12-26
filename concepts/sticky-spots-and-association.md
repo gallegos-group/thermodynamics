@@ -1,6 +1,19 @@
 <!-- Sticky spots and association | Treat a hydrogen bond as a two-state unit, find how many are formed, and explain why alcohols boil so late. -->
 **Play first.** Take a round molecule that boils early. You may tie it to a second one, or glue two sticky spots on it. Which change raises the boiling point more? [Try both](../lab/liquid-state.html#build-a-molecule). Then weaken the glue until it no longer matters.
 
+## In plain words
+
+Think of a dance where each person has one free hand. You may hold somebody, or not. Holding is pleasant, but then you have to stay where your partner is.
+
+A hydrogen bond gives a molecule the same choice. For ethanol the two sides are easy to compare.
+
+- **The pleasure.** The bond is worth $8.9\,k_BT$ at room temperature. Its Boltzmann factor is $e^{8.9}\approx7300$.
+- **The price.** A bonded partner must sit in a small region of about $1\ \text{Å}^3$, although each molecule in the liquid has about $98\ \text{Å}^3$. That is a loss of room by a factor of 98.
+
+The pleasure wins by $7300/98\approx75$ to one, even before we count that the crowd brings partners close. So nearly all hands should be taken. The full calculation says 94%.
+
+Now let the liquid evaporate. In the vapor a partner is hundreds of times harder to find, and the price of holding hands goes up by the same factor. Most bonds are gone. **To boil ethanol you must break them, and this is why it boils a hundred degrees later than propane,** which has the same size but no hands.
+
 ## Two molecules with nearly the same mass
 
 Propane has a molar mass of $44\,\mathrm{g/mol}$ and boils at $231\,\mathrm K$. Ethanol has $46\,\mathrm{g/mol}$ and boils at $351\,\mathrm K$. Both have a chain of similar size. Ethanol carries an OH group, and its hydrogen can bond to the oxygen of a neighbor.

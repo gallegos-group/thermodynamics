@@ -1,6 +1,16 @@
 <!-- Why a fluid splits in two | Follow a cold fluid that cannot stay uniform, find what its two parts share, and predict vapor pressure and boiling. -->
 **Play first.** A sealed tube holds liquid and vapor. You push in more molecules at the same temperature. Does the liquid become denser? Does the vapor? Decide, then [change the overall density](../lab/phase-equilibrium.html#splitting-a-fluid) and watch which numbers move and which refuse to.
 
+## In plain words
+
+Would you like to live in the city or in the country? In the city you have many people close by. In the country you have room. Many people like one or the other. What few want is a place where the houses stand too close for a garden and too far apart for a café.
+
+Molecules in a cold fluid have the same problem. Close together, they gain from attraction. Far apart, they gain room. Halfway, they get neither. So they do not live halfway. **Some of them build a city, and the rest move to the country.** We call the city a liquid and the country a vapor.
+
+One consequence surprises people. Take a 10 L bottle of propane at 25 °C. The liquid always has 492 g in each liter, and the vapor 21 g. Fill in 3.0 kg, and simple counting tells you that 5.9 L are liquid. Use the bottle until 1.5 kg are left. Now 2.7 L are liquid. What does the pressure gauge say? In both cases, 9.5 bar.
+
+You took away half of the propane, and the gauge did not move. The densities of city and country are fixed. Only their *sizes* have changed. To know how full the bottle is, you must weigh it.
+
 ## The question we left open
 
 Take the van der Waals fluid, cool it below its critical temperature, and set its density in the middle of the forbidden range. Squeezing a small region lowers its pressure, so the surroundings push in more molecules, and the region becomes denser still. Next to it, a thinner region empties out. The fluid cannot stay as it is. What does it become?

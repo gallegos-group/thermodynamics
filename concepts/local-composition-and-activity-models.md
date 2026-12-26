@@ -1,6 +1,16 @@
 <!-- Local composition and activity models | Let molecules choose their neighbors, and see what Wilson, NRTL, UNIQUAC, and UNIFAC really assume. -->
 **Play first.** Three models with three different pictures of a liquid are fitted to the same mixture. If all three agree, is at least one of the pictures true? Keep your answer in mind while you [compare them with measurements](../lab/mixtures.html#three-models-one-solution).
 
+## In plain words
+
+In a school yard, 30 of 100 children play chess. If all stood at random, 30% of the neighbors of a chess player would play chess. Look at the yard, and you will find more. They stand together.
+
+This is an old problem in disguise. A neighbor's place can be filled with one kind or the other, so it is a unit with two states. Suppose a chess player prefers another one by an energy of just $k_BT$. The odds were $30:70$. Multiply the first by $e^1=2.7$, and they become $82:70$. So 54% of the neighbors play chess.
+
+The average of the whole yard is still 30%. But nobody lives in the average. **Each molecule lives in its own neighborhood, and its energy depends on that.**
+
+Most models in process simulators for liquid mixtures are built on this small calculation. Wilson, NRTL, and UNIQUAC differ in how they carry it on. They agree on the idea, and all of them need measured data to learn who prefers whom, and how much.
+
 ## Do molecules sit at random?
 
 The regular solution fills its seats without looking. Real molecules look. If a neighbor of the right kind lowers the energy by $k_BT$, it is chosen more often. Around a water molecule in ethanol there is not the average mixture but a **local composition**.

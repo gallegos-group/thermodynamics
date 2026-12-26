@@ -1,6 +1,16 @@
 <!-- Choosing what to hold fixed | Match the free energy to the experiment, and use one mixed derivative to replace a hard measurement with an easy one. -->
 **Play first.** Lay a ruler against a curve and note where it crosses the axis. Do this for every slope. Could a friend redraw the curve from your notes alone? [Move the tangent](../lab/mixtures.html#trading-volume-for-pressure) and think about it. The answer is the whole idea of this article.
 
+## In plain words
+
+You want to buy a sofa. One shop shows you the price of the sofa. Another shows the price with delivery. If you have to get it home, only the second number helps you to decide.
+
+Boiling water has a delivery charge too. To turn one kilogram of water at 100 °C into steam, you must pull the molecules apart, and this costs 2087 kJ. But the steam also needs 1.67 cubic meters of space, and the space is occupied by the air of the atmosphere. Pushing it aside costs $101\ \mathrm{kPa}\times1.67\ \mathrm{m^3}=169$ kJ. The stove has to pay both, 2256 kJ.
+
+In a closed rigid pot nobody pushes the atmosphere, and there is no delivery charge. In an open pot there is. The molecules are the same in both. **The difference lies in what you hold fixed: the volume or the pressure.**
+
+So there are two free energies. $A$ is the price without delivery, and it decides at fixed volume. $G=A+PV$ is the price with delivery, and it decides at fixed pressure. Most of chemistry happens under an open sky. This is why chemists talk about $G$ all day.
+
 ## Which free energy should an engineer use?
 
 Our molecular theories hand us the Helmholtz free energy $A(T,V,N)$. It has its minimum at equilibrium when temperature and volume are fixed. But few processes run at fixed volume. A flask is open to the atmosphere. A distillation column runs at a set pressure. You control $T$ and $P$, and the volume adjusts itself.

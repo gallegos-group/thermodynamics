@@ -1,6 +1,16 @@
 <!-- Liquids on a lattice | Seat molecules on a grid, count neighbors, and explain oil and water, polymers, and why like dissolves like. -->
 **Play first.** Two liquids barely dislike each other, and they still mix. Now join the molecules of one liquid into long chains, without changing the dislike. Will they still mix? Decide, then [make the chains longer](../lab/mixtures.html#mixing-on-a-lattice).
 
+## In plain words
+
+Invite people of two families to a long table. If the families get on well, you can seat them in any order. If they dislike each other a little, will they sit apart?
+
+It depends on what they gain by mixing. Mixing offers many more seating orders, and that is entropy. **Each guest who may sit anywhere brings a share of it.** For single guests this share is large, and they forgive a dislike up to $\chi=2$. You will meet this number $\chi$ below. It is the cost of having the other family as neighbors, in units of $k_BT$.
+
+Now let the guests of one family sit in groups of 100 who insist on holding hands. They take the same number of chairs and have the same neighbors. But a group makes one choice and not a hundred. Its share of the entropy is a hundred times smaller. Now the two families separate as soon as $\chi$ exceeds $0.6$.
+
+This is why two plastics almost never mix, although their molecules hardly dislike each other. They are not hostile. They have just nothing to gain.
+
 ## Who prefers whom?
 
 Oil and water separate. Ethanol and water mix completely. Two different plastics almost never mix. The mixing entropy favors mixing in every case, so energy must decide.

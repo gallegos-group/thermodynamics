@@ -1,6 +1,16 @@
 <!-- Hard spheres, the skeleton of liquids | Find how much pressure crowding alone creates, repair the van der Waals room, and see order appear without attraction. -->
 **Play first.** Fill a box with hard balls that never attract. How full can it be before nothing moves: a quarter, a half, three quarters? Write down your number. Then [raise the filled fraction](../lab/liquid-state.html#hard-spheres-under-pressure) and see how the pressure answers.
 
+## In plain words
+
+Pour oranges into a box until it is full. They are hard, round, and do not stick to each other. How much of the box is orange, and how much is air?
+
+If you stack them carefully, as on a market stand, the oranges fill 74% of the space. If you just pour them, about 64%. So even a full box is one third empty, and yet not one more orange goes in. **Room that you cannot use is no room.**
+
+This is why crowding is so powerful. Calculate how the pressure of moving spheres exceeds the ideal-gas value. In a thin gas each sphere denies the others four times its own volume. So if spheres fill 10% of the space, you expect a factor of $1+4\times0.10=1.4$. The true factor is 1.5, which is close.
+
+Now try 44%, about as dense as liquid argon. The simple rule says $1+4\times0.44=2.8$. The truth is almost 9. The spheres stand in each other's way, and those stand in the way of others. In a crowd, one plus one is much more than two. This article finds a formula for the crowd.
+
 ## Why throw the attraction away?
 
 We just saw that packing shapes a dense liquid. There is a simple reason. A molecule deep in a liquid is pulled by neighbors on every side, and the pulls nearly cancel. The pushes do not. They are short and sudden, and they decide who can be where. As David Chandler put it, [repulsive forces "are found to determine the structure of dense liquids"](https://arxiv.org/pdf/1609.04837).

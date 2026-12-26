@@ -1,6 +1,16 @@
 <!-- The edge of a liquid and the birth of a droplet | Look at the few molecular layers where one phase ends, and find out why clouds need dust. -->
 **Play first.** Moist air holds three times more water than it should. So it must rain at once, or not? Guess how long you would wait for the first droplet in perfectly clean air. Then [raise the supersaturation slowly](../lab/beyond-averages.html#birth-of-a-droplet) and watch for the moment when everything changes.
 
+## In plain words
+
+Build a cube from 1000 small blocks, ten along each edge. How many blocks can you see from outside? Remove the outer layer, and $8\times8\times8=512$ are left. So 488 of the 1000 were at the surface. That is almost half.
+
+Now use a million blocks, a hundred along each edge. Only 6% are at the surface. **A small thing is mostly surface.**
+
+For molecules, a place at the surface is a bad place, because neighbors are missing on one side. In a drop of rain hardly anybody has to live there. In a droplet of a few dozen molecules nearly everybody does. Such a droplet is unhappy, and it evaporates, even in air so moist that a large drop would grow.
+
+Do you see the problem? Every large drop was once a small one. **To be allowed to grow, a droplet must first survive an age at which it should not exist.** It can wait for a lucky accident, which may take longer than the age of the universe. Or it can cheat, and begin on a grain of dust. Nearly all clouds cheat.
+
 ## Why is a droplet round?
 
 A water strider stands on a pond. A needle can float. Water behaves as if it had a skin. There is no skin, only molecules that miss some neighbors.

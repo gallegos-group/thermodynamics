@@ -1,6 +1,16 @@
 <!-- Molecules that are chains | Join spheres into chains and find what a permanent bond costs, what it saves, and why long molecules hardly evaporate. -->
 **Play first.** You have eight sticky balls. Leave them loose, or tie them into one string. Which fluid needs more heat to boil? [Build the string bead by bead](../lab/liquid-state.html#build-a-molecule) and watch the critical temperature.
 
+## In plain words
+
+Eight children in a playground want to go out through a gate. If they are free, each decides alone. Now let them hold hands. None can leave unless all leave.
+
+A molecule in a liquid is held by its neighbors. Suppose that leaving costs one bead an energy of $6\,k_BT$. The chance to have so much is about $e^{-6}$, or one in 400. For two beads tied together, both must break free at once. The cost is $12\,k_BT$, and the chance is $e^{-12}$, one in 160,000. **You multiplied the size by two, and the chance to escape by one in 400.**
+
+So long molecules hardly evaporate. This orders the products of a refinery: gas for cooking has three or four carbon atoms, gasoline has around eight, and candle wax has more than twenty. All of them contain the same two groups of atoms, with the same weak attraction. Only the length is different.
+
+What did the string itself cost? This is the question of the article, and the answer will be a surprise: in a crowd, joining two neighbors costs very little, because they were close already.
+
 ## Beads on a string
 
 Methane is a round blob. Propane is not. Hexane is a short, flexible worm. How should a theory of round molecules treat them?
