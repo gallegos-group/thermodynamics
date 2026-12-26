@@ -1,4 +1,19 @@
 <!-- Equilibrium relations and thermodynamic processes | Distinguish property relations from process balances, derive obtainable work, and compare four ideal trajectories. -->
+**Play first.** You want to stretch the gap of a crowd of two-state units to twice its size. You may keep the crowd in contact with a bath, or isolate it. Which way costs less work? Guess, and then compare the [process paths](../lab/processes-and-diagrams.html#two-state-process-paths).
+
+## In plain words
+
+Take one unit with the gap $\epsilon$ in a bath with $k_BT=\epsilon$. At first it is excited 27% of the time. You double the gap. What does it cost, in units of $\epsilon$?
+
+- **In one jerk.** The unit has no time to react. You lift 27% of a unit by one $\epsilon$, so you pay $0.27$.
+- **Slowly, in contact with the bath.** While the rung rises, the unit gives energy to the bath and drops down more and more often. You lift less and less. You pay $0.19$.
+
+Both ways end at the same state, once the unit has settled. The jerk cost $0.08$ more, and that energy has gone into the bath as heat.
+
+**The free energy knew the answer in advance.** The slow cost, $0.19$, is exactly the change of $F$ between the two states. Nobody can do it for less. And if you let the gap shrink back, $F$ also tells you the most work that you can get out. That is why the energy is called *free*: it is the part that can be used. The rest, $TS$, has to stay in the form of heat.
+
+So $F$ has now appeared three times: as the logarithm of $Z$, as the bargain between energy and freedom, and as the limit on work. It is worth asking why these should be the same thing.
+
 ## 9. The fundamental equilibrium relation is not a process balance
 
 Combining the canonical equilibrium entropy differential with parameter work gives
@@ -99,6 +114,9 @@ Then $Q=T\Delta S$ and $\Delta U=Q+W$. This explicitly realizes the reversible i
 
 ### Reversible adiabatic
 
+<details class="scientific-extension">
+<summary>Optional: the same slope for any material</summary>
+
 At fixed composition and any other external controls, write $C_\lambda=T(\partial S/\partial T)_\lambda$. The Maxwell relation gives
 
 $$
@@ -107,6 +125,8 @@ dS=\frac{C_\lambda}{T}\,dT+\left(\frac{\partial Y}{\partial T}\right)_\lambda d\
 $$
 
 The quotient applies at regular equilibrium points with nonzero heat capacity. For simple compression it gives $(\partial T/\partial V)_S=-(T/C_V)(\partial P/\partial T)_V$. For the binary branch $C_\epsilon=N\epsilon^2x(1-x)/(k_BT^2)$, so the isentropic slope is $dT/d\epsilon=T/\epsilon$. Integrating at positive gaps recovers the population-preserving result below. The quotient does not apply at zero gap or zero heat capacity, and an equilibrium isentrope does not describe an arbitrary irreversible trajectory.
+
+</details>
 
 For a thermally isolated, population-preserving gap change, $dx=0$ and $dS=0$. The population ratio fixes $\epsilon/T$, so
 
@@ -129,3 +149,39 @@ These processes are not automatically isothermal or adiabatic. The process lab c
 In isothermal mode, compare the reversible work to the work for a [sudden gap change followed by relaxation](reversibility-and-entropy-balances.html#7-statistical-origin-of-entropy-production-in-relaxation) between the same equilibrium states. The comparison uses the initial state and selected point on the path as endpoints.
 
 {{experiment:two-state-process-paths}}
+
+## Right for the wrong reason?
+
+**You see:** the temperature stays constant during a process.
+
+**Your explanation:** no heat was exchanged.
+
+**A rival:** a lot of heat was exchanged. The bath replaced or removed energy at every moment, and *that* is why the temperature stayed constant.
+
+**What would decide?** Compare the work with the change of energy. If they differ, heat made up the difference. Or insulate the system and repeat the process. If the temperature now changes, the bath had been busy all the time.
+
+## Test your intuition
+
+**An equation such as $dU=T\,dS-P\,dV$ is derived for slow, reversible steps. May you use it to compare two states joined by an explosion?**
+
+<details><summary>Compare your reasoning</summary>
+
+Yes, if both ends are equilibrium states. It relates properties, and properties do not remember the journey. But $T\,dS$ is then not the heat, and $P\,dV$ is not the work of the explosion.
+
+</details>
+
+**Which variable do you want to control, temperature or entropy? Why does the answer lead to $F$?**
+
+<details><summary>Compare your reasoning</summary>
+
+Temperature. You can buy a thermostat, but nobody sells an entropy-stat. $F$ is the energy rewritten for people who hold $T$ fixed.
+
+</details>
+
+**Can work be done on a system at constant energy?**
+
+<details><summary>Compare your reasoning</summary>
+
+Yes, if the same amount leaves as heat. The energy is the same before and after, but the crowd stands on higher rungs in smaller numbers.
+
+</details>

@@ -1,6 +1,23 @@
 <!-- Thermal equilibrium and temperature | Use entropy slopes to predict energy transfer, develop temperature, and examine stability and population inversion. -->
 **Play first.** A small cup of boiling water touches a swimming pool of cold water. The pool contains far more energy. Which way does the energy flow, and *why* does it not flow from more to less? Write your reason down. Then open [thermal contact](../lab/thermal-contact.html) and look at the two slopes. The rest of the article turns that picture into the definition of temperature.
 
+## In plain words
+
+Temperature is not an amount of energy. It tells how *hungry* a body is for more.
+
+Take a small, poor crowd A: 100 units, 10 of them excited. And a large, rich crowd B: 1000 units, 50 of them excited. B owns five times as much energy. Should it give some to A?
+
+Ask what one portion does to the number of arrangements.
+
+- **From B to A:** A's arrangements grow by the factor $90/11=8.2$. B's shrink by $50/951=0.053$. Together: $8.2\times0.053=0.43$. The world has *fewer* arrangements.
+- **From A to B:** A's shrink by $10/91=0.11$. B's grow by $950/51=18.6$. Together: $2.05$. The world has *twice as many*.
+
+So the energy flows from the poor crowd to the rich one. What counts is how much new freedom one more portion would buy. In B it buys a factor of 19, and in A only a factor of 8. B is hungrier, and we call the hungrier body *colder*.
+
+**That is the whole definition.** Temperature tells how much energy a body needs to gain one unit of entropy. A cold body gains a lot of freedom from a little energy. A hot body barely notices it.
+
+At room temperature, one joule multiplies the arrangements of any large body by about $10^{10^{20}}$, whatever it is made of. When two bodies touch, a difference between such numbers decides which way the heat goes.
+
 ## 6. Energy exchange is governed by an entropy slope
 
 Let the total energy be fixed, with $E_B=E-E_A$. At fixed other external constraints,
@@ -33,6 +50,9 @@ $$
 
 Energy transfer from smaller beta to larger beta is locally entropy-favored. A smooth stable interior equilibrium requires equal beta, plus stability. A finite discrete system does not literally have an infinitesimal derivative; finite energy increments and exact multiplicity ratios are the appropriate starting point there. The slope criterion concerns statistical preference, not a microscopic rate law or guaranteed direction of each event.
 
+<details class="scientific-extension">
+<summary>Optional: exact steps in a small system</summary>
+
 For completeness, exact forward increments for our model give
 
 $$
@@ -46,6 +66,8 @@ $$
 $$
 
 when both allocations are allowed. At a discrete mode, neither neighboring allowed allocation has a greater probability; there need not be an exact equality of finite-difference slopes. This is a useful qualification to the smooth treatment, not a new definition of temperature for all finite systems.
+
+</details>
 
 <figure class="thermal-figure">
 <svg viewBox="0 0 560 245" role="img" aria-label="Identical entropy curves at different populations. At x A equals 0.2 the tangent is positive. At x B equals 0.8 it is negative. Energy transfer is favored from B to A.">
@@ -144,6 +166,9 @@ $$
 
 The smooth entropy is strictly concave in the interior; the combined entropy then has a unique interior maximum if the stationary allocation is accessible. Boundary cases must be considered separately. This is an example of testing thermodynamic stability through entropy curvature.
 
+<details class="scientific-extension">
+<summary>Optional: stability, heat capacity, and the size of the fluctuations</summary>
+
 More generally, at fixed particle number and external controls, define the heat capacity $C=(\partial E/\partial T)$ along a smooth isolated equilibrium branch. Where $T$ and $C$ are finite and nonzero and the relation is locally invertible,
 
 $$
@@ -171,6 +196,8 @@ $$
 $$
 
 The Gaussian mean and maximum coincide, although the exact distribution can have different values. For positive capacities the result is $k_BT^2C_AC_B/(C_A+C_B)$. At fixed $T$ and $C_A$, letting $C_B\to+\infty$ recovers the canonical variance in this Gaussian regime. The [canonical fluctuation identity](partition-function-and-thermal-response.html#15-heat-capacity-and-fluctuation-response) follows exactly from canonical probabilities under a fixed Hamiltonian. At $\beta=0$, use entropy curvature directly since the temperature parametrization is singular.
+
+</details>
 
 For the identical two-state model, rearrange the population equation:
 
@@ -200,6 +227,9 @@ $$
 x_A=x_B=x_C=\frac{N_A x_{A,0}+N_B x_{B,0}+N_C x_{C,0}}{N_A+N_B+N_C}.
 $$
 
+<details class="scientific-extension">
+<summary>Optional: three small systems, exactly</summary>
+
 At finite size the exact full-shell allocation weights are
 
 $$
@@ -216,8 +246,46 @@ $$
 
 At a finite-system mode, no allowed neighboring allocation has larger weight. Individual finite differences need not match exactly, and a pairwise absence of a favorable integer move need not be used as a transitive thermometer criterion. The smooth equality is recovered under the appropriate large-system conditions.
 
+</details>
+
 {{experiment:three-system-contact}}
 
 The zeroth law expresses the transitivity of mutual thermal equilibrium. It allows a calibrated thermometer B to compare A and C without placing them in direct contact, provided each thermal contact exchanges energy, permits equilibration, and perturbs the measured state negligibly. Its calibrated readout must vary reproducibly with the equilibrium parameter. For two-state populations with identical gaps this can be an excitation fraction. Equality across differently sized copies explains why temperature is intensive in this homogeneous model.
 
 The inverse parameter $\beta$ orders thermal states through the direction of the entropy-favored transfer: smaller $\beta$ is hotter in this sense. For stable bounded systems supporting population inversion, $\beta<0$ can occur. It is hotter by this criterion than positive $\beta$. Across $\beta=0$, the absolute-temperature formula has divergent one-sided limits. An ordinary ideal-gas thermometer, with an unbounded energy spectrum, cannot equilibrate at negative inverse temperature. Probing those states requires a suitable bounded thermometer and compatible weak contact.
+
+## Right for the wrong reason?
+
+**You see:** two identical crowds touch, and energy flows until each unit has the same energy.
+
+**Your explanation:** temperature is just the energy per unit.
+
+**A rival:** temperature is the slope of the entropy. For identical crowds, equal slopes and equal energies are the same thing.
+
+**What would decide?** Bring two *different* materials together. In a hot drink, the metal spoon and the tea reach one temperature, but their energies per kilogram change by very different amounts. Water takes up about nine times as much energy as steel for each degree. The slope is what they share.
+
+## Test your intuition
+
+**Can you heat something without raising its temperature?**
+
+<details><summary>Compare your reasoning</summary>
+
+Yes. Boiling water stays at 100 °C while you heat it at 1 atm. Each joule turns some liquid into vapor and buys the same amount of entropy as the joule before. The slope stays the same, so the temperature does too.
+
+</details>
+
+**Three crowds: A is in balance with B, and B with C. You have never brought A and C together. What do you know?**
+
+<details><summary>Compare your reasoning</summary>
+
+If energy may flow between them, nothing will happen on average. All three have the same slope. That is why a thermometer works. It is the crowd B that you carry from one to the other.
+
+</details>
+
+**A crowd has 80% of its units excited. It touches your hand. Which way does energy flow?**
+
+<details><summary>Compare your reasoning</summary>
+
+Into your hand. By losing energy the crowd *gains* arrangements, and so does your hand. Both want the same transfer. Nothing with a positive temperature can be hotter than that.
+
+</details>

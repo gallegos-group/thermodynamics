@@ -1,6 +1,20 @@
 <!-- Maximum entropy and conjugate variables | Find the probability distribution that maximizes entropy at specified mean energy, and interpret the multiplier. -->
 **Play first.** If you have not done it yet, find the answer of this article with your hands first. [Bend a distribution](playing-with-probability.html#bend-it) with a known average and look at the shape on top of the entropy hill. Then come back. Here we prove that the shape is always there, that it is the only one, and what its steepness means.
 
+## In plain words
+
+Somebody throws a die many times and tells you only the average: 4.5 instead of 3.5. How often did a six appear? You cannot know. But some answers would be strange. "Only fours and fives, never anything else" fits the average, but why would you believe it? You would be inventing facts.
+
+The honest answer spreads the probability as widely as the average allows. For this die it is
+
+| Face | 1 | 2 | 3 | 4 | 5 | 6 |
+|---|---|---|---|---|---|---|
+| Probability | 0.054 | 0.079 | 0.114 | 0.165 | 0.240 | 0.347 |
+
+Divide each number by the one before it. You always get about $1.45$. A fixed factor for each step is an exponential. It is the Boltzmann distribution again, and this time there was no bath, no energy, and no physics. There was only an average and the wish not to invent anything.
+
+**So two different roads lead to the same formula.** On the first road a real bath exchanges real energy. On the second we describe what we know, honestly. In the example below, with four states and a mean energy of $\epsilon$, the flattest honest answer is about $(0.42,\,0.28,\,0.18,\,0.12)$. Keep it in mind while you move the point in the experiment.
+
 ## 1. From incomplete information to maximum entropy
 
 We previously [derived the canonical distribution](finite-reservoir-and-canonical-ensemble.html#11-the-canonical-distribution-and-partition-function) by embedding a system in a much larger isolated composite system. Can we recover the same distribution from a different question: given a specified mean energy, which statistical description is consistent with our knowledge without assigning additional unsupported constraints?
@@ -81,6 +95,9 @@ Since $dU/d\lambda=-\operatorname{Var}(E)<0$ for a nonconstant finite spectrum a
 
 {{experiment:mean-energy-and-inverse-temperature}}
 
+<details class="scientific-extension">
+<summary>Optional: how far is a guess from the best one?</summary>
+
 The optimality gap can also be measured exactly. Let $q_i=e^{-\lambda E_i}/Z$ be the interior maximizer and $p$ any normalized trial distribution with the same mean $U$. Then
 
 $$
@@ -96,6 +113,8 @@ $$
 $$
 
 This is the curvature of the optimized canonical entropy as a function of its mean energy. The [thermal stability calculation](thermal-equilibrium-and-temperature.html#8-what-does-hotter-mean-thermal-equilibrium-and-stability) instead starts with smooth shell entropies, whose curvatures can differ from this result for finite systems.
+
+</details>
 
 ### Several constraints
 
@@ -116,4 +135,45 @@ $$
 
 The Hessian is a covariance matrix, hence positive semidefinite: the quadratic form for any vector $v$ equals the variance of $\sum_r v_r A_r$. Redundant constraints can produce nonunique multipliers even if the maximizing probability distribution is unique. This result anticipates particle exchange and coupled response properties. The mathematical constraints need physical justification before being interpreted as thermodynamic control variables.
 
+<details class="scientific-extension">
+<summary>Optional: gaps and curvatures with several constraints</summary>
+
 The exact gap extends to several matched mean constraints because the average of each multiplier term cancels in the comparison. For minimization relative to a positive reference $r$ on the allowed support, the analogous gap is $D(p\Vert r)-D(q\Vert r)=D(p\Vert q)$, with $q$ the interior constrained minimizer. If the covariance matrix $C$ of the constrained observables is nonsingular, the response $\partial a_r/\partial\lambda_s=-C_{rs}$ can be inverted. The Hessian of $S_{\max}$ in mean coordinates is then $-k_BC^{-1}$. Affine dependencies or redundant observables can make $C$ singular, so this inverse requires independent mean coordinates.
+
+</details>
+
+## Right for the wrong reason?
+
+**You see:** the measured populations of some molecules fall exponentially with energy.
+
+**Your explanation:** the molecules are in equilibrium with their surroundings.
+
+**A rival:** the molecules have shared energy only among themselves. They have their own exponential, with a multiplier that has nothing to do with the walls. This happens in discharge lamps, where the electrons can be far hotter than the gas.
+
+**What would decide?** Compare the multiplier with another thermometer. If the vibrations, the rotations, and the wall all report the same $\beta$, equilibrium is a good explanation. If each reports its own, you have several crowds that hardly talk to each other.
+
+## Test your intuition
+
+**You know nothing about a system except that it has six states. What should you guess?**
+
+<details><summary>Compare your reasoning</summary>
+
+One sixth for each. Any other choice would claim knowledge that you do not have.
+
+</details>
+
+**Your honest guess fails when you compare it with measurements. Was the method wrong?**
+
+<details><summary>Compare your reasoning</summary>
+
+Rather, something is missing. The system obeys another constraint that you did not know about. A failed maximum-entropy prediction is a discovery, because it tells you that there is more to find.
+
+</details>
+
+**What does a steep exponential say about the mean energy, compared with a flat one?**
+
+<details><summary>Compare your reasoning</summary>
+
+Steep means a large multiplier, a low mean energy, and a cold system. Flat means that the mean is just the average of all levels, which corresponds to an infinite temperature.
+
+</details>

@@ -1,6 +1,18 @@
 <!-- Microscopic configurations and macroscopic predictability | Use coin populations to distinguish configurations, multiplicity, and probability, then examine how fluctuations scale. -->
 **Play first.** Imagine a hundred coins, all thrown at once. Write down how many heads you expect, and how far from that number you would still not be surprised. Now do the same for a million coins. Then open the [experiment on predictability](../lab/macroscopic-predictability.html) and compare. The article explains why your second guess should be so much narrower, in percent, than the first.
 
+## In plain words
+
+Toss four coins. All of them show heads about once in sixteen throws, and nobody is surprised. Toss a hundred, and the number of heads typically misses 50 by about 5. Toss a million, and it typically misses half a million by about 500.
+
+So the miss *grew*, from 5 to 500. Why does the result feel more certain? Because we compare it with the whole. Five in a hundred is 5%. Five hundred in a million is 0.05%.
+
+**Why does the miss grow so slowly?** Each coin pushes the count a little up or a little down. Most pushes cancel. What survives is like the distance of a walker who turns at random. After four times as many steps, the walker is typically only twice as far from home. The miss grows as $\sqrt N$, while the whole grows as $N$.
+
+**Now take a glass of water.** It holds about $7\times10^{24}$ molecules. If each one chooses the left or right half by a coin toss, the fraction on the left typically misses one half by $1/(2\sqrt N)\approx2\times10^{-13}$. That is like measuring the distance to the Moon and being wrong by less than a tenth of a millimeter. Nobody holds the water in place. It is steady because its molecules do *not* cooperate.
+
+The rest of this article turns these sentences into counting. If a formula looks heavy, come back to the coins.
+
 ## 1. Why is the macroscopic world predictable?
 
 Consider a glass of water. Its molecules are continually moving, rotating, and interacting. A microscopic description would require an enormous amount of information. Yet a handful of macroscopic measurements can characterize many of its observable properties with remarkable reproducibility.
@@ -154,6 +166,9 @@ $$
 
 Thus the fraction becomes concentrated near one-half as N grows. This does not mean that the probability of exactly N/2 heads approaches one. Indeed, the probability of this exact count decreases for large even N; a narrow interval of fractions can contain many possible counts.
 
+<details class="scientific-extension">
+<summary>Optional: how likely is exactly one half?</summary>
+
 We can quantify the distinction between an exact count and a reproducible fraction. For even $N$, Stirling's approximation $m!\sim\sqrt{2\pi m}(m/e)^m$ gives
 
 $$
@@ -164,6 +179,8 @@ $$
 Here the symbol $\sim$ means that the ratio of the two expressions tends to one. The probability of the single most probable count decreases toward zero. Nevertheless, for any fixed tolerance $\delta>0$, Chebyshev's inequality shows that the probability of the interval $|x-1/2|<\delta$ tends to one. The interval contains an increasing number of discrete counts as $N$ grows. There is no contradiction: macroscopic reproducibility concerns a range of intensive values, not one exact count.
 
 For example, at $N=10^6$ the probability of exactly half heads is approximately 0.000798, whereas the probability of deviating by at least one percentage point is at most 0.0025 by Chebyshev's inequality. The latter is an upper bound, not an estimate of the actual tail probability.
+
+</details>
 
 For large independent populations, a Gaussian approximation gives mean 1/2 and variance 1/(4N) for x. The exact distribution assigns probability mass to discrete values of $x$. In the Gaussian approximation, the area under a continuous probability density over an interval approximates the probability in that interval.
 
@@ -203,6 +220,9 @@ There are two contributions: the number of configurations and the probability of
 
 {{experiment:statistical-preference}}
 
+<details class="scientific-extension">
+<summary>Optional: how rare are populations far from the mean?</summary>
+
 For the biased population, the fraction has mean $p$ and variance $p(1-p)/N$. We can also examine fluctuations far from the mean, where a Gaussian approximation need not be accurate.
 
 For $0<p<1$ and a fixed interior fraction $x=n/N$, Stirling's approximation applied to the three factorials gives
@@ -231,4 +251,44 @@ Thus $D$ has its unique minimum at $x=p$, where it is zero. Any fixed interior f
 
 Near $p$, Taylor expansion gives $D(x\Vert p)=(x-p)^2/[2p(1-p)]+O((x-p)^3)$ for fixed interior $p$. In the central fluctuation regime $x-p=O(N^{-1/2})$, the leading exponential is the Gaussian factor with variance $p(1-p)/N$. Farther from the mean, the full exponent describes the binomial probability more faithfully. This connects the familiar fluctuation scale to the suppression of atypical populations. The same logarithmic expression will reappear as [relative entropy](information-and-correlated-fluctuations.html#3-information-and-relative-entropy-a-focused-supporting-development).
 
+</details>
+
 There remains a crucial limitation. We assigned p arbitrarily. In a physical system, can we derive statistical weights from physical information rather than prescribe them?
+
+## Right for the wrong reason?
+
+**You see:** the fraction of heads scatters less and less as you use more coins. The width falls as $1/\sqrt N$, as predicted.
+
+**Your explanation:** every coin decides for itself.
+
+**A rival:** the coins are glued together in pairs, and each pair always shows the same face. The width still falls as $1/\sqrt N$. You simply have half as many deciders.
+
+**What would decide?** The slope cannot, but the size of the scatter can. Glued pairs scatter $\sqrt2$ times more than single coins. So compare the *number*, and not only the trend. In a liquid the same test reveals how far molecules influence each other.
+
+## Test your intuition
+
+Answer each question in words before opening the reply.
+
+**A fair coin has shown ten heads in a row. Is tails now more likely?**
+
+<details><summary>Compare your reasoning</summary>
+
+No. The coin has no memory. The fraction returns toward one half because later throws outnumber the first ten, and not because they repair them.
+
+</details>
+
+**Which is more likely for six fair coins: HHHHHH or HTHHTT?**
+
+<details><summary>Compare your reasoning</summary>
+
+They are equally likely, one in 64 each. The second looks more ordinary because it belongs to a crowd of 20 arrangements with three heads. The first is alone in its group. You are comparing groups without noticing.
+
+</details>
+
+**A small hospital has 15 births a day and a large one has 45. Which one records more days on which over 60% of the babies are boys?**
+
+<details><summary>Compare your reasoning</summary>
+
+The small one. Its daily fraction typically scatters by $0.5/\sqrt{15}\approx13$ percentage points, against 7 in the large one. Small systems surprise you more often.
+
+</details>

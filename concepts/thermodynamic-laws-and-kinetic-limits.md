@@ -1,4 +1,21 @@
 <!-- The four laws and the limits of equilibrium predictions | Test cyclic proposals with energy and entropy balances and distinguish equilibrium from kinetics. -->
+**Play first.** An inventor offers you an engine. It takes 1000 J from a source at 600 K, delivers 700 J of work, and gives 300 J to a river at 300 K. The energy balance is perfect. Would you invest? Decide, and then test it in the [feasibility experiment](../lab/engineering-energy-conversion.html#cyclic-engine-feasibility).
+
+## In plain words
+
+You now have four laws. Each of them answers one short question about any proposal.
+
+- **Zeroth:** can we compare the temperatures at all?
+- **First:** does the energy add up?
+- **Second:** does the entropy add up, with nothing destroyed?
+- **Third:** where does the scale of entropy begin?
+
+The inventor passes the first test. Now the second. The source loses $1000/600=1.67$ J/K, and the river gains only $300/300=1$ J/K. The world would lose $0.67$ J/K. Keep your money. You did not need to see the machine.
+
+**But the laws are referees, and not clocks.** They say which moves are allowed, but not when anybody will make them. A mixture of hydrogen and oxygen can wait in a balloon for years, although water is far more favorable. One spark, and it takes a moment. The spark changed nothing about the energies of the beginning and the end. It opened a path.
+
+So keep two questions apart whenever you look at a process: *Where does it want to go?* and *How fast can it get there?* This book is mostly about the first. The second needs information that equilibrium does not contain.
+
 ## 21. The four laws in a unified physical picture
 
 The zeroth law provides consistent thermal equilibrium and thermometry: equality of inverse temperatures between A and B and between B and C implies equality between A and C, subject to accessibility and stability as discussed in the foundations. The first law accounts for conservation and transfers of total energy (in our stationary closed system $dU=\delta Q+\delta W$). The second law restricts macroscopic feasibility and energy conversion through the entropy balance with nonnegative generation. The third law constrains the absolute-zero equilibrium limit and provides a reference for entropy when its conditions hold. The laws answer complementary questions:
@@ -39,6 +56,9 @@ Multiplying both rates by the same positive factor leaves equilibrium unchanged 
 
 {{experiment:same-equilibrium-different-rates}}
 
+<details class="scientific-extension">
+<summary>Optional: how fast is entropy produced?</summary>
+
 The rate model also specifies how fast the [ensemble relative entropy](helmholtz-variational-equilibrium.html#negative-and-infinite-temperatures-short-qualification) decreases. For a fixed gap, a positive-temperature bath, and equilibrium probability $q=x_e\in(0,1)$, the Bernoulli relative entropy is
 
 $$
@@ -54,6 +74,44 @@ $$
 The logarithm is the difference of the increasing log-odds function at $x$ and $q$, so it has the sign of $x-q$. At fixed gap there is no work. Under the stipulated thermal rates the total entropy production rate per unit, including the bath, is $-k_B\,dD/dt$. The production accumulated by time $t$ is $k_B[D(x_0\Vert q)-D(x(t)\Vert q)]$ and tends to $k_BD(x_0\Vert q)$. Multiply by $N$ for $N$ independent identically prepared units. At $x=0$ or $1$ the entropy has a continuous limit, although an instantaneous derivative can diverge. Changing both rates by a common factor changes the time profile and production rate, while leaving the equilibrium and final integrated production unchanged.
 
 Near equilibrium the leading term is $D(x\Vert q)\simeq (x-q)^2/[2q(1-q)]$. Thus for a nonstationary preparation the deficit falls asymptotically as $e^{-2t/\tau}$, compared with $e^{-t/\tau}$ for the population deviation. This factor of two follows from the quadratic relative entropy and the specified exponential relaxation model. The experiment compares both the remaining deficit and the entropy already produced.
+
+</details>
+
+## Right for the wrong reason?
+
+**You see:** a mixture has not changed for a year.
+
+**Your explanation:** it is at equilibrium.
+
+**A rival:** it is far from equilibrium, but every path is blocked by a high barrier.
+
+**What would decide?** Give it a chance to move. Add a catalyst, warm it a little and cool it again, or drop in a small crystal of the suspected product. True equilibrium returns to where it was. You can also start from the *other* side, with the products. If both roads end at the same composition, you have found equilibrium. If each stays where it began, you have found patience.
+
+## Test your intuition
+
+**A catalyst makes a reaction a thousand times faster. Does it change the final composition?**
+
+<details><summary>Compare your reasoning</summary>
+
+No. It speeds up both directions. If it could shift the balance, you could insert and remove it in a cycle and get work from nothing.
+
+</details>
+
+**A proposed process passes the energy test and the entropy test. Will it work?**
+
+<details><summary>Compare your reasoning</summary>
+
+It is *allowed*. Nobody has shown that a device exists, that it runs fast enough, or that somebody can pay for it. The laws can say no with certainty, but they never say yes.
+
+</details>
+
+**Which of the four laws would you miss most if you had to design a refrigerator without it?**
+
+<details><summary>Compare your reasoning</summary>
+
+There is no single right answer, but try. Without the first you do not know how much heat to remove behind it. Without the second you could believe in a refrigerator that needs no electricity. Without the zeroth, "colder" would have no meaning. The third matters only if you want to cool nearly to zero.
+
+</details>
 
 ## 23. From two-state units to matter
 

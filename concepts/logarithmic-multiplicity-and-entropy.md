@@ -1,6 +1,16 @@
 <!-- Logarithmic multiplicity and entropy | Develop entropy from the additivity of logarithmic multiplicity and compare exact and limiting shell counts. -->
 **Play first.** You double a system. What happens to the number of arrangements, and what happens to its logarithm? Guess, then add units one by one in the [first experiment](../lab/logarithmic-multiplicity.html). If you want to see how entropy measures freedom before you meet the formulas, spend ten minutes [bending a distribution](playing-with-probability.html#bend-it).
 
+## In plain words
+
+A bicycle lock with three dials has 1000 codes. Put two such locks on one bicycle, and there are $1000\times1000$, or a million, combinations. The codes *multiplied*, but the dials simply *added*: $3+3=6$.
+
+Entropy counts dials. The number of arrangements $\Omega$ is the number of codes. Its logarithm tells how many independent choices are still open. That is why we take the logarithm: two systems side by side should have twice the entropy of one, just as they have twice the mass.
+
+**Get a feeling for the size.** Ten coins have $2^{10}\approx10^3$ arrangements, so ten coins are worth about three decimal dials. A mole of two-state units has $10^{1.8\times10^{23}}$ arrangements. Nobody can picture that number. Its logarithm, multiplied by Boltzmann's constant, is only $5.8\ \mathrm{J\,K^{-1}}$. A hopeless count has become something that fits on a data sheet.
+
+You may have heard that entropy is disorder. Freedom is the better picture. **Entropy measures how much a system can still do without your noticing.**
+
 ## 1. A more useful measure of multiplicity
 
 We began with coins to understand why a macroscopic description can be predictable despite microscopic uncertainty. Then we gave the states physical energies, constrained the energy, and allowed two systems to exchange excitations. We found that the probability of an energy allocation in two weakly coupled isolated systems is
@@ -76,3 +86,39 @@ $$
 Use the continuous limiting convention $0\ln0=0$. The [finite shell entropy lab](../lab/finite-shell-entropy.html) compares exact finite-system values at discrete populations with the smooth leading extensive approximation. At x=0 and x=1 there is only one microstate and entropy is zero. Near x=1/2 the multiplicity is maximal (two tied populations for odd N); the limiting entropy per unit is $k_B\ln2$. The exact entropy at the maximum is generally smaller than $Nk_B\ln2$: the latter counts the entire unconstrained state space. The entropy of a bounded energy shell need not increase with energy. Energy and entropy are fundamentally different properties.
 
 {{experiment:finite-shell-entropy}}
+
+## Right for the wrong reason?
+
+**You see:** you add energy to a crowd of two-state units, and its entropy rises.
+
+**Your explanation:** more energy means more entropy.
+
+**A rival:** the energy only opened more arrangements. If there were fewer arrangements at a higher energy, the entropy would fall.
+
+**What would decide?** Keep adding energy. Once more than half of the units are excited, there are fewer and fewer ways to place the remaining unexcited ones. The entropy *falls* while the energy rises. With all units excited, one arrangement is left and the entropy is zero. For a gas, whose energy has no upper limit, you would never have noticed the difference.
+
+## Test your intuition
+
+**The number of arrangements of a huge system doubles. How much does its entropy rise?**
+
+<details><summary>Compare your reasoning</summary>
+
+By $k_B\ln2\approx10^{-23}\ \mathrm{J\,K^{-1}}$, whatever the size. It is one more yes-or-no choice. You could never measure it in a glass of water.
+
+</details>
+
+**A hundred coins: does it make much difference for the entropy whether you know that exactly 50 show heads?**
+
+<details><summary>Compare your reasoning</summary>
+
+Surprisingly little. With no knowledge, $S/k_B=100\ln2=69.3$. With 50 heads it is $\ln\binom{100}{50}=66.8$. You learned the total, but almost all of the freedom is in *which* coins show heads. This is why different ways to fix the energy agree for large systems.
+
+</details>
+
+**Is a shuffled deck of cards higher in entropy than a sorted one?**
+
+<details><summary>Compare your reasoning</summary>
+
+The question is not complete. Each single order is one arrangement. "Sorted" names one order, and "shuffled" names nearly all of them. The entropy belongs to the description, and not to the pile of cards on the table.
+
+</details>

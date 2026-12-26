@@ -80,6 +80,9 @@ pre code { padding: 0; }
 img { max-width: 100%; height: auto; }
 .math.block { overflow-x: auto; }
 .prose table { display: block; max-width: 100%; overflow-x: auto; border-collapse: collapse; }
+.prose table { margin-bottom: 1.2rem; }
+.prose > details:not([class]) { margin-bottom: 1.6rem; }
+.prose > details:not([class]) > summary { cursor: pointer; }
 .prose td, .prose th { padding: 6px 12px; border: 1px solid var(--line); text-align: left; }
 
 .demo { max-width: 48rem; margin-bottom: 24px; }

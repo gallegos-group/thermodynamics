@@ -1,6 +1,18 @@
 <!-- Partition functions and thermal response | Derive mean energy, variance, and heat capacity from the partition function and locate the Schottky peak. -->
 **Play first.** Heat a crowd of two-state units from very cold to very hot. Sketch how much energy each additional kelvin takes. Does it take more and more, always the same, or something else? Look at the [Schottky peak](../lab/schottky-peak.html) before you read. Explain to yourself why a very hot crowd accepts almost nothing. This one curve will identify molecules, crystals, and [sealed samples](thinking-like-a-researcher.html#a-sealed-box).
 
+## In plain words
+
+The partition function $Z$ looks like a mere sum. Read it as an answer to a question: **how many states can the system afford?**
+
+Take one two-state unit. When it is very cold, only the lower state is within reach, and $Z\approx1$. When it is very hot, both are equally good, and $Z\approx2$. In between, at $k_BT=\epsilon$, it is $1+e^{-1}=1.37$. The upper state counts as about a third of a state. A state far above $k_BT$ counts for nothing.
+
+That is why $Z$ knows so much. If you warm the system and $Z$ hardly changes, no new states came within reach, and the system took up little energy. If $Z$ rises quickly, the system is busy filling new states.
+
+**The second idea is about restlessness.** Suppose that the energy of a system wanders widely while it touches a bath. Then many energies are almost equally good, and a small nudge in temperature moves it easily. If its energy hardly wanders, it also resists the nudge. So by *watching* a system tremble, you can predict how it responds to heating, without heating it.
+
+**How large is the tremble?** A liter of water at room temperature has a heat capacity of about 4200 J/K. The article gives the typical wander as $\sqrt{k_BT^2C}\approx7\times10^{-8}$ J. That is why nobody has ever seen a glass of water change its temperature by itself.
+
 ## 14. Extracting properties from Z: mean and fluctuations
 
 Knowing all microscopic probabilities would seem to contradict our original goal of describing matter without resolving every configuration. Can we obtain collective properties directly from Z? Define internal energy $U=\langle E\rangle=\sum_i p_i E_i$. At fixed spectrum and constraints, assuming derivatives and sums can be interchanged,
@@ -44,6 +56,9 @@ $$
 
 The variance is largest at beta zero, where populations are equal. The [partition-function derivatives lab](../lab/partition-derivatives.html) synchronizes the three curves and compares total and per-unit values.
 
+<details class="scientific-extension">
+<summary>Optional: skewness and higher fluctuations from the same function</summary>
+
 To see what the higher derivatives encode, define $G(t)=\langle e^{tE}\rangle$, where $t$ is an auxiliary variable with units of inverse energy. For a fixed Hamiltonian and $t$ in a neighborhood of zero where the partition function is finite,
 
 $$
@@ -66,6 +81,8 @@ $$
 $$
 
 The standardized skewness is $\gamma_1=(1-2x)/\sqrt{Nx(1-x)}$. It is positive below half filling, zero for the symmetric distribution at half filling, and negative under population inversion. At fixed interior $x$, the skewness vanishes as $N$ grows. The central limit theorem for independent units explains the Gaussian limit. Vanishing skewness on its own is insufficient. The partition function thus encodes more about the energy distribution than the mean and variance.
+
+</details>
 
 {{experiment:partition-derivatives}}
 
@@ -111,3 +128,39 @@ $$
 $$
 
 The peak occurs between low-temperature activation and high-temperature saturation, both limits where the population responds weakly to temperature. A smooth redistribution of population between discrete levels suffices to produce the peak without a phase transition. It offers an optional connection to experiments on materials with discrete internal levels. A full experimental or historical excursion is deferred rather than inventing citations or claiming a particular real material has exactly this model.
+
+## Right for the wrong reason?
+
+**You see:** the heat capacity of a solid has a peak at low temperature.
+
+**Your explanation:** something in it melts or orders at that temperature.
+
+**A rival:** nothing special happens. The solid contains independent two-level units, and they simply become affordable around that temperature.
+
+**What would decide?** Look at the shape. The peak of independent units is broad. It rises at $k_BT\approx0.42\,\epsilon$ and has a long tail. If each level is a single state, its height per unit cannot exceed $0.44\,k_B$. A transition of the whole crystal is much sharper, and its neighbors take part. You can also apply a magnetic field. If the units are magnetic moments, their gap grows and the peak moves with it.
+
+## Test your intuition
+
+**Why does a very hot crowd of two-state units accept almost no energy?**
+
+<details><summary>Compare your reasoning</summary>
+
+Its units are already half up and half down. No amount of heating at positive temperature can bring more than half of them up. The crowd has run out of places to put energy.
+
+</details>
+
+**You add the same constant to every energy level. What happens to $Z$, to the probabilities, and to the heat capacity?**
+
+<details><summary>Compare your reasoning</summary>
+
+$Z$ is multiplied by a factor. The probabilities do not change, because only *differences* of energy matter. The heat capacity does not change either. The zero of energy is our choice, and nature does not know it.
+
+</details>
+
+**Two bodies have the same temperature. One has a larger heat capacity. Whose energy trembles more?**
+
+<details><summary>Compare your reasoning</summary>
+
+The one with the larger heat capacity, by $\sqrt{k_BT^2C}$. But compared with its total energy, the larger body is the calmer one.
+
+</details>

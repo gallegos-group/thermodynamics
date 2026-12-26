@@ -1,6 +1,18 @@
 <!-- Engines, refrigeration, and property diagrams | Analyze Otto and Carnot cycles, cooling performance, the classical second law, and coordinated state diagrams. -->
 **Play first.** Can you build an engine whose working substance is a set of tiny switches? You may heat them, cool them, and stretch or shrink the step between their two positions. Plan four strokes on paper. Then run the [two-level engine](../lab/microscopic-cycles.html#two-level-otto-cycle), and find settings where it gives work and settings where it swallows it.
 
+## In plain words
+
+Why can we not turn heat completely into work? Energy would be conserved. The obstacle is the *freedom* that comes with the heat.
+
+Take 1000 J from a reservoir at 600 K. With it come $1000/600=1.67$ J/K of entropy. Work carries no entropy. So if everything left as work, the entropy would have nowhere to go, and the engine could not return to its starting state.
+
+It must be thrown out with some heat. At 300 K, carrying away $1.67$ J/K takes $300\times1.67=500$ J. So at least 500 J have to be given up, and at most 500 J can become work. **The cold side is not a design fault. It is the drain for the entropy.** A colder drain is a better one, because each joule carries more entropy away.
+
+This argument did not mention steam, pistons, or molecules. That is why the limit holds for every engine, including one that is built from tiny switches. We now build exactly that engine, because in it you can watch every stroke.
+
+**And backward?** A refrigerator uses work to pump entropy uphill. The kitchen has to receive the heat from the food *and* the work of the compressor. Put your hand behind your refrigerator and feel both.
+
 ## 12. A microscopic heat engine: the two-level Otto cycle
 
 Consider a cyclic working substance of $N$ independent two-state units whose gap can be controlled externally. It exchanges heat with two reservoirs, $T_H>T_C>0$, at fixed gaps $\epsilon_H>\epsilon_C>0$ respectively. Thermal strokes completely equilibrate the units; adiabatic strokes preserve their populations. Define
@@ -54,6 +66,9 @@ $$
 W_{\rm out}=N\oint\epsilon\,dx=-N\oint x\,d\epsilon.
 $$
 
+<details class="scientific-extension">
+<summary>Optional: close to the edge where the engine stops</summary>
+
 To approach the zero-output boundary from the engine side, hold $b_H=\epsilon_H/(k_BT_H)>0$ and both reservoir temperatures fixed. Vary $\epsilon_C=k_BT_C(b_H+a)$, with $a=b_C-b_H$. The engine regime has $0<a<b_H(T_H/T_C-1)$ so the gap ordering is preserved. With $x_H$ fixed, $x_H-x_C=x_H(1-x_H)a+O(a^2)$, giving
 
 $$
@@ -66,6 +81,8 @@ W_{\rm out}=Nk_B[(T_H-T_C)b_H-T_Ca](x_H-x_C)
 $$
 
 The exact efficiency deficit on this engine branch is $\eta_{\rm Carnot}-\eta_{\rm Otto}=(T_C/T_H)a/b_H$. Near $a=0$ the work per cycle vanishes linearly, while entropy generation vanishes quadratically. Both heats and work are zero at the boundary itself, so the efficiency ratio is undefined there. A power prediction would also require a cycle duration.
+
+</details>
 
 ## 13. Carnot's bound for arbitrary working substances
 
@@ -168,3 +185,39 @@ In the property-diagram lab, the gap varies from $0.5E_*$ to $3E_*$ starting at 
 {{experiment:coordinated-property-diagrams}}
 
 For a reversible equilibrium cycle, the signed work output can be read either as $\oint Y\,d\lambda$ or as the net reversible heat $\oint T\,dS$. These are two representations of the same cycle balance.
+
+## Right for the wrong reason?
+
+**You see:** a careful engine reaches 35%, although Carnot allows 50%.
+
+**Your explanation:** friction ate the rest.
+
+**A rival:** the engine has no friction at all, but its heat falls across a temperature difference when it enters and leaves. Our two-level Otto engine is of this kind. Its missing work was lost at the contacts.
+
+**What would decide?** Make an entropy account for each stroke. Friction shows up in the strokes that do work. The other loss shows up in the strokes that exchange heat. The remedy is different too: one needs oil, and the other needs a better match between the temperatures.
+
+## Test your intuition
+
+**You leave the refrigerator door open to cool the kitchen. What happens?**
+
+<details><summary>Compare your reasoning</summary>
+
+The kitchen becomes warmer. All heat taken from the front is given back behind, together with the work of the compressor.
+
+</details>
+
+**An electric heater turns 100% of its electricity into heat. How can a heat pump do better?**
+
+<details><summary>Compare your reasoning</summary>
+
+It does not make heat but moves it. Between 0 °C and 20 °C an ideal pump could deliver $293/20\approx15$ joules for each joule of work. Real ones deliver perhaps 3 to 5. The heater wastes the ability of electricity to move heat.
+
+</details>
+
+**Which helps an engine more, a hot side that is 50 K hotter, or a cold side that is 50 K colder?**
+
+<details><summary>Compare your reasoning</summary>
+
+The colder drain, for the ideal limit. From 600 K and 300 K, the limit rises from 50% to 58% with a colder drain and to 54% with a hotter source. In practice the river has the temperature that it has, so engineers push the hot side.
+
+</details>

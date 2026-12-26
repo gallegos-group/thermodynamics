@@ -1,6 +1,20 @@
 <!-- Energy constraints and statistical equilibrium | Introduce energy in two-state systems and derive the equilibrium probabilities of energy allocations. -->
 **Play first.** Two groups of units share ten portions of energy. One group is three times as large. Guess the most likely split, and guess whether you would ever see all ten portions in the small group. Then try it in [Coupled equilibrium](../lab/coupled-equilibrium.html). If your guess was "in proportion to size", ask yourself which rule told you so. The article finds the rule.
 
+## In plain words
+
+Take two small groups, A and B, with two units each. Together they own two portions of energy, and each unit can hold at most one. How can they share?
+
+- **Both portions in A:** one arrangement.
+- **Both in B:** one arrangement.
+- **One each:** A can hold its portion in two ways and B in two ways, so $2\times2=4$ arrangements.
+
+There are six arrangements in total. If none of them is special, you find the energy shared evenly in four looks out of six. No force pulls the energy toward fairness. There are just *more ways* to be shared.
+
+With four units this is a mild preference. With $10^{23}$ units it becomes a certainty, for the same reason that a million coins never show all heads. This is the thought behind equilibrium: **the world wanders among its arrangements without a preference, and we find it where most of them are.**
+
+Two things are needed to make this precise. We must say which arrangements are allowed, because energy cannot appear from nothing. And we must state openly the assumption that none of the allowed ones is special.
+
 ## 7. From configurations to physical states
 
 Replace the coins with N distinguishable two-state units, such as idealized localized spins with two allowed energy levels in a fixed external field. Take the lower energy to be zero and the upper energy to be a positive constant $\epsilon$. The choice of zero is a reference convention.
@@ -228,3 +242,39 @@ $$
 The logarithm of the total count after summing over allocations is not exactly the logarithm of the largest product. The latter may dominate in an appropriate large-system limit. Do not conflate them in finite systems.
 
 The additive logarithmic measure and its energy derivative give us a starting point for the next theoretical development. First, we examine how a system can explore the allocations we have counted.
+
+## Right for the wrong reason?
+
+**You see:** two groups in contact share the energy in proportion to their sizes.
+
+**Your explanation:** nature divides fairly, the same amount for everybody.
+
+**A rival:** nature only maximizes the number of arrangements. Fair shares are an accident that happens because all units are identical.
+
+**What would decide?** Give the units in B a gap twice as large. If fairness were the rule, the energy per unit would stay equal. Counting predicts otherwise. When a typical unit of A holds $0.27$ of its gap $\epsilon$, a unit of B holds $0.24\,\epsilon$ on average. Something is still equal, but it is not the energy. The [article on temperature](thermal-equilibrium-and-temperature.html) finds out what.
+
+## Test your intuition
+
+**Could you ever see all the energy in the smaller group?**
+
+<details><summary>Compare your reasoning</summary>
+
+Yes, if it has room for it. That arrangement is as likely as any other single arrangement. It is rare only because it stands alone against a crowd.
+
+</details>
+
+**A has one unit and B has three. They share two portions. How often is the unit in A excited?**
+
+<details><summary>Compare your reasoning</summary>
+
+Half of the time. If A is excited, the other portion has 3 places in B. In total there are $\binom42=6$ arrangements, so the chance is $3/6$. You can also see it without counting: two portions on four equal units fill each one half of the time.
+
+</details>
+
+**At equilibrium, has everything stopped?**
+
+<details><summary>Compare your reasoning</summary>
+
+No. Portions keep moving. Only the *probabilities* have stopped changing. Look at a busy square from a tower: the crowd looks steady, although every person is walking.
+
+</details>
