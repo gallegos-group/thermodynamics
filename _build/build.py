@@ -141,7 +141,7 @@ def lecture_navigation(page, lectures):
             f'<a href="index.html">All lectures</a>{neighbors}</nav>')
 
 
-def render(page, body, is_article, layout, book):
+def render(page, body, has_math, layout, book):
     root = "../" * (len(page.url.parts) - 1)
     is_home = page.section == ""
     active_section = PARENT_SECTIONS.get(page.section, page.section)
@@ -155,7 +155,9 @@ def render(page, body, is_article, layout, book):
         navigation.append(f'<li><a href="{href}"{current}>{label}</a></li>')
 
     scripts = f'<script defer src="{root}assets/js/pathway.js"></script>'
-    if is_article:
+    if "data-progress" in body:
+        scripts += f'<script defer src="{root}assets/js/progress.js"></script>'
+    if has_math:
         scripts += MATH_SCRIPTS.format(root=root)
     if "data-statistical-experiment=" in body:
         scripts += f'<script type="module" src="{root}assets/js/statistical/main.js"></script>'
@@ -236,6 +238,7 @@ def main():
     knowledge = Knowledge(
         ROOT / "content", registry, Page, history,
         register=lambda resources, associations: register_learning(collection, resources, associations),
+        markdown=MARKDOWN,
     )
     if any(page.url in registry for page in knowledge.pathway_pages):
         raise ValueError("A generated pathway conflicts with an existing page")
@@ -259,10 +262,10 @@ def main():
         for page in pages:
             path = destination / page.url
             path.parent.mkdir(parents=True, exist_ok=True)
-            body = bodies[page.url] + knowledge.context(page)
+            body = bodies[page.url] + knowledge.stop_navigation(page) + knowledge.context(page)
             if page in lectures:
                 body += lecture_navigation(page, lectures)
-            path.write_text(render(page, body, page.url in articles or page.url in learning, layout, book),
+            path.write_text(render(page, body, page.url in articles or page.url in learning or 'class="math' in body, layout, book),
                             encoding="utf-8", newline="\n")
         (destination / ".nojekyll").touch()
         if OUTPUT.exists():
