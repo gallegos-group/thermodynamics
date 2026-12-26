@@ -407,5 +407,83 @@
         ]
       }
     ]
+  },
+  "mixtures-and-solutions": {
+    "title": "Mixtures and solutions",
+    "objective": "Predict what mixes, what leaves a mixture first, and which model to trust.",
+    "prerequisites": "Chemical potential, the common tangent, and equations of state.",
+    "steps": [
+      {
+        "id": "variables",
+        "resource": "choosing-what-to-hold-fixed",
+        "prompt": "Choose the free energy that fits an experiment.",
+        "excursions": [
+          "trading-volume-for-pressure",
+          "squeezing-cold-water"
+        ]
+      },
+      {
+        "id": "mixtures",
+        "resource": "mixtures-and-the-phase-rule",
+        "prompt": "Say what one species contributes to a mixture.",
+        "excursions": [
+          "reading-tangent-intercepts",
+          "sharing-a-house"
+        ]
+      },
+      {
+        "id": "lattice",
+        "resource": "liquids-on-a-lattice",
+        "prompt": "Predict whether two liquids mix from their contacts.",
+        "excursions": [
+          "mixing-on-a-lattice",
+          "sorting-plastics"
+        ]
+      },
+      {
+        "id": "local",
+        "resource": "local-composition-and-activity-models",
+        "prompt": "State what an activity model assumes.",
+        "excursions": [
+          "three-models-one-solution",
+          "reading-an-activity-model"
+        ]
+      },
+      {
+        "id": "boiling",
+        "resource": "boiling-a-mixture",
+        "prompt": "Predict what leaves a boiling mixture first.",
+        "excursions": [
+          "boiling-diagram",
+          "one-drum-or-many"
+        ]
+      },
+      {
+        "id": "dilute",
+        "resource": "dilute-solutions",
+        "prompt": "Count particles to predict osmotic pressure and freezing.",
+        "excursions": [
+          "strangers-in-a-crowd",
+          "drinking-the-sea"
+        ]
+      },
+      {
+        "id": "ions",
+        "resource": "ions-in-solution",
+        "prompt": "Explain how a solution hides its charges.",
+        "excursions": [
+          "ions-and-their-clouds",
+          "salt-in-the-river"
+        ]
+      },
+      {
+        "id": "choice",
+        "resource": "choosing-a-model",
+        "prompt": "Defend a property model with physical reasons.",
+        "excursions": [
+          "defend-your-model"
+        ]
+      }
+    ]
   }
 }

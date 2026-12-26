@@ -192,7 +192,10 @@
     "venue": "Transactions of the Connecticut Academy of Arts and Sciences 3, 108–248 and 343–524 (1876 and 1878)",
     "url": "https://archiv.ub.uni-heidelberg.de/volltextserver/22435/1/gibbs.pdf",
     "summary": "Extends equilibrium criteria to phases, composition, chemical reactions, and interfaces.",
-    "concepts": [],
+    "concepts": [
+      "phase-rule",
+      "gibbs-energy"
+    ],
     "type": "original",
     "level": "Advanced historical primary source",
     "access": "Open collected edition"
@@ -328,7 +331,9 @@
     "summary": "Develops equilibrium thermodynamics from postulates, then links potentials and equilibrium criteria to thermostatistics.",
     "concepts": [
       "equilibrium-relations-and-process-paths",
-      "helmholtz-variational-equilibrium"
+      "helmholtz-variational-equilibrium",
+      "legendre-transform",
+      "maxwell-relations"
     ],
     "type": "textbook",
     "level": "Advanced",
@@ -344,7 +349,11 @@
     "summary": "Covers the laws, property evaluation, and engineering applications including cycles and chemical equilibrium.",
     "concepts": [
       "engines-refrigeration-and-property-diagrams",
-      "energy-and-statistical-equilibrium"
+      "energy-and-statistical-equilibrium",
+      "partial-molar-properties",
+      "modified-raoult",
+      "flash-calculation",
+      "activity-models"
     ],
     "type": "textbook",
     "level": "Introductory engineering",
@@ -374,7 +383,10 @@
       "carnahan-starling",
       "chain-free-energy",
       "association",
-      "saft"
+      "saft",
+      "flory-huggins",
+      "debye-huckel",
+      "local-composition"
     ],
     "type": "textbook",
     "level": "Advanced",
@@ -423,7 +435,8 @@
       "finite-reservoir-and-canonical-ensemble",
       "partition-function-and-thermal-response",
       "pair-distribution",
-      "perturbation-theory"
+      "perturbation-theory",
+      "regular-solution"
     ],
     "type": "textbook",
     "level": "Advanced",
@@ -447,7 +460,8 @@
       "from-crowding-and-attraction-to-an-equation-of-state",
       "why-a-fluid-splits-in-two",
       "pair-distribution",
-      "perturbation-theory"
+      "perturbation-theory",
+      "debye-huckel"
     ],
     "type": "textbook",
     "level": "Advanced",
@@ -900,6 +914,48 @@
     ],
     "type": "textbook",
     "level": "Review",
+    "access": "Open"
+  },
+  "fredenslund-1975": {
+    "authors": "A. Fredenslund, R. L. Jones, and J. M. Prausnitz",
+    "title": "Group-Contribution Estimation of Activity Coefficients in Nonideal Liquid Mixtures",
+    "year": 1975,
+    "venue": "AIChE Journal 21, 1086",
+    "url": "https://scilit.com/publications/6eb9c6971fb73479997eb405c26dfdae",
+    "summary": "Introduces the UNIFAC method.",
+    "concepts": [
+      "activity-models"
+    ],
+    "type": "original",
+    "level": "Research paper",
+    "access": "Abstract open"
+  },
+  "lienhard-2018": {
+    "authors": "J. H. Lienhard",
+    "title": "Entropy Generation Minimization for Energy-Efficient Desalination",
+    "year": 2018,
+    "venue": "ASME IMECE",
+    "url": "https://dspace.mit.edu/bitstream/1721.1/121018/1/LIENHARD-Entropy-desalination-IMECE-2018-pdfA2b.pdf",
+    "summary": "Compares desalination plants with their thermodynamic limit.",
+    "concepts": [
+      "osmotic-pressure"
+    ],
+    "type": "textbook",
+    "level": "Review",
+    "access": "Open"
+  },
+  "sander-2023": {
+    "authors": "R. Sander",
+    "title": "Compilation of Henry’s law constants (version 5.0.0) for water as solvent",
+    "year": 2023,
+    "venue": "Atmospheric Chemistry and Physics 23, 10901",
+    "url": "https://acp.copernicus.org/articles/23/10901/2023/acp-23-10901-2023.html",
+    "summary": "Collects measured solubilities of gases in water.",
+    "concepts": [
+      "henrys-law"
+    ],
+    "type": "data",
+    "level": "Research paper",
     "access": "Open"
   }
 }

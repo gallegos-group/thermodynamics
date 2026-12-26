@@ -3,6 +3,7 @@ import { runFiniteBathChecks } from "./finite-bath-model.mjs";
 import { runGasChecks } from "./gas-models.mjs";
 import { runLiquidChecks } from "./liquid-models.mjs";
 import { runMatterExchangeChecks } from "./matter-exchange-models.mjs";
+import { runMixtureChecks } from "./mixture-models.mjs";
 import { runMoleculeChecks } from "./molecule-models.mjs";
 import { runPhaseChecks } from "./phase-models.mjs";
 import { runProcessChecks } from "./process-models.mjs";
@@ -15,6 +16,7 @@ const suites = {
   gas: runGasChecks,
   liquid: runLiquidChecks,
   matterExchange: runMatterExchangeChecks,
+  mixture: runMixtureChecks,
   molecule: runMoleculeChecks,
   phase: runPhaseChecks,
   process: runProcessChecks,

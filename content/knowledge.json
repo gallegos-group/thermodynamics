@@ -1128,6 +1128,220 @@
       "description": "Compare PC-SAFT with reference data for five fluids.",
       "theory": "saft",
       "collection": "fluids"
+    },
+    "choosing-what-to-hold-fixed": {
+      "kind": "concept",
+      "page": "concepts/choosing-what-to-hold-fixed.html"
+    },
+    "gibbs-energy": {
+      "kind": "concept",
+      "page": "concepts/choosing-what-to-hold-fixed.html",
+      "anchor": "which-free-energy-should-an-engineer-use",
+      "title": "Gibbs energy",
+      "description": "Decide which free energy has a minimum at fixed temperature and pressure."
+    },
+    "legendre-transform": {
+      "kind": "concept",
+      "page": "concepts/choosing-what-to-hold-fixed.html",
+      "anchor": "the-same-information-in-a-new-variable",
+      "title": "Legendre transforms",
+      "description": "Replace a variable by the slope of a curve without losing information."
+    },
+    "maxwell-relations": {
+      "kind": "concept",
+      "page": "concepts/choosing-what-to-hold-fixed.html",
+      "anchor": "one-surface-two-orders-of-measurement",
+      "title": "Maxwell relations",
+      "description": "Obtain an entropy change from a volume measurement."
+    },
+    "mixtures-and-the-phase-rule": {
+      "kind": "concept",
+      "page": "concepts/mixtures-and-the-phase-rule.html"
+    },
+    "partial-molar-properties": {
+      "kind": "concept",
+      "page": "concepts/mixtures-and-the-phase-rule.html",
+      "anchor": "partial-molar-properties",
+      "title": "Partial molar properties",
+      "description": "Assign to each species its share of a property of the mixture."
+    },
+    "ideal-mixing": {
+      "kind": "concept",
+      "page": "concepts/mixtures-and-the-phase-rule.html",
+      "anchor": "mixing-without-interactions",
+      "title": "Ideal mixing",
+      "description": "Find the chemical potential in a mixture without preferences."
+    },
+    "phase-rule": {
+      "kind": "concept",
+      "page": "concepts/mixtures-and-the-phase-rule.html",
+      "anchor": "how-many-knobs-do-you-have",
+      "title": "Gibbs phase rule",
+      "description": "Count the variables that can be chosen freely."
+    },
+    "liquids-on-a-lattice": {
+      "kind": "concept",
+      "page": "concepts/liquids-on-a-lattice.html"
+    },
+    "regular-solution": {
+      "kind": "concept",
+      "page": "concepts/liquids-on-a-lattice.html",
+      "anchor": "the-energy-of-company",
+      "title": "Regular solution",
+      "description": "Balance the cost of unlike neighbors against the entropy of mixing."
+    },
+    "flory-huggins": {
+      "kind": "concept",
+      "page": "concepts/liquids-on-a-lattice.html",
+      "anchor": "long-molecules",
+      "title": "Flory–Huggins theory",
+      "description": "Describe solutions of chains by volume fractions."
+    },
+    "local-composition-and-activity-models": {
+      "kind": "concept",
+      "page": "concepts/local-composition-and-activity-models.html"
+    },
+    "local-composition": {
+      "kind": "concept",
+      "page": "concepts/local-composition-and-activity-models.html",
+      "anchor": "do-molecules-sit-at-random",
+      "title": "Local composition",
+      "description": "Let molecules choose their neighbors with Boltzmann factors."
+    },
+    "activity-models": {
+      "kind": "concept",
+      "page": "concepts/local-composition-and-activity-models.html",
+      "anchor": "three-models-from-one-idea",
+      "title": "Wilson, NRTL, UNIQUAC, and UNIFAC",
+      "description": "Compare activity models by their assumptions."
+    },
+    "boiling-a-mixture": {
+      "kind": "concept",
+      "page": "concepts/boiling-a-mixture.html"
+    },
+    "modified-raoult": {
+      "kind": "concept",
+      "page": "concepts/boiling-a-mixture.html",
+      "anchor": "raoult-s-law-from-counting",
+      "title": "Raoult’s law and its correction",
+      "description": "Relate the compositions of a boiling liquid and its vapor."
+    },
+    "flash-calculation": {
+      "kind": "concept",
+      "page": "concepts/boiling-a-mixture.html",
+      "anchor": "four-questions-one-set-of-equations",
+      "title": "Bubble points and flashes",
+      "description": "Calculate the amounts and compositions of coexisting phases."
+    },
+    "azeotrope": {
+      "kind": "concept",
+      "page": "concepts/boiling-a-mixture.html",
+      "anchor": "where-distillation-gets-stuck",
+      "title": "Azeotropes",
+      "description": "Explain mixtures that boil without changing composition."
+    },
+    "dilute-solutions": {
+      "kind": "concept",
+      "page": "concepts/dilute-solutions.html"
+    },
+    "henrys-law": {
+      "kind": "concept",
+      "page": "concepts/dilute-solutions.html",
+      "anchor": "two-simple-limits",
+      "title": "Henry’s law",
+      "description": "Describe a dissolved gas or a trace of solute."
+    },
+    "osmotic-pressure": {
+      "kind": "concept",
+      "page": "concepts/dilute-solutions.html",
+      "anchor": "properties-that-only-count-heads",
+      "title": "Osmotic pressure and colligative properties",
+      "description": "Predict effects that depend only on the number of dissolved particles."
+    },
+    "ions-in-solution": {
+      "kind": "concept",
+      "page": "concepts/ions-in-solution.html"
+    },
+    "debye-length": {
+      "kind": "concept",
+      "page": "concepts/ions-in-solution.html",
+      "anchor": "every-ion-has-a-cloud",
+      "title": "Debye length",
+      "description": "Find how far the influence of an ion reaches."
+    },
+    "debye-huckel": {
+      "kind": "concept",
+      "page": "concepts/ions-in-solution.html",
+      "anchor": "the-cloud-lowers-the-free-energy",
+      "title": "Debye–Hückel limiting law",
+      "description": "Derive the activity coefficient of ions in a dilute solution."
+    },
+    "choosing-a-model": {
+      "kind": "concept",
+      "page": "concepts/choosing-a-model.html"
+    },
+    "trading-volume-for-pressure": {
+      "kind": "experiment",
+      "page": "lab/mixtures.html",
+      "anchor": "trading-volume-for-pressure",
+      "title": "Trading volume for pressure",
+      "description": "Turn a curve of A against V into a curve of G against P.",
+      "theory": "legendre-transform",
+      "collection": "mixtures"
+    },
+    "reading-tangent-intercepts": {
+      "kind": "experiment",
+      "page": "lab/mixtures.html",
+      "anchor": "reading-tangent-intercepts",
+      "title": "Reading tangent intercepts",
+      "description": "Read both chemical potentials of a mixture from one tangent.",
+      "theory": "partial-molar-properties",
+      "collection": "mixtures"
+    },
+    "mixing-on-a-lattice": {
+      "kind": "experiment",
+      "page": "lab/mixtures.html",
+      "anchor": "mixing-on-a-lattice",
+      "title": "Mixing on a lattice",
+      "description": "Find when small and long molecules refuse to mix.",
+      "theory": "flory-huggins",
+      "collection": "mixtures"
+    },
+    "three-models-one-solution": {
+      "kind": "experiment",
+      "page": "lab/mixtures.html",
+      "anchor": "three-models-one-solution",
+      "title": "Three models, one solution",
+      "description": "Compare activity models with data for ethanol and water.",
+      "theory": "activity-models",
+      "collection": "mixtures"
+    },
+    "boiling-diagram": {
+      "kind": "experiment",
+      "page": "lab/mixtures.html",
+      "anchor": "boiling-diagram",
+      "title": "Boiling diagram",
+      "description": "Follow a flash through the boiling diagram of two mixtures.",
+      "theory": "modified-raoult",
+      "collection": "mixtures"
+    },
+    "strangers-in-a-crowd": {
+      "kind": "experiment",
+      "page": "lab/mixtures.html",
+      "anchor": "strangers-in-a-crowd",
+      "title": "Strangers in a crowd",
+      "description": "Turn a number of dissolved particles into pressure, freezing, and work.",
+      "theory": "osmotic-pressure",
+      "collection": "mixtures"
+    },
+    "ions-and-their-clouds": {
+      "kind": "experiment",
+      "page": "lab/mixtures.html",
+      "anchor": "ions-and-their-clouds",
+      "title": "Ions and their clouds",
+      "description": "Change the salt concentration and watch the screening cloud.",
+      "theory": "debye-length",
+      "collection": "mixtures"
     }
   },
   "browse": {
@@ -1817,6 +2031,104 @@
       "label": "One term of the sum",
       "reverse": "Complete model",
       "description": "Bonding completes the free energy of a real molecule."
+    },
+    {
+      "from": "helmholtz-variational-equilibrium",
+      "to": "gibbs-energy",
+      "label": "Fix the pressure instead",
+      "reverse": "Fixed volume",
+      "description": "At constant pressure the surroundings add a term to the free energy."
+    },
+    {
+      "from": "common-tangent",
+      "to": "legendre-transform",
+      "label": "A corner in G",
+      "reverse": "Two phases in volume",
+      "description": "A common tangent becomes a corner in the Gibbs energy."
+    },
+    {
+      "from": "sackur-tetrode-entropy",
+      "to": "ideal-mixing",
+      "label": "Mix different molecules",
+      "reverse": "Counting without labels",
+      "description": "Counting arrangements gives the entropy of mixing."
+    },
+    {
+      "from": "phase-coexistence-conditions",
+      "to": "phase-rule",
+      "label": "Count the conditions",
+      "reverse": "One substance",
+      "description": "Equal chemical potentials for every species limit the free variables."
+    },
+    {
+      "from": "common-tangent",
+      "to": "regular-solution",
+      "label": "Two liquids instead of liquid and vapor",
+      "reverse": "Same construction",
+      "description": "A mixture splits when a line lies below its free energy curve."
+    },
+    {
+      "from": "chain-free-energy",
+      "to": "flory-huggins",
+      "label": "Chains in a solvent",
+      "reverse": "Chains in a pure liquid",
+      "description": "A chain has the freedom of one molecule and the contacts of many."
+    },
+    {
+      "from": "regular-solution",
+      "to": "local-composition",
+      "label": "Drop random seating",
+      "reverse": "Random mixture",
+      "description": "Preferences for neighbors change the surroundings of a molecule."
+    },
+    {
+      "from": "activity-models",
+      "to": "modified-raoult",
+      "label": "Use the activity coefficient",
+      "reverse": "Origin of the correction",
+      "description": "Discomfort in the liquid raises the tendency to escape."
+    },
+    {
+      "from": "fugacity",
+      "to": "modified-raoult",
+      "label": "Equal for every species",
+      "reverse": "Pure fluid",
+      "description": "Each species has equal fugacity in liquid and vapor."
+    },
+    {
+      "from": "modified-raoult",
+      "to": "henrys-law",
+      "label": "The dilute limit",
+      "reverse": "General case",
+      "description": "Henry’s constant contains the activity coefficient at infinite dilution."
+    },
+    {
+      "from": "second-virial-coefficient",
+      "to": "osmotic-pressure",
+      "label": "Particles in a solvent",
+      "reverse": "Particles in a vacuum",
+      "description": "Dilute solute particles behave like a gas."
+    },
+    {
+      "from": "osmotic-pressure",
+      "to": "debye-huckel",
+      "label": "When particles are charged",
+      "reverse": "Independent particles",
+      "description": "Ions feel each other even in dilute solution."
+    },
+    {
+      "from": "saft",
+      "to": "choosing-a-model",
+      "label": "Decide when it is worth it",
+      "reverse": "Molecular option",
+      "description": "SAFT is one choice among several with different strengths."
+    },
+    {
+      "from": "activity-models",
+      "to": "choosing-a-model",
+      "label": "Decide when to interpolate",
+      "reverse": "Fitted option",
+      "description": "Activity models interpolate measurements at low pressure."
     }
   ],
   "associations": {
@@ -2008,6 +2320,27 @@
     ],
     "saft": [
       "test-a-molecular-equation-of-state"
+    ],
+    "legendre-transform": [
+      "trading-volume-for-pressure"
+    ],
+    "partial-molar-properties": [
+      "reading-tangent-intercepts"
+    ],
+    "flory-huggins": [
+      "mixing-on-a-lattice"
+    ],
+    "activity-models": [
+      "three-models-one-solution"
+    ],
+    "modified-raoult": [
+      "boiling-diagram"
+    ],
+    "osmotic-pressure": [
+      "strangers-in-a-crowd"
+    ],
+    "debye-length": [
+      "ions-and-their-clouds"
     ]
   }
 }

@@ -98,3 +98,5 @@ The second is usually safer. A physical form limits how the model can behave whe
 </details>
 
 [Previous: Sticky spots and association](sticky-spots-and-association.html)
+
+[Next: Choosing what to hold fixed](choosing-what-to-hold-fixed.html)
