@@ -394,12 +394,22 @@
     ],
     "sites-that-fill": [
       {
+        "kind": "story",
+        "to": "the-thinnest-film",
+        "text": "A teaspoon of oil on a pond measures the length of a molecule."
+      },
+      {
         "kind": "further",
         "to": "layers-upon-layers",
         "text": "What if molecules can land on top of each other?"
       }
     ],
     "interfaces-and-nucleation": [
+      {
+        "kind": "story",
+        "to": "the-thinnest-film",
+        "text": "Agnes Pockels squeezed a film on a tin tray and found the moment when it was full."
+      },
       {
         "kind": "further",
         "to": "fluids-in-an-external-field",
@@ -419,6 +429,11 @@
       }
     ],
     "hard-spheres-the-skeleton-of-liquids": [
+      {
+        "kind": "story",
+        "to": "can-hard-spheres-freeze",
+        "text": "A room of physicists voted on it twice, and the vote was tied. How would you settle it?"
+      },
       {
         "kind": "further",
         "to": "crowds-against-a-wall",
@@ -567,6 +582,54 @@
     "Leo Szilard": "leo-szilard",
     "Szilard": "leo-szilard",
     "Rolf Landauer": "rolf-landauer",
-    "Landauer": "rolf-landauer"
+    "Landauer": "rolf-landauer",
+    "Haber": "fritz-haber",
+    "Carl Bosch": "carl-bosch",
+    "Bosch": "carl-bosch",
+    "Raoult": "francois-marie-raoult",
+    "William Henry": "william-henry",
+    "Irving Langmuir": "irving-langmuir",
+    "Langmuir": "irving-langmuir",
+    "Agnes Pockels": "agnes-pockels",
+    "Pockels": "agnes-pockels",
+    "Paul Flory": "paul-flory",
+    "Flory": "paul-flory",
+    "Hildebrand": "joel-hildebrand",
+    "John Prausnitz": "john-prausnitz",
+    "Prausnitz": "john-prausnitz",
+    "Peter Debye": "peter-debye",
+    "Debye": "peter-debye",
+    "Hückel": "erich-huckel",
+    "Kirkwood": "john-kirkwood",
+    "J. D. Bernal": "john-desmond-bernal",
+    "Bernal": "john-desmond-bernal",
+    "Alder": "berni-alder",
+    "Rosenbluth": "arianna-rosenbluth",
+    "Michael Wertheim": "michael-wertheim",
+    "Wertheim": "michael-wertheim",
+    "Lars Onsager": "lars-onsager",
+    "Onsager": "lars-onsager",
+    "Carl von Linde": "carl-von-linde",
+    "Linde": "carl-von-linde",
+    "John Cahn": "john-cahn",
+    "John Hilliard": "john-hilliard",
+    "Kenneth Wilson": "kenneth-wilson",
+    "Ornstein": "leonard-ornstein",
+    "Zernike": "frits-zernike",
+    "Stephen Brunauer": "stephen-brunauer",
+    "Paul Emmett": "paul-emmett",
+    "Edward Teller": "edward-teller",
+    "Gouy": "georges-gouy",
+    "Bungenberg de Jong": "hendrik-bungenberg-de-jong",
+    "Overbeek": "theodoor-overbeek",
+    "Dulong": "pierre-louis-dulong",
+    "Petit": "alexis-therese-petit",
+    "John Gough": "john-gough",
+    "Gough": "john-gough",
+    "Louis Georges Gouy": "georges-gouy",
+    "David Chapman": "david-chapman",
+    "Henry's law": "william-henry",
+    "van 't Hoff": "jacobus-vant-hoff",
+    "Van 't Hoff": "jacobus-vant-hoff"
   }
 }

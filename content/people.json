@@ -2410,5 +2410,2010 @@
     "related": {
       "leo-szilard": "Landauer’s principle led to a different account of where the cost in Szilard’s engine lies."
     }
+  },
+  "fritz-haber": {
+    "name": "Fritz Haber",
+    "sort": "Haber",
+    "portrait": {
+      "path": "assets/images/history/fritz-haber.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-S13651,_Fritz_Haber.jpg",
+      "creator": "Unidentified photographer",
+      "license": "CC BY-SA 3.0 Germany",
+      "alt": "Photograph of Fritz Haber in a white coat in his laboratory",
+      "attribution": "Bundesarchiv, Bild 183-S13651 · CC BY-SA 3.0 DE · resized"
+    },
+    "birth": 1868,
+    "death": 1934,
+    "discipline": "Physical chemist",
+    "region": "Germany",
+    "affiliation": "Karlsruhe and the Kaiser Wilhelm Institute, Berlin",
+    "categories": [
+      "chemical",
+      "engines"
+    ],
+    "summary": "Made ammonia from nitrogen and hydrogen, and led Germany’s first attack with chlorine gas.",
+    "sources": [
+      [
+        "Nobel Prize biography",
+        "https://www.nobelprize.org/prizes/chemistry/1918/haber/biographical/"
+      ],
+      [
+        "Science History Institute",
+        "https://sciencehistory.org/education/scientific-biographies/fritz-haber/"
+      ],
+      [
+        "One Hundred Years of Chemical Warfare, chapter 3",
+        "https://link.springer.com/chapter/10.1007/978-3-319-51664-6_3"
+      ]
+    ],
+    "biography": [
+      "Around 1905 Haber measured how much ammonia is present at equilibrium near 1000 °C. It was a trace. A disagreement with Nernst led to new measurements under pressure, made with Robert Le Rossignol. The numbers pointed one way: high pressure, a lower temperature, and a catalyst fast enough to work there. They found osmium and uranium. At about 200 atmospheres only a few percent of the gas reacted in one pass, so they removed the ammonia and sent the rest round again.",
+      "The process feeds people. One estimate is that nitrogen fixed this way supported nearly half of humanity in 2008. During the First World War it also supplied nitrates for explosives after a blockade cut Germany off from Chile.",
+      "Haber proposed chlorine as a weapon and helped direct its release near Ypres on 22 April 1915, when about 150 tons drifted over the trenches. He received the Nobel Prize for 1918, and some scientists objected. In 1933 the Nazi race laws required him to dismiss Jewish members of his institute. Haber, who was of Jewish origin, resigned and left the country he had served. He died in Basel in January 1934.",
+      "No equation settles how to weigh these facts. It is worth asking what you would have done with the same knowledge, at each step."
+    ],
+    "contributions": [
+      {
+        "year": 1909,
+        "period": "1905–1909",
+        "title": "Ammonia from the elements",
+        "summary": "Measurements of equilibrium told Haber and Le Rossignol which pressure and temperature to use, and a catalyst and a recycle loop made them work.",
+        "references": [
+          "haber-1920"
+        ],
+        "concepts": {
+          "reaction-pressure": "Used pressure to shift the ammonia equilibrium",
+          "equilibrium-constant": "Measured the ammonia equilibrium"
+        },
+        "id": "ammonia",
+        "experiments": [
+          "balance-of-a-reaction"
+        ],
+        "timeline": true,
+        "note": true
+      }
+    ],
+    "related": {
+      "walther-nernst": "Nernst questioned Haber’s first ammonia measurements, and the dispute led Haber to measure under pressure."
+    }
+  },
+  "clara-immerwahr": {
+    "name": "Clara Immerwahr",
+    "sort": "Immerwahr",
+    "portrait": {
+      "path": "assets/images/history/clara-immerwahr.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Clara_Immerwahr.jpg",
+      "creator": "Unidentified photographer",
+      "license": "Public domain",
+      "alt": "Photograph of Clara Immerwahr as a young woman, about 1890",
+      "attribution": "Unidentified photographer, about 1890 · public domain"
+    },
+    "birth": 1870,
+    "death": 1915,
+    "discipline": "Physical chemist",
+    "region": "Germany",
+    "affiliation": "University of Breslau",
+    "categories": [
+      "chemical"
+    ],
+    "summary": "Earned a doctorate in physical chemistry at Breslau, the first woman to receive one there.",
+    "sources": [
+      [
+        "Friedrich and Hoffmann, Life, Work and Legacy",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC4825402"
+      ]
+    ],
+    "biography": [
+      "When Immerwahr wanted to study chemistry, Prussian universities did not admit women as regular students. She attended lectures as a guest, passed the school-leaving examination in 1896, and defended her thesis in December 1900 with high honors. She worked with Richard Abegg on the solubility and conductivity of salts and on what drives an atom to become an ion.",
+      "In 1901 she married Fritz Haber. No scientific post was open to her. She gave public lectures for women, but after the birth of their son in 1902 her laboratory work largely stopped.",
+      "She took her own life in the night of 1 to 2 May 1915, days after the chlorine attack at Ypres. She is often described as a pacifist who died in protest against her husband’s weapon. Two historians who went through the surviving sources found little evidence for this, and signs of long unhappiness and several griefs. They conclude that her motive cannot be known. We tell it this way because a person’s life should not be made simpler than the evidence."
+    ],
+    "contributions": [
+      {
+        "year": 1900,
+        "period": "1899–1901",
+        "title": "What happens when a salt dissolves",
+        "summary": "Her thesis and papers measured the solubility and conductivity of sparingly soluble salts at a time when ions in solution were still a young idea.",
+        "references": [
+          "friedrich-hoffmann-2016"
+        ],
+        "concepts": {
+          "equilibrium-constant": "Measured equilibria of salts in solution"
+        },
+        "timeline": true
+      }
+    ],
+    "aliases": [
+      "Clara Haber"
+    ],
+    "related": {
+      "fritz-haber": "They married in 1901, and her scientific career ended soon after."
+    }
+  },
+  "carl-bosch": {
+    "name": "Carl Bosch",
+    "sort": "Bosch",
+    "portrait": {
+      "path": "assets/images/history/carl-bosch.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:1908_Carl_Bosch_(1874-1940).jpg",
+      "creator": "BASF Corporate History",
+      "license": "CC BY-SA 3.0",
+      "alt": "Photograph of Carl Bosch in 1927",
+      "attribution": "BASF Corporate History, 1927 · CC BY-SA 3.0 · resized"
+    },
+    "birth": 1874,
+    "death": 1940,
+    "discipline": "Chemist and engineer",
+    "region": "Germany",
+    "affiliation": "BASF, Ludwigshafen",
+    "categories": [
+      "chemical",
+      "engines"
+    ],
+    "summary": "Turned Haber’s tabletop synthesis into an industry by solving the problem of the bursting steel.",
+    "sources": [
+      [
+        "Nobel Prize biography",
+        "https://www.nobelprize.org/prizes/chemistry/1931/bosch/biographical/"
+      ],
+      [
+        "BASF: the Oppau explosion",
+        "https://www.basf.com/global/en/who-we-are/history/Oppau1921.html"
+      ]
+    ],
+    "biography": [
+      "Bosch had studied metallurgy and mechanical engineering before chemistry. In 1908 his company acquired Haber’s process and gave him the task of making it large. Osmium was far too rare, so his group searched for something cheaper and found iron with small additions.",
+      "The first two steel reactors ran for 80 hours and burst. Under the microscope Bosch saw why. Hot hydrogen at high pressure enters steel and removes the carbon that makes it strong. His answer was to stop trying to keep the hydrogen out. He put a thin lining of soft steel inside a strong steel jacket and drilled small holes through the jacket. The little hydrogen that passes the lining escapes before it can do harm.",
+      "The plant at Oppau opened in 1913. In 1921 a silo of fertilizer exploded there while it was being loosened by blasting, and more than 500 people died. Bosch later led IG Farben and shared the Nobel Prize for 1931 with Friedrich Bergius."
+    ],
+    "contributions": [
+      {
+        "year": 1913,
+        "period": "1909–1913",
+        "title": "High-pressure chemistry on a large scale",
+        "summary": "A lined and perforated reactor and a cheap iron catalyst made it possible to run a reaction at the pressure that equilibrium demanded.",
+        "references": [
+          "bosch-1932",
+          "erisman-2008"
+        ],
+        "concepts": {
+          "reaction-pressure": "Built the plant that the equilibrium called for",
+          "heat-of-reaction": "Ran an exothermic reaction hot enough to be fast"
+        },
+        "id": "high-pressure",
+        "experiments": [
+          "balance-of-a-reaction"
+        ],
+        "timeline": true,
+        "note": true
+      }
+    ],
+    "related": {
+      "fritz-haber": "Bosch turned Haber’s laboratory process into the plant at Oppau."
+    }
+  },
+  "jacobus-vant-hoff": {
+    "name": "Jacobus Henricus van ’t Hoff",
+    "sort": "van ’t Hoff",
+    "portrait": {
+      "path": "assets/images/history/jacobus-vant-hoff.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Jacobus_Henricus_van't_Hoff._Photograph_by_W._H%C3%B6ffert,_1903._Wellcome_V0026563.jpg",
+      "creator": "W. Höffert",
+      "license": "Public domain",
+      "alt": "Photograph of Jacobus van ’t Hoff in 1903",
+      "attribution": "W. Höffert, 1903 · Wellcome Collection · public domain · cropped"
+    },
+    "birth": 1852,
+    "death": 1911,
+    "discipline": "Physical chemist",
+    "region": "Netherlands and Germany",
+    "affiliation": "Universities of Amsterdam and Berlin",
+    "categories": [
+      "chemical",
+      "molecular"
+    ],
+    "summary": "Saw that a dissolved substance behaves like a gas, and how heat shifts a chemical balance.",
+    "sources": [
+      [
+        "Nobel Prize biography",
+        "https://www.nobelprize.org/prizes/chemistry/1901/hoff/biographical/"
+      ]
+    ],
+    "biography": [
+      "At 22 van ’t Hoff proposed that the four bonds of carbon point to the corners of a tetrahedron, an idea that began the study of molecules in space. In 1884 he turned to a different question: which way does a chemical balance move when it is heated?",
+      "For solutions he used measurements by the botanist Wilhelm Pfeffer, who had filled a porous cell with sugar water and closed its pores with a membrane that lets only water through. A one percent solution pushed up a column of about 50 centimeters of mercury. Van ’t Hoff compared this with the pressure a gas would have at the same concentration and temperature. They agreed. In a dilute solution each solute molecule has a volume to itself, just as in a gas.",
+      "Salts pushed harder than they should, and he had to write a correction factor by hand. Svante Arrhenius soon explained it: a salt falls apart into ions, and there are more particles than expected. Van ’t Hoff received the first Nobel Prize in Chemistry in 1901."
+    ],
+    "contributions": [
+      {
+        "year": 1884,
+        "period": "1884",
+        "title": "Heat shifts equilibrium",
+        "summary": "He related the heat of a reaction to the way its equilibrium moves with temperature.",
+        "references": [],
+        "concepts": {
+          "vant-hoff-equation": "Linked heat of reaction and equilibrium",
+          "heat-of-reaction": "Read a heat from the shift of a balance"
+        },
+        "timeline": true,
+        "note": true
+      },
+      {
+        "year": 1887,
+        "period": "1885–1887",
+        "title": "A solute presses like a gas",
+        "summary": "Osmotic pressure of a dilute solution follows the same law as the pressure of an ideal gas.",
+        "references": [
+          "vant-hoff-1887"
+        ],
+        "concepts": {
+          "osmotic-pressure": "Discovered the gas law of dilute solutions"
+        },
+        "timeline": true,
+        "note": true
+      }
+    ],
+    "equation": "In modern notation $\\Pi=cRT$ for a dilute solution, where $c$ is the concentration of solute particles."
+  },
+  "francois-marie-raoult": {
+    "name": "François-Marie Raoult",
+    "sort": "Raoult",
+    "portrait": {
+      "path": "assets/images/history/francois-marie-raoult.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Fran%C3%A7ois_Marie_Raoult._Photograph_by_Ch._Piccardy_%C3%A0_Grenoble_Wellcome_V0028190.jpg",
+      "creator": "Édouard d’Apvril, photographed by Ch. Piccardy",
+      "license": "CC BY 4.0",
+      "alt": "Painted portrait of François-Marie Raoult in academic robes",
+      "attribution": "Painting by Édouard d’Apvril, photograph by Ch. Piccardy · Wellcome Collection · CC BY 4.0 · resized"
+    },
+    "birth": 1830,
+    "death": 1901,
+    "discipline": "Chemist",
+    "region": "France",
+    "affiliation": "University of Grenoble",
+    "categories": [
+      "chemical"
+    ],
+    "summary": "Found that a solute lowers the vapor pressure by counting, whatever its nature.",
+    "sources": [
+      [
+        "Encyclopedia.com: François Marie Raoult",
+        "https://www.encyclopedia.com/people/science-and-technology/chemistry-biographies/francois-marie-raoult"
+      ],
+      [
+        "Raoult’s paper of 1887 in English",
+        "https://web.lemoyne.edu/~giunta/raoult2.html"
+      ]
+    ],
+    "biography": [
+      "Raoult taught in schools for years before he became professor in Grenoble in 1870. He did his best-known work after the age of 48, by measuring patiently: first the freezing points of solutions, then their vapor pressures.",
+      "In 1887 he reported results for twelve solvents, from water to ether to carbon disulfide. One molecule of solute in 100 molecules of liquid lowered the vapor pressure by a fraction of about 0.0105 in nearly every case. It did not matter which solute. It did not matter which solvent. Only the count of molecules mattered.",
+      "Such a law asks for a molecular reason, and van ’t Hoff supplied a thermodynamic one from osmotic pressure. Raoult’s method also gave chemists a way to weigh molecules that cannot be boiled. Salts did not fit until people accepted that they split into ions, and his late measurements on very dilute salt solutions supported this."
+    ],
+    "contributions": [
+      {
+        "year": 1887,
+        "period": "1887",
+        "title": "Vapor pressure counts molecules",
+        "summary": "The relative lowering of vapor pressure was the same for twelve solvents when solute molecules were counted.",
+        "references": [
+          "raoult-1887"
+        ],
+        "concepts": {
+          "modified-raoult": "Found the law of ideal solutions"
+        },
+        "experiments": [
+          "boiling-diagram"
+        ],
+        "timeline": true,
+        "note": true
+      }
+    ],
+    "equation": "His law is now written $p_i=x_iP_i^{\\rm sat}$.",
+    "related": {
+      "jacobus-vant-hoff": "Van ’t Hoff used Raoult’s measurements and derived his law from osmotic pressure."
+    }
+  },
+  "william-henry": {
+    "name": "William Henry",
+    "sort": "Henry",
+    "portrait": {
+      "path": "assets/images/history/william-henry.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:William_Henry._Mezzotint_by_H._Cousins,_1838,_after_J._Lonsd_Wellcome_V0002692.jpg",
+      "creator": "H. Cousins after J. Lonsdale",
+      "license": "CC BY 4.0",
+      "alt": "Mezzotint of William Henry seated at a desk",
+      "attribution": "Mezzotint by H. Cousins after J. Lonsdale, 1838 · Wellcome Collection · CC BY 4.0 · cropped"
+    },
+    "birth": 1774,
+    "death": 1836,
+    "discipline": "Chemist and physician",
+    "region": "England",
+    "affiliation": "Manchester",
+    "categories": [
+      "chemical"
+    ],
+    "summary": "Showed that water takes up gas in proportion to the pressure.",
+    "sources": [
+      [
+        "Encyclopedia.com: William Henry",
+        "https://encyclopedia.com/science/dictionaries-thesauruses-pictures-and-press-releases/henry-william"
+      ],
+      [
+        "Linda Hall Library",
+        "https://www.lindahall.org/about/news/scientist-of-the-day/william-henry"
+      ]
+    ],
+    "biography": [
+      "Henry worked in his family’s chemical business in Manchester and trained as a physician. At about ten he was injured by a falling beam, and pain followed him for the rest of his life.",
+      "In 1802 he measured how much gas a given amount of water absorbs. Twice the pressure drove twice the mass of gas into the water. His close friend John Dalton was thinking about mixtures of gases at the time, and the result fitted Dalton’s view that each gas in a mixture acts alone. In Henry’s words of 1804, “Every gas is as a vacuum to every other gas.”",
+      "Henry was slower than Dalton to accept atoms. The experiment was sound either way. A good measurement can outlive the arguments about what it means."
+    ],
+    "contributions": [
+      {
+        "year": 1803,
+        "period": "1802–1803",
+        "title": "Gas in water",
+        "summary": "The amount of a gas that dissolves in water is proportional to its pressure above the water.",
+        "references": [
+          "henry-1803"
+        ],
+        "concepts": {
+          "henrys-law": "Measured the law of gas solubility"
+        },
+        "timeline": true,
+        "note": true
+      }
+    ]
+  },
+  "irving-langmuir": {
+    "name": "Irving Langmuir",
+    "sort": "Langmuir",
+    "portrait": {
+      "path": "assets/images/history/irving-langmuir.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Irving_Langmuir.jpg",
+      "creator": "Unidentified photographer",
+      "license": "Public domain in the United States",
+      "alt": "Photograph of Irving Langmuir, about 1920",
+      "attribution": "Unidentified photographer · Edgar Fahs Smith Collection, University of Pennsylvania · public domain in the United States"
+    },
+    "birth": 1881,
+    "death": 1957,
+    "discipline": "Chemist and physicist",
+    "region": "United States",
+    "affiliation": "General Electric Research Laboratory",
+    "categories": [
+      "molecular",
+      "chemical"
+    ],
+    "summary": "Studied films one molecule thick, on hot wires and on water.",
+    "sources": [
+      [
+        "Nobel Prize biography",
+        "https://www.nobelprize.org/prizes/chemistry/1932/langmuir/biographical/"
+      ]
+    ],
+    "biography": [
+      "Langmuir trained as a metallurgical engineer and took his doctorate with Nernst. At General Electric he studied why light bulbs blacken and fail. The answers led to bulbs filled with gas, and to a new science of surfaces. A clean tungsten wire holds a film of gas exactly one layer thick, and it holds it tightly.",
+      "He pictured the surface as a checkerboard. A molecule from the gas can land on an empty square and later leave. When as many leave as land, the coverage is steady, and a curve that rises and levels off follows from this one picture.",
+      "He used the same eye for molecules on water. In 1917 he measured the area of films of fatty acids and found that acids with 16, 18, and 26 carbon atoms take up nearly the same area. The molecules stand upright, with one end in the water. He received the Nobel Prize for 1932."
+    ],
+    "contributions": [
+      {
+        "year": 1917,
+        "period": "1917",
+        "title": "Molecules that stand up",
+        "summary": "Equal areas for chains of different length showed that fatty acids stand on end in a film on water.",
+        "references": [
+          "langmuir-1917"
+        ],
+        "concepts": {
+          "surface-tension": "Measured the size and orientation of molecules in a surface film"
+        },
+        "timeline": true,
+        "note": true
+      },
+      {
+        "year": 1918,
+        "period": "1918",
+        "title": "One layer on a surface",
+        "summary": "Balancing arrivals and departures on a fixed number of sites gave the curve that bears his name.",
+        "references": [
+          "langmuir-1918"
+        ],
+        "concepts": {
+          "langmuir-isotherm": "Derived the filling of independent sites"
+        },
+        "experiments": [
+          "filling-sites-together"
+        ],
+        "timeline": true,
+        "note": true
+      }
+    ],
+    "equation": "His isotherm is $\\theta=KP/(1+KP)$, where $\\theta$ is the filled fraction of sites.",
+    "related": {
+      "walther-nernst": "Langmuir took his doctorate with Nernst in Göttingen in 1906.",
+      "agnes-pockels": "Langmuir developed her sliding trough into an instrument that also measures the pressure of a film."
+    }
+  },
+  "agnes-pockels": {
+    "name": "Agnes Pockels",
+    "sort": "Pockels",
+    "portrait": {
+      "path": "assets/images/history/agnes-pockels.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Agnes_Pockels_ca1892.jpg",
+      "creator": "Unidentified artist",
+      "license": "Public domain",
+      "alt": "Portrait of Agnes Pockels, about 1892",
+      "attribution": "Unidentified artist, about 1892 · public domain"
+    },
+    "birth": 1862,
+    "death": 1935,
+    "discipline": "Self-taught physicist and chemist",
+    "region": "Germany",
+    "affiliation": "Private work in Braunschweig",
+    "categories": [
+      "molecular"
+    ],
+    "summary": "Invented the trough for surface films at home and explained her results to Lord Rayleigh in a letter.",
+    "sources": [
+      [
+        "Technische Universität Braunschweig",
+        "https://www.tu-braunschweig.de/en/agnes-pockels-labor/who-was-agnes-pockels"
+      ],
+      [
+        "Scientific American",
+        "https://www.scientificamerican.com/article/agnes-pockels-pioneering-work-was-unfairly-dismissed-by-tropes-about-womens/"
+      ]
+    ],
+    "biography": [
+      "Pockels wanted to study physics, but universities in Germany did not admit women when she was young. Later, when they did, her father did not wish her to go. She kept house for her parents and learned from the textbooks of her younger brother Friedrich, who became a physicist.",
+      "Around 1880 she noticed how strangely a water surface behaves when it is not clean. By 1882 she had built a trough: a long tin tray filled to the brim, with a strip of metal laid across it. Sliding the strip shrinks or stretches the surface on one side. With a small balance she measured the force needed to lift a disk off the water. When she squeezed a contaminated surface nothing happened at first. Then, at a definite area, the tension began to fall.",
+      "In January 1891 she wrote to Lord Rayleigh, who worked on the same question. He had the letter translated and sent it to Nature with a warm introduction. She went on to publish more than a dozen papers. She is often said to have had the idea while washing dishes. A historian has doubted the story, and in any case the trough and the measurements were not an accident. In 1932 Braunschweig gave her an honorary doctorate."
+    ],
+    "contributions": [
+      {
+        "year": 1891,
+        "period": "1882–1891",
+        "title": "The sliding trough",
+        "summary": "A movable barrier changed the area of a surface film and showed a sudden change of tension at a definite area.",
+        "references": [
+          "pockels-1891"
+        ],
+        "concepts": {
+          "surface-tension": "Measured how a film changes surface tension"
+        },
+        "experiments": [
+          "the-edge-of-a-liquid"
+        ],
+        "timeline": true,
+        "note": true
+      }
+    ]
+  },
+  "paul-flory": {
+    "name": "Paul John Flory",
+    "sort": "Flory",
+    "birth": 1910,
+    "death": 1985,
+    "discipline": "Physical chemist",
+    "region": "United States",
+    "affiliation": "DuPont, Goodyear, Cornell, and Stanford",
+    "categories": [
+      "chemical",
+      "statistics",
+      "molecular"
+    ],
+    "summary": "Built the statistical mechanics of long-chain molecules.",
+    "sources": [
+      [
+        "Nobel Prize biography",
+        "https://www.nobelprize.org/prizes/chemistry/1974/flory/biographical/"
+      ],
+      [
+        "National Academy of Sciences memoir",
+        "https://www.nationalacademies.org/read/10683/chapter/8"
+      ]
+    ],
+    "biography": [
+      "Flory began at DuPont in 1934, in the group of Wallace Carothers, the inventor of nylon. That polymers are truly long molecules had only just been accepted. During the Second World War the supply of natural rubber was cut off, and Flory worked on rubber and polymer solutions in industry.",
+      "How much entropy does a long chain gain when it dissolves? Its segments are tied together, so they cannot scatter like small molecules. Flory placed the chain on a lattice one segment at a time and counted the free cells. Maurice Huggins in the United States and A. J. Staverman in the occupied Netherlands reached the result at about the same time.",
+      "He later asked how large a coil becomes when it cannot pass through itself. A simple balance of crowding against stretching gave a size growing as the power 3/5 of the length. The best modern value is 0.588. After his Nobel Prize in 1974 he used his fame to defend scientists imprisoned in the Soviet Union."
+    ],
+    "contributions": [
+      {
+        "year": 1942,
+        "period": "1941–1942",
+        "title": "Mixing long chains",
+        "summary": "Counting the places for a chain on a lattice put volume fractions into the entropy of mixing.",
+        "references": [
+          "flory-1942"
+        ],
+        "concepts": {
+          "flory-huggins": "Derived the entropy of polymer solutions"
+        },
+        "experiments": [
+          "mixing-on-a-lattice"
+        ],
+        "timeline": true,
+        "note": true
+      },
+      {
+        "year": 1949,
+        "period": "1949",
+        "title": "The size of a swollen coil",
+        "summary": "A balance between repulsion and the entropy of stretching predicted how a chain swells.",
+        "references": [],
+        "concepts": {
+          "chain-free-energy": "Balanced crowding against chain entropy",
+          "entropic-spring": "Used the entropy of a stretched chain"
+        },
+        "timeline": true
+      }
+    ],
+    "equation": "His entropy of mixing per lattice site is $-k_B\\left[\\frac{\\phi}{N}\\ln\\phi+(1-\\phi)\\ln(1-\\phi)\\right]$ for chains of $N$ segments."
+  },
+  "joel-hildebrand": {
+    "name": "Joel Henry Hildebrand",
+    "sort": "Hildebrand",
+    "birth": 1881,
+    "death": 1983,
+    "discipline": "Chemist",
+    "region": "United States",
+    "affiliation": "University of California, Berkeley",
+    "categories": [
+      "chemical",
+      "molecular"
+    ],
+    "summary": "Asked why some liquids mix and others do not, and answered with one number per liquid.",
+    "sources": [
+      [
+        "National Academy of Sciences memoir",
+        "https://www.nasonline.org/wp-content/uploads/2024/06/hildebrand-joel.pdf"
+      ]
+    ],
+    "biography": [
+      "Iodine is violet in some solvents and brown in others. Hildebrand noticed that the violet solutions also depart from Raoult’s law in a regular way, while in the brown ones the iodine holds on to its neighbors. The violet ones, he argued, are simply random mixtures. The molecules are as disordered as in an ideal solution, and only the energy differs.",
+      "In 1929 he named these mixtures regular solutions. With Scatchard’s related work this led to the solubility parameter, a measure of how strongly a liquid holds together. Two liquids with similar values tend to mix. Engineers still use it to choose solvents for paints and polymers.",
+      "He taught freshman chemistry at Berkeley from 1913 to 1952, to an estimated 40,000 students. In 1936 he managed the United States Olympic ski team. He lived to be 101."
+    ],
+    "contributions": [
+      {
+        "year": 1929,
+        "period": "1929",
+        "title": "Regular solutions",
+        "summary": "He singled out mixtures with ideal entropy and a nonzero energy of mixing.",
+        "references": [
+          "hildebrand-1929"
+        ],
+        "concepts": {
+          "regular-solution": "Named and tested the regular solution"
+        },
+        "experiments": [
+          "mixing-on-a-lattice"
+        ],
+        "timeline": true
+      }
+    ],
+    "related": {
+      "francois-marie-raoult": "Hildebrand’s ideas grew from regular patterns in the departures from Raoult’s law."
+    }
+  },
+  "john-prausnitz": {
+    "name": "John M. Prausnitz",
+    "sort": "Prausnitz",
+    "birth": 1928,
+    "death": null,
+    "discipline": "Chemical engineer",
+    "region": "Germany and the United States",
+    "affiliation": "University of California, Berkeley",
+    "categories": [
+      "chemical",
+      "molecular"
+    ],
+    "summary": "Brought molecular ideas into the daily work of chemical engineers.",
+    "sources": [
+      [
+        "UC Berkeley College of Chemistry",
+        "https://chemistry.berkeley.edu/faculty/cbe/prausnitz"
+      ],
+      [
+        "Wikipedia: John Prausnitz",
+        "https://en.wikipedia.org/wiki/John_Prausnitz"
+      ],
+      [
+        "Berkeley oral history",
+        "https://update.lib.berkeley.edu/?p=32628"
+      ]
+    ],
+    "biography": [
+      "Prausnitz was born in Berlin and studied chemical engineering at Cornell, Rochester, and Princeton. He came to Berkeley in 1955 and stayed. At that time the design of a distillation column rested on tables of data, and most mixtures had never been measured.",
+      "He argued that an engineer can go a long way with a simple molecular picture and a few good measurements. His group asked what the neighborhood of a molecule looks like. If a molecule prefers some neighbors, the composition around it differs from the average. With his students this led to the NRTL model with Henri Renon in 1968 and UNIQUAC with Denis Abrams in 1975. UNIFAC, with Aage Fredenslund and Russell Jones, followed in the same year. It predicts a mixture from the groups its molecules are built of.",
+      "These models are inside the simulation programs that engineers use every day. Prausnitz called the field molecular thermodynamics. He received the National Medal of Science for 2003."
+    ],
+    "contributions": [
+      {
+        "year": 1968,
+        "period": "1968–1975",
+        "title": "Local composition",
+        "summary": "Models built on the preferred neighbors of each molecule described strongly nonideal mixtures.",
+        "references": [
+          "renon-prausnitz-1968",
+          "abrams-prausnitz-1975",
+          "fredenslund-1975"
+        ],
+        "concepts": {
+          "activity-models": "Developed NRTL, UNIQUAC, and UNIFAC with coworkers"
+        },
+        "id": "local-composition",
+        "experiments": [
+          "three-models-one-solution"
+        ],
+        "timeline": true,
+        "note": true
+      }
+    ]
+  },
+  "peter-debye": {
+    "name": "Peter Debye",
+    "sort": "Debye",
+    "portrait": {
+      "path": "assets/images/history/peter-debye.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Peter_Debye_ETH-Bib_Portr_00836.jpg",
+      "creator": "Schmelhaus",
+      "license": "CC BY-SA 3.0",
+      "alt": "Photograph of Peter Debye about 1911",
+      "attribution": "Schmelhaus · ETH-Bibliothek Zürich, Bildarchiv · CC BY-SA 3.0 · resized"
+    },
+    "birth": 1884,
+    "death": 1966,
+    "discipline": "Physicist and chemist",
+    "region": "Netherlands, Switzerland, Germany, and the United States",
+    "affiliation": "Zurich, Leipzig, Berlin, and Cornell",
+    "categories": [
+      "molecular",
+      "chemical",
+      "statistics"
+    ],
+    "summary": "Gave each ion a cloud of opposite charge, and each crystal a full set of vibrations.",
+    "sources": [
+      [
+        "Nobel Prize biography",
+        "https://www.nobelprize.org/prizes/chemistry/1936/debye/biographical/"
+      ],
+      [
+        "Physics Today, 2006",
+        "https://physicstoday.aip.org/news/debye-stripped-of-honors-because-of-nazi-past"
+      ],
+      [
+        "Wikipedia: Peter Debye",
+        "https://en.wikipedia.org/wiki/Peter_Debye"
+      ]
+    ],
+    "biography": [
+      "Debye trained as an electrical engineer and became one of the most versatile physicists of his time. In 1912 he improved Einstein’s model of a crystal by letting the atoms vibrate together, with slow waves as well as fast ones.",
+      "In Zurich he and his assistant Erich Hückel took up an old puzzle: even very dilute salt solutions are not ideal. Charges act at long range, so no ion is ever alone. On average each one has slightly more opposite charge near it than like charge. That cloud lowers its energy. When the young Lars Onsager arrived in 1925 and told Debye that part of the theory was wrong, Debye offered him a job.",
+      "From 1934 he led an institute in Berlin. In December 1938, as chairman of the German Physical Society, he signed a letter asking its remaining Jewish members to resign. He left for the United States in 1940. When the letter became widely known in 2006, two Dutch universities removed or reconsidered his name. A Dutch commission concluded in 2008 that he was neither a party member nor an antisemite, and not a hero of resistance either. Utrecht kept the name of its institute."
+    ],
+    "contributions": [
+      {
+        "year": 1912,
+        "period": "1912",
+        "title": "Vibrations of a whole crystal",
+        "summary": "Atoms that vibrate together explained why the heat capacity of a crystal vanishes more slowly than Einstein’s model says.",
+        "references": [],
+        "concepts": {
+          "einstein-crystal": "Improved the Einstein crystal at low temperature"
+        },
+        "experiments": [
+          "which-model-of-a-crystal"
+        ],
+        "timeline": true
+      },
+      {
+        "year": 1923,
+        "period": "1923",
+        "title": "The cloud around an ion",
+        "summary": "Electrostatics and the Boltzmann factor together gave the energy of an ion in its cloud.",
+        "references": [
+          "debye-huckel-1923"
+        ],
+        "concepts": {
+          "debye-huckel": "Derived the limiting law for ions",
+          "debye-length": "Found the thickness of the ion cloud"
+        },
+        "id": "electrolytes",
+        "experiments": [
+          "ions-and-their-clouds"
+        ],
+        "timeline": true,
+        "note": true
+      }
+    ],
+    "equation": "The thickness of the cloud is $\\lambda_D=\\sqrt{\\varepsilon k_BT/\\sum_i n_i q_i^2}$.",
+    "related": {
+      "albert-einstein": "Debye extended Einstein’s crystal model of 1907 to low temperatures."
+    }
+  },
+  "erich-huckel": {
+    "name": "Erich Hückel",
+    "sort": "Hückel",
+    "birth": 1896,
+    "death": 1980,
+    "discipline": "Physicist and theoretical chemist",
+    "region": "Germany and Switzerland",
+    "affiliation": "Zurich, Stuttgart, and Marburg",
+    "categories": [
+      "chemical",
+      "quantum"
+    ],
+    "summary": "Worked out the theory of ions in solution with Debye, then brought quantum mechanics to benzene.",
+    "sources": [
+      [
+        "Encyclopedia.com: Erich Hückel",
+        "https://www.encyclopedia.com/science/dictionaries-thesauruses-pictures-and-press-releases/huckel-erich-armand-arthur"
+      ]
+    ],
+    "biography": [
+      "Hückel took his doctorate with Debye and followed him to Zurich as his assistant. Together they published the theory of strong electrolytes in 1923. It treats ions as charges in a uniform liquid and uses one approximation, that the electrical energy is small compared with thermal energy. That is why it holds for dilute solutions only.",
+      "Around 1930 he turned to a new field and applied quantum mechanics to the double bond and to benzene. His rule for which rings are stable is taught in every course in organic chemistry. Major honors came late, in the 1960s."
+    ],
+    "contributions": [
+      {
+        "year": 1923,
+        "period": "1923",
+        "title": "Why dilute salts are not ideal",
+        "summary": "A cloud of opposite charge around each ion explained the departures seen in very dilute salt solutions.",
+        "references": [
+          "debye-huckel-1923"
+        ],
+        "concepts": {
+          "debye-huckel": "Developed the theory with Debye"
+        },
+        "experiments": [
+          "ions-and-their-clouds"
+        ],
+        "timeline": true
+      }
+    ],
+    "related": {
+      "peter-debye": "Hückel was Debye’s student and assistant."
+    }
+  },
+  "john-kirkwood": {
+    "name": "John Gamble Kirkwood",
+    "sort": "Kirkwood",
+    "birth": 1907,
+    "death": 1959,
+    "discipline": "Chemist and physicist",
+    "region": "United States",
+    "affiliation": "Cornell, Caltech, and Yale",
+    "categories": [
+      "statistics",
+      "molecular"
+    ],
+    "summary": "Helped to found the theory of liquids from the arrangement of molecules.",
+    "sources": [
+      [
+        "National Academy of Sciences memoir",
+        "https://www.nasonline.org/wp-content/uploads/2024/06/kirkwood-john-g.pdf"
+      ],
+      [
+        "AIP: Hard-sphere crystallization",
+        "https://www.aip.org/hard-sphere-crystallization"
+      ]
+    ],
+    "biography": [
+      "Kirkwood was born in Gotebo, Oklahoma, and had his doctorate at 22. In a gas one can add up encounters of two molecules at a time. In a liquid every molecule touches many others, and that method fails. He looked for quantities that still make sense, above all the chance of finding a second molecule at a given distance from the first.",
+      "In 1935 he imagined switching on one molecule slowly, from no interaction to full interaction, and adding up the work. This gives a chemical potential from the structure of the liquid. The same trick is used in computer simulations today, for instance to estimate how strongly a drug binds.",
+      "He also suspected that hard spheres might crystallize without any attraction, and with Elizabeth Monroe he predicted it in 1940. Colleagues remained divided until computers could test it, two years before his death at 52."
+    ],
+    "contributions": [
+      {
+        "year": 1935,
+        "period": "1935",
+        "title": "A chemical potential from structure",
+        "summary": "Switching on one molecule gradually connects the free energy of a liquid with its pair distribution.",
+        "references": [
+          "kirkwood-1935"
+        ],
+        "concepts": {
+          "pair-distribution": "Built a theory of liquids on pair structure"
+        },
+        "experiments": [
+          "looking-around-a-molecule"
+        ],
+        "timeline": true
+      },
+      {
+        "year": 1940,
+        "period": "1939–1941",
+        "title": "Freezing without attraction",
+        "summary": "Kirkwood and Elizabeth Monroe predicted that spheres with no attraction should crystallize at high density.",
+        "references": [
+          "aip-hard-spheres"
+        ],
+        "concepts": {
+          "entropic-freezing": "Predicted the freezing of hard spheres"
+        },
+        "experiments": [
+          "hard-spheres-under-pressure"
+        ],
+        "timeline": true
+      }
+    ]
+  },
+  "john-desmond-bernal": {
+    "name": "John Desmond Bernal",
+    "sort": "Bernal",
+    "birth": 1901,
+    "death": 1971,
+    "discipline": "Crystallographer",
+    "region": "Ireland and England",
+    "affiliation": "Cambridge and Birkbeck College, London",
+    "categories": [
+      "molecular"
+    ],
+    "summary": "Built liquids by hand from balls to see what disorder looks like.",
+    "sources": [
+      [
+        "Finney, Bernal’s road to random packing",
+        "https://discovery-pp.ucl.ac.uk/1417421/1/10.1080-14786435.2013.770179.pdf"
+      ],
+      [
+        "Wikipedia: J. D. Bernal",
+        "https://en.wikipedia.org/wiki/J._D._Bernal"
+      ]
+    ],
+    "biography": [
+      "Bernal was one of the first to use X-rays on the molecules of life. In 1934 he and Dorothy Hodgkin took the first sharp X-ray pictures of a protein crystal, by keeping it wet. A liquid is harder than a crystal, because there is no pattern to repeat.",
+      "He decided to build one. He made a model of balls and rods in his office, where frequent interruptions kept him from placing the balls too neatly. He squeezed coated plasticine balls in a football bladder and counted the faces. The most common face had five edges, and five-sided figures cannot fill space in a regular way. Later his group poured thousands of steel balls into containers and measured where each one lay. Random heaps fill at most about 64 percent of space, and a crystal fills 74.",
+      "The heap of balls reproduced the main features of a simple liquid. Bernal was also a committed communist who defended Stalin’s Soviet Union."
+    ],
+    "contributions": [
+      {
+        "year": 1959,
+        "period": "1958–1964",
+        "title": "A liquid as a heap",
+        "summary": "Models of randomly packed balls showed the structure of a simple liquid without any hidden crystal.",
+        "references": [
+          "bernal-1959",
+          "finney-2013"
+        ],
+        "concepts": {
+          "pair-distribution": "Modeled the disorder of a liquid with packed balls"
+        },
+        "experiments": [
+          "looking-around-a-molecule"
+        ],
+        "timeline": true,
+        "note": true
+      }
+    ]
+  },
+  "berni-alder": {
+    "name": "Berni Julian Alder",
+    "sort": "Alder",
+    "portrait": {
+      "path": "assets/images/history/berni-alder.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Berni_Alder.jpg",
+      "creator": "U.S. Department of Energy",
+      "license": "Public domain in the United States",
+      "alt": "Photograph of Berni Alder smiling",
+      "attribution": "U.S. Department of Energy · public domain in the United States"
+    },
+    "birth": 1925,
+    "death": 2020,
+    "discipline": "Physicist and chemist",
+    "region": "Germany, Switzerland, and the United States",
+    "affiliation": "Livermore Laboratory",
+    "categories": [
+      "molecular",
+      "statistics"
+    ],
+    "summary": "Followed molecules one collision at a time on a computer, and saw spheres freeze.",
+    "sources": [
+      [
+        "Proceedings of the National Academy of Sciences",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC7980442"
+      ],
+      [
+        "AIP: Hard-sphere crystallization",
+        "https://www.aip.org/hard-sphere-crystallization"
+      ]
+    ],
+    "biography": [
+      "Alder was born in Duisburg. His family fled from the Nazis to Zurich in 1933 and reached California in 1941. He took his doctorate with Kirkwood at Caltech, and went on to the new laboratory at Livermore, which had some of the fastest computers in the world.",
+      "With Thomas Wainwright he tried the most direct idea there is. Give each sphere a position and a velocity. Find which two will collide next, let them bounce, and repeat. Nothing else is assumed, not even statistics. The method is now called molecular dynamics, and it is used for everything from liquids to proteins. Mary Ann Mansigh wrote programs for much of the later work.",
+      "In 1957 their spheres jumped between two states at the same density, one ordered and one disordered. Attraction is not needed to make a solid."
+    ],
+    "contributions": [
+      {
+        "year": 1957,
+        "period": "1957",
+        "title": "Spheres that freeze",
+        "summary": "Computed collisions of hard spheres showed two branches of the pressure, a sign of freezing without attraction.",
+        "references": [
+          "alder-wainwright-1957"
+        ],
+        "concepts": {
+          "entropic-freezing": "Saw hard spheres freeze on a computer",
+          "carnahan-starling": "Computed the pressure that later formulas had to match"
+        },
+        "experiments": [
+          "hard-spheres-under-pressure"
+        ],
+        "timeline": true,
+        "note": true
+      }
+    ],
+    "related": {
+      "john-kirkwood": "Alder was Kirkwood’s student and tested his prediction about hard spheres."
+    }
+  },
+  "arianna-rosenbluth": {
+    "name": "Arianna Wright Rosenbluth",
+    "sort": "Rosenbluth",
+    "birth": 1927,
+    "death": 2020,
+    "discipline": "Physicist and programmer",
+    "region": "United States",
+    "affiliation": "Los Alamos Laboratory",
+    "categories": [
+      "statistics",
+      "molecular"
+    ],
+    "summary": "Wrote the first program for the sampling method that now bears another name.",
+    "sources": [
+      [
+        "American Physical Society",
+        "https://www.aps.org/apsnews/2022/03/rosenbluth-metropolis-monte-carlo-algorithm"
+      ],
+      [
+        "Wikipedia: Arianna W. Rosenbluth",
+        "https://en.wikipedia.org/wiki/Arianna_W._Rosenbluth"
+      ]
+    ],
+    "biography": [
+      "Arianna Wright grew up in Houston and finished college at 18. She also won fencing championships against women and men. She received her doctorate in physics from Harvard at 21, as a student of John Van Vleck.",
+      "At Los Alamos she learned to program the MANIAC, a computer with a memory of about a thousand words. In 1953 five authors published a way to sample the states of a crowded system. Move one particle a little. If the energy falls, accept. If it rises, accept with a probability equal to the Boltzmann factor. After many moves the states appear as often as they should, and nobody needs to calculate the partition function.",
+      "The method is called the Metropolis algorithm, after the first of the authors in the alphabet. According to Marshall Rosenbluth, Metropolis provided the computer time, Edward Teller an important suggestion, and Arianna wrote the whole program. She left research soon afterward to raise four children."
+    ],
+    "contributions": [
+      {
+        "year": 1953,
+        "period": "1953",
+        "title": "Letting the Boltzmann factor choose",
+        "summary": "A simple rule for accepting or rejecting moves samples a crowded fluid without the partition function.",
+        "references": [
+          "metropolis-1953",
+          "gubernatis-2005"
+        ],
+        "concepts": {
+          "pair-distribution": "Programmed the first sampling of a crowded fluid"
+        },
+        "experiments": [
+          "looking-around-a-molecule"
+        ],
+        "timeline": true
+      },
+      {
+        "year": 1955,
+        "period": "1955",
+        "title": "Growing chains by chance",
+        "summary": "With Marshall Rosenbluth she sampled long chains that cannot cross themselves.",
+        "references": [
+          "rosenbluth-1955"
+        ],
+        "concepts": {
+          "chain-free-energy": "Sampled the shapes of long chains"
+        },
+        "experiments": [
+          "build-a-molecule"
+        ],
+        "timeline": true,
+        "note": true
+      }
+    ],
+    "aliases": [
+      "Arianna Wright"
+    ],
+    "related": {
+      "edward-teller": "They were among the five authors of the sampling paper of 1953."
+    }
+  },
+  "michael-wertheim": {
+    "name": "Michael S. Wertheim",
+    "sort": "Wertheim",
+    "birth": 1931,
+    "death": 2021,
+    "discipline": "Theoretical physicist",
+    "region": "Germany and the United States",
+    "affiliation": "Rutgers and Michigan Technological University",
+    "categories": [
+      "statistics",
+      "molecular"
+    ],
+    "summary": "Worked out how to count molecules that bond at only a few spots.",
+    "sources": [
+      [
+        "Obituary, Daily Mining Gazette",
+        "https://mininggazette.com/obituaries/2021/10/michael-s-wertheim"
+      ]
+    ],
+    "biography": [
+      "Wertheim was born in Berlin and studied at Cornell and Yale. In 1963 he found an exact solution to an approximate equation for the structure of hard spheres. It gave engineers and physicists a formula where there had been only tables.",
+      "Water, alcohols, and acids cause trouble in simple theories, because their molecules hold on to each other at special spots. In a series of papers beginning in 1984 Wertheim used the fact that such a spot is small. Two molecules can bond there, and a third cannot reach. That one restriction removes most terms from the sum and leaves a short equation for the fraction of molecules that remain free.",
+      "The papers are hard to read. Others turned them into the equation of state SAFT, which is now used to design processes."
+    ],
+    "contributions": [
+      {
+        "year": 1963,
+        "period": "1963",
+        "title": "The structure of hard spheres",
+        "summary": "An exact solution of an approximate equation gave the structure of a hard-sphere fluid in closed form.",
+        "references": [
+          "wertheim-1963"
+        ],
+        "concepts": {
+          "carnahan-starling": "Solved an equation behind later hard-sphere formulas"
+        },
+        "timeline": true
+      },
+      {
+        "year": 1984,
+        "period": "1984–1986",
+        "title": "Bonds at sticky spots",
+        "summary": "Because a small bonding spot has room for one partner only, association can be summed into a simple equation.",
+        "references": [
+          "wertheim-1984"
+        ],
+        "concepts": {
+          "association": "Founded the theory of associating fluids",
+          "saft": "Supplied the theory behind SAFT"
+        },
+        "timeline": true,
+        "note": true
+      }
+    ]
+  },
+  "lars-onsager": {
+    "name": "Lars Onsager",
+    "sort": "Onsager",
+    "birth": 1903,
+    "death": 1976,
+    "discipline": "Chemist and physicist",
+    "region": "Norway and the United States",
+    "affiliation": "Brown and Yale Universities",
+    "categories": [
+      "statistics",
+      "chemical"
+    ],
+    "summary": "Found the symmetry that links one flow to another.",
+    "sources": [
+      [
+        "Nobel Prize biography",
+        "https://www.nobelprize.org/prizes/chemistry/1968/onsager/biographical/"
+      ],
+      [
+        "National Academy of Sciences memoir",
+        "https://www.nationalacademies.org/read/6061/chapter/13"
+      ]
+    ],
+    "biography": [
+      "Onsager studied chemical engineering in Trondheim. In 1925 he visited Debye in Zurich and told him that his theory of electrolytes was incorrect. He had seen that a moving ion must share its motion with its surroundings. Debye gave him a position.",
+      "When heat flows through a mixture, it can drag matter with it. When matter flows, it can carry heat. Onsager asked how the two effects are related. Molecules obey laws that work equally well backward in time. From this alone he showed in 1931 that the two coupling coefficients must be equal.",
+      "His old university judged an outline of this work unacceptable for a doctorate. Johns Hopkins and Brown both let him go. In 1944 he solved the two-dimensional model of a magnet exactly, a feat few people could follow. The Nobel Prize for the work of 1931 came in 1968."
+    ],
+    "contributions": [
+      {
+        "year": 1931,
+        "period": "1929–1931",
+        "title": "Flows that share a coefficient",
+        "summary": "The reversibility of molecular motion makes the effect of one force on another flow symmetric.",
+        "references": [
+          "onsager-1931",
+          "nobel-chemistry-1968"
+        ],
+        "concepts": {
+          "chemical-potential-gradient": "Founded the theory of coupled flows"
+        },
+        "timeline": true,
+        "note": true
+      },
+      {
+        "year": 1944,
+        "period": "1944",
+        "title": "An exact critical point",
+        "summary": "He solved a model magnet in two dimensions and showed that simple averages give the wrong critical behavior.",
+        "references": [],
+        "concepts": {
+          "universality": "Solved the first model with true critical fluctuations"
+        },
+        "experiments": [
+          "at-every-scale"
+        ],
+        "timeline": true
+      }
+    ],
+    "equation": "For two coupled flows $J_1=L_{11}X_1+L_{12}X_2$ and $J_2=L_{21}X_1+L_{22}X_2$, his result is $L_{12}=L_{21}$.",
+    "related": {
+      "peter-debye": "Onsager corrected Debye’s theory of conductivity at 21, and Debye offered him an assistantship."
+    }
+  },
+  "carl-von-linde": {
+    "name": "Carl von Linde",
+    "sort": "Linde",
+    "portrait": {
+      "path": "assets/images/history/carl-von-linde.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Carl_von_Linde_1925.jpg",
+      "creator": "Unidentified photographer",
+      "license": "Public domain",
+      "alt": "Photograph of Carl von Linde at a desk in 1925",
+      "attribution": "Unidentified photographer, 1925 · public domain"
+    },
+    "birth": 1842,
+    "death": 1934,
+    "discipline": "Mechanical engineer",
+    "region": "Germany",
+    "affiliation": "Technical University of Munich and the Linde company",
+    "categories": [
+      "engines",
+      "low-temperature"
+    ],
+    "summary": "Built reliable refrigerators, and then liquefied air in large amounts.",
+    "sources": [
+      [
+        "Encyclopedia.com: Carl von Linde",
+        "https://encyclopedia.com/science/dictionaries-thesauruses-pictures-and-press-releases/linde-carl-von"
+      ],
+      [
+        "The Chemical Engineer",
+        "https://www.thechemicalengineer.com/features/cewctw-carl-von-linde-and-william-hampson-cool-inventions/"
+      ]
+    ],
+    "biography": [
+      "Linde was a professor in Munich, where he set up Germany’s first engineering laboratory for students. He looked at cooling as heat moved uphill at the cost of work, and asked how close a real machine comes to the limit. In the 1870s he built a compressor for ammonia. Breweries bought it first, since beer must ferment cold.",
+      "In 1895 he liquefied air. Air that expands through a valve cools by only about a quarter of a degree for each atmosphere of pressure drop. That is far too little in one step. Linde sent the cooled air back past the air still on its way in. Each round started colder than the last, until the air condensed. William Hampson in London patented a similar machine at nearly the same time.",
+      "From 1902 he separated liquid air into oxygen and nitrogen by distillation. Air is still separated this way today."
+    ],
+    "contributions": [
+      {
+        "year": 1876,
+        "period": "1873–1877",
+        "title": "Cold from a compressor",
+        "summary": "An ammonia compressor made cooling dependable enough for industry.",
+        "references": [
+          "linde-hampson-history"
+        ],
+        "concepts": {
+          "vapor-compression": "Built early dependable refrigerators"
+        },
+        "experiments": [
+          "pumping-heat"
+        ],
+        "timeline": true
+      },
+      {
+        "year": 1895,
+        "period": "1895",
+        "title": "Liquid air",
+        "summary": "Returning cold air precooled the incoming gas until a small cooling per pass was enough to condense it.",
+        "references": [
+          "linde-hampson-history"
+        ],
+        "concepts": {
+          "gas-liquefaction": "Liquefied air with a countercurrent loop",
+          "throttling": "Used the cooling of a gas in a valve"
+        },
+        "experiments": [
+          "throttling-a-real-gas"
+        ],
+        "timeline": true,
+        "note": true
+      }
+    ],
+    "related": {
+      "william-thomson": "Linde’s machine uses the cooling in a valve that Joule and Thomson had measured."
+    }
+  },
+  "john-cahn": {
+    "name": "John Werner Cahn",
+    "sort": "Cahn",
+    "birth": 1928,
+    "death": 2016,
+    "discipline": "Materials scientist",
+    "region": "Germany and the United States",
+    "affiliation": "General Electric, MIT, and NIST",
+    "categories": [
+      "chemical",
+      "statistics"
+    ],
+    "summary": "Showed what a boundary between two phases costs, and how a mixture falls apart everywhere at once.",
+    "sources": [
+      [
+        "National Academy of Engineering memorial",
+        "https://nap.nationalacademies.org/read/25543/chapter/7"
+      ],
+      [
+        "Cahn’s biography at NIST",
+        "https://www.ctcms.nist.gov/~cahn/bio.html"
+      ]
+    ],
+    "biography": [
+      "Cahn was born Hans Werner in Cologne. His father was a Jewish lawyer who opposed the Nazis. The family fled to Amsterdam in 1933 and left for New York in September 1939.",
+      "At General Electric he worked on metals with John Hilliard. Between two phases the composition cannot jump. How wide is the boundary? They added a cost for steep changes to the free energy and let the profile find its own minimum. The result is the surface tension. Van der Waals had used the same idea for a liquid and its vapor in 1893.",
+      "In 1961 Cahn asked how a mixture separates when it is unstable. No droplet has to form first. Small waves of composition grow on their own. Very short waves cost too much boundary, and very long ones need too long to form, so one wavelength in between wins and gives the pattern its size."
+    ],
+    "contributions": [
+      {
+        "year": 1958,
+        "period": "1958",
+        "title": "The cost of a boundary",
+        "summary": "A penalty for steep changes in composition gave the width and tension of a boundary between phases.",
+        "references": [
+          "cahn-hilliard-1958"
+        ],
+        "concepts": {
+          "surface-tension": "Derived the tension of a diffuse boundary"
+        },
+        "experiments": [
+          "the-edge-of-a-liquid"
+        ],
+        "timeline": true
+      },
+      {
+        "year": 1961,
+        "period": "1961",
+        "title": "Coming apart everywhere at once",
+        "summary": "In an unstable mixture one wavelength of the composition grows fastest and sets the pattern.",
+        "references": [
+          "cahn-1961"
+        ],
+        "concepts": {
+          "spinodal-decomposition": "Explained how an unstable mixture separates"
+        },
+        "experiments": [
+          "fade-or-grow"
+        ],
+        "timeline": true,
+        "note": true
+      }
+    ],
+    "aliases": [
+      "Hans Werner Cahn"
+    ],
+    "related": {
+      "johannes-diderik-van-der-waals": "Cahn and Hilliard’s boundary uses an idea that van der Waals had applied to a liquid and its vapor."
+    }
+  },
+  "john-hilliard": {
+    "name": "John E. Hilliard",
+    "sort": "Hilliard",
+    "birth": 1926,
+    "death": 1987,
+    "discipline": "Metallurgist",
+    "region": "England and the United States",
+    "affiliation": "General Electric and Northwestern University",
+    "categories": [
+      "chemical"
+    ],
+    "summary": "Built the theory of diffuse boundaries with Cahn.",
+    "sources": [
+      [
+        "Northwestern University Libraries, Hilliard papers",
+        "https://findingaids.library.northwestern.edu/repositories/6/resources/444"
+      ],
+      [
+        "Archival biography, SNAC",
+        "https://snaccooperative.org/view/17734834"
+      ],
+      [
+        "Hilliard Symposium, Northwestern University",
+        "https://www.mccormick.northwestern.edu/materials-science/events/colloquia-seminars/john-hilliard-lecture.html"
+      ]
+    ],
+    "biography": [
+      "Hilliard was born in London and studied metallurgy in Liverpool. He worked at MIT and then at the General Electric laboratory in Schenectady, where he met John Cahn. Their papers on nonuniform systems, written from 1958, treat a boundary as a place where the composition changes smoothly.",
+      "In 1962 he moved to Northwestern University and taught there for the rest of his life. His department still holds a yearly symposium in his name, at which graduate students present their work."
+    ],
+    "contributions": [
+      {
+        "year": 1958,
+        "period": "1958",
+        "title": "A boundary with a width",
+        "summary": "With Cahn he treated the edge between two phases as a smooth profile with a cost for steepness.",
+        "references": [
+          "cahn-hilliard-1958"
+        ],
+        "concepts": {
+          "surface-tension": "Developed the theory with Cahn",
+          "spinodal-decomposition": "Supplied the free energy behind it"
+        },
+        "experiments": [
+          "the-edge-of-a-liquid"
+        ],
+        "timeline": true
+      }
+    ],
+    "related": {
+      "john-cahn": "They developed the theory of nonuniform systems together at General Electric."
+    }
+  },
+  "kenneth-wilson": {
+    "name": "Kenneth Geddes Wilson",
+    "sort": "Wilson",
+    "birth": 1936,
+    "death": 2013,
+    "discipline": "Theoretical physicist",
+    "region": "United States",
+    "affiliation": "Cornell and Ohio State Universities",
+    "categories": [
+      "statistics",
+      "quantum"
+    ],
+    "summary": "Learned to handle fluctuations of every size at once.",
+    "sources": [
+      [
+        "Nobel Prize biography",
+        "https://www.nobelprize.org/prizes/physics/1982/wilson/biographical/"
+      ],
+      [
+        "Nobel Prize press release",
+        "https://nobelprize.org/prizes/physics/1982/press-release"
+      ]
+    ],
+    "biography": [
+      "Most problems have a natural size. Weather does not care about single molecules, and a chemist need not know the weather. Near a critical point this fails. There are droplets within bubbles within droplets, from a few molecules up to the wavelength of light, and all of them matter.",
+      "Wilson came to the question from the physics of elementary particles. In 1971 he turned one impossible problem into a chain of possible ones. Average over the smallest fluctuations. Write down what the system looks like after that, and rescale. Repeat. After many steps the details of the molecules are gone, and only the dimension of space and the symmetry remain.",
+      "That is why xenon, carbon dioxide, and some magnets share the same critical exponents. He received the Nobel Prize in 1982."
+    ],
+    "contributions": [
+      {
+        "year": 1971,
+        "period": "1971",
+        "title": "One scale at a time",
+        "summary": "Removing fluctuations step by step explained why very different systems share one critical behavior.",
+        "references": [
+          "wilson-1971",
+          "nobel-physics-1982"
+        ],
+        "concepts": {
+          "renormalization-group": "Built the method that removes one scale at a time",
+          "universality": "Explained why critical exponents are shared",
+          "critical-fluctuations": "Handled fluctuations on all scales"
+        },
+        "experiments": [
+          "at-every-scale"
+        ],
+        "timeline": true,
+        "note": true
+      }
+    ]
+  },
+  "leonard-ornstein": {
+    "name": "Leonard Salomon Ornstein",
+    "sort": "Ornstein",
+    "portrait": {
+      "path": "assets/images/history/leonard-ornstein.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:L._S._Ornstein,_before_1909.jpg",
+      "creator": "Unidentified photographer",
+      "license": "Public domain",
+      "alt": "Photograph of Leonard Ornstein as a young man",
+      "attribution": "Unidentified photographer, before 1909 · Leiden University Libraries · public domain"
+    },
+    "birth": 1880,
+    "death": 1941,
+    "discipline": "Physicist",
+    "region": "Netherlands",
+    "affiliation": "University of Utrecht",
+    "categories": [
+      "statistics",
+      "molecular"
+    ],
+    "summary": "Asked how far the influence of one molecule reaches through a fluid.",
+    "sources": [
+      [
+        "Encyclopedia.com: Leonard Salomon Ornstein",
+        "https://www.encyclopedia.com/science/dictionaries-thesauruses-pictures-and-press-releases/ornstein-leonard-salomon"
+      ]
+    ],
+    "biography": [
+      "Ornstein wrote his thesis in Leiden on Gibbs’s statistical mechanics, at the suggestion of H. A. Lorentz. In 1914 he followed Debye as professor in Utrecht.",
+      "Near its critical point a fluid turns cloudy. Smoluchowski and Einstein had explained this by fluctuations of density, treated as independent in neighboring regions. With Frits Zernike, Ornstein asked whether neighbors are really independent. A molecule affects those close to it. Those affect the next ones. The chain passes the influence much farther than the forces reach.",
+      "In November 1940, during the German occupation, Ornstein was barred from his laboratory because he was Jewish. He died six months later."
+    ],
+    "contributions": [
+      {
+        "year": 1914,
+        "period": "1914–1917",
+        "title": "Influence passed on",
+        "summary": "Splitting the influence of a molecule into a direct part and a part passed on by others explained long-range correlations.",
+        "references": [
+          "ornstein-zernike-1916"
+        ],
+        "concepts": {
+          "ornstein-zernike": "Separated direct influence from influence passed on",
+          "critical-fluctuations": "Corrected the theory of critical cloudiness"
+        },
+        "experiments": [
+          "how-influence-spreads-lab"
+        ],
+        "timeline": true,
+        "note": true
+      }
+    ],
+    "related": {
+      "marian-smoluchowski": "Ornstein and Zernike refined his explanation of the cloudiness near a critical point."
+    }
+  },
+  "frits-zernike": {
+    "name": "Frits Zernike",
+    "sort": "Zernike",
+    "portrait": {
+      "path": "assets/images/history/frits-zernike.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Foto_Prof._Zernike_(F)_Groningen_Nobelprijswinnaar,_Bestanddeelnr_906-0833.jpg",
+      "creator": "Doka / Anefo",
+      "license": "CC0",
+      "alt": "Photograph of Frits Zernike with a chain of office",
+      "attribution": "Doka / Anefo, 1953 · Nationaal Archief · CC0 · cropped"
+    },
+    "birth": 1888,
+    "death": 1966,
+    "discipline": "Physicist",
+    "region": "Netherlands",
+    "affiliation": "University of Groningen",
+    "categories": [
+      "statistics"
+    ],
+    "summary": "Studied critical fluids with Ornstein, and later made living cells visible.",
+    "sources": [
+      [
+        "Nobel Prize biography",
+        "https://www.nobelprize.org/prizes/physics/1953/zernike/biographical/"
+      ]
+    ],
+    "biography": [
+      "As a student Zernike won a prize in 1912 for an essay on the cloudiness of fluids near the critical point. Offered a gold medal or money, he asked for the money, since he already had a medal. The essay became his thesis and led to his work with Ornstein.",
+      "He later introduced, with J. A. Prins, a function for the chance of finding a second molecule at a given distance. We call it $g(r)$ and use it on almost every page about liquids.",
+      "His fame rests on something else. In 1930 he found a way to turn small delays of light into differences of brightness, so that transparent cells can be seen without killing them with dye. The Zeiss company saw no value in it at first. The Nobel Prize came in 1953."
+    ],
+    "contributions": [
+      {
+        "year": 1914,
+        "period": "1914–1927",
+        "title": "Correlations near the critical point",
+        "summary": "With Ornstein he showed how molecules influence each other far beyond the range of their forces.",
+        "references": [
+          "ornstein-zernike-1916"
+        ],
+        "concepts": {
+          "ornstein-zernike": "Developed the theory with Ornstein",
+          "pair-distribution": "Introduced the pair function with Prins"
+        },
+        "experiments": [
+          "how-influence-spreads-lab"
+        ],
+        "timeline": true
+      }
+    ],
+    "related": {
+      "leonard-ornstein": "They developed the theory together, and Zernike followed Ornstein as lecturer in Groningen."
+    }
+  },
+  "stephen-brunauer": {
+    "name": "Stephen Brunauer",
+    "sort": "Brunauer",
+    "birth": 1903,
+    "death": 1986,
+    "discipline": "Chemist",
+    "region": "Hungary and the United States",
+    "affiliation": "Fixed Nitrogen Laboratory, the U.S. Navy, and Clarkson University",
+    "categories": [
+      "chemical"
+    ],
+    "summary": "Measured the gas on ammonia catalysts and gave his initial to BET.",
+    "sources": [
+      [
+        "Wikipedia: Stephen Brunauer",
+        "https://en.wikipedia.org/wiki/Stephen_Brunauer"
+      ],
+      [
+        "Emmett memoir",
+        "https://www.nationalacademies.org/read/4894/chapter/7"
+      ]
+    ],
+    "biography": [
+      "Brunauer came from Budapest to New York and studied English and chemistry. At a government laboratory in Washington he worked with Paul Emmett on the iron catalysts for ammonia. They cooled the iron with liquid nitrogen and let nitrogen gas settle on it. The curve rose, bent, and rose again. The second rise had to be more than one layer.",
+      "In the Second World War he led research on explosives for the Navy and recruited Albert Einstein as a consultant. In 1951 his security clearance was suspended because of a brief membership in a young workers’ organization in the 1920s, and he resigned. He went on to study cement and later taught at Clarkson."
+    ],
+    "contributions": [
+      {
+        "year": 1938,
+        "period": "1938",
+        "title": "More than one layer",
+        "summary": "Measurements of cold nitrogen on iron led to an equation for molecules that pile up on a surface.",
+        "references": [
+          "bet-1938"
+        ],
+        "concepts": {
+          "bet-isotherm": "Measured the layers behind the BET equation"
+        },
+        "experiments": [
+          "one-layer-or-many"
+        ],
+        "timeline": true,
+        "note": true
+      }
+    ],
+    "related": {
+      "irving-langmuir": "The BET equation extends Langmuir’s single layer to many."
+    }
+  },
+  "paul-emmett": {
+    "name": "Paul Hugh Emmett",
+    "sort": "Emmett",
+    "birth": 1900,
+    "death": 1985,
+    "discipline": "Chemist",
+    "region": "United States",
+    "affiliation": "Fixed Nitrogen Laboratory and Johns Hopkins University",
+    "categories": [
+      "chemical"
+    ],
+    "summary": "Needed to know how much surface a catalyst has, and found a way to measure it.",
+    "sources": [
+      [
+        "National Academy of Sciences memoir",
+        "https://www.nationalacademies.org/read/4894/chapter/7"
+      ],
+      [
+        "Oregon State University archives",
+        "https://archives.library.oregonstate.edu/coll/emmett/biographicalnote.html"
+      ]
+    ],
+    "biography": [
+      "Emmett joined the Fixed Nitrogen Research Laboratory in 1926 to find out why iron makes ammonia and why some iron works better than other iron. A catalyst may be better because each spot works faster, or because it has more spots. To tell the two apart he needed the area of a crumbly powder.",
+      "Nitrogen gas could serve as the ruler. If you know when the first layer is complete, you can count molecules and multiply by the area of each. Finding that moment was the hard part, and the BET equation did it. He also found that the slow step in making ammonia is probably the capture of nitrogen by the iron.",
+      "During the war he worked on separating uranium isotopes."
+    ],
+    "contributions": [
+      {
+        "year": 1938,
+        "period": "1938",
+        "title": "Area by counting molecules",
+        "summary": "Cold nitrogen gave the area of a catalyst once the first complete layer could be recognized.",
+        "references": [
+          "bet-1938",
+          "emmett-memoir"
+        ],
+        "concepts": {
+          "bet-isotherm": "Used layers of nitrogen to measure surface area"
+        },
+        "experiments": [
+          "is-the-area-true"
+        ],
+        "timeline": true
+      }
+    ],
+    "related": {
+      "stephen-brunauer": "They measured gas on iron catalysts together in Washington.",
+      "fritz-haber": "Emmett studied why iron catalyzes the ammonia synthesis that Haber had begun."
+    }
+  },
+  "edward-teller": {
+    "name": "Edward Teller",
+    "sort": "Teller",
+    "portrait": {
+      "path": "assets/images/history/edward-teller.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:EdwardTeller1958.jpg",
+      "creator": "Lawrence Livermore National Laboratory",
+      "license": "Public domain in the United States",
+      "alt": "Photograph of Edward Teller at his desk in 1958",
+      "attribution": "Lawrence Livermore National Laboratory, 1958 · public domain in the United States · cropped"
+    },
+    "birth": 1908,
+    "death": 2003,
+    "discipline": "Theoretical physicist",
+    "region": "Hungary and the United States",
+    "affiliation": "George Washington University, Los Alamos, and Livermore",
+    "categories": [
+      "statistics",
+      "quantum"
+    ],
+    "summary": "Supplied the theory of BET, and later pressed for the hydrogen bomb.",
+    "sources": [
+      [
+        "National Academy of Sciences memoir",
+        "https://www.nasonline.org/wp-content/uploads/2024/06/teller-edward.pdf"
+      ]
+    ],
+    "biography": [
+      "Teller left Hungary for Germany as a student and left Germany in 1933. By 1935 he was teaching in Washington. When Brunauer and Emmett had curves they could not explain, Teller supplied the theory: treat every layer above the first like liquid, and sum over piles of all heights.",
+      "In 1953 he was one of the five authors of the paper that introduced Monte Carlo sampling with the Boltzmann factor. He suggested part of the idea.",
+      "He is best known for his part in the hydrogen bomb, first tested in 1952. In 1954 he testified against J. Robert Oppenheimer at his security hearing, which divided him from many colleagues."
+    ],
+    "contributions": [
+      {
+        "year": 1938,
+        "period": "1938",
+        "title": "Summing over piles",
+        "summary": "A sum over piles of every height gave the BET equation.",
+        "references": [
+          "bet-1938"
+        ],
+        "concepts": {
+          "bet-isotherm": "Derived the equation for many layers"
+        },
+        "experiments": [
+          "one-layer-or-many"
+        ],
+        "timeline": true
+      }
+    ],
+    "related": {
+      "paul-emmett": "Teller supplied the theory for Emmett and Brunauer’s measurements."
+    }
+  },
+  "georges-gouy": {
+    "name": "Louis Georges Gouy",
+    "sort": "Gouy",
+    "portrait": {
+      "path": "assets/images/history/georges-gouy.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Louis_georges_gouy.jpg",
+      "creator": "Unidentified photographer",
+      "license": "Public domain",
+      "alt": "Photograph of Georges Gouy among his instruments",
+      "attribution": "Unidentified photographer · La Nature, 1926 · public domain"
+    },
+    "birth": 1854,
+    "death": 1926,
+    "discipline": "Physicist",
+    "region": "France",
+    "affiliation": "University of Lyon",
+    "categories": [
+      "molecular",
+      "statistics"
+    ],
+    "summary": "Let thermal motion blur the layer of ions at a charged wall.",
+    "sources": [
+      [
+        "Encyclopedia.com: Louis-Georges Gouy",
+        "https://encyclopedia.com/science/dictionaries-thesauruses-pictures-and-press-releases/gouy-louis-georges"
+      ],
+      [
+        "Bibliothèque nationale de France",
+        "https://data.bnf.fr/10500396/georges_louis_gouy/"
+      ]
+    ],
+    "biography": [
+      "Gouy spent most of his career as a professor in Lyon. In the 1880s he studied the restless motion of tiny particles in water, and found that it has the same character whatever the outside conditions. Einstein’s calculation came nearly twenty years later. The rule that lost work equals the created entropy times the temperature of the surroundings also carries his name.",
+      "It was natural for him to ask what the same motion does to ions. Earlier pictures put them in one flat layer at the charged wall, like a second plate. Gouy argued in 1910 that ions are pulled toward the wall and thrown about by heat at the same time. The result is a cloud, dense at the wall and thinning out into the liquid."
+    ],
+    "contributions": [
+      {
+        "year": 1910,
+        "period": "1910",
+        "title": "A cloud at the wall",
+        "summary": "Electrical attraction and thermal motion together spread the ions near a charged wall into a cloud.",
+        "references": [
+          "gouy-1910"
+        ],
+        "concepts": {
+          "poisson-boltzmann": "Derived the ion cloud at a charged wall"
+        },
+        "experiments": [
+          "ions-at-a-charged-wall"
+        ],
+        "timeline": true,
+        "note": true
+      }
+    ],
+    "aliases": [
+      "Louis Georges Gouy"
+    ],
+    "related": {
+      "jean-perrin": "Gouy’s study of Brownian motion came two decades before Perrin’s measurements."
+    }
+  },
+  "david-chapman": {
+    "name": "David Leonard Chapman",
+    "sort": "Chapman",
+    "birth": 1869,
+    "death": 1958,
+    "discipline": "Physical chemist",
+    "region": "England",
+    "affiliation": "Manchester and Jesus College, Oxford",
+    "categories": [
+      "chemical"
+    ],
+    "summary": "Found the ion cloud independently, and calculated how fast an explosion travels.",
+    "sources": [
+      [
+        "Encyclopedia.com: David Leonard Chapman",
+        "https://encyclopedia.com/science/dictionaries-thesauruses-pictures-and-press-releases/chapman-david-leonard"
+      ],
+      [
+        "Royal Society",
+        "https://makingscience.royalsociety.org/people/na1728/david-leonard-chapman"
+      ]
+    ],
+    "biography": [
+      "Chapman spent ten years in Manchester, where he worked out the speed at which an explosion runs through a gas. The Chapman–Jouguet condition is still used for detonations. From 1907 he ran a small laboratory at Jesus College, Oxford, until he retired in 1944.",
+      "In 1913 he calculated the ions near a charged surface and reached the same result as Gouy. The theory carries both names. It treats ions as points, which lets too many of them crowd against a strongly charged wall. Later work gave them a size."
+    ],
+    "contributions": [
+      {
+        "year": 1913,
+        "period": "1913",
+        "title": "The same cloud, found again",
+        "summary": "An independent calculation gave the spread of ions near a charged surface.",
+        "references": [
+          "chapman-1913"
+        ],
+        "concepts": {
+          "poisson-boltzmann": "Solved the ion cloud at a wall"
+        },
+        "experiments": [
+          "ions-at-a-charged-wall"
+        ],
+        "timeline": true
+      }
+    ],
+    "related": {
+      "georges-gouy": "They found the diffuse layer of ions independently, in 1910 and 1913.",
+      "erich-huckel": "Debye and Hückel later applied the same reasoning to the cloud around a single ion."
+    }
+  },
+  "hendrik-bungenberg-de-jong": {
+    "name": "Hendrik Gerard Bungenberg de Jong",
+    "sort": "Bungenberg de Jong",
+    "birth": 1893,
+    "death": 1977,
+    "discipline": "Colloid chemist",
+    "region": "Netherlands",
+    "affiliation": "University of Leiden",
+    "categories": [
+      "chemical"
+    ],
+    "summary": "Watched solutions of giant molecules split into two liquids, and gave the event a name.",
+    "sources": [
+      [
+        "Biography, Dutch Academy archives",
+        "https://dwc.knaw.nl/wp-content/berkelbio/25.bungebergdejong.pdf"
+      ]
+    ],
+    "biography": [
+      "Bungenberg de Jong began in biology and changed to chemistry because he wanted something more exact. He worked for Hugo Kruyt in Utrecht and then on artificial silk, and in 1926 became professor of medical chemistry in Leiden.",
+      "Mix a solution of gelatin with one of gum arabic under the right conditions and droplets appear. They are liquid, not solid clumps, and they hold most of the large molecules. In 1929 he and Kruyt called this coacervation, from a Latin word for heaping together. Where opposite charges cause it, it is called complex coacervation.",
+      "The droplets reminded him of living cells. The comparison was speculative then. Droplets without a membrane have since been found inside cells, and the question has come back."
+    ],
+    "contributions": [
+      {
+        "year": 1929,
+        "period": "1929",
+        "title": "Two liquids from one solution",
+        "summary": "Solutions of oppositely charged large molecules can separate into a dense and a dilute liquid.",
+        "references": [
+          "bungenberg-kruyt-1929"
+        ],
+        "concepts": {
+          "complex-coacervation": "Studied and named coacervation"
+        },
+        "experiments": [
+          "when-opposite-chains-meet"
+        ],
+        "timeline": true,
+        "note": true
+      }
+    ]
+  },
+  "theodoor-overbeek": {
+    "name": "Jan Theodoor Gerard Overbeek",
+    "sort": "Overbeek",
+    "birth": 1911,
+    "death": 2007,
+    "discipline": "Colloid chemist",
+    "region": "Netherlands",
+    "affiliation": "Philips and the University of Utrecht",
+    "categories": [
+      "chemical",
+      "statistics"
+    ],
+    "summary": "Explained why small particles stay apart, and why opposite chains come together.",
+    "sources": [
+      [
+        "Wikipedia: Theodoor Overbeek",
+        "https://en.wikipedia.org/wiki/Theodoor_Overbeek"
+      ],
+      [
+        "American Academy of Arts and Sciences",
+        "https://www.amacad.org/person/jan-theodore-gerard-overbeek"
+      ]
+    ],
+    "biography": [
+      "Milk, paint, and river water are full of small particles. Why do they not clump? At Philips, Overbeek and Evert Verwey balanced two effects. The particles attract each other through the forces London had described, and their ion clouds push them apart. Salt makes the clouds thin, and then attraction wins. That is why a river drops its mud where it meets the sea. Boris Derjaguin and Lev Landau had reached the same theory in the Soviet Union, and it is now called DLVO.",
+      "From 1946 he was professor in Utrecht. With his student Michiel Voorn he turned to Bungenberg de Jong’s droplets. They combined two theories already at hand, the lattice entropy of Flory and Huggins and the ion energy of Debye and Hückel. It was the first quantitative theory of coacervation. It uses a dilute-solution formula in a dense liquid, and it still gives the right trends."
+    ],
+    "contributions": [
+      {
+        "year": 1957,
+        "period": "1957",
+        "title": "Why opposite chains separate",
+        "summary": "Chain entropy on a lattice and the attraction of charges were combined to predict coacervation.",
+        "references": [
+          "overbeek-voorn-1957"
+        ],
+        "concepts": {
+          "voorn-overbeek": "Built the first theory of coacervation with Voorn"
+        },
+        "experiments": [
+          "when-opposite-chains-meet"
+        ],
+        "timeline": true,
+        "note": true
+      }
+    ],
+    "aliases": [
+      "J. Th. G. Overbeek"
+    ],
+    "related": {
+      "hendrik-bungenberg-de-jong": "Overbeek and Voorn gave a theory for the droplets that Bungenberg de Jong had studied.",
+      "paul-flory": "The theory of Overbeek and Voorn uses the lattice entropy of Flory and Huggins.",
+      "peter-debye": "It takes the attraction between charges from Debye and Hückel."
+    }
+  },
+  "pierre-louis-dulong": {
+    "name": "Pierre Louis Dulong",
+    "sort": "Dulong",
+    "portrait": {
+      "path": "assets/images/history/pierre-louis-dulong.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Pierre-Louis_Dulong._Stipple_engraving_by_A._Tardieu,_1825,_Wellcome_V0001696.jpg",
+      "creator": "A. Tardieu",
+      "license": "CC BY 4.0",
+      "alt": "Engraving of Pierre Louis Dulong in 1825",
+      "attribution": "Engraving by A. Tardieu, 1825 · Wellcome Collection · CC BY 4.0 · cropped"
+    },
+    "birth": 1785,
+    "death": 1838,
+    "discipline": "Chemist and physicist",
+    "region": "France",
+    "affiliation": "École Polytechnique, Paris",
+    "categories": [
+      "classical",
+      "chemical"
+    ],
+    "summary": "Found with Petit that atoms of every solid element take up the same heat.",
+    "sources": [
+      [
+        "Encyclopedia.com: Pierre Louis Dulong",
+        "https://encyclopedia.com/science/dictionaries-thesauruses-pictures-and-press-releases/dulong-pierre-louis"
+      ]
+    ],
+    "biography": [
+      "In 1811 Dulong discovered nitrogen trichloride, which explodes at the slightest touch. It cost him a finger and the sight of one eye.",
+      "From 1815 he worked with Alexis Petit on heat. In 1819 they compared the heat needed to warm equal weights of thirteen elements. The numbers differ widely. Then they multiplied each by the atomic weight, and the products were nearly equal. A gram of lead holds little heat only because it contains few atoms.",
+      "Some of the numbers in their table are hard to explain. One chemist has suggested that data were invented. Another study finds the charge unproven. After Petit’s death Dulong went on alone, with studies of gases and of the heat of combustion."
+    ],
+    "contributions": [
+      {
+        "year": 1819,
+        "period": "1819",
+        "title": "Every atom takes the same heat",
+        "summary": "Heat capacity times atomic weight came out nearly equal for thirteen elements.",
+        "references": [
+          "petit-dulong-1819",
+          "piazza-2018"
+        ],
+        "concepts": {
+          "einstein-crystal": "Found the high-temperature limit of a crystal"
+        },
+        "experiments": [
+          "which-model-of-a-crystal"
+        ],
+        "timeline": true,
+        "note": true
+      }
+    ],
+    "equation": "In modern units the heat capacity of many solids near room temperature is close to $3R\\approx25\\,\\mathrm{J/(mol\\,K)}$.",
+    "related": {
+      "albert-einstein": "In 1907 Einstein explained why the law of Dulong and Petit fails in the cold."
+    }
+  },
+  "alexis-therese-petit": {
+    "name": "Alexis Thérèse Petit",
+    "sort": "Petit",
+    "birth": 1791,
+    "death": 1820,
+    "discipline": "Physicist",
+    "region": "France",
+    "affiliation": "École Polytechnique, Paris",
+    "categories": [
+      "classical"
+    ],
+    "summary": "Worked with Dulong on heat for five years, and died at 28.",
+    "sources": [
+      [
+        "MacTutor History of Mathematics",
+        "https://mathshistory.st-andrews.ac.uk/Biographies/Petit/"
+      ]
+    ],
+    "biography": [
+      "Petit met the entrance standard of the École Polytechnique at the age of ten and a half, and had to wait until he was old enough. He graduated so far ahead of his class that the runner-up was ranked first, and Petit was placed outside the ranking.",
+      "With his friend Dulong he won a prize of the Academy in 1818 for work on the cooling of bodies. The law of atomic heats followed in April 1819. It was read as support for atoms at a time when many chemists doubted them.",
+      "His wife had died in 1817, and he fell ill with tuberculosis soon after. He died in 1820, a year after the paper."
+    ],
+    "contributions": [
+      {
+        "year": 1819,
+        "period": "1819",
+        "title": "A law of atomic heats",
+        "summary": "With Dulong he concluded that the atoms of all simple bodies have the same capacity for heat.",
+        "references": [
+          "petit-dulong-1819"
+        ],
+        "concepts": {
+          "einstein-crystal": "Found the law with Dulong"
+        },
+        "experiments": [
+          "which-model-of-a-crystal"
+        ],
+        "timeline": true
+      }
+    ],
+    "related": {
+      "pierre-louis-dulong": "They worked together on heat from 1815 until Petit’s death."
+    }
+  },
+  "john-gough": {
+    "name": "John Gough",
+    "sort": "Gough",
+    "birth": 1757,
+    "death": 1825,
+    "discipline": "Natural philosopher",
+    "region": "England",
+    "affiliation": "Kendal",
+    "categories": [
+      "classical"
+    ],
+    "summary": "Felt the warmth of stretched rubber on his lips.",
+    "sources": [
+      [
+        "Wikipedia: John Gough",
+        "https://en.wikipedia.org/wiki/John_Gough_(natural_philosopher)"
+      ],
+      [
+        "Kendal Museum",
+        "https://kendalmuseum.org.uk/object-of-the-month-john-gough/"
+      ]
+    ],
+    "biography": [
+      "Gough lost his sight to smallpox before he was three and trained his other senses instead. He taught mathematics in Kendal. Among his pupils were John Dalton, who read to him and later proposed the atomic theory, and William Whewell, who later coined the word “scientist.”",
+      "In 1805 he published some experiments on rubber that anyone can repeat. Hold a strip against your lips and stretch it quickly. It becomes warm. Let it shorten, and it cools. Then hang a weight from the strip and heat it. A metal wire would grow longer. The rubber pulls the weight up.",
+      "Joule repeated the experiments with care half a century later. The reason had to wait until rubber was understood as a tangle of long chains."
+    ],
+    "contributions": [
+      {
+        "year": 1805,
+        "period": "1805",
+        "title": "Rubber that warms and pulls",
+        "summary": "Rubber warms when stretched quickly and shortens when heated.",
+        "references": [
+          "gough-1805"
+        ],
+        "concepts": {
+          "entropic-spring": "Discovered the heat effects of rubber"
+        },
+        "experiments": [
+          "pull-a-chain"
+        ],
+        "timeline": true,
+        "note": true
+      }
+    ],
+    "related": {
+      "james-prescott-joule": "Joule repeated and measured Gough’s experiments on rubber in the 1850s."
+    }
   }
 }

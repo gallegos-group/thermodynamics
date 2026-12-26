@@ -1,4 +1,223 @@
 {
+  "core-for-chemical-engineers": {
+    "title": "A core path for chemical engineers",
+    "objective": "Read the shortest route from counting to equations of state, phase and reaction equilibrium, flow processes, and separations. Articles that are not listed go deeper and can wait.",
+    "prerequisites": "Calculus, general chemistry, and curiosity about molecules.",
+    "steps": [
+      {
+        "id": "counting-and-fluctuations",
+        "resource": "counting-and-fluctuations",
+        "prompt": "See why large numbers make matter predictable.",
+        "excursions": [
+          "macroscopic-predictability"
+        ]
+      },
+      {
+        "id": "finite-reservoir-and-canonical-ensemble",
+        "resource": "finite-reservoir-and-canonical-ensemble",
+        "prompt": "Learn the one weight that is used in every later article.",
+        "excursions": []
+      },
+      {
+        "id": "reversibility-and-entropy-balances",
+        "resource": "reversibility-and-entropy-balances",
+        "prompt": "Separate heat from work and entropy flow from entropy creation.",
+        "excursions": []
+      },
+      {
+        "id": "gas-of-particles",
+        "resource": "gas-of-particles",
+        "prompt": "Obtain the entropy and chemical potential of a gas from its atoms.",
+        "excursions": [
+          "argon-entropy-from-atomic-mass"
+        ]
+      },
+      {
+        "id": "molecular-rotation-and-vibration",
+        "resource": "molecular-rotation-and-vibration",
+        "prompt": "Explain heat capacities by the motions that are open.",
+        "excursions": [
+          "the-missing-entropy-of-oxygen"
+        ]
+      },
+      {
+        "id": "from-crowding-and-attraction-to-an-equation-of-state",
+        "resource": "from-crowding-and-attraction-to-an-equation-of-state",
+        "prompt": "Turn crowding and attraction into an equation.",
+        "excursions": [
+          "a-world-without-attraction"
+        ]
+      },
+      {
+        "id": "equations-of-state-for-real-fluids",
+        "resource": "equations-of-state-for-real-fluids",
+        "prompt": "Choose and test an engineering equation.",
+        "excursions": [
+          "fill-the-tank-with-methane"
+        ]
+      },
+      {
+        "id": "energy-entropy-and-fugacity-of-real-fluids",
+        "resource": "energy-entropy-and-fugacity-of-real-fluids",
+        "prompt": "Correct energy, entropy, and escaping tendency for interactions.",
+        "excursions": [
+          "throttling-a-real-gas"
+        ]
+      },
+      {
+        "id": "why-a-fluid-splits-in-two",
+        "resource": "why-a-fluid-splits-in-two",
+        "prompt": "Derive the conditions of phase equilibrium.",
+        "excursions": [
+          "from-a-kettle-to-a-molecule"
+        ]
+      },
+      {
+        "id": "assembling-saft",
+        "resource": "assembling-saft",
+        "prompt": "See what a molecular model adds. Read the summary and the test, and skip the construction on a first reading.",
+        "excursions": [
+          "test-a-molecular-equation-of-state"
+        ]
+      },
+      {
+        "id": "choosing-what-to-hold-fixed",
+        "resource": "choosing-what-to-hold-fixed",
+        "prompt": "Move between the energies and use the Maxwell relations.",
+        "excursions": [
+          "trading-volume-for-pressure"
+        ]
+      },
+      {
+        "id": "mixtures-and-the-phase-rule",
+        "resource": "mixtures-and-the-phase-rule",
+        "prompt": "Say what one component contributes to a mixture.",
+        "excursions": [
+          "reading-tangent-intercepts"
+        ]
+      },
+      {
+        "id": "liquids-on-a-lattice",
+        "resource": "liquids-on-a-lattice",
+        "prompt": "Predict who mixes with whom.",
+        "excursions": [
+          "mixing-on-a-lattice"
+        ]
+      },
+      {
+        "id": "boiling-a-mixture",
+        "resource": "boiling-a-mixture",
+        "prompt": "Calculate vapor–liquid equilibrium and one stage of a separation.",
+        "excursions": [
+          "one-boil-is-not-enough"
+        ]
+      },
+      {
+        "id": "dilute-solutions",
+        "resource": "dilute-solutions",
+        "prompt": "Use Henry’s law and osmotic pressure.",
+        "excursions": [
+          "drinking-the-sea",
+          "a-pipe-into-the-deep-sea"
+        ]
+      },
+      {
+        "id": "choosing-a-model",
+        "resource": "choosing-a-model",
+        "prompt": "Defend the choice of a property model.",
+        "excursions": [
+          "defend-your-model"
+        ]
+      },
+      {
+        "id": "when-molecules-react",
+        "resource": "when-molecules-react",
+        "prompt": "Predict where a reaction stops.",
+        "excursions": [
+          "bread-from-air",
+          "the-catalyst-that-cheated"
+        ]
+      },
+      {
+        "id": "heat-and-yield-of-reactions",
+        "resource": "heat-and-yield-of-reactions",
+        "prompt": "Follow the heat of a reaction and its effect on the yield.",
+        "excursions": [
+          "taming-a-hot-reactor"
+        ]
+      },
+      {
+        "id": "energy-carried-by-flow",
+        "resource": "energy-carried-by-flow",
+        "prompt": "Write the balances of energy and entropy for any machine.",
+        "excursions": [
+          "one-balance-many-machines",
+          "filling-the-empty-tank"
+        ]
+      },
+      {
+        "id": "power-and-cold",
+        "resource": "power-and-cold",
+        "prompt": "Analyze power plants, heat pumps, and liquefaction.",
+        "excursions": [
+          "steam-power-cycle",
+          "heating-a-house-honestly"
+        ]
+      },
+      {
+        "id": "lost-work-and-separation",
+        "resource": "lost-work-and-separation",
+        "prompt": "Judge a process, including carbon capture, by its lost work.",
+        "excursions": [
+          "price-of-separation"
+        ]
+      },
+      {
+        "id": "diffusion-and-chemical-potential",
+        "resource": "diffusion-and-chemical-potential",
+        "prompt": "Connect equilibrium with the rate of approach.",
+        "excursions": [
+          "a-crowd-of-walkers"
+        ]
+      }
+    ]
+  },
+  "playing-and-research": {
+    "title": "Start by playing",
+    "objective": "Learn to guess, test, and doubt, and see where Boltzmann’s law comes from.",
+    "prerequisites": "None.",
+    "steps": [
+      {
+        "id": "loop",
+        "resource": "thinking-like-a-researcher",
+        "prompt": "Learn the loop and use it on a sealed sample.",
+        "excursions": [
+          "two-stories-one-curve",
+          "the-sealed-samples"
+        ]
+      },
+      {
+        "id": "play",
+        "resource": "playing-with-probability",
+        "prompt": "Bend distributions until you can predict the shape at the top.",
+        "excursions": [
+          "shape-a-distribution",
+          "let-chance-decide",
+          "the-loaded-die"
+        ]
+      },
+      {
+        "id": "helper",
+        "resource": "learning-with-an-ai",
+        "prompt": "Let an AI help you, and check that the understanding is yours.",
+        "excursions": [
+          "compare-two-programs",
+          "two-programs-one-histogram",
+          "three-fluent-answers"
+        ]
+      }
+    ]
+  },
   "statistical-foundations": {
     "title": "From microscopic uncertainty to statistical equilibrium",
     "objective": "Develop macroscopic predictability from counting, add physical constraints, and compare equilibrium predictions with stochastic energy exchange. Continue through entropy, temperature, and canonical statistics to the Helmholtz identity. Then use maximum entropy and relative entropy to justify canonical Helmholtz equilibrium. Connect those statistical results to energy transfer, entropy balances, cycles, and the limits of equilibrium prediction.",
@@ -615,269 +834,6 @@
       }
     ]
   },
-  "core-for-chemical-engineers": {
-    "title": "A core path for chemical engineers",
-    "objective": "Read the shortest route from counting to equations of state, phase and reaction equilibrium, flow processes, and separations. Articles that are not listed go deeper and can wait.",
-    "prerequisites": "Calculus, general chemistry, and curiosity about molecules.",
-    "steps": [
-      {
-        "id": "counting-and-fluctuations",
-        "resource": "counting-and-fluctuations",
-        "prompt": "See why large numbers make matter predictable.",
-        "excursions": [
-          "macroscopic-predictability"
-        ]
-      },
-      {
-        "id": "finite-reservoir-and-canonical-ensemble",
-        "resource": "finite-reservoir-and-canonical-ensemble",
-        "prompt": "Learn the one weight that is used in every later article.",
-        "excursions": []
-      },
-      {
-        "id": "reversibility-and-entropy-balances",
-        "resource": "reversibility-and-entropy-balances",
-        "prompt": "Separate heat from work and entropy flow from entropy creation.",
-        "excursions": []
-      },
-      {
-        "id": "gas-of-particles",
-        "resource": "gas-of-particles",
-        "prompt": "Obtain the entropy and chemical potential of a gas from its atoms.",
-        "excursions": [
-          "argon-entropy-from-atomic-mass"
-        ]
-      },
-      {
-        "id": "molecular-rotation-and-vibration",
-        "resource": "molecular-rotation-and-vibration",
-        "prompt": "Explain heat capacities by the motions that are open.",
-        "excursions": [
-          "the-missing-entropy-of-oxygen"
-        ]
-      },
-      {
-        "id": "from-crowding-and-attraction-to-an-equation-of-state",
-        "resource": "from-crowding-and-attraction-to-an-equation-of-state",
-        "prompt": "Turn crowding and attraction into an equation.",
-        "excursions": [
-          "a-world-without-attraction"
-        ]
-      },
-      {
-        "id": "equations-of-state-for-real-fluids",
-        "resource": "equations-of-state-for-real-fluids",
-        "prompt": "Choose and test an engineering equation.",
-        "excursions": [
-          "fill-the-tank-with-methane"
-        ]
-      },
-      {
-        "id": "energy-entropy-and-fugacity-of-real-fluids",
-        "resource": "energy-entropy-and-fugacity-of-real-fluids",
-        "prompt": "Correct energy, entropy, and escaping tendency for interactions.",
-        "excursions": [
-          "throttling-a-real-gas"
-        ]
-      },
-      {
-        "id": "why-a-fluid-splits-in-two",
-        "resource": "why-a-fluid-splits-in-two",
-        "prompt": "Derive the conditions of phase equilibrium.",
-        "excursions": [
-          "from-a-kettle-to-a-molecule"
-        ]
-      },
-      {
-        "id": "assembling-saft",
-        "resource": "assembling-saft",
-        "prompt": "See what a molecular model adds. Read the summary and the test, and skip the construction on a first reading.",
-        "excursions": [
-          "test-a-molecular-equation-of-state"
-        ]
-      },
-      {
-        "id": "choosing-what-to-hold-fixed",
-        "resource": "choosing-what-to-hold-fixed",
-        "prompt": "Move between the energies and use the Maxwell relations.",
-        "excursions": [
-          "trading-volume-for-pressure"
-        ]
-      },
-      {
-        "id": "mixtures-and-the-phase-rule",
-        "resource": "mixtures-and-the-phase-rule",
-        "prompt": "Say what one component contributes to a mixture.",
-        "excursions": [
-          "reading-tangent-intercepts"
-        ]
-      },
-      {
-        "id": "liquids-on-a-lattice",
-        "resource": "liquids-on-a-lattice",
-        "prompt": "Predict who mixes with whom.",
-        "excursions": [
-          "mixing-on-a-lattice"
-        ]
-      },
-      {
-        "id": "boiling-a-mixture",
-        "resource": "boiling-a-mixture",
-        "prompt": "Calculate vapor–liquid equilibrium and one stage of a separation.",
-        "excursions": [
-          "one-boil-is-not-enough"
-        ]
-      },
-      {
-        "id": "dilute-solutions",
-        "resource": "dilute-solutions",
-        "prompt": "Use Henry’s law and osmotic pressure.",
-        "excursions": [
-          "drinking-the-sea",
-          "a-pipe-into-the-deep-sea"
-        ]
-      },
-      {
-        "id": "choosing-a-model",
-        "resource": "choosing-a-model",
-        "prompt": "Defend the choice of a property model.",
-        "excursions": [
-          "defend-your-model"
-        ]
-      },
-      {
-        "id": "when-molecules-react",
-        "resource": "when-molecules-react",
-        "prompt": "Predict where a reaction stops.",
-        "excursions": [
-          "bread-from-air",
-          "the-catalyst-that-cheated"
-        ]
-      },
-      {
-        "id": "heat-and-yield-of-reactions",
-        "resource": "heat-and-yield-of-reactions",
-        "prompt": "Follow the heat of a reaction and its effect on the yield.",
-        "excursions": [
-          "taming-a-hot-reactor"
-        ]
-      },
-      {
-        "id": "energy-carried-by-flow",
-        "resource": "energy-carried-by-flow",
-        "prompt": "Write the balances of energy and entropy for any machine.",
-        "excursions": [
-          "one-balance-many-machines",
-          "filling-the-empty-tank"
-        ]
-      },
-      {
-        "id": "power-and-cold",
-        "resource": "power-and-cold",
-        "prompt": "Analyze power plants, heat pumps, and liquefaction.",
-        "excursions": [
-          "steam-power-cycle",
-          "heating-a-house-honestly"
-        ]
-      },
-      {
-        "id": "lost-work-and-separation",
-        "resource": "lost-work-and-separation",
-        "prompt": "Judge a process, including carbon capture, by its lost work.",
-        "excursions": [
-          "price-of-separation"
-        ]
-      },
-      {
-        "id": "diffusion-and-chemical-potential",
-        "resource": "diffusion-and-chemical-potential",
-        "prompt": "Connect equilibrium with the rate of approach.",
-        "excursions": [
-          "a-crowd-of-walkers"
-        ]
-      }
-    ]
-  },
-  "playing-and-research": {
-    "title": "Start by playing",
-    "objective": "Learn to guess, test, and doubt, and see where Boltzmann’s law comes from.",
-    "prerequisites": "None.",
-    "steps": [
-      {
-        "id": "loop",
-        "resource": "thinking-like-a-researcher",
-        "prompt": "Learn the loop and use it on a sealed sample.",
-        "excursions": [
-          "two-stories-one-curve",
-          "the-sealed-samples"
-        ]
-      },
-      {
-        "id": "play",
-        "resource": "playing-with-probability",
-        "prompt": "Bend distributions until you can predict the shape at the top.",
-        "excursions": [
-          "shape-a-distribution",
-          "let-chance-decide",
-          "the-loaded-die"
-        ]
-      },
-      {
-        "id": "helper",
-        "resource": "learning-with-an-ai",
-        "prompt": "Let an AI help you, and check that the understanding is yours.",
-        "excursions": [
-          "compare-two-programs",
-          "two-programs-one-histogram",
-          "three-fluent-answers"
-        ]
-      }
-    ]
-  },
-  "side-trails": {
-    "title": "Side trails",
-    "objective": "Follow one idea, that energy has steps and that ways can be counted, into crystals, rubber, information, and light.",
-    "prerequisites": "Boltzmann’s law and entropy. Each trail can be read alone.",
-    "steps": [
-      {
-        "id": "crystal",
-        "resource": "the-crystal-that-would-not-warm",
-        "prompt": "Repair a model four times.",
-        "excursions": [
-          "which-model-of-a-crystal",
-          "crystal-detective"
-        ]
-      },
-      {
-        "id": "rubber",
-        "resource": "rubber-bands-and-entropy",
-        "prompt": "Decide between a spring of bonds and a spring of entropy.",
-        "excursions": [
-          "pull-a-chain",
-          "a-spring-under-suspicion"
-        ]
-      },
-      {
-        "id": "demon",
-        "resource": "the-demon-and-the-price-of-forgetting",
-        "prompt": "Try to beat the second law.",
-        "excursions": [
-          "a-demon-at-the-door",
-          "hire-a-demon"
-        ]
-      },
-      {
-        "id": "light",
-        "resource": "light-as-a-gas",
-        "prompt": "Give light a temperature and a pressure.",
-        "excursions": [
-          "the-color-of-heat",
-          "a-planet-in-balance",
-          "too-good-to-be-true"
-        ]
-      }
-    ]
-  },
   "from-a-parking-lot-to-a-pore": {
     "title": "From a parking lot to a fluid in a pore",
     "objective": "Start from molecules that occupy sites and arrive at the density functional theory of a confined fluid. The first four steps are the articles you need from the main road.",
@@ -1020,6 +976,50 @@
         "excursions": [
           "a-coacervate-in-a-crack",
           "a-crack-that-collects-chains"
+        ]
+      }
+    ]
+  },
+  "side-trails": {
+    "title": "Side trails",
+    "objective": "Follow one idea, that energy has steps and that ways can be counted, into crystals, rubber, information, and light.",
+    "prerequisites": "Boltzmann’s law and entropy. Each trail can be read alone.",
+    "steps": [
+      {
+        "id": "crystal",
+        "resource": "the-crystal-that-would-not-warm",
+        "prompt": "Repair a model four times.",
+        "excursions": [
+          "which-model-of-a-crystal",
+          "crystal-detective"
+        ]
+      },
+      {
+        "id": "rubber",
+        "resource": "rubber-bands-and-entropy",
+        "prompt": "Decide between a spring of bonds and a spring of entropy.",
+        "excursions": [
+          "pull-a-chain",
+          "a-spring-under-suspicion"
+        ]
+      },
+      {
+        "id": "demon",
+        "resource": "the-demon-and-the-price-of-forgetting",
+        "prompt": "Try to beat the second law.",
+        "excursions": [
+          "a-demon-at-the-door",
+          "hire-a-demon"
+        ]
+      },
+      {
+        "id": "light",
+        "resource": "light-as-a-gas",
+        "prompt": "Give light a temperature and a pressure.",
+        "excursions": [
+          "the-color-of-heat",
+          "a-planet-in-balance",
+          "too-good-to-be-true"
         ]
       }
     ]
