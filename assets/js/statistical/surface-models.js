@@ -98,7 +98,8 @@ export function densityAt(pressure, beta, top = 1.2) {
 }
 
 // length: room between the walls, field(z): energy over kT. beta = ε/kT; zero leaves hard spheres.
-export function makeFluidFilm({ length, field = () => 0, beta = 0, dz = .05 }) {
+// connect(n2, n3, nv) may add a free energy to the crowd. It returns the value and its three derivatives.
+export function makeFluidFilm({ length, field = () => 0, beta = 0, dz = .05, connect }) {
   const m = Math.round(.5 / dz), h = .5 / m, cells = Math.max(1, Math.round(length / h)), step = length / cells;
   const size = 2 * m + 1, k2 = new Float64Array(size), k3 = new Float64Array(size), kv = new Float64Array(size);
   let sum = 0;
@@ -137,6 +138,7 @@ export function makeFluidFilm({ length, field = () => 0, beta = 0, dz = .05 }) {
       d2[j] = -log / Math.PI + a / (Math.PI * free) + 3 * a2 * f3;
       d3[j] = a / (Math.PI * free) + a2 / (2 * Math.PI * free * free) + cube * g3;
       dv[j] = -v / (Math.PI * free) - 6 * a * v * f3;
+      if (connect && a > 0) { const [f, fa, fb, fv] = connect(a, b, v); hard += f * step; d2[j] += fa; d3[j] += fb; dv[j] += fv; }
     }
     return true;
   }
@@ -148,26 +150,30 @@ export function makeFluidFilm({ length, field = () => 0, beta = 0, dz = .05 }) {
       pull[i] = s;
     }
   }
+  // Change of the free energy when one more particle center is added at each place, and the free energy itself. Undefined if overfull.
+  function pushOf(rho) {
+    if (!weigh(rho)) return undefined;
+    attract(rho);
+    const push = Float64Array.from(pull);
+    let energy = hard;
+    for (let i = 0; i < cells; i++) {
+      for (let k = 0; k < size; k++) { const j = i + 2 * m - k; push[i] += d2[j] * k2[k] + d3[j] * k3[k] + dv[j] * kv[k]; }
+      energy += rho[i] * pull[i] / 2 * step;
+    }
+    return { push, energy };
+  }
   // Chemical potential in kT; start is a density profile.
   function solveAt(mu, start, options = {}) {
     const rho = new Float64Array(cells);
     const map = x => {
       for (let i = 0; i < cells; i++) rho[i] = open[i] ? Math.exp(Math.min(x[i], 6)) : 0;
-      if (!weigh(rho)) return undefined;
-      attract(rho);
-      const next = new Float64Array(cells);
-      for (let i = 0; i < cells; i++) {
-        if (!open[i]) continue;
-        let push = 0;
-        for (let k = 0; k < size; k++) { const j = i + 2 * m - k; push += d2[j] * k2[k] + d3[j] * k3[k] + dv[j] * kv[k]; }
-        next[i] = mu - potential[i] - push - pull[i];
-      }
-      return next;
+      const forces = pushOf(rho);
+      return forces && forces.push.map((push, i) => open[i] ? mu - potential[i] - push : 0);
     };
     const first = Float64Array.from({ length: cells }, (_, i) => open[i] ? Math.log(Math.max(1e-30, start[i])) : 0);
     // Fast mixing first. Where a phase has just lost its stability, slow plain steps slide down to the next stable state.
     let state = fixedPoint(map, first, { mix: .08, depth: 8, tolerance: 1e-7, limit: 200, largest: .7, ...options }), iterations = state.iterations;
-    for (let round = 0; round < 6 && !state.converged; round++) {
+    for (let round = 0; round < 12 && !state.converged; round++) {
       const slide = fixedPoint(map, round ? state.x : first, { mix: .04, depth: 1, tolerance: 1e-7, limit: 250 * (round + 1), largest: .3 });
       state = slide.converged ? slide : fixedPoint(map, slide.x, { mix: .06, depth: 5, tolerance: 1e-7, limit: 120, largest: .3 });
       iterations += slide.iterations + state.iterations;
@@ -183,7 +189,7 @@ export function makeFluidFilm({ length, field = () => 0, beta = 0, dz = .05 }) {
     return { rho: Array.from(rho), count, omega, converged, iterations };
   }
   const uniform = density => Array.from(open, value => value * density);
-  return { solveAt, uniform, z: Array.from({ length: cells }, (_, i) => (i + .5) * step), step, length, potential };
+  return { solveAt, uniform, pushOf, z: Array.from({ length: cells }, (_, i) => (i + .5) * step), step, length, potential };
 }
 
 // Hard spheres between two smooth walls that only forbid entry. gap is the free distance of the centers.
