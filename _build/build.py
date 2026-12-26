@@ -15,7 +15,7 @@ from book import Book
 from knowledge import Knowledge, search_form, search_results
 from history import History
 from learning import catalog, learning_body, read_learning, register_learning
-from tour import PATHWAY, Tour
+from tour import Tour
 
 BUILD = Path(__file__).resolve().parent
 ROOT = BUILD.parent
@@ -142,7 +142,7 @@ def lecture_navigation(page, lectures):
             f'<a href="index.html">All lectures</a>{neighbors}</nav>')
 
 
-def render(page, body, is_article, layout, book):
+def render(page, body, has_math, layout, book):
     root = "../" * (len(page.url.parts) - 1)
     is_home = page.section == ""
     active_section = PARENT_SECTIONS.get(page.section, page.section)
@@ -156,7 +156,7 @@ def render(page, body, is_article, layout, book):
         navigation.append(f'<li><a href="{href}"{current}>{label}</a></li>')
 
     scripts = f'<script defer src="{root}assets/js/pathway.js"></script>'
-    if is_article:
+    if has_math:
         scripts += MATH_SCRIPTS.format(root=root)
     if "data-statistical-experiment=" in body:
         scripts += f'<script type="module" src="{root}assets/js/statistical/main.js"></script>'
@@ -178,7 +178,7 @@ def render(page, body, is_article, layout, book):
 
 
 def make_bodies(pages, lectures, articles, knowledge, history, learning, book):
-    tour = Tour(ROOT / "content", knowledge.pathways[PATHWAY])
+    tour = Tour(ROOT / "content", knowledge.pathways)
     values = knowledge.entries()
     values["book"] = book.contents(lambda key: knowledge.pathways[key]["title"])
     values["laboratory"] = book.laboratory(knowledge)
@@ -238,6 +238,7 @@ def main():
     knowledge = Knowledge(
         ROOT / "content", registry, Page, history,
         register=lambda resources, associations: register_learning(collection, resources, associations),
+        markdown=MARKDOWN,
     )
     if any(page.url in registry for page in knowledge.pathway_pages):
         raise ValueError("A generated pathway conflicts with an existing page")
@@ -264,7 +265,7 @@ def main():
             body = bodies[page.url] + knowledge.context(page)
             if page in lectures:
                 body += lecture_navigation(page, lectures)
-            path.write_text(render(page, body, page.url in articles or page.url in learning, layout, book),
+            path.write_text(render(page, body, page.url in articles or page.url in learning or 'class="math' in body, layout, book),
                             encoding="utf-8", newline="\n")
         (destination / ".nojekyll").touch()
         if OUTPUT.exists():

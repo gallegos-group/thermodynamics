@@ -74,6 +74,10 @@ Supply a program in `downloads/working-with-ai/` or a text that replaces the AI,
 
 In an article, a short section named `Work with an AI` is enough. Give one task to hand over, one known case, and one changed situation to answer with everything closed. Leave it out where the best task is to think.
 
+## Stops of the pathway from one sum
+
+The pathway `thermodynamics-from-one-sum` takes one textbook law at each stop. The workbook opens with what a textbook gives, asks for a guess, and leads through the four moves: list the states, weigh them, add, ask. A part `test` compares the result with a measurement and says what the agreement does not show. The last part has the ID `close`, asks for an explanation with everything closed, and ends its solution with what is still missing, which the next stop supplies. Add the calculation of every numerical check to `tests/one-sum-models.mjs`.
+
 ## Stops of the AI-guided tour
 
 The pathway `ai-guided-tour` in `content/pathways.json` orders the stops. A step that opens a new leg carries a `leg` with a title and a text. The introduction lives in `content/pathways/ai-guided-tour.html`.

@@ -1,4 +1,4 @@
-"""The AI-guided tour: guide texts to copy into an AI, and the way from stop to stop."""
+"""Guided pathways: the way from stop to stop, and the guide texts of the AI-guided tour."""
 from html import escape
 
 PATHWAY = "ai-guided-tour"
@@ -6,15 +6,20 @@ HEADINGS = ("QUESTION", "FACTS", "PATH", "FINISH")
 
 
 class Tour:
-    def __init__(self, content, pathway):
-        self.steps = pathway["steps"]
-        self.names = [step["resource"] for step in self.steps]
+    def __init__(self, content, pathways):
+        # A stop may belong to several guided pathways. Its done mark counts in all of them.
+        self.guided = {key: pathway for key, pathway in pathways.items() if pathway.get("guided")}
+        self.places = {}
+        for key, pathway in self.guided.items():
+            for index, step in enumerate(pathway["steps"]):
+                self.places.setdefault(step["resource"], []).append((key, index))
+        names = {step["resource"] for step in pathways[PATHWAY]["steps"]}
         folder = content / "guides"
         self.opening = (folder / "opening.txt").read_text(encoding="utf-8").strip()
         self.guides = {path.stem: path.read_text(encoding="utf-8").strip()
                        for path in folder.glob("*.txt") if path.stem != "opening"}
-        if set(self.names) != self.guides.keys():
-            raise ValueError(f"Stops and guides of the tour differ: {sorted(set(self.names) ^ self.guides.keys())}")
+        if names != self.guides.keys():
+            raise ValueError(f"Stops and guides of the tour differ: {sorted(names ^ self.guides.keys())}")
         for name, guide in self.guides.items():
             if [line for line in guide.splitlines() if line.isupper()] != list(HEADINGS):
                 raise ValueError(f"The guide {name} needs the headings {', '.join(HEADINGS)} in this order")
@@ -44,25 +49,24 @@ class Tour:
         )
 
     def position(self, item):
-        if item.id not in self.names:
-            return ""
-        index = self.names.index(item.id)
-        return (f'<p class="tour-position"><a href="{{{{root}}}}pathways/{PATHWAY}.html#{self.steps[index]["id"]}">'
-                f'AI-guided tour</a> · Stop {index + 1} of {len(self.names)}</p>')
+        return "".join(
+            f'<p class="tour-position"><a href="{{{{root}}}}pathways/{key}.html#{self.guided[key]["steps"][index]["id"]}">'
+            f'{escape(self.guided[key]["title"])}</a> · Stop {index + 1} of {len(self.guided[key]["steps"])}</p>'
+            for key, index in self.places.get(item.id, []))
 
     def navigation(self, item, link):
         """Mark a stop as done and go on. link(name) gives the anchor of another stop."""
-        if item.id not in self.names:
+        if item.id not in self.places:
             return ""
-        index = self.names.index(item.id)
-        links = f'<div><span>Tour</span><a href="{{{{root}}}}pathways/{PATHWAY}.html">All stops</a></div>'
-        if index:
-            links = f'<div><span>Previous stop</span>{link(self.names[index - 1])}</div>' + links
-        if index + 1 < len(self.names):
-            links += f'<div><span>Next stop</span>{link(self.names[index + 1])}</div>'
-        return (
-            f'<p class="tour-done"><label><input type="checkbox" data-tour-stop="{item.id}" disabled> '
-            'I explained this stop with everything closed.</label></p>'
-            f'<nav class="book-nav" aria-label="Stops of the AI-guided tour">{links}</nav>'
-            '<script defer src="{{root}}assets/js/tour.js"></script>'
-        )
+        output = (f'<p class="tour-done"><label><input type="checkbox" data-tour-stop="{item.id}" disabled> '
+                  'I explained this stop with everything closed.</label></p>')
+        for key, index in self.places[item.id]:
+            title = escape(self.guided[key]["title"])
+            names = [step["resource"] for step in self.guided[key]["steps"]]
+            links = f'<div><span>All stops</span><a href="{{{{root}}}}pathways/{key}.html">{title}</a></div>'
+            if index:
+                links = f'<div><span>Previous stop</span>{link(names[index - 1])}</div>' + links
+            if index + 1 < len(names):
+                links += f'<div><span>Next stop</span>{link(names[index + 1])}</div>'
+            output += f'<nav class="book-nav" aria-label="Stops of the pathway: {title}">{links}</nav>'
+        return output + '<script defer src="{{root}}assets/js/tour.js"></script>'

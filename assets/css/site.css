@@ -329,7 +329,7 @@ img { max-width: 100%; height: auto; }
 @media (max-width: 640px) { .part-branches div { grid-template-columns: minmax(0, 1fr); } }
 a.person { color: inherit; text-decoration-color: var(--crimson); text-decoration-style: dotted; }
 
-/* AI-guided tour */
+/* Guided pathways */
 .tour-guide { margin: 2rem 0; padding: clamp(14px, 3vw, 22px); border: 1px solid var(--line); border-left: 3px solid var(--accent); border-radius: var(--radius); background: var(--panel); }
 .tour-guide > :last-child { margin-bottom: 0; }
 .tour-copy { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 14px; }
@@ -339,3 +339,8 @@ a.person { color: inherit; text-decoration-color: var(--crimson); text-decoratio
 .tour-done { margin-top: 2rem; }
 .tour-progress { padding: 9px 12px; border-left: 3px solid var(--accent); background: var(--panel); }
 .tour-finished h3::after { content: " ✓ done"; color: var(--accent); font: 600 .85rem var(--sans); }
+.pathway-notes { margin: 0 0 .8rem; font-size: .95rem; }
+.pathway-notes div { display: grid; grid-template-columns: 9.5rem minmax(0, 1fr); gap: 2px 14px; padding: 6px 0; border-top: 1px solid var(--line); }
+.pathway-notes dt { color: var(--accent); font-weight: 600; }
+.pathway-notes dd { margin: 0; min-width: 0; }
+@media (max-width: 560px) { .pathway-notes div { grid-template-columns: minmax(0, 1fr); } }

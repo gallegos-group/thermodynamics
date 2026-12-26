@@ -1837,6 +1837,12 @@
       "title": "Temperature of a planet",
       "description": "Balance sunlight against infrared light."
     },
+    "build-a-ladder": {
+      "kind": "experiment",
+      "page": "lab/build-a-ladder.html",
+      "theory": "partition-function-and-thermal-response#14-extracting-properties-from-z-mean-and-fluctuations",
+      "collection": "explorations"
+    },
     "shape-a-distribution": {
       "kind": "experiment",
       "page": "lab/playground.html",
@@ -3648,7 +3654,8 @@
     ],
     "partition-function-and-thermal-response": [
       "partition-derivatives",
-      "schottky-peak"
+      "schottky-peak",
+      "build-a-ladder"
     ],
     "gibbs-entropy-and-helmholtz-identity": [
       "gibbs-entropy"

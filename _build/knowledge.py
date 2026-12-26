@@ -68,7 +68,7 @@ def link_list(links):
 
 
 class Knowledge:
-    def __init__(self, content, pages, page_factory, history, register):
+    def __init__(self, content, pages, page_factory, history, register, markdown):
         data = json.loads((content / "knowledge.json").read_text(encoding="utf-8"))
         self.pathways = json.loads((content / "pathways.json").read_text(encoding="utf-8"))
         # A pathway may begin with a page of its own, content/pathways/<id>.html.
@@ -76,6 +76,7 @@ class Knowledge:
         if not self.openings.keys() <= self.pathways.keys():
             raise ValueError("Each file in content/pathways must belong to a pathway")
         self.pages = pages
+        self.markdown = markdown
         self.resources = data["resources"]
         history.register(self.resources, pages)
         self.connections = data["connections"]
@@ -164,17 +165,25 @@ class Knowledge:
             if not SLUG.fullmatch(anchor) or anchor in used_ids or anchor == "main":
                 raise ValueError(f"Invalid or duplicate pathway step ID: {key}/{anchor}")
             used_ids.add(anchor)
-            for reference in [step["resource"], *step.get("excursions", []), *step.get("branches", [])]:
+            groups = [(label, step[field]) for field, label in
+                      (("excursions", "Optional excursions"), ("branches", "Alternative practice"))
+                      if step.get(field)] + step.get("links", [])
+            for reference in [step["resource"], *(reference for _, group in groups for reference in group)]:
                 destination, _ = self.resource(reference)
                 if (url, anchor, title) not in self.returns[destination.url]:
                     self.returns[destination.url].append((url, anchor, title))
             link = self.resource_link(step["resource"])
             optional = "".join(
-                f'<div class="pathway-option"><strong>{label}</strong>'
-                + link_list(self.resource_link(ref) for ref in step[field]) + '</div>'
-                for field, label in (("excursions", "Optional excursions"), ("branches", "Alternative practice"))
-                if step.get(field)
+                f'<div class="pathway-option"><strong>{escape(label)}</strong>'
+                + link_list(self.resource_link(reference) for reference in group) + '</div>'
+                for label, group in groups
             )
+            notes = "".join(
+                f'<div><dt>{escape(label)}</dt><dd>{self.markdown.renderInline(text)}</dd></div>'
+                for label, text in step.get("notes", [])
+            )
+            if notes:
+                optional = f'<dl class="pathway-notes">{notes}</dl>' + optional
             # A leg opens a new part of a long pathway. The numbers of the steps continue.
             if leg := step.get("leg"):
                 sections.append(f'</ol><h2>{escape(leg["title"])}</h2><p>{escape(leg["text"])}</p>'
@@ -187,11 +196,15 @@ class Knowledge:
         intro = f'<h2>Suggested preparation</h2><p>{escape(prerequisites)}</p>' if prerequisites else ""
         heading = "" if "leg" in pathway["steps"][0] else "<h2>Pathway steps</h2>"
         steps = f'{heading}<ol class="pathway-steps">{"".join(sections)}</ol>'.replace('<ol class="pathway-steps"></ol>', "")
+        # Done marks are kept by the browser. See tour.py for the marks on the stops themselves.
+        progress = ('<p class="tour-progress" data-tour-progress hidden><span></span> <a href="#main"></a></p>'
+                    '<script defer src="{{root}}assets/js/tour.js"></script>') if pathway.get("guided") else ""
         body = f"""
         <div class="prose" data-pathway="{escape(title)}">
           <p class="backlink"><a href="index.html">← Learning Pathways</a></p>
           {intro}
           {self.openings.get(key, "").replace("{{stops}}", str(len(used_ids)))}
+          {progress}
           {steps}
         </div>
         """
