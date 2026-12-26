@@ -21,6 +21,7 @@ import { runChainFilmChecks } from "./chain-film-models.mjs";
 import { runLayerChecks } from "./layer-models.mjs";
 import { runBenchChecks } from "./bench-models.mjs";
 import { runOneSumChecks } from "./one-sum-models.mjs";
+import { runEquationChecks } from "./equation-models.mjs";
 import { runSelfChecks } from "./self-check.mjs";
 
 const suites = {
@@ -47,6 +48,7 @@ const suites = {
   layer: runLayerChecks,
   bench: runBenchChecks,
   oneSum: runOneSumChecks,
+  equation: runEquationChecks,
   selfCheck: runSelfChecks,
 };
 

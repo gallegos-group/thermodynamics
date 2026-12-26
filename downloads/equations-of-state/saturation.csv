@@ -1,0 +1,152 @@
+fluid,property,unit,temperature_K,value,kind,source
+propane,vapor pressure,bar,253.15,2.442,measured,Kim and Kim 2005; Coquelet et al. 2003
+propane,vapor pressure,bar,263.15,3.447,measured,Kim and Kim 2005; Coquelet et al. 2003
+propane,vapor pressure,bar,273.15,4.739,measured,Kim and Kim 2005; Coquelet et al. 2003
+propane,vapor pressure,bar,277.17,5.36,measured,Kim and Kim 2005; Coquelet et al. 2003
+propane,vapor pressure,bar,283.15,6.363,measured,Kim and Kim 2005; Coquelet et al. 2003
+propane,vapor pressure,bar,288.26,7.34,measured,Kim and Kim 2005; Coquelet et al. 2003
+propane,vapor pressure,bar,293.15,8.363,measured,Kim and Kim 2005; Coquelet et al. 2003
+propane,vapor pressure,bar,298.3,9.55,measured,Kim and Kim 2005; Coquelet et al. 2003
+propane,vapor pressure,bar,303.15,10.796,measured,Kim and Kim 2005; Coquelet et al. 2003
+propane,vapor pressure,bar,308.8,12.36,measured,Kim and Kim 2005; Coquelet et al. 2003
+propane,vapor pressure,bar,313.15,13.698,measured,Kim and Kim 2005; Coquelet et al. 2003
+propane,vapor pressure,bar,318.22,15.37,measured,Kim and Kim 2005; Coquelet et al. 2003
+propane,vapor pressure,bar,323.15,17.145,measured,Kim and Kim 2005; Coquelet et al. 2003
+propane,vapor pressure,bar,328.26,19.11,measured,Kim and Kim 2005; Coquelet et al. 2003
+propane,vapor pressure,bar,333.29,21.2,measured,Kim and Kim 2005; Coquelet et al. 2003
+propane,vapor pressure,bar,338.31,23.46,measured,Kim and Kim 2005; Coquelet et al. 2003
+propane,vapor pressure,bar,343.26,25.91,measured,Kim and Kim 2005; Coquelet et al. 2003
+propane,vapor pressure,bar,348.31,28.52,measured,Kim and Kim 2005; Coquelet et al. 2003
+propane,vapor pressure,bar,353.41,31.34,measured,Kim and Kim 2005; Coquelet et al. 2003
+propane,liquid molar volume,cm3/mol,184.95,69.834,reference,reference equation of Lemmon et al. 2009
+propane,liquid molar volume,cm3/mol,200.41,71.703,reference,reference equation of Lemmon et al. 2009
+propane,liquid molar volume,cm3/mol,215.88,73.733,reference,reference equation of Lemmon et al. 2009
+propane,liquid molar volume,cm3/mol,231.35,75.959,reference,reference equation of Lemmon et al. 2009
+propane,liquid molar volume,cm3/mol,246.82,78.432,reference,reference equation of Lemmon et al. 2009
+propane,liquid molar volume,cm3/mol,262.29,81.221,reference,reference equation of Lemmon et al. 2009
+propane,liquid molar volume,cm3/mol,277.75,84.426,reference,reference equation of Lemmon et al. 2009
+propane,liquid molar volume,cm3/mol,293.22,88.2,reference,reference equation of Lemmon et al. 2009
+propane,liquid molar volume,cm3/mol,308.69,92.796,reference,reference equation of Lemmon et al. 2009
+propane,liquid molar volume,cm3/mol,324.16,98.674,reference,reference equation of Lemmon et al. 2009
+propane,liquid molar volume,cm3/mol,339.63,106.84,reference,reference equation of Lemmon et al. 2009
+methane,vapor pressure,bar,95.28,0.20474,reference,reference equation of Setzmann and Wagner 1991
+methane,vapor pressure,bar,103.25,0.47696,reference,reference equation of Setzmann and Wagner 1991
+methane,vapor pressure,bar,111.22,0.97646,reference,reference equation of Setzmann and Wagner 1991
+methane,vapor pressure,bar,119.19,1.8068,reference,reference equation of Setzmann and Wagner 1991
+methane,vapor pressure,bar,127.16,3.0851,reference,reference equation of Setzmann and Wagner 1991
+methane,vapor pressure,bar,135.13,4.9383,reference,reference equation of Setzmann and Wagner 1991
+methane,vapor pressure,bar,143.1,7.5001,reference,reference equation of Setzmann and Wagner 1991
+methane,vapor pressure,bar,151.07,10.91,reference,reference equation of Setzmann and Wagner 1991
+methane,vapor pressure,bar,159.03,15.312,reference,reference equation of Setzmann and Wagner 1991
+methane,vapor pressure,bar,167,20.864,reference,reference equation of Setzmann and Wagner 1991
+methane,vapor pressure,bar,174.97,27.739,reference,reference equation of Setzmann and Wagner 1991
+methane,liquid molar volume,cm3/mol,105,37.1115,measured,"NBS Monograph 172, 1983"
+methane,liquid molar volume,cm3/mol,110,37.738,measured,"NBS Monograph 172, 1983"
+methane,liquid molar volume,cm3/mol,115,38.3961,measured,"NBS Monograph 172, 1983"
+methane,liquid molar volume,cm3/mol,120,39.1051,measured,"NBS Monograph 172, 1983"
+methane,liquid molar volume,cm3/mol,125,39.8653,measured,"NBS Monograph 172, 1983"
+methane,liquid molar volume,cm3/mol,130,40.6876,measured,"NBS Monograph 172, 1983"
+methane,liquid molar volume,cm3/mol,135,41.5731,measured,"NBS Monograph 172, 1983"
+methane,liquid molar volume,cm3/mol,140,42.5411,measured,"NBS Monograph 172, 1983"
+methane,liquid molar volume,cm3/mol,145,43.6087,measured,"NBS Monograph 172, 1983"
+methane,liquid molar volume,cm3/mol,150,44.7993,measured,"NBS Monograph 172, 1983"
+methane,liquid molar volume,cm3/mol,160,47.6472,measured,"NBS Monograph 172, 1983"
+carbon-dioxide,vapor pressure,bar,233.065,10.0072,measured,Saleh and Wendland 2005
+carbon-dioxide,vapor pressure,bar,243.009,14.204,measured,Saleh and Wendland 2005
+carbon-dioxide,vapor pressure,bar,253.216,19.7416,measured,Saleh and Wendland 2005
+carbon-dioxide,vapor pressure,bar,263.315,26.6157,measured,Saleh and Wendland 2005
+carbon-dioxide,vapor pressure,bar,273.553,35.2207,measured,Saleh and Wendland 2005
+carbon-dioxide,vapor pressure,bar,283.512,45.4319,measured,Saleh and Wendland 2005
+carbon-dioxide,vapor pressure,bar,293.083,57.209,measured,Saleh and Wendland 2005
+carbon-dioxide,liquid molar volume,cm3/mol,233.065,39.4164,measured,Saleh and Wendland 2005
+carbon-dioxide,liquid molar volume,cm3/mol,243.009,40.8817,measured,Saleh and Wendland 2005
+carbon-dioxide,liquid molar volume,cm3/mol,253.216,42.6623,measured,Saleh and Wendland 2005
+carbon-dioxide,liquid molar volume,cm3/mol,263.315,44.8199,measured,Saleh and Wendland 2005
+carbon-dioxide,liquid molar volume,cm3/mol,273.553,47.584,measured,Saleh and Wendland 2005
+carbon-dioxide,liquid molar volume,cm3/mol,283.512,51.2597,measured,Saleh and Wendland 2005
+carbon-dioxide,liquid molar volume,cm3/mol,293.083,56.8399,measured,Saleh and Wendland 2005
+r134a,vapor pressure,bar,253.126,1.3358,measured,Saleh and Wendland 2005
+r134a,vapor pressure,bar,262.994,2.00467,measured,Saleh and Wendland 2005
+r134a,vapor pressure,bar,273.312,2.955,measured,Saleh and Wendland 2005
+r134a,vapor pressure,bar,283.164,4.15708,measured,Saleh and Wendland 2005
+r134a,vapor pressure,bar,293.216,5.7194,measured,Saleh and Wendland 2005
+r134a,vapor pressure,bar,303.252,7.71666,measured,Saleh and Wendland 2005
+r134a,vapor pressure,bar,313.175,10.1809,measured,Saleh and Wendland 2005
+r134a,vapor pressure,bar,323.193,13.1976,measured,Saleh and Wendland 2005
+r134a,vapor pressure,bar,333.164,16.8295,measured,Saleh and Wendland 2005
+r134a,vapor pressure,bar,343.032,21.1059,measured,Saleh and Wendland 2005
+r134a,vapor pressure,bar,353.162,26.3357,measured,Saleh and Wendland 2005
+r134a,liquid molar volume,cm3/mol,253.126,75.0944,measured,Saleh and Wendland 2005
+r134a,liquid molar volume,cm3/mol,262.994,76.8686,measured,Saleh and Wendland 2005
+r134a,liquid molar volume,cm3/mol,273.312,78.851,measured,Saleh and Wendland 2005
+r134a,liquid molar volume,cm3/mol,283.164,80.9338,measured,Saleh and Wendland 2005
+r134a,liquid molar volume,cm3/mol,293.216,83.2667,measured,Saleh and Wendland 2005
+r134a,liquid molar volume,cm3/mol,303.252,85.9395,measured,Saleh and Wendland 2005
+r32,vapor pressure,bar,278.1,9.56,measured,Coquelet et al. 2003
+r32,vapor pressure,bar,294.83,15.47,measured,Coquelet et al. 2003
+r32,vapor pressure,bar,303.23,19.37,measured,Coquelet et al. 2003
+r32,vapor pressure,bar,313.26,24.91,measured,Coquelet et al. 2003
+r32,vapor pressure,bar,343.26,48.92,measured,Coquelet et al. 2003
+r32,liquid molar volume,cm3/mol,190.32,40.152,reference,reference equation of Tillner-Roth and Yokozeki 1997
+r32,liquid molar volume,cm3/mol,205.01,41.372,reference,reference equation of Tillner-Roth and Yokozeki 1997
+r32,liquid molar volume,cm3/mol,219.69,42.716,reference,reference equation of Tillner-Roth and Yokozeki 1997
+r32,liquid molar volume,cm3/mol,234.38,44.215,reference,reference equation of Tillner-Roth and Yokozeki 1997
+r32,liquid molar volume,cm3/mol,249.07,45.913,reference,reference equation of Tillner-Roth and Yokozeki 1997
+r32,liquid molar volume,cm3/mol,263.76,47.87,reference,reference equation of Tillner-Roth and Yokozeki 1997
+r32,liquid molar volume,cm3/mol,278.45,50.183,reference,reference equation of Tillner-Roth and Yokozeki 1997
+r32,liquid molar volume,cm3/mol,293.14,53.008,reference,reference equation of Tillner-Roth and Yokozeki 1997
+r32,liquid molar volume,cm3/mol,307.83,56.637,reference,reference equation of Tillner-Roth and Yokozeki 1997
+r32,liquid molar volume,cm3/mol,322.52,61.716,reference,reference equation of Tillner-Roth and Yokozeki 1997
+water,vapor pressure,bar,284.72,0.013638,reference,reference equation of Wagner and Pruß 2002
+water,vapor pressure,bar,315.31,0.082798,reference,reference equation of Wagner and Pruß 2002
+water,vapor pressure,bar,345.9,0.35107,reference,reference equation of Wagner and Pruß 2002
+water,vapor pressure,bar,376.49,1.1413,reference,reference equation of Wagner and Pruß 2002
+water,vapor pressure,bar,407.08,3.0362,reference,reference equation of Wagner and Pruß 2002
+water,vapor pressure,bar,437.67,6.9267,reference,reference equation of Wagner and Pruß 2002
+water,vapor pressure,bar,468.26,14.022,reference,reference equation of Wagner and Pruß 2002
+water,vapor pressure,bar,498.85,25.834,reference,reference equation of Wagner and Pruß 2002
+water,vapor pressure,bar,529.44,44.161,reference,reference equation of Wagner and Pruß 2002
+water,vapor pressure,bar,560.03,71.096,reference,reference equation of Wagner and Pruß 2002
+water,vapor pressure,bar,590.62,109.11,reference,reference equation of Wagner and Pruß 2002
+water,liquid molar volume,cm3/mol,284.72,18.024,reference,reference equation of Wagner and Pruß 2002
+water,liquid molar volume,cm3/mol,315.31,18.173,reference,reference equation of Wagner and Pruß 2002
+water,liquid molar volume,cm3/mol,345.9,18.456,reference,reference equation of Wagner and Pruß 2002
+water,liquid molar volume,cm3/mol,376.49,18.846,reference,reference equation of Wagner and Pruß 2002
+water,liquid molar volume,cm3/mol,407.08,19.341,reference,reference equation of Wagner and Pruß 2002
+water,liquid molar volume,cm3/mol,437.67,19.951,reference,reference equation of Wagner and Pruß 2002
+water,liquid molar volume,cm3/mol,468.26,20.7,reference,reference equation of Wagner and Pruß 2002
+water,liquid molar volume,cm3/mol,498.85,21.631,reference,reference equation of Wagner and Pruß 2002
+water,liquid molar volume,cm3/mol,529.44,22.822,reference,reference equation of Wagner and Pruß 2002
+water,liquid molar volume,cm3/mol,560.03,24.418,reference,reference equation of Wagner and Pruß 2002
+water,liquid molar volume,cm3/mol,590.62,26.757,reference,reference equation of Wagner and Pruß 2002
+ethanol,vapor pressure,bar,278.88,0.023749,reference,reference equation of Schroeder et al. 2014
+ethanol,vapor pressure,bar,300.4,0.089711,reference,reference equation of Schroeder et al. 2014
+ethanol,vapor pressure,bar,321.93,0.27724,reference,reference equation of Schroeder et al. 2014
+ethanol,vapor pressure,bar,343.45,0.72905,reference,reference equation of Schroeder et al. 2014
+ethanol,vapor pressure,bar,364.98,1.681,reference,reference equation of Schroeder et al. 2014
+ethanol,vapor pressure,bar,386.5,3.4785,reference,reference equation of Schroeder et al. 2014
+ethanol,vapor pressure,bar,408.02,6.577,reference,reference equation of Schroeder et al. 2014
+ethanol,vapor pressure,bar,429.55,11.525,reference,reference equation of Schroeder et al. 2014
+ethanol,vapor pressure,bar,451.07,18.937,reference,reference equation of Schroeder et al. 2014
+ethanol,vapor pressure,bar,472.6,29.487,reference,reference equation of Schroeder et al. 2014
+ethanol,liquid molar volume,cm3/mol,278.88,57.479,reference,reference equation of Schroeder et al. 2014
+ethanol,liquid molar volume,cm3/mol,300.4,58.828,reference,reference equation of Schroeder et al. 2014
+ethanol,liquid molar volume,cm3/mol,321.93,60.282,reference,reference equation of Schroeder et al. 2014
+ethanol,liquid molar volume,cm3/mol,343.45,61.895,reference,reference equation of Schroeder et al. 2014
+ethanol,liquid molar volume,cm3/mol,364.98,63.738,reference,reference equation of Schroeder et al. 2014
+ethanol,liquid molar volume,cm3/mol,386.5,65.922,reference,reference equation of Schroeder et al. 2014
+ethanol,liquid molar volume,cm3/mol,408.02,68.615,reference,reference equation of Schroeder et al. 2014
+ethanol,liquid molar volume,cm3/mol,429.55,72.057,reference,reference equation of Schroeder et al. 2014
+ethanol,liquid molar volume,cm3/mol,451.07,76.578,reference,reference equation of Schroeder et al. 2014
+ethanol,liquid molar volume,cm3/mol,472.6,82.812,reference,reference equation of Schroeder et al. 2014
+particles,liquid molar volume,cm3/mol,83.86,28.177,simulated,NIST Standard Reference Simulation Website
+particles,liquid molar volume,cm3/mol,89.85,28.9253,simulated,NIST Standard Reference Simulation Website
+particles,liquid molar volume,cm3/mol,95.84,29.7224,simulated,NIST Standard Reference Simulation Website
+particles,liquid molar volume,cm3/mol,101.83,30.6029,simulated,NIST Standard Reference Simulation Website
+particles,liquid molar volume,cm3/mol,107.82,31.5805,simulated,NIST Standard Reference Simulation Website
+particles,liquid molar volume,cm3/mol,113.81,32.669,simulated,NIST Standard Reference Simulation Website
+particles,liquid molar volume,cm3/mol,119.8,33.9135,simulated,NIST Standard Reference Simulation Website
+particles,liquid molar volume,cm3/mol,125.79,35.37,simulated,NIST Standard Reference Simulation Website
+particles,liquid molar volume,cm3/mol,131.78,37.1006,simulated,NIST Standard Reference Simulation Website
+particles,liquid molar volume,cm3/mol,137.77,39.2826,simulated,NIST Standard Reference Simulation Website
+particles,liquid molar volume,cm3/mol,143.76,42.2155,simulated,NIST Standard Reference Simulation Website

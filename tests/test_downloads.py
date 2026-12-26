@@ -7,8 +7,8 @@ from unittest.mock import patch
 from test_history import ROOT
 
 
-def load(name):
-    spec = importlib.util.spec_from_file_location(name, ROOT / "downloads" / "working-with-ai" / f"{name}.py")
+def load(name, folder="working-with-ai"):
+    spec = importlib.util.spec_from_file_location(name, ROOT / "downloads" / folder / f"{name}.py")
     module = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(module)
     return module
@@ -220,6 +220,14 @@ class WorkbookPrograms(unittest.TestCase):
             ([(273, 9400), (293, -10000)], -600, "impossible: it would destroy"),
         ):
             self.assertTrue(verdict(flows, work).startswith(start), verdict(flows, work))
+
+    def test_equation_of_state_program(self):
+        program = load("try_your_equation", "equations-of-state")
+        self.assertAlmostEqual(program.mean_error("propane", program.PROPANE)[0], 0.32, delta=0.005)
+        table = ROOT / "downloads" / "equations-of-state" / "saturation.csv"
+        self.assertEqual(program.read_table(table), program.PROPANE)
+        volumes = program.read_table(table, "carbon-dioxide", "liquid molar volume")
+        self.assertAlmostEqual(program.mean_error("carbon-dioxide", volumes, 1)[0], 3.6, delta=0.05)
 
 
 if __name__ == "__main__":

@@ -100,6 +100,10 @@ Titles, descriptions, and objectives must not give away the result. `### Solutio
 
 The instruments are defined in `assets/js/statistical/bench-models.js`. An instrument has settings, a true value, the size of its noise, ways to draw the data, and explanations with knobs. State in `source` where its numbers come from, and say so plainly if they are invented. Add the intended explanation and its rivals to `tests/bench-models.mjs`, which checks that noisy readings can tell them apart.
 
+## Equations of state and real data
+
+The workbooks of the pathway `equations-of-state-and-real-data` follow guess, one case by hand, compare, decide, close. The points live in `assets/js/statistical/equation-data.js`, and each set has a `kind`: `measured`, `reference`, or `simulated`. Never call a reference value a measurement. Compare a new measured set with a reference equation before you add it, and name its source. Add an equation to `equations` in `equation-models.js`, and rebuild the CSV files in `downloads/equations-of-state/` when a point changes. Quoted numbers are recalculated in `tests/equation-models.mjs`.
+
 ## The self-check before the class
 
 The questions live in `content/self-check.json`, grouped by skill. Each skill names the `guide` section that repairs it and has two rounds: `first` with two questions and `again` with one. A question has either a number (`label`, `target`, `abs_tol`, `rel_tol`) or `choices` with the index of the `answer`. Wrong choices should be mistakes that people make, and the `reasoning` should show where they come from. Add an independent calculation of every number to `tests/self-check.mjs`. Test only what the book assumes, and nothing that it teaches.

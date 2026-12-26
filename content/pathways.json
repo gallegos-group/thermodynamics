@@ -1861,6 +1861,195 @@
       }
     ]
   },
+  "equations-of-state-and-real-data": {
+    "guided": true,
+    "title": "Equations of state meet real data",
+    "objective": "Compare many equations of state with measured data, calculate phase equilibrium with them, and use them to design a cylinder, a flash drum, and a refrigerant.",
+    "prerequisites": "The van der Waals and Peng–Robinson equations. Raoult’s law from the fourth stop on.",
+    "steps": [
+      {
+        "id": "league",
+        "resource": "eight-equations-one-substance",
+        "leg": {
+          "title": "Which equation, and why?",
+          "text": "Two stops with pure substances. First you see which equations do well. Then you take one apart and learn why."
+        },
+        "prompt": "Place your bets, then rank eight equations against data for propane, water, and six other fluids.",
+        "links": [
+          [
+            "The theory behind it",
+            [
+              "equations-of-state-for-real-fluids"
+            ]
+          ],
+          [
+            "If you want more",
+            [
+              "vapor-pressure-from-an-equation-of-state",
+              "the-last-gas"
+            ]
+          ]
+        ]
+      },
+      {
+        "id": "repair",
+        "resource": "repair-an-equation",
+        "prompt": "Exchange one part of the van der Waals equation at a time. One repair makes things worse.",
+        "links": [
+          [
+            "The theory behind it",
+            [
+              "hard-spheres-the-skeleton-of-liquids",
+              "from-crowding-and-attraction-to-an-equation-of-state"
+            ]
+          ],
+          [
+            "Derive it yourself",
+            [
+              "two-roads-to-one-pressure"
+            ]
+          ],
+          [
+            "If you want more",
+            [
+              "attraction-as-a-perturbation"
+            ]
+          ]
+        ]
+      },
+      {
+        "id": "cylinder",
+        "resource": "a-cylinder-in-the-sun",
+        "leg": {
+          "title": "Design with a pure substance",
+          "text": "An error in a density has a direction. Here one direction costs money and the other a cylinder."
+        },
+        "prompt": "Design problem. Decide how full a propane cylinder may be.",
+        "links": [
+          [
+            "The theory behind it",
+            [
+              "why-a-fluid-splits-in-two"
+            ]
+          ],
+          [
+            "If you want more",
+            [
+              "cooking-at-altitude"
+            ]
+          ]
+        ]
+      },
+      {
+        "id": "strangers",
+        "resource": "one-number-for-two-strangers",
+        "leg": {
+          "title": "Mixtures",
+          "text": "Unlike molecules meet, and the pure substances cannot tell you how they get along. Measure, fit, and design."
+        },
+        "prompt": "Predict a mixture from its pure parts, fail, and repair the equation with one number.",
+        "links": [
+          [
+            "The theory behind it",
+            [
+              "boiling-a-mixture",
+              "mixtures-and-the-phase-rule"
+            ]
+          ],
+          [
+            "If you want more",
+            [
+              "bench-two-liquids"
+            ]
+          ]
+        ]
+      },
+      {
+        "id": "drum",
+        "resource": "a-drum-that-splits-a-stream",
+        "prompt": "Design problem. Choose the temperature and pressure of a flash drum.",
+        "links": [
+          [
+            "The theory behind it",
+            [
+              "boiling-a-mixture"
+            ]
+          ],
+          [
+            "If you want more",
+            [
+              "one-boil-is-not-enough",
+              "lost-work-and-separation"
+            ]
+          ]
+        ]
+      },
+      {
+        "id": "refrigerant",
+        "resource": "a-refrigerant-that-cannot-drift",
+        "prompt": "Design problem. Find a blend that keeps its composition when it leaks.",
+        "links": [
+          [
+            "The theory behind it",
+            [
+              "azeotrope"
+            ]
+          ],
+          [
+            "If you want more",
+            [
+              "power-and-cold",
+              "a-diagram-that-looks-right"
+            ]
+          ]
+        ]
+      },
+      {
+        "id": "bonds",
+        "resource": "when-molecules-hold-on",
+        "leg": {
+          "title": "Where simple equations end",
+          "text": "Some molecules hold on to each other. After that, the trial is yours."
+        },
+        "prompt": "Bring water and ethanol to an equation that knows bonds and to one that does not.",
+        "links": [
+          [
+            "The theory behind it",
+            [
+              "sticky-spots-and-association",
+              "assembling-saft"
+            ]
+          ],
+          [
+            "If you want more",
+            [
+              "local-composition-and-activity-models"
+            ]
+          ]
+        ]
+      },
+      {
+        "id": "trial",
+        "resource": "an-equation-on-trial",
+        "prompt": "Test an equation, a substance, or a design of your own, with data kept back for the end.",
+        "links": [
+          [
+            "The theory behind it",
+            [
+              "choosing-a-model"
+            ]
+          ],
+          [
+            "If you want more",
+            [
+              "defend-your-model",
+              "a-question-of-your-own"
+            ]
+          ]
+        ]
+      }
+    ]
+  },
   "mixtures-and-solutions": {
     "title": "Mixtures and solutions",
     "objective": "Predict what mixes, what leaves a mixture first, and which model to trust.",
