@@ -179,5 +179,3 @@ The chains push single beads from the wall. One chain that lies down replaces ma
 No. It shows that the mathematics treats this model well. Whether hexane is a string of tangent beads and rock a smooth plane is a separate question. Only measurements can answer it.
 
 </details>
-
-[Previous: Condensation in a pore](condensation-in-a-pore.html)

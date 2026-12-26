@@ -172,7 +172,3 @@ Energy is conserved, but entropy is created. Before mixing, the temperature diff
 Each row can handle only a limited change of speed. In a compressor the gas flows toward higher pressure and tends to break away from the blades, so each row must do less.
 
 </details>
-
-[Previous: Sites that fill](sites-that-fill.html)
-
-[Next: Power and cold from a fluid that boils](power-and-cold.html)

@@ -128,7 +128,3 @@ The product of charges is four instead of one, and the ionic strength is four ti
 Hexane has $\epsilon_r\approx2$, so $\ell_B\approx28\,\mathrm{nm}$. Ions in contact would be bound by almost a hundred $k_BT$. Mixing entropy cannot pay that price.
 
 </details>
-
-[Previous: Dilute solutions](dilute-solutions.html)
-
-[Next: Choosing a model](choosing-a-model.html)

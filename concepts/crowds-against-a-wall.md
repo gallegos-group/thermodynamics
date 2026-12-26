@@ -138,7 +138,3 @@ It becomes lower and wider, since its position is less certain. The later layers
 On a line a defect cannot be avoided by going around it. Any long-range order is destroyed by a few gaps, which cost little and gain entropy. In three dimensions each sphere has many neighbors that hold it in place.
 
 </details>
-
-[Previous: How influence spreads](how-influence-spreads.html)
-
-[Next: Condensation in a pore](condensation-in-a-pore.html)

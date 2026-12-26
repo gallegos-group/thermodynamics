@@ -121,7 +121,3 @@ The tolerant one. Its bonding volume $\kappa$ is larger, so the bonded state cos
 A small change in temperature then converts many spots from one state to the other. When all are bonded or all are free, there is nothing left to convert.
 
 </details>
-
-[Previous: Molecules that are chains](molecules-that-are-chains.html)
-
-[Next: Assembling a molecular equation of state](assembling-saft.html)

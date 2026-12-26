@@ -201,7 +201,3 @@ It always cools. No work is done, so its energy is constant. Molecules move apar
 Compare fugacities, because they carry the chemical potential. They are $45$ and $47.5\,\mathrm{bar}$, so molecules would tend to move from the low-pressure tank to the high-pressure one. That cannot happen for a single stable fluid, because $d\mu=v\,dP$ and $v>0$ make fugacity rise with pressure. At least one of the reported coefficients must be wrong.
 
 </details>
-
-[Previous: Equations of state for real fluids](equations-of-state-for-real-fluids.html)
-
-[Next: Part IV: Why a fluid splits in two](why-a-fluid-splits-in-two.html)

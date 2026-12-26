@@ -117,7 +117,3 @@ $$
 The Hessian is a covariance matrix, hence positive semidefinite: the quadratic form for any vector $v$ equals the variance of $\sum_r v_r A_r$. Redundant constraints can produce nonunique multipliers even if the maximizing probability distribution is unique. This result anticipates particle exchange and coupled response properties. The mathematical constraints need physical justification before being interpreted as thermodynamic control variables.
 
 The exact gap extends to several matched mean constraints because the average of each multiplier term cancels in the comparison. For minimization relative to a positive reference $r$ on the allowed support, the analogous gap is $D(p\Vert r)-D(q\Vert r)=D(p\Vert q)$, with $q$ the interior constrained minimizer. If the covariance matrix $C$ of the constrained observables is nonsingular, the response $\partial a_r/\partial\lambda_s=-C_{rs}$ can be inverted. The Hessian of $S_{\max}$ in mean coordinates is then $-k_BC^{-1}$. Affine dependencies or redundant observables can make $C$ singular, so this inverse requires independent mean coordinates.
-
-[Previous: Gibbs entropy and the Helmholtz identity](gibbs-entropy-and-helmholtz-identity.html)
-
-[Continue: Statistical information and correlated fluctuations](information-and-correlated-fluctuations.html)

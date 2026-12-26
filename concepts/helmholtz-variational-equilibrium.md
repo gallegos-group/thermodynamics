@@ -81,5 +81,3 @@ D(Kp\Vert q)=D(Kp\Vert Kq)\le D(p\Vert q).
 $$
 
 For each output state $i$, the log-sum inequality applied to $K_{ij}p_j$ and $K_{ij}q_j$ bounds its contribution by the sum over inputs $j$. Summing over outputs uses the unit column sums. This is the same relative-entropy contraction discussed for the [uniform shell](entropy-of-coarse-graining.html#deterministic-motion-stochastic-motion-and-coarse-graining), now with a canonical stationary reference. The dimensionless functional is nonincreasing at any finite $\beta$. At fixed positive $T$ the trial free energy is nonincreasing, while at fixed negative $T$ it is nondecreasing. Stationarity alone gives neither strict decrease of the divergence nor convergence to $q$. These are statements about ensemble distributions after updates. A physical kinetic model is needed to connect update counts to elapsed time or to study individual trajectories.
-
-[Previous: Statistical information and correlated fluctuations](information-and-correlated-fluctuations.html)

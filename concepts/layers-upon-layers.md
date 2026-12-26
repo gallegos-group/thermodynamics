@@ -130,7 +130,3 @@ At room temperature the thermal energy exceeds the pull of most walls, and nitro
 Use an independent measurement. Emmett tested the method on [carbon blacks and glass spheres](https://www.nationalacademies.org/read/4894/chapter/7), whose size can be seen under a microscope. You could also repeat the measurement with another gas, since a true area cannot depend on the probe.
 
 </details>
-
-[Start of this trail: Sites that fill](sites-that-fill.html)
-
-[Next: A gas in a field](fluids-in-an-external-field.html)

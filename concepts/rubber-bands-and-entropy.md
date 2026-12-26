@@ -24,18 +24,18 @@ A real weight on a rubber band rises when you heat it. The spring story explaine
 Take $N$ links of length $l$, each pointing left or right. Under a pull $f$, a link that points along the pull has the lower energy $-fl$, and the other has $+fl$. This is the two-state unit again:
 
 $$
-\frac{\text{length}}{Nl}=\tanh\frac{fl}{kT}.
+\frac{\text{length}}{Nl}=\tanh\frac{fl}{k_BT}.
 $$
 
 For a weak pull this becomes
 
 $$
-f=\frac{kT}{Nl^2}\times\text{length}.
+f=\frac{k_BT}{Nl^2}\times\text{length}.
 $$
 
 It looks like the law of a spring. But the stiffness is proportional to $T$, and it contains no bond energy. Everything in it comes from counting. A longer chain is softer, because it has more shapes to spare.
 
-Compare this with a gas. Its pressure $NkT/V$ does not come from any repulsion between the molecules. It comes from the number of ways to be spread out. **A gas resists being squeezed, and a rubber band resists being stretched, for the same reason.**
+Compare this with a gas. Its pressure $Nk_BT/V$ does not come from any repulsion between the molecules. It comes from the number of ways to be spread out. **A gas resists being squeezed, and a rubber band resists being stretched, for the same reason.**
 
 ## Why it warms
 
@@ -61,14 +61,14 @@ This is a test in the sense of [Thinking like a researcher](thinking-like-a-rese
 
 ## Worked example: how many chains hold a rubber band?
 
-**Reason.** Sulfur ties the chains of rubber into a net. [Charles Goodyear](https://en.wikipedia.org/wiki/Rubber_elasticity) found this in 1838. Each piece of chain between two ties is one spring. In the simplest theory the shear stiffness is $G=nkT$, where $n$ is the number of pieces per volume.
+**Reason.** Sulfur ties the chains of rubber into a net. [Charles Goodyear](https://en.wikipedia.org/wiki/Rubber_elasticity) found this in 1838. Each piece of chain between two ties is one spring. In the simplest theory the shear stiffness is $G=nk_BT$, where $n$ is the number of pieces per volume.
 
 **Estimate.** Soft rubber has $G\approx0.4\,\mathrm{MPa}$. This is like the pressure of a gas at $4$ atmospheres. So the number of springs per volume must be like the number of molecules in such a gas.
 
 **Calculate.**
 
 $$
-n=\frac{G}{kT}=\frac{4\times10^5}{1.38\times10^{-23}\times300}=1.0\times10^{26}\,\mathrm{m^{-3}} .
+n=\frac{G}{k_BT}=\frac{4\times10^5}{1.38\times10^{-23}\times300}=1.0\times10^{26}\,\mathrm{m^{-3}} .
 $$
 
 Each piece of chain has about $10\,\mathrm{nm^3}$ to itself. At a density of $0.93\,\mathrm{g/cm^3}$ this is $5.8\,\mathrm{kg}$ of rubber per mole of pieces, or about $85$ units of isoprene.
@@ -116,7 +116,3 @@ Stretch it well, hold its length, and warm it. If the force grows in proportion 
 Both sentences describe the same event. It does work at the cost of its thermal energy. The entropy of its shapes rises, and the entropy of its motion falls by as much if the process is reversible.
 
 </details>
-
-[Previous: The crystal that would not warm](the-crystal-that-would-not-warm.html)
-
-[Next: A demon and the price of forgetting](the-demon-and-the-price-of-forgetting.html)

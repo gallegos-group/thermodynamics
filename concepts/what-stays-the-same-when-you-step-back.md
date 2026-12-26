@@ -213,5 +213,3 @@ $K=0$ stays zero, and $K=\infty$ stays infinite. The second corresponds to zero 
 It says which *few* numbers do not need the molecules. Everything an engineer usually asks for, such as a boiling pressure or a liquid density, is among the details that stepping back erases.
 
 </details>
-
-[Previous: Where averages fail](near-the-critical-point.html)

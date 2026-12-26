@@ -131,5 +131,3 @@ Corresponding states says that whole curves agree after scaling with $T_c$ and $
 With more neighbors, the average describes each neighborhood better. In four or more dimensions the average-neighbor exponents even become exact.
 
 </details>
-
-[Previous: The edge of a liquid and the birth of a droplet](interfaces-and-nucleation.html)

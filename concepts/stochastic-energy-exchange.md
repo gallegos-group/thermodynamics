@@ -54,7 +54,3 @@ At equilibrium there is still microscopic motion under this stochastic model. Th
 {{experiment:monte-carlo-exchange}}
 
 What general physical meaning should we assign to the additive logarithmic measure and its energy derivative? The next theoretical development will address this question.
-
-[Continue: Logarithmic multiplicity and entropy](logarithmic-multiplicity-and-entropy.html)
-
-[Previous: Energy constraints and statistical equilibrium](energy-and-statistical-equilibrium.html)

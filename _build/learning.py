@@ -192,14 +192,16 @@ def register_learning(collection, resources, associations):
             associations.setdefault(concept, []).append(item.id)
 
 
-def catalog(collection, pages, section):
+def catalog(collection, pages, section, part_of):
+    """List the activities of a section under the part of the book that they belong to."""
     groups = {}
-    for item in sorted(collection, key=lambda resource: (resource.meta["topic"], resource.meta["title"])):
+    for item in sorted(collection, key=lambda resource: (*part_of(resource), resource.meta["title"])):
         if item.section == section:
-            groups.setdefault(item.meta["topic"], []).append(
+            _, title = part_of(item)
+            groups.setdefault(title, []).append(
                 page_link(pages[item.url]) + f'<p>{escape(item.classification)}</p>'
                 f'<p>{escape(item.meta["description"])}</p>')
-    return "".join(f"<h3>{escape(topic)}</h3>{link_list(entries)}" for topic, entries in groups.items())
+    return "".join(f"<h3>{escape(title)}</h3>{link_list(entries)}" for title, entries in groups.items())
 
 
 def check_form(check):

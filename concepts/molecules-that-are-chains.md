@@ -108,7 +108,3 @@ A whole chain would have to give up the attraction of thousands of beads to gain
 When two beads touch, their forbidden regions overlap. The other beads gain room, so the surroundings favor contact.
 
 </details>
-
-[Previous: Attraction as a perturbation](attraction-as-a-perturbation.html)
-
-[Next: Sticky spots and association](sticky-spots-and-association.html)

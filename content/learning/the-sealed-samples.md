@@ -49,7 +49,7 @@ The switch and its cousin have a peak and fall again. The ladder levels off. So 
 
 ## [limit] A landmark
 
-To which value of $C/k$ does the ladder rise when it is hot?
+To which value of $C/k_B$ does the ladder rise when it is hot?
 
 ### Solution
 

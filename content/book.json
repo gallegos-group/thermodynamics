@@ -1,0 +1,565 @@
+{
+  "parts": [
+    {
+      "id": "start",
+      "title": "Start by playing",
+      "text": "These three need no preparation. The first shows how to question an explanation, the second lets you find Boltzmann’s law with your hands, and the third shows how to work with an AI and still do the understanding yourself.",
+      "pathway": "playing-and-research",
+      "sections": [
+        {
+          "articles": [
+            "thinking-like-a-researcher",
+            "playing-with-probability",
+            "learning-with-an-ai"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "part-1",
+      "title": "Part I — Counting, entropy, and temperature",
+      "text": "Coins and two-state units are enough to discover entropy, temperature, free energy, and the four laws.",
+      "pathway": "statistical-foundations",
+      "sections": [
+        {
+          "title": "From microscopic uncertainty to statistical equilibrium",
+          "articles": [
+            "counting-and-fluctuations",
+            "energy-and-statistical-equilibrium",
+            "stochastic-energy-exchange"
+          ]
+        },
+        {
+          "title": "From entropy and temperature to the Helmholtz identity",
+          "articles": [
+            "logarithmic-multiplicity-and-entropy",
+            "entropy-and-statistical-irreversibility",
+            "thermal-equilibrium-and-temperature",
+            "finite-reservoir-and-canonical-ensemble",
+            "partition-function-and-thermal-response",
+            "gibbs-entropy-and-helmholtz-identity"
+          ]
+        },
+        {
+          "title": "Maximum entropy and free-energy equilibrium",
+          "articles": [
+            "maximum-entropy-and-conjugate-variables",
+            "information-and-correlated-fluctuations",
+            "helmholtz-variational-equilibrium"
+          ]
+        },
+        {
+          "title": "Energy transfer, thermodynamic laws, and cycles",
+          "articles": [
+            "microscopic-energy-transfer",
+            "reversibility-and-entropy-balances",
+            "equilibrium-relations-and-process-paths",
+            "engines-refrigeration-and-property-diagrams",
+            "third-law-and-absolute-entropy",
+            "thermodynamic-laws-and-kinetic-limits"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "part-2",
+      "title": "Part II — From molecules to ideal-gas properties",
+      "text": "A cold atom in a small box is a two-state unit. Warm it, add more atoms, and let them rotate and vibrate, and the method of Part I gives the properties of real gases at low pressure. Then open a door and let the atoms choose where to go.",
+      "pathway": "molecules-and-gases",
+      "sections": [
+        {
+          "articles": [
+            "mathematics-for-many-particles",
+            "particle-in-a-box",
+            "gas-of-particles",
+            "molecular-rotation-and-vibration",
+            "matter-crossing-a-boundary"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "part-3",
+      "title": "Part III — From the ideal gas to real fluids",
+      "text": "Molecules take up space and attract each other. Follow these two ideas from one pair of molecules to the equations of state used in engineering.",
+      "pathway": "ideal-to-real-gases",
+      "sections": [
+        {
+          "articles": [
+            "when-molecules-feel-each-other",
+            "pairs-and-the-virial-expansion",
+            "from-crowding-and-attraction-to-an-equation-of-state",
+            "equations-of-state-for-real-fluids",
+            "energy-entropy-and-fugacity-of-real-fluids"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "part-4",
+      "title": "Part IV — Phase equilibrium from the liquid state",
+      "text": "A cold fluid splits in two. Follow that event into the structure of liquids and use it to build models of phase equilibrium.",
+      "pathway": "liquids-and-phases",
+      "sections": [
+        {
+          "articles": [
+            "why-a-fluid-splits-in-two",
+            "what-a-liquid-looks-like",
+            "hard-spheres-the-skeleton-of-liquids",
+            "attraction-as-a-perturbation",
+            "molecules-that-are-chains",
+            "sticky-spots-and-association",
+            "assembling-saft"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "part-5",
+      "title": "Part V — Mixtures and solutions",
+      "text": "Put different molecules together. Find what each one contributes, whom it prefers, and when it leaves.",
+      "pathway": "mixtures-and-solutions",
+      "sections": [
+        {
+          "articles": [
+            "choosing-what-to-hold-fixed",
+            "mixtures-and-the-phase-rule",
+            "liquids-on-a-lattice",
+            "local-composition-and-activity-models",
+            "boiling-a-mixture",
+            "dilute-solutions",
+            "ions-in-solution",
+            "choosing-a-model"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "part-6",
+      "title": "Part VI — Reactions and binding",
+      "text": "Let atoms change partners and molecules occupy sites. Both are choices between energy and room.",
+      "pathway": "reactions-and-binding",
+      "sections": [
+        {
+          "articles": [
+            "when-molecules-react",
+            "heat-and-yield-of-reactions",
+            "sites-that-fill"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "part-7",
+      "title": "Part VII — Flow, power, and separation",
+      "text": "Let matter stream through machines. Two balances describe them all, and one number measures the waste.",
+      "pathway": "flow-power-and-separation",
+      "sections": [
+        {
+          "articles": [
+            "energy-carried-by-flow",
+            "power-and-cold",
+            "lost-work-and-separation"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "part-8",
+      "title": "Part VIII — Beyond uniform averages",
+      "text": "Follow molecules on their way to equilibrium, look at the places where phases meet, and see where averages fail.",
+      "pathway": "beyond-averages",
+      "sections": [
+        {
+          "articles": [
+            "diffusion-and-chemical-potential",
+            "interfaces-and-nucleation",
+            "near-the-critical-point",
+            "what-stays-the-same-when-you-step-back"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "part-9",
+      "title": "Part IX — Surfaces, confinement, and charge",
+      "text": "The same ideas reach the questions of current research. Each article says what to bring.",
+      "sections": [
+        {
+          "title": "From a parking lot to a fluid in a pore",
+          "articles": [
+            "layers-upon-layers",
+            "fluids-in-an-external-field",
+            "how-influence-spreads",
+            "crowds-against-a-wall",
+            "condensation-in-a-pore",
+            "chains-in-a-narrow-place"
+          ]
+        },
+        {
+          "title": "Charge, chains, and confinement",
+          "articles": [
+            "charged-walls",
+            "chains-that-attract-by-charge",
+            "coacervates-in-a-pore"
+          ]
+        }
+      ],
+      "pathways": [
+        "from-a-parking-lot-to-a-pore",
+        "charge-chains-and-confinement"
+      ]
+    },
+    {
+      "id": "trails",
+      "title": "Side trails",
+      "text": "Each trail begins with a puzzle and can be read alone.",
+      "pathway": "side-trails",
+      "sections": [
+        {
+          "articles": [
+            "the-crystal-that-would-not-warm",
+            "rubber-bands-and-entropy",
+            "the-demon-and-the-price-of-forgetting",
+            "light-as-a-gas"
+          ]
+        }
+      ],
+      "apart": true
+    },
+    {
+      "id": "depth",
+      "title": "In depth",
+      "text": "Longer looks at single steps of the main road.",
+      "sections": [
+        {
+          "articles": [
+            "statistical-equilibrium-foundations",
+            "entropy-of-coarse-graining",
+            "size-and-ensemble-limits",
+            "molecular-pressure",
+            "ideal-gas"
+          ]
+        }
+      ],
+      "apart": true
+    }
+  ],
+  "branches": {
+    "microscopic-energy-transfer": [
+      {
+        "kind": "story",
+        "to": "what-is-heat",
+        "text": "For a century, heat was a substance. Would you have believed it, with the evidence of the time?"
+      },
+      {
+        "kind": "depth",
+        "to": "ideal-gas",
+        "text": "Use the ideal-gas law to calculate the work of compression."
+      }
+    ],
+    "molecular-pressure": [
+      {
+        "kind": "story",
+        "to": "are-atoms-real",
+        "text": "Atoms explained the pressure of a gas long before most scientists accepted them."
+      }
+    ],
+    "counting-and-fluctuations": [
+      {
+        "kind": "story",
+        "to": "are-atoms-real",
+        "text": "Fluctuations ended the argument over whether atoms exist."
+      }
+    ],
+    "entropy-and-statistical-irreversibility": [
+      {
+        "kind": "story",
+        "to": "running-backward",
+        "text": "Loschmidt asked Boltzmann why the film never runs backward. What would you have answered?"
+      },
+      {
+        "kind": "depth",
+        "to": "entropy-of-coarse-graining",
+        "text": "What happens to entropy when you look less closely?"
+      }
+    ],
+    "from-crowding-and-attraction-to-an-equation-of-state": [
+      {
+        "kind": "story",
+        "to": "the-last-gas",
+        "text": "Van der Waals told the cold laboratories where to look for liquid helium."
+      }
+    ],
+    "power-and-cold": [
+      {
+        "kind": "story",
+        "to": "the-last-gas",
+        "text": "Follow the race to liquefy the last gas."
+      }
+    ],
+    "the-demon-and-the-price-of-forgetting": [
+      {
+        "kind": "story",
+        "to": "the-demon",
+        "text": "Judge each answer to Maxwell’s demon with the evidence that its author had."
+      }
+    ],
+    "reversibility-and-entropy-balances": [
+      {
+        "kind": "trail",
+        "to": "the-demon-and-the-price-of-forgetting",
+        "text": "Can a being that sees molecules make entropy fall?"
+      },
+      {
+        "kind": "ai",
+        "to": "three-fluent-answers",
+        "text": "Three confident answers explain one expanding gas. Which would survive a test?"
+      }
+    ],
+    "energy-and-statistical-equilibrium": [
+      {
+        "kind": "depth",
+        "to": "statistical-equilibrium-foundations",
+        "text": "Why may we call all microstates equally likely?"
+      }
+    ],
+    "finite-reservoir-and-canonical-ensemble": [
+      {
+        "kind": "depth",
+        "to": "size-and-ensemble-limits",
+        "text": "When does it matter whether energy or temperature is held?"
+      }
+    ],
+    "gas-of-particles": [
+      {
+        "kind": "depth",
+        "to": "molecular-pressure",
+        "text": "Find the same pressure from collisions with a wall."
+      }
+    ],
+    "partition-function-and-thermal-response": [
+      {
+        "kind": "trail",
+        "to": "the-crystal-that-would-not-warm",
+        "text": "The same peak and the same steps explain why diamond disobeyed a law of heat."
+      }
+    ],
+    "molecular-rotation-and-vibration": [
+      {
+        "kind": "trail",
+        "to": "the-crystal-that-would-not-warm",
+        "text": "What do vibrations do in a solid, where the atoms hold on to each other?"
+      }
+    ],
+    "molecules-that-are-chains": [
+      {
+        "kind": "trail",
+        "to": "rubber-bands-and-entropy",
+        "text": "The freedom of a chain is also what makes a rubber band pull."
+      },
+      {
+        "kind": "further",
+        "to": "chains-that-attract-by-charge",
+        "text": "Give the chains charges, and they gather into a liquid of their own."
+      }
+    ],
+    "choosing-what-to-hold-fixed": [
+      {
+        "kind": "trail",
+        "to": "rubber-bands-and-entropy",
+        "text": "A Maxwell relation and a hair dryer reveal what a spring is made of."
+      }
+    ],
+    "gibbs-entropy-and-helmholtz-identity": [
+      {
+        "kind": "trail",
+        "to": "the-demon-and-the-price-of-forgetting",
+        "text": "The same formula measures messages. What does a bit cost?"
+      }
+    ],
+    "matter-crossing-a-boundary": [
+      {
+        "kind": "trail",
+        "to": "light-as-a-gas",
+        "text": "A gas of light changes its own number of particles."
+      }
+    ],
+    "third-law-and-absolute-entropy": [
+      {
+        "kind": "trail",
+        "to": "the-crystal-that-would-not-warm",
+        "text": "Why the heat capacity of every crystal vanishes in the cold."
+      }
+    ],
+    "sites-that-fill": [
+      {
+        "kind": "further",
+        "to": "layers-upon-layers",
+        "text": "What if molecules can land on top of each other?"
+      }
+    ],
+    "interfaces-and-nucleation": [
+      {
+        "kind": "further",
+        "to": "fluids-in-an-external-field",
+        "text": "Turn the energy of a whole density profile into a general method."
+      },
+      {
+        "kind": "further",
+        "to": "condensation-in-a-pore",
+        "text": "What does a vapor do in a pore that is a few molecules wide?"
+      }
+    ],
+    "what-a-liquid-looks-like": [
+      {
+        "kind": "further",
+        "to": "how-influence-spreads",
+        "text": "Calculate the view from a molecule instead of measuring it."
+      }
+    ],
+    "hard-spheres-the-skeleton-of-liquids": [
+      {
+        "kind": "further",
+        "to": "crowds-against-a-wall",
+        "text": "Press the hard spheres against a wall, and layers appear without any attraction."
+      },
+      {
+        "kind": "ai",
+        "to": "a-simulation-that-remembers",
+        "text": "Let an AI simulate the crowd, and find out what the result has not forgotten."
+      }
+    ],
+    "assembling-saft": [
+      {
+        "kind": "further",
+        "to": "fluids-in-an-external-field",
+        "text": "A free energy for a uniform fluid is the first step to one for any arrangement."
+      },
+      {
+        "kind": "further",
+        "to": "chains-in-a-narrow-place",
+        "text": "Bring the chains of SAFT to a wall and into a pore. Do they like it there?"
+      }
+    ],
+    "ions-in-solution": [
+      {
+        "kind": "further",
+        "to": "charged-walls",
+        "text": "Replace the central ion by an electrode and watch the simple theory break."
+      }
+    ],
+    "liquids-on-a-lattice": [
+      {
+        "kind": "further",
+        "to": "chains-that-attract-by-charge",
+        "text": "What if long chains carry opposite charges?"
+      }
+    ],
+    "diffusion-and-chemical-potential": [
+      {
+        "kind": "further",
+        "to": "coacervates-in-a-pore",
+        "text": "A chain near a wall obeys the equation of a random walker."
+      }
+    ],
+    "near-the-critical-point": [
+      {
+        "kind": "further",
+        "to": "how-influence-spreads",
+        "text": "Correlations grew without limit. Learn to calculate how they spread."
+      }
+    ],
+    "stochastic-energy-exchange": [
+      {
+        "kind": "ai",
+        "to": "two-programs-one-histogram",
+        "text": "Two programs claim to follow the swaps. Find out which one to believe."
+      }
+    ],
+    "pairs-and-the-virial-expansion": [
+      {
+        "kind": "ai",
+        "to": "a-program-you-can-trust",
+        "text": "Let an AI write the integral for B, and decide whether you can trust it."
+      }
+    ],
+    "boiling-a-mixture": [
+      {
+        "kind": "ai",
+        "to": "a-diagram-that-looks-right",
+        "text": "A program draws a perfect azeotrope. Find out why it cannot be true."
+      }
+    ],
+    "when-molecules-react": [
+      {
+        "kind": "ai",
+        "to": "the-pressure-that-went-missing",
+        "text": "Every atom is accounted for, and the yield is still wrong."
+      }
+    ],
+    "crowds-against-a-wall": [
+      {
+        "kind": "ai",
+        "to": "room-for-one-rod",
+        "text": "A theory passes an exact test and fails in a corridor for one rod."
+      }
+    ]
+  },
+  "names": {
+    "Sadi Carnot": "sadi-carnot",
+    "Carnot": "sadi-carnot",
+    "Clapeyron": "emile-clapeyron",
+    "Joule": "james-prescott-joule",
+    "Rankine": "william-john-macquorn-rankine",
+    "Clausius": "rudolf-clausius",
+    "Helmholtz": "hermann-von-helmholtz",
+    "William Thomson": "william-thomson",
+    "Nikolaus Otto": "nikolaus-otto",
+    "Otto cycle": "nikolaus-otto",
+    "James Clerk Maxwell": "james-clerk-maxwell",
+    "Maxwell": "james-clerk-maxwell",
+    "Gibbs": "josiah-willard-gibbs",
+    "Ludwig Boltzmann": "ludwig-boltzmann",
+    "Boltzmann": "ludwig-boltzmann",
+    "Max Planck": "max-planck",
+    "Planck": "max-planck",
+    "Walther Nernst": "walther-nernst",
+    "Nernst": "walther-nernst",
+    "Schottky": "walter-schottky",
+    "Shannon": "claude-shannon",
+    "Edwin Jaynes": "edwin-thompson-jaynes",
+    "Jaynes": "edwin-thompson-jaynes",
+    "Daniel Bernoulli": "daniel-bernoulli",
+    "Avogadro": "amedeo-avogadro",
+    "Thomas Andrews": "thomas-andrews",
+    "Andrews": "thomas-andrews",
+    "Loschmidt": "josef-loschmidt",
+    "Johannes van der Waals": "johannes-diderik-van-der-waals",
+    "Van der Waals": "johannes-diderik-van-der-waals",
+    "van der Waals": "johannes-diderik-van-der-waals",
+    "Heike Kamerlingh Onnes": "heike-kamerlingh-onnes",
+    "Kamerlingh Onnes": "heike-kamerlingh-onnes",
+    "Albert Einstein": "albert-einstein",
+    "Einstein": "albert-einstein",
+    "Marian Smoluchowski": "marian-smoluchowski",
+    "Smoluchowski": "marian-smoluchowski",
+    "Jean Perrin": "jean-perrin",
+    "Perrin": "jean-perrin",
+    "Ehrenfest": "tatiana-ehrenfest-afanassjewa",
+    "Otto Sackur": "otto-sackur",
+    "Sackur": "otto-sackur",
+    "Hugo Tetrode": "hugo-tetrode",
+    "Tetrode": "hugo-tetrode",
+    "Gilbert Lewis": "gilbert-newton-lewis",
+    "Gilbert N. Lewis": "gilbert-newton-lewis",
+    "G. N. Lewis": "gilbert-newton-lewis",
+    "Lennard-Jones": "john-edward-lennard-jones",
+    "Fritz London": "fritz-london",
+    "Goeppert Mayer": "maria-goeppert-mayer",
+    "Leo Szilard": "leo-szilard",
+    "Szilard": "leo-szilard",
+    "Rolf Landauer": "rolf-landauer",
+    "Landauer": "rolf-landauer"
+  }
+}

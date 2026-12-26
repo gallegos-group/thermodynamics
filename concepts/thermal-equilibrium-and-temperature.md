@@ -221,7 +221,3 @@ At a finite-system mode, no allowed neighboring allocation has larger weight. In
 The zeroth law expresses the transitivity of mutual thermal equilibrium. It allows a calibrated thermometer B to compare A and C without placing them in direct contact, provided each thermal contact exchanges energy, permits equilibration, and perturbs the measured state negligibly. Its calibrated readout must vary reproducibly with the equilibrium parameter. For two-state populations with identical gaps this can be an excitation fraction. Equality across differently sized copies explains why temperature is intensive in this homogeneous model.
 
 The inverse parameter $\beta$ orders thermal states through the direction of the entropy-favored transfer: smaller $\beta$ is hotter in this sense. For stable bounded systems supporting population inversion, $\beta<0$ can occur. It is hotter by this criterion than positive $\beta$. Across $\beta=0$, the absolute-temperature formula has divergent one-sided limits. An ordinary ideal-gas thermometer, with an unbounded energy spectrum, cannot equilibrate at negative inverse temperature. Probing those states requires a suitable bounded thermometer and compatible weak contact.
-
-[Previous: Entropy fluctuations and statistical irreversibility](entropy-and-statistical-irreversibility.html)
-
-[Continue: Finite reservoirs and the canonical ensemble](finite-reservoir-and-canonical-ensemble.html)
