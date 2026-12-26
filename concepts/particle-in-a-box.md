@@ -7,6 +7,8 @@ For an atom in a container, the walls set it. This article follows one atom and 
 
 ## A two-state unit made of walls
 
+Think of a guitar string. A shorter string must bend more sharply, and its lowest note is higher. A confined atom is similar. Squeezing it into less space forces its wave to bend, and that costs energy. A heavy atom resists less than a light one, because the same wavelength carries less kinetic energy when the mass is large. So we expect the levels to rise as $L$ or $m$ decreases.
+
 An atom confined to a line of length $L$ behaves as a standing wave that vanishes at both walls. Only a whole number of half wavelengths fits, so its momentum has magnitude $hn/(2L)$ and its energy is
 
 $$
@@ -51,7 +53,11 @@ An unlimited ladder has another consequence. The sum of $e^{-\beta\varepsilon_n}
 
 {{experiment:from-two-levels-to-a-moving-atom}}
 
-At high temperature the partition function
+### Estimate the number of open levels
+
+How many levels are open at high temperature? Reason before calculating. An atom with thermal energy of order $k_BT$ has momentum of order $\sqrt{mk_BT}$ and therefore a wavelength of order $h/\sqrt{mk_BT}$. Each new level fits one more half wave into the box. The number of open levels should then be roughly the number of thermal wavelengths that fit into $L$.
+
+The calculation confirms this and supplies the numerical factor. At high temperature the partition function
 
 $$
 q_1=\sum_{n=1}^{\infty}e^{-\varepsilon_n/(k_BT)}
@@ -78,13 +84,23 @@ $$
 
 Read $q$ as the approximate number of translational states that are thermally accessible to one atom. A larger box, a heavier atom, or a higher temperature makes more states accessible.
 
-The two tools of Part I now apply. Since $q\propto V\beta^{-3/2}$, the mean energy is
+### Energy follows from how fast states open
+
+Warming the atom opens states. In one direction the number grows as $T^{1/2}$, because the thermal momentum grows as $\sqrt T$. Three directions together give $q\propto T^{3/2}$. There is a simple rule for any such growth. If $q\propto T^a$, then
 
 $$
-\langle\varepsilon\rangle=-\frac{\partial\ln q}{\partial\beta}=\frac32k_BT.
+\langle\varepsilon\rangle=k_BT^2\frac{d\ln q}{dT}=a\,k_BT.
 $$
 
-Each level scales as $V^{-2/3}$, so the mean pressure on the walls is
+The mean energy in units of $k_BT$ is the power with which states open. This rule will also give the rotational energy of a molecule without a new calculation. For the moving atom $a=\tfrac32$, so
+
+$$
+\langle\varepsilon\rangle=\frac32k_BT.
+$$
+
+### Pressure follows from how levels move
+
+The pressure can be guessed up to a number. Pressure is energy per volume. When many levels are open, the only energy scale left is $k_BT$ and the only volume is $V$, so $P$ must be a number times $k_BT/V$. The levels fix the number. Each level scales as $V^{-2/3}$, so the mean pressure on the walls is
 
 $$
 \boxed{P=-\left\langle\frac{\partial\varepsilon}{\partial V}\right\rangle=\frac{2\langle\varepsilon\rangle}{3V}=\frac{k_BT}{V}}.

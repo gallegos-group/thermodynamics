@@ -16,7 +16,9 @@ The model makes these assumptions:
 
 For distinguishable, independent units, such as the spins of Part I fixed at different sites of a crystal, the partition functions multiply and $Z=q^N$. Atoms of one gas are different. Nothing identifies which atom is which, and exchanging two of them leaves the same microscopic state.
 
-The product $q^N$ assigns a state to atom 1, atom 2, and so on. If every atom occupies a different state, the product counts each physical arrangement $N!$ times, once for each way of attaching labels. Therefore
+Try it with two atoms and four states. Labeled atoms have $4\times4=16$ arrangements. In $12$ of them the atoms occupy different states, and swapping the labels pairs these up into $6$ distinct arrangements. In the other $4$ both atoms share a state, and there is nothing to swap. With $100$ states, the labeled count is $10{,}000$ and only $100$ arrangements have a shared state. Dividing the whole count by two is then nearly exact.
+
+The same reasoning works for $N$ atoms. The product $q^N$ assigns a state to atom 1, atom 2, and so on. If every atom occupies a different state, the product counts each physical arrangement $N!$ times, once for each way of attaching labels. Therefore
 
 $$
 \boxed{Z=\frac{q^N}{N!}=\frac{1}{N!}\left(\frac{V}{\Lambda^3}\right)^N}.
@@ -49,7 +51,9 @@ If the two sides hold different gases, each gas expands into twice its volume an
 
 ## Pressure, energy, and heat capacity
 
-The [Helmholtz identity](gibbs-entropy-and-helmholtz-identity.html) $F=-k_BT\ln Z$ now contains the equilibrium properties of the gas. For large $N$ use Stirling's approximation, $\ln N!\approx N\ln N-N$:
+Before using any formula, ask what happens when the volume doubles at fixed temperature. Every atom has twice as many places to be. The number of arrangements grows by $2^N$, whatever the atoms are made of. The energy does not change, because the atoms do not interact and their temperature is the same. The gas therefore pushes outward only because expansion offers more arrangements. Its entropy contains $Nk_B\ln V$, and Part I related the pressure of a system to this growth. At fixed temperature the energy is constant, so $dF=-T\,dS$ and $P=T\,(\partial S/\partial V)_{T,N}=Nk_BT/V$.
+
+Now confirm this and obtain the other properties. The [Helmholtz identity](gibbs-entropy-and-helmholtz-identity.html) $F=-k_BT\ln Z$ contains the equilibrium properties of the gas. For large $N$ use Stirling's approximation, $\ln N!\approx N\ln N-N$:
 
 $$
 \boxed{F=-Nk_BT\left[\ln\frac{V}{N\Lambda^3}+1\right]}.
@@ -85,6 +89,8 @@ $$
 $$
 
 This is the Sackur–Tetrode equation. The logarithm contains the number of accessible states per atom. Entropy increases with volume, temperature, and atomic mass because each increases that number.
+
+The result has a direct reading. Write $S=Nk_B\ln w$. The gas then has as many microstates as if each atom chose independently among $w=e^{5/2}V/(N\Lambda^3)$ states. For argon at room conditions $w$ is about $10^8$. Because entropy is a logarithm, changing the gas or the temperature by a factor of two changes $S$ by less than ten percent. Monatomic gases should therefore have standard entropies within a few tens of $R\ln10^8\approx150\,\mathrm{J/(mol\,K)}$. We can say this before looking at any table.
 
 ### Worked example: argon
 

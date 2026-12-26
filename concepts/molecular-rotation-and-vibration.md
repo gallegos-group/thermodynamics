@@ -1,9 +1,22 @@
 <!-- Molecules that rotate and vibrate | Derive heat capacities, enthalpies, and entropies of real gases from the internal motion of their molecules. -->
 ## Why does nitrogen store more energy than argon?
 
-The [gas of identical atoms](gas-of-particles.html) has a heat capacity of $\tfrac32R$, whatever the atom and whatever the temperature. Argon agrees. Heat one mole of argon at constant volume and it takes $12.5\,\mathrm J$ to raise the temperature by one kelvin near $298\,\mathrm K$. Nitrogen takes $20.8\,\mathrm J$, and carbon dioxide takes $28.8\,\mathrm J$. All three obey the same ideal-gas law at low pressure. The difference must come from inside the molecules.
+The [gas of identical atoms](gas-of-particles.html) has a heat capacity of $\tfrac32R$, whatever the atom and whatever the temperature. A nitrogen molecule moves through the box in the same way, but it can also tumble and its bond can stretch. Heating nitrogen must feed those motions too, so it should take more energy than heating argon. How much more? We can answer before measuring anything.
 
-An atom in a box had one ladder of levels, set by the walls. A molecule carries further ladders of its own. Its mass distribution sets the rotational levels, and the stiffness of its bonds sets the vibrational levels. Each ladder opens at its own temperature, as the box did. This article counts those levels and turns them into the property data used in energy balances.
+An atom in a box had one ladder of levels, set by the walls. A molecule carries further ladders of its own. Its mass distribution sets the rotational levels, and the stiffness of its bonds sets the vibrational levels. Each ladder opens at its own temperature, as the box did. 
+
+### Which ladders are open?
+
+Compare the first step of each ladder with the thermal energy $k_BT$. If the step is much smaller, many levels are open and the motion takes its full share of energy. If the step is much larger, the motion is stuck in its ground level and takes almost none. At $T=298\,\mathrm K$:
+
+| Motion | First step divided by $k_B$ | Expected state at $298\,\mathrm K$ |
+|---|---:|---|
+| Translation in a visible box | far below $1\,\mathrm K$ | open |
+| Rotation of nitrogen | $6\,\mathrm K$ | open |
+| Bending of carbon dioxide | $960\,\mathrm K$ | partly open |
+| Stretching of nitrogen | $3350\,\mathrm K$ | closed |
+
+This table already predicts the ranking. Argon has translation alone. Nitrogen adds rotation. Carbon dioxide adds rotation and part of its bending. The rest of this article turns the ranking into numbers and then into the property data used in energy balances.
 
 ## Internal states multiply the partition function
 
@@ -55,7 +68,11 @@ $$
 \varepsilon_J=k_B\theta_rJ(J+1),\qquad g_J=2J+1.
 $$
 
-The rotational temperature $\theta_r$ is small because molecules are heavy on the scale of quantum rotation. It is $2.86\,\mathrm K$ for nitrogen and $0.56\,\mathrm K$ for carbon dioxide. At ordinary temperatures many levels are occupied and the sum becomes an integral. Let $u=J(J+1)$, so that $du=(2J+1)\,dJ$:
+The rotational temperature $\theta_r$ is small because molecules are heavy on the scale of quantum rotation. It is $2.86\,\mathrm K$ for nitrogen and $0.56\,\mathrm K$ for carbon dioxide. The size of the molecule explains these values. A rotor with moment of inertia $I$ has $\theta_r=h^2/(8\pi^2Ik_B)$, so a longer or heavier molecule has closer levels. For nitrogen, two atoms of $14\,\mathrm u$ held $0.110\,\mathrm{nm}$ apart give $I=1.41\times10^{-46}\,\mathrm{kg\,m^2}$ and $\theta_r=2.9\,\mathrm K$.
+
+How many states are open? Rotating at thermal speed reaches levels up to $J$ of order $\sqrt{T/\theta_r}$. A tumbling molecule can point its axis in two independent directions, so the number of states grows as $J^2$, or as $T/\theta_r$. The rule found for the box, $\langle\varepsilon\rangle=ak_BT$ when $q\propto T^a$, then predicts a rotational energy of $k_BT$ per linear molecule.
+
+The sum confirms the estimate. At ordinary temperatures many levels are occupied and the sum becomes an integral. Let $u=J(J+1)$, so that $du=(2J+1)\,dJ$:
 
 $$
 \sum_J(2J+1)e^{-J(J+1)\theta_r/T}\approx\int_0^\infty e^{-u\theta_r/T}\,du=\frac{T}{\theta_r}.
@@ -95,6 +112,14 @@ $$
 A molecule of $M$ atoms needs $3M$ coordinates. Translation takes three. Rotation takes two for a linear molecule and three for a nonlinear one. The rest are vibrations. Nitrogen has one mode, carbon dioxide four, and water three.
 
 Carbon dioxide shows why frequencies matter. Its bending motion has $\theta_v=960\,\mathrm K$ and occurs twice, once in each of two perpendicular planes. Each bending mode already contributes $0.45R$ at $298\,\mathrm K$. That is why carbon dioxide stores more energy than nitrogen at room temperature.
+
+Now compare the predictions at $298.15\,\mathrm K$ with the [JANAF tables](https://janaf.nist.gov/). The tables list $C_P$, and an ideal gas has $C_V=C_P-R$, as shown below. The tabulated values come from more detailed models of the same molecules, so the comparison tests our approximations. No heat measurement entered the predictions.
+
+| Gas | Reasoning | Predicted $C_V$, J/(mol K) | Tabulated $C_P-R$ |
+|---|---|---:|---:|
+| Argon | $\tfrac32R$ | $12.47$ | $12.47$ |
+| Nitrogen | $\tfrac32R+R$ | $20.79$ | $20.81$ |
+| Carbon dioxide | $\tfrac32R+R+$ vibration | $28.83$ | $28.81$ |
 
 ### Heating at constant pressure
 
