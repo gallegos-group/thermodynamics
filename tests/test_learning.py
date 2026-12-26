@@ -66,6 +66,17 @@ class LearningSources(unittest.TestCase):
         example = self.read({**minimal, "format": "example"})
         self.assertIn("Worked reasoning", learning_body(example, MARKDOWN, None))
 
+    def test_notebook_and_named_solution(self):
+        body = BODY.replace("### Solution", "{{notebook:guess|My guess}}\n\n### Solution: Compare guesses")
+        minimal = {key: value for key, value in META.items() if key != "labs"}
+        item = self.read(minimal, body)
+        page = learning_body(item, MARKDOWN, None)
+        self.assertIn('<label for="note-guess">My guess</label><textarea id="note-guess"', page)
+        self.assertIn("<summary>Compare guesses</summary>", page)
+        self.assertIn("assets/js/notebook.js", page)
+        self.assertNotIn("{{", page.replace("{{root}}", ""))
+        self.assertNotIn("notebook", item.search_body(MARKDOWN))
+
     def test_part_and_check_ids(self):
         with self.assertRaisesRegex(ValueError, "unique part"):
             self.read(body=BODY + "\n\n" + BODY)

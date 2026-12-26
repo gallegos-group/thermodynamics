@@ -2296,6 +2296,123 @@
       "description": "Compare how short and long chains fill a narrow slit.",
       "theory": "chain-condensation",
       "collection": "advanced"
+    },
+    "bench-shaken-box": {
+      "kind": "experiment",
+      "page": "lab/measurement-bench.html",
+      "anchor": "bench-shaken-box",
+      "title": "Shake a box",
+      "description": "Count molecules in half a box, fifty times, for boxes of any size.",
+      "theory": "counting-and-fluctuations#5-averages-fluctuations-and-the-emergence-of-predictability",
+      "collection": "bench"
+    },
+    "bench-hot-metal": {
+      "kind": "experiment",
+      "page": "lab/measurement-bench.html",
+      "anchor": "bench-hot-metal",
+      "title": "Hot metal in a cup",
+      "description": "Drop hot samples into water and compare how much heat they hold.",
+      "theory": "einstein-crystal",
+      "collection": "bench"
+    },
+    "bench-warm-and-pull": {
+      "kind": "experiment",
+      "page": "lab/measurement-bench.html",
+      "anchor": "bench-warm-and-pull",
+      "title": "Oven and force gauge",
+      "description": "Measure the pull of rubber and steel while they are warmed.",
+      "theory": "energy-or-entropy-in-a-force",
+      "collection": "bench"
+    },
+    "bench-gas-thermometer": {
+      "kind": "experiment",
+      "page": "lab/measurement-bench.html",
+      "anchor": "bench-gas-thermometer",
+      "title": "Gas thermometer",
+      "description": "Seal a gas in a bulb and read its pressure at different temperatures.",
+      "theory": "ideal-gas#why-use-the-ideal-gas-model",
+      "collection": "bench"
+    },
+    "bench-heated-gas": {
+      "kind": "experiment",
+      "page": "lab/measurement-bench.html",
+      "anchor": "bench-heated-gas",
+      "title": "Heating wire in a gas",
+      "description": "Measure the heat capacity of four gases from 60 to 1500 K.",
+      "theory": "ideal-gas-heat-capacity",
+      "collection": "bench"
+    },
+    "bench-squeezed-methane": {
+      "kind": "experiment",
+      "page": "lab/measurement-bench.html",
+      "anchor": "bench-squeezed-methane",
+      "title": "High-pressure cell",
+      "description": "Squeeze methane to 400 bar and compare it with models.",
+      "theory": "van-der-waals-equation",
+      "collection": "bench"
+    },
+    "bench-closed-kettle": {
+      "kind": "experiment",
+      "page": "lab/measurement-bench.html",
+      "anchor": "bench-closed-kettle",
+      "title": "Closed kettle",
+      "description": "Read the vapor pressure of four liquids.",
+      "theory": "vapor-pressure",
+      "collection": "bench"
+    },
+    "bench-two-liquids": {
+      "kind": "experiment",
+      "page": "lab/measurement-bench.html",
+      "anchor": "bench-two-liquids",
+      "title": "Kettle with two liquids",
+      "description": "Read the vapor pressure of three mixtures.",
+      "theory": "modified-raoult",
+      "collection": "bench"
+    },
+    "bench-osmometer": {
+      "kind": "experiment",
+      "page": "lab/measurement-bench.html",
+      "anchor": "bench-osmometer",
+      "title": "Osmometer",
+      "description": "Measure the pull of dissolved sugar, salt, and protein on water.",
+      "theory": "osmotic-pressure",
+      "collection": "bench"
+    },
+    "bench-brown-gas": {
+      "kind": "experiment",
+      "page": "lab/measurement-bench.html",
+      "anchor": "bench-brown-gas",
+      "title": "Color of a splitting gas",
+      "description": "Follow the splitting of N₂O₄ by its color.",
+      "theory": "vant-hoff-equation",
+      "collection": "bench"
+    },
+    "bench-oxygen-carriers": {
+      "kind": "experiment",
+      "page": "lab/measurement-bench.html",
+      "anchor": "bench-oxygen-carriers",
+      "title": "Color of an oxygen carrier",
+      "description": "Load myoglobin and hemoglobin with oxygen.",
+      "theory": "cooperative-binding",
+      "collection": "bench"
+    },
+    "bench-winter-heat-pump": {
+      "kind": "experiment",
+      "page": "lab/measurement-bench.html",
+      "anchor": "bench-winter-heat-pump",
+      "title": "Heat pump with two meters",
+      "description": "Measure the performance of a heat pump in cold weather.",
+      "theory": "vapor-compression",
+      "collection": "bench"
+    },
+    "bench-restless-grains": {
+      "kind": "experiment",
+      "page": "lab/measurement-bench.html",
+      "anchor": "bench-restless-grains",
+      "title": "Microscope with a clock",
+      "description": "Follow small spheres that wander in water, and find Boltzmann’s constant.",
+      "theory": "einstein-relation",
+      "collection": "bench"
     }
   },
   "browse": {
@@ -3614,7 +3731,8 @@
   "associations": {
     "ideal-gas": [
       "isotherm",
-      "reference"
+      "reference",
+      "bench-gas-thermometer"
     ],
     "isothermal-work": [
       "isotherm",
@@ -3623,7 +3741,8 @@
     "counting-and-fluctuations": [
       "microstate-explorer",
       "macroscopic-predictability",
-      "statistical-preference"
+      "statistical-preference",
+      "bench-shaken-box"
     ],
     "energy-and-statistical-equilibrium": [
       "energy-constraints",
@@ -3749,7 +3868,8 @@
       "level-ladders-and-heat-capacity"
     ],
     "ideal-gas-heat-capacity": [
-      "molecular-heat-capacity"
+      "molecular-heat-capacity",
+      "bench-heated-gas"
     ],
     "molecular-entropy": [
       "molecular-heat-capacity"
@@ -3767,7 +3887,8 @@
       "crowding-against-lingering"
     ],
     "van-der-waals-equation": [
-      "room-and-attraction"
+      "room-and-attraction",
+      "bench-squeezed-methane"
     ],
     "cubic-equations-of-state": [
       "compressibility-of-real-gases"
@@ -3785,7 +3906,8 @@
       "splitting-a-fluid"
     ],
     "vapor-pressure": [
-      "vapor-pressure-from-an-equation-of-state"
+      "vapor-pressure-from-an-equation-of-state",
+      "bench-closed-kettle"
     ],
     "pair-distribution": [
       "looking-around-a-molecule"
@@ -3815,10 +3937,12 @@
       "three-models-one-solution"
     ],
     "modified-raoult": [
-      "boiling-diagram"
+      "boiling-diagram",
+      "bench-two-liquids"
     ],
     "osmotic-pressure": [
-      "strangers-in-a-crowd"
+      "strangers-in-a-crowd",
+      "bench-osmometer"
     ],
     "debye-length": [
       "ions-and-their-clouds"
@@ -3830,7 +3954,8 @@
       "how-hot-is-a-flame"
     ],
     "cooperative-binding": [
-      "filling-sites-together"
+      "filling-sites-together",
+      "bench-oxygen-carriers"
     ],
     "nozzle-flow": [
       "gas-through-a-nozzle"
@@ -3842,7 +3967,8 @@
       "steam-power-cycle"
     ],
     "vapor-compression": [
-      "pumping-heat"
+      "pumping-heat",
+      "bench-winter-heat-pump"
     ],
     "minimum-work-of-separation": [
       "price-of-separation"
@@ -3931,6 +4057,18 @@
     ],
     "chain-condensation": [
       "chains-fill-a-pore"
+    ],
+    "einstein-crystal": [
+      "bench-hot-metal"
+    ],
+    "energy-or-entropy-in-a-force": [
+      "bench-warm-and-pull"
+    ],
+    "vant-hoff-equation": [
+      "bench-brown-gas"
+    ],
+    "einstein-relation": [
+      "bench-restless-grains"
     ]
   }
 }

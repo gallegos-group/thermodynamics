@@ -23,6 +23,8 @@ Repository structure reconciled with the completed R001 implementation in commit
 | _build/learning.py, assets/js/workbook.js | Learning-source validation and rendering, catalog and prompt-only search content, shared numerical feedback |
 | _build/tour.py, assets/js/tour.js | Position, navigation, and done marks of all guided pathways, and the guide texts of the AI-guided tour |
 | _build/layout.html, assets/css/site.css | Shared layout and visual styles |
+| assets/js/statistical/bench-models.js, bench-experiments.js | Simulated instruments with noise and rival explanations, and the shared bench that takes readings, fits, and shows what is left over |
+| assets/js/notebook.js | Notes on activity pages, kept in the browser |
 | assets/js/statistical/ | Pure models, UI, experiment dispatcher |
 | tests/ | Numerical regression modules, numerical feedback checks, built-site link, history, and learning checks, and source-check tests |
 | tools/check.py | One command for source checks, the build, all test suites, and the resource inventory |
