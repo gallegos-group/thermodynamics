@@ -1,6 +1,18 @@
 <!-- Energy, entropy, and fugacity of real fluids | Turn the forces on gradually to find how interactions change energy, entropy, and escaping tendency, then predict what happens in a valve. -->
 **Play first.** Gas rushes through a valve. Nobody heats it and nobody cools it. Does it come out warmer, colder, or the same? Choose a gas and [open the valve](../lab/real-fluids.html#throttling-a-real-gas). Then look for a case that does the opposite.
 
+## In plain words
+
+You are at a party with good friends, and it is late. Leaving costs you something. In an empty hall with strangers you would be gone at once.
+
+A molecule in a dense gas is among friends. This one fact has three consequences.
+
+- **Its energy is lower** than if it were alone.
+- **It is less eager to leave.** Carbon dioxide at 320 K and 60 bar pushes toward the exit as if the pressure were only 46 bar. This corrected pressure is called the *fugacity*, and it is nothing more mysterious than an honest measure of the wish to leave.
+- **If you pull the friends apart, somebody has to pay.** When a gas expands through a valve, the molecules pay with their own motion, and the gas gets colder.
+
+How much colder? For argon near room temperature, about 0.37 K for each bar. Let it fall from 50 bar to 1 bar, and you expect $49\times0.37\approx18$ K. An accurate calculation gives 18 K as well. You feel it when you hold the valve: molecular attraction, with your bare hand.
+
 ## Why does a gas cool in a valve?
 
 Open the valve on a carbon dioxide cylinder and frost forms at the outlet. No heat is removed and no work is extracted. If the gas were ideal its temperature would not change at all. Helium does the opposite and warms slightly.
@@ -172,9 +184,11 @@ One question has appeared three times without an answer. Below the critical temp
 
 **You see:** a gas cools when it passes through a valve.
 
+**Your explanation:** its molecules had to be pulled apart.
+
 **A rival:** it cools because it expands, and expanding gases always cool.
 
-That is true if the gas does work on something. Behind a valve it does not. Test it with an ideal gas, or with helium at room temperature. Helium becomes slightly *warmer*. So expansion alone is not the cause. The molecules cool because they climb out of their attraction, and in helium at room temperature crowding matters more.
+**What would decide?** The rival's rule is true if the gas does work on something. Behind a valve it does not. Test it with helium at room temperature. Helium becomes slightly *warmer*. So expansion alone is not the cause. The molecules cool because they climb out of their attraction, and in helium at room temperature crowding matters more.
 
 ## Test your intuition
 

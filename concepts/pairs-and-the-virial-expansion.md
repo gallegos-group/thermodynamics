@@ -1,6 +1,19 @@
 <!-- Pairs of molecules and the first correction | Predict whether a gas pushes harder or softer than ideal by letting crowding compete with lingering in one pair of molecules. -->
 **Play first.** Molecules take up room, and they also linger near each other. One effect makes a gas push harder, the other softer. Bet on the winner for argon at room temperature. Then [move the temperature](../lab/real-fluids.html#crowding-against-lingering) and find the point where neither wins.
 
+## In plain words
+
+In a dilute gas, meetings are rare, and a meeting of three is rarer still. So look at two molecules only. Each pair has a small account with two entries.
+
+- **A loss of room.** The other molecule occupies a place where I cannot be.
+- **A gain of company.** Around it there is a zone where I like to be a little more than elsewhere.
+
+For argon at 300 K, the loss is worth $43\ \mathrm{cm^3}$ per mole, and the gain is worth $58\ \mathrm{cm^3}$ per mole. The balance is $15\ \mathrm{cm^3}$ in favor of company. The gas behaves as if each mole had $15\ \mathrm{cm^3}$ *more* room than you gave it, and so it pushes a little less.
+
+Is that much? At 1 bar a mole of gas has about $25{,}000\ \mathrm{cm^3}$, and $15$ is nothing. At 10 bar it has $2{,}500$, and the effect is 0.6%. This is how small the first step from ideal to real is, and you can estimate it on the back of an envelope.
+
+**Heat the gas, and company loses its value. The room is lost at any temperature.** So a hot gas always pushes harder than ideal in the end.
+
 ## Harder or softer than ideal?
 
 Fill a tank with argon at room temperature and raise the pressure a little. Will the gas push on the walls slightly harder than an ideal gas or slightly softer? Try to decide before reading on.
@@ -128,9 +141,11 @@ The expansion assumes that $|B|/v$ is small. For carbon dioxide at $10\,\mathrm{
 
 **You see:** at one pressure and temperature $\mathcal Z=1.000$.
 
-**A rival:** the gas is ideal.
+**Your explanation:** the gas is ideal.
 
-Crowding and attraction may have canceled. One number cannot tell. Change the pressure a little. An ideal gas stays at $\mathcal Z=1$. If $B=0$ but $C\neq0$, then $\mathcal Z$ bends away as the square of the density. Then change the temperature, and the balance is lost at once.
+**A rival:** crowding and attraction have canceled.
+
+**What would decide?** One number cannot tell. Change the pressure a little. An ideal gas stays at $\mathcal Z=1$. If $B=0$ but $C\neq0$, then $\mathcal Z$ bends away as the square of the density. Then change the temperature, and the balance is lost at once.
 
 ## Test your intuition
 

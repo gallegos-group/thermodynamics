@@ -1,4 +1,18 @@
 <!-- Molecules that rotate and vibrate | Derive heat capacities, enthalpies, and entropies of real gases from the internal motion of their molecules. -->
+**Play first.** In the [experiment on energy ladders](../lab/molecular-motion.html#level-ladders-and-heat-capacity), raise the temperature from very low to very high. The ladder of a vibration and a unit with two states begin alike. Watch where they part.
+
+## In plain words
+
+You give energy to a gas in small coins. A coin is worth about $k_BT$. The molecule would like to spend it in several shops, and every shop has a smallest price.
+
+- **Moving** through the box is almost free. Any coin is accepted.
+- **Tumbling** costs little. For nitrogen the smallest price is 6 K, and at room temperature your coin is worth 298 K.
+- **Vibrating** is expensive. The nitrogen bond is one of the stiffest there is, and the smallest price is 3350 K. You hold 298. The shop is closed for you.
+
+Closed does not mean *never*. Sometimes a molecule collects eleven coins by luck. The chance is $e^{-3350/298}$, or about one in 76,000. For the soft bending motion of carbon dioxide the price is only 960 K. There the same estimate gives $e^{-3.2}$, or one in 25.
+
+**A gas takes up more heat when more shops are open.** Argon has only the first. Nitrogen has two. In carbon dioxide the door of the third is already partly open. You now know the order of their heat capacities before you have seen a formula, and it is right.
+
 ## Why does nitrogen store more energy than argon?
 
 The [gas of identical atoms](gas-of-particles.html) has a heat capacity of $\tfrac32R$, whatever the atom and whatever the temperature. A nitrogen molecule moves through the box in the same way, but it can also tumble and its bond can stretch. Heating nitrogen must feed those motions too, so it should take more energy than heating argon. How much more? We can answer before measuring anything.
@@ -213,9 +227,11 @@ The glass of water that opened Part I held molecules that were moving, rotating,
 
 **You see:** the heat capacity of a gas rises slowly with temperature.
 
-**A rival:** the molecules begin to attract each other or to break apart.
+**Your explanation:** a vibration is opening.
 
-Three different causes give a rising curve. They respond differently to pressure. A vibration belongs to one molecule, so it does not care about its neighbors. Attraction disappears when the gas is diluted. Breaking apart becomes *more* important when the gas is diluted, because separate pieces have more room. Measure at three pressures, and extend to zero.
+**A rival:** the molecules begin to break apart. Another rival is that they attract each other.
+
+**What would decide?** Three different causes give a rising curve. They respond differently to pressure. A vibration belongs to one molecule, so it does not care about its neighbors. Attraction disappears when the gas is diluted. Breaking apart becomes *more* important when the gas is diluted, because separate pieces have more room. Measure at three pressures, and extend to zero.
 
 ## Test your intuition
 

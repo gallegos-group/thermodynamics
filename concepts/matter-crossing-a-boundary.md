@@ -1,4 +1,16 @@
 <!-- Matter crossing a boundary | Open a door between two boxes, find what atoms equalize, and derive the chemical potential and the grand canonical ensemble. -->
+**Play first.** In the [experiment with two boxes](../lab/matter-exchange.html#atoms-choosing-between-two-boxes), open the door and let the atoms choose. Then make one box expensive. Can you empty it completely?
+
+## In plain words
+
+Two equal rooms are connected by an open door, and 90 guests wander about without any plan. After a while you find about 45 in each room. Nobody has pushed them.
+
+Now one room charges an entrance fee. Not everyone wants to pay every time. Suppose the fee is so high that a guest is half as willing to be there. You will find 60 guests in the free room and 30 in the other. **The crowds are unequal, and still nobody is moving on balance.** The free room is cheap but crowded. The other is expensive but has space. For a guest, both are equally good.
+
+So what has become equal? Not the number of guests, and not how closely they stand. It is the sum of two things: *how crowded is it?* and *what does it cost?* This sum is the **chemical potential**. The name sounds like chemistry, but you have just used it to understand a party.
+
+This is also why the air on a mountain stays thin. A molecule pays to be up there, with the energy of lifting its weight. The space at the top is the compensation.
+
 ## Where will the atoms go?
 
 Every system so far held a fixed number of atoms. Part I began its study of temperature by letting energy cross a boundary. We found that energy moves until one quantity, the temperature, is equal on both sides. Now open a small door and let the atoms themselves cross. What becomes equal this time?
@@ -218,7 +230,7 @@ Make $M$ large and $p$ small while $Mp=\langle N\rangle$ stays fixed. For $N\ll 
 
 </details>
 
- Predict what a small window in a gas contains before using the experiment. At $298.15\,\mathrm K$ and $1\,\mathrm{bar}$ each atom has about $41\,\mathrm{nm^3}$ to itself. A cube with $1\,\mathrm{nm}$ sides should almost always be empty. A cube with $10\,\mathrm{nm}$ sides should hold about $24$ atoms, give or take $5$. A cube with $1\,\mathrm{\mu m}$ sides holds $2.4\times10^7$, with a spread of only $0.02$ percent.
+Predict what a small window in a gas contains before using the experiment. At $298.15\,\mathrm K$ and $1\,\mathrm{bar}$ each atom has about $41\,\mathrm{nm^3}$ to itself. A cube with $1\,\mathrm{nm}$ sides should almost always be empty. A cube with $10\,\mathrm{nm}$ sides should hold about $24$ atoms, give or take $5$. A cube with $1\,\mathrm{\mu m}$ sides holds $2.4\times10^7$, with a spread of only $0.02$ percent.
 
 {{experiment:a-window-in-a-gas}}
 
@@ -247,9 +259,11 @@ First we must face the assumption that has carried us since the first two-state 
 
 **You see:** the number of molecules in a small window fluctuates, and the relative fluctuation is $1/\sqrt N$.
 
+**Your explanation:** molecules wander in and out independently.
+
 **A rival:** the detector is noisy, and any noise shrinks when you average.
 
-Change the gas instead of the detector. Real noise of the detector does not know about attraction. The counts do. If you bring the gas near its critical point at the same average density, the fluctuations of the molecules grow enormously, and the noise of the detector stays the same.
+**What would decide?** Change the gas instead of the detector. Real noise of the detector does not know about attraction. The counts do. If you bring the gas near its critical point at the same average density, the fluctuations of the molecules grow enormously, and the noise of the detector stays the same.
 
 ## Test your intuition
 

@@ -1,4 +1,19 @@
 <!-- One atom in a box | Find the two-state unit inside a confined atom, open its full ladder of levels, and recover pressure as the response of energy to volume. -->
+**Play first.** In the [experiment on a moving atom](../lab/gas-of-particles.html#from-two-levels-to-a-moving-atom), begin with a very cold atom and warm it slowly. At what point does it stop behaving like a coin with two faces?
+
+## In plain words
+
+Press a finger on a guitar string and pluck it. The shorter the string, the higher the note. The string can sound this note, or twice this frequency, or three times, but nothing between, because the wave has to fit between its two ends.
+
+An atom is also a wave. Lock it in a box, and it can have only certain notes. For an atom, a higher note means more energy. So the box gives the atom a ladder of energies, and **a smaller box has wider steps.**
+
+Two things follow, and you can feel both without any formula.
+
+- **Squeezing costs energy.** Push the walls together, and every rung goes up, with the atom standing on it. You did work. The atom pushes back, and this push is pressure.
+- **Size decides whether you see the steps.** Put a helium atom on a line of one nanometer. Its first step is worth 1.8 K of temperature, so at 1 K it is a two-state unit, like our coins. Now make the line a centimeter long. That is ten million times longer, and the step is $10^{14}$ times smaller. No thermometer in the world could find it. The staircase has become a ramp.
+
+The coin of Part I and the gas in your room are the same thing, seen at two sizes.
+
 ## Where do energy levels come from?
 
 Part I described matter with units that have two energy levels separated by a gap $\epsilon$. We chose the gap, and an external agent could change it. We never asked what sets its size.
@@ -9,7 +24,7 @@ The mathematics needed here and later is collected in [Mathematics for many part
 
 ## A two-state unit made of walls
 
-Think of a guitar string. A shorter string must bend more sharply, and its lowest note is higher. A confined atom is similar. Squeezing it into less space forces its wave to bend, and that costs energy. A heavy atom resists less than a light one, because the same wavelength carries less kinetic energy when the mass is large. So we expect the levels to rise as $L$ or $m$ decreases.
+What should the levels depend on? A smaller space forces the wave to bend more sharply, and that costs energy. The mass matters too. The same wavelength carries less kinetic energy when the atom is heavy. So we expect the levels to rise when $L$ or $m$ decreases.
 
 An atom confined to a line of length $L$ behaves as a standing wave that vanishes at both walls. Only a whole number of half wavelengths fits, so the allowed wavelengths are $\lambda=2L/n$. Quantum mechanics links wavelength to momentum by $p=h/\lambda$. A short wave means a large momentum. The momentum therefore has magnitude $hn/(2L)$, and the kinetic energy $p^2/(2m)$ is
 
@@ -136,6 +151,15 @@ $$
 
 This is the ideal-gas law for one atom. It is an average over the canonical ensemble. The instantaneous force on a wall fluctuates enormously, just as the energy of one two-state unit does. The derivation used no collisions and no equation of motion. It needed only levels that respond to volume.
 
+### Worked example: how hard can one atom push?
+
+Put a single helium atom into a cube with sides of $1\,\mathrm{nm}$ at $298\,\mathrm K$. What is the average pressure on the walls?
+
+1. **Reason.** One atom sounds like nothing. But the room is tiny, so the atom hits each wall very often.
+2. **May we use the formula?** The thermal wavelength of helium is $50\,\mathrm{pm}$, so $L/\Lambda\approx20$. Many levels are open, and the sum is nearly an integral.
+3. **Calculate.** $P=k_BT/V=(4.12\times10^{-21}\,\mathrm J)/(10^{-27}\,\mathrm{m^3})=4.1\times10^6\,\mathrm{Pa}$, about $41\,\mathrm{bar}$.
+4. **Judge.** A single atom pushes like the gas in a pressurized bottle, and this makes sense. A gas at $41\,\mathrm{bar}$ has just about one atom in each cubic nanometer. Pressure asks how much room each atom has, not how many there are.
+
 Slow compression without heat keeps the populations fixed, so $TV^{2/3}$ is constant. Combined with the gas law this gives $PV^{5/3}=\text{constant}$, the reversible adiabat of a monatomic gas.
 
 ## The same count from position and momentum
@@ -154,11 +178,13 @@ Part I built large systems by multiplying independent units. For $N$ units on fi
 
 ## Right for the wrong reason?
 
-**You see:** the lowest step of an atom in a box grows when the box becomes smaller.
+**You see:** an atom pushes harder on the walls when the box is smaller.
 
-**A rival:** the atom hits the walls more often in a small box, so it feels a stronger push.
+**Your explanation:** a small box has higher levels, and squeezing lifts them further.
 
-Both stories predict a larger pressure in a smaller box. They disagree about zero temperature. An atom that merely bounces could stop, and the push would vanish. An atom with a lowest state cannot stop. Cool the box and see what is left. Liquid helium gives a hint. It does not freeze at normal pressure, however cold it gets.
+**A rival:** the atom is a small ball that hits the walls more often in a small box.
+
+**What would decide?** At room temperature nothing does, because both give the same pressure. They disagree about zero temperature. An atom that merely bounces could stop, and the push would vanish. An atom with a lowest state cannot stop. Cool the box and see what is left. Liquid helium gives a hint. It does not freeze at normal pressure, however cold it gets.
 
 ## Test your intuition
 
