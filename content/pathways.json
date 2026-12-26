@@ -193,7 +193,8 @@
         "resource": "ideal-gas",
         "prompt": "Identify what the ideal-gas model assumes about particle volume and intermolecular interactions.",
         "excursions": [
-          "molecular-pressure"
+          "molecular-pressure",
+          "gas-of-particles"
         ]
       },
       {

@@ -70,7 +70,7 @@ For a concept with its own identity inside a substantial article, register a con
 
 Thermal experiments use `"collection": "thermal"` in the registry. Their numerical models are in `thermal-models.js`. The isolated entropy view reuses the fixed-energy swap engine. The explicit and implicit reservoir simulations share browser playback controls while keeping their update rules and sampling statistics separate.
 
-Run all four numerical suites with `node tests/run-model-checks.mjs` from the repository root with Node 22.7 or later. With the repository served as in the subpath preview instructions, the same runner can be invoked in the browser console with `await import('/tests/run-model-checks.mjs')`. The runner reports case counts and throws on failure. The test modules stay outside the published site.
+Run all numerical suites with `node tests/run-model-checks.mjs` from the repository root with Node 22.7 or later. With the repository served as in the subpath preview instructions, the same runner can be invoked in the browser console with `await import('/tests/run-model-checks.mjs')`. The runner reports case counts and throws on failure. The test modules stay outside the published site.
 
 Part I is the Packages 001–004 development milestone. The energy-transfer labs use heat and work positive into the system. Changing-gap models use a fixed reference energy for reduced temperature, gap, and all transfers. Grouped lab entries have their own registry anchors so article embeds, search results, and pathway excursions can open the specific experiment.
 

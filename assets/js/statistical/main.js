@@ -8,6 +8,7 @@ import { makeLab } from "./thermal-experiments.js";
 import { transferDefinitions } from "./transfer-experiments.js";
 import { cycleDefinitions } from "./cycle-experiments.js";
 import { limitDefinitions } from "./limit-experiments.js";
+import { gasDefinitions } from "./gas-experiments.js";
 
 const experiments = {
   "microstate-explorer": microstates,
@@ -21,7 +22,7 @@ const experiments = {
   "canonical-monte-carlo": canonicalMonteCarlo,
   ...foundationLabs,
   ...variationalLabs,
-  ...Object.fromEntries(Object.entries({ ...transferDefinitions, ...cycleDefinitions, ...limitDefinitions })
+  ...Object.fromEntries(Object.entries({ ...transferDefinitions, ...cycleDefinitions, ...limitDefinitions, ...gasDefinitions })
     .map(([name, definition]) => [name, root => makeLab(root, definition)]))
 };
 

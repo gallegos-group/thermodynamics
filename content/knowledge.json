@@ -612,6 +612,56 @@
       "description": "Compare two analytic relaxations with common equilibrium and distinct prescribed rates.",
       "theory": "kinetic-rates",
       "collection": "processes"
+    },
+    "gas-of-particles": {
+      "kind": "concept",
+      "page": "concepts/gas-of-particles.html"
+    },
+    "thermal-wavelength": {
+      "kind": "concept",
+      "page": "concepts/gas-of-particles.html",
+      "anchor": "the-states-of-one-atom-in-a-box",
+      "title": "Thermal wavelength and translational states",
+      "description": "Count the states accessible to one moving atom by comparing box size with thermal wavelength."
+    },
+    "indistinguishable-particles": {
+      "kind": "concept",
+      "page": "concepts/gas-of-particles.html",
+      "anchor": "many-atoms-counting-without-labels",
+      "title": "Counting identical particles",
+      "description": "Correct the count for identical atoms and see why the entropy of a gas is extensive."
+    },
+    "sackur-tetrode-entropy": {
+      "kind": "concept",
+      "page": "concepts/gas-of-particles.html",
+      "anchor": "an-absolute-entropy",
+      "title": "Absolute entropy of a monatomic gas",
+      "description": "Calculate a measurable entropy from atomic mass, temperature, and pressure."
+    },
+    "ideal-gas-chemical-potential": {
+      "kind": "concept",
+      "page": "concepts/gas-of-particles.html",
+      "anchor": "chemical-potential-the-cost-of-adding-an-atom",
+      "title": "Chemical potential of an ideal gas",
+      "description": "Find how the free energy of a dilute gas changes when one atom is added."
+    },
+    "partition-and-indistinguishability": {
+      "kind": "experiment",
+      "page": "lab/gas-of-particles.html",
+      "anchor": "partition-and-indistinguishability",
+      "title": "Removing a wall between two gases",
+      "description": "Compare the entropy change for identical and different gases at finite size.",
+      "theory": "indistinguishable-particles",
+      "collection": "gases"
+    },
+    "translational-states-and-entropy": {
+      "kind": "experiment",
+      "page": "lab/gas-of-particles.html",
+      "anchor": "translational-states-and-entropy",
+      "title": "Translational states and absolute entropy",
+      "description": "Vary the gas, temperature, and pressure and compare counted entropies with tabulated values.",
+      "theory": "sackur-tetrode-entropy",
+      "collection": "gases"
     }
   },
   "browse": {
@@ -626,7 +676,8 @@
     "reading": [
       "molecular-pressure",
       "ideal-gas",
-      "isothermal-work"
+      "isothermal-work",
+      "gas-of-particles"
     ]
   },
   "connections": [
@@ -1021,6 +1072,55 @@
       "label": "Thermal foundation",
       "reverse": "Application",
       "description": "The temperatures used by the feasibility test are equilibrium properties."
+    },
+    {
+      "from": "finite-reservoir-and-canonical-ensemble",
+      "to": "gas-of-particles",
+      "label": "Application to moving atoms",
+      "reverse": "Statistical method",
+      "description": "Boltzmann weights of translational states give the partition function of a monatomic gas."
+    },
+    {
+      "from": "gas-of-particles",
+      "to": "ideal-gas",
+      "label": "Macroscopic result",
+      "reverse": "Statistical derivation",
+      "description": "Differentiating the free energy of independent atoms gives the ideal-gas equation of state."
+    },
+    {
+      "from": "gas-of-particles",
+      "to": "molecular-pressure",
+      "label": "Kinetic counterpart",
+      "reverse": "Statistical counterpart",
+      "description": "The level response and the collision argument give the same pressure and justify translational equipartition."
+    },
+    {
+      "from": "counting-and-fluctuations",
+      "to": "indistinguishable-particles",
+      "label": "Application to identical atoms",
+      "reverse": "Counting foundation",
+      "description": "The entropy gained by removing a wall is the logarithm of a binomial probability."
+    },
+    {
+      "from": "population-and-parameter-work",
+      "to": "gas-of-particles",
+      "label": "Application to gas pressure",
+      "reverse": "Work foundation",
+      "description": "Pressure is the response of translational energy levels to volume."
+    },
+    {
+      "from": "sackur-tetrode-entropy",
+      "to": "calorimetric-entropy",
+      "label": "Independent measurement",
+      "reverse": "Statistical prediction",
+      "description": "Heat measurements test the entropy counted from molecular states."
+    },
+    {
+      "from": "natural-variables-and-work",
+      "to": "ideal-gas-chemical-potential",
+      "label": "Extension to particle number",
+      "reverse": "Free-energy foundation",
+      "description": "The chemical potential is the derivative of Helmholtz free energy with respect to particle number."
     }
   ],
   "associations": {
@@ -1142,6 +1242,15 @@
     ],
     "kinetic-rates": [
       "same-equilibrium-different-rates"
+    ],
+    "indistinguishable-particles": [
+      "partition-and-indistinguishability"
+    ],
+    "sackur-tetrode-entropy": [
+      "translational-states-and-entropy"
+    ],
+    "thermal-wavelength": [
+      "translational-states-and-entropy"
     ]
   }
 }

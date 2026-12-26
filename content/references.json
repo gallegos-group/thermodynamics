@@ -360,7 +360,8 @@
     "summary": "Connects molecular models and statistical ensembles to fluid and materials applications.",
     "concepts": [
       "finite-reservoir-and-canonical-ensemble",
-      "partition-function-and-thermal-response"
+      "partition-function-and-thermal-response",
+      "gas-of-particles"
     ],
     "type": "textbook",
     "level": "Advanced",
@@ -423,7 +424,8 @@
     "summary": "Connects molecular partition functions with thermodynamic properties.",
     "concepts": [
       "partition-function-and-thermal-response",
-      "ideal-gas"
+      "ideal-gas",
+      "gas-of-particles"
     ],
     "type": "textbook",
     "level": "Advanced",
@@ -517,5 +519,33 @@
     "summary": "Develops Planck’s low-temperature entropy formulation. The Berlin-Brandenburg Academy bibliography identifies the 1911 edition.",
     "type": "original",
     "level": "Historical textbook"
+  },
+  "codata-key-values": {
+    "authors": "J. D. Cox, D. D. Wagman, and V. A. Medvedev",
+    "title": "CODATA Key Values for Thermodynamics",
+    "year": 1989,
+    "venue": "Hemisphere Publishing Corp., New York",
+    "url": "https://www.codata.info/resources/databases/key1.html",
+    "summary": "Provides internationally agreed standard entropies and enthalpies of formation, including the noble gases.",
+    "concepts": [
+      "sackur-tetrode-entropy"
+    ],
+    "type": "data",
+    "level": "Research data",
+    "access": "Open online table"
+  },
+  "grimus-2013": {
+    "authors": "Walter Grimus",
+    "title": "On the 100th anniversary of the Sackur–Tetrode equation",
+    "year": 2013,
+    "venue": "arXiv:1112.3748, version 2",
+    "url": "https://arxiv.org/abs/1112.3748",
+    "summary": "Derives the absolute entropy of a monatomic gas and tests it with mercury vapor-pressure data.",
+    "concepts": [
+      "sackur-tetrode-entropy"
+    ],
+    "type": "history",
+    "level": "Advanced",
+    "access": "Open access"
   }
 }

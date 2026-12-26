@@ -20,10 +20,11 @@ The owner accepted the S001 local foundation checkpoint on December 3, 2026. The
 | R004-B4 | Ten information and variational principles problems implemented and verified locally in `7851296`. The [Pages workflow](https://github.com/gallegos-group/thermodynamics/actions/runs/47141204269) succeeded for that commit, and public problems from B2, B3, and B4 returned HTTP 200. |
 | R004-B5 | Ten work, heat, and thermodynamic processes problems implemented and verified locally through the shared learning architecture. The pilots, compression resources, and B1–B4 are preserved. The [Pages workflow](https://github.com/gallegos-group/thermodynamics/actions/runs/47158014662) succeeded for `c0e3b77`, which includes B5 and B6. Owner acceptance is pending. |
 | R004-B6 | Ten thermodynamic cycles, laws, and kinetics problems implemented and verified locally. All 60 proposed B-series problems have individual sources and generated pages. The four R004-A pilots and two migrated compression resources bring the learning inventory to 66. The [Pages workflow](https://github.com/gallegos-group/thermodynamics/actions/runs/47158014662) succeeded for `c0e3b77`, which includes B5 and B6. Owner acceptance is pending. |
+| C005-A | Authorized by the owner on December 26, 2026 (UTC), as the first piece of further course content. Adds the article on a gas of particles, two gas experiments, three problems, and a gas numerical suite. Verified locally. Owner acceptance is pending. |
 
 ## Future work
 
 - A bounded R003 shared accessibility and fallback package is the next candidate. Verify control units and stable readouts with assistive technology, inspect playback on narrow screens, and pilot static predictions in selected labs.
 - R005 navigation and experience remains a future package.
-- C005 molecular phase space and ideal gases needs verified foundations or owner-accepted blockers, stable build and navigation, coherent existing labs, and an agreed educational roadmap. The owner decides when to resume.
+- C005-A covers translational states of a monatomic gas. Rotation, vibration, and later course topics follow the sequence the owner agrees. The owner decides the next piece.
 - Benchmark heading-anchor maintenance, search payload, registry growth and experiment loading when there is measurable friction.

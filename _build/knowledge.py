@@ -269,6 +269,9 @@ class Knowledge:
             "process_experiments": self.listing(
                 key for key, resource in self.resources.items() if resource.get("collection") == "processes"
             ),
+            "gas_experiments": self.listing(
+                key for key, resource in self.resources.items() if resource.get("collection") == "gases"
+            ),
             "thermal_experiments": self.listing(
                 key for key, resource in self.resources.items() if resource.get("collection") == "thermal"
             ),
