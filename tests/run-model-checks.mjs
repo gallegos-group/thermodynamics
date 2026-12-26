@@ -1,12 +1,20 @@
 import { runExchangeChecks } from "./exchange-model.mjs";
 import { runFiniteBathChecks } from "./finite-bath-model.mjs";
+import { runGasChecks } from "./gas-models.mjs";
+import { runMatterExchangeChecks } from "./matter-exchange-models.mjs";
+import { runMoleculeChecks } from "./molecule-models.mjs";
 import { runProcessChecks } from "./process-models.mjs";
+import { runRealFluidChecks } from "./real-fluid-models.mjs";
 import { runVariationalChecks } from "./variational-models.mjs";
 
 const suites = {
   exchange: runExchangeChecks,
   finiteBath: runFiniteBathChecks,
+  gas: runGasChecks,
+  matterExchange: runMatterExchangeChecks,
+  molecule: runMoleculeChecks,
   process: runProcessChecks,
+  realFluid: runRealFluidChecks,
   variational: runVariationalChecks,
 };
 

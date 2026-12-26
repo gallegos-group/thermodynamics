@@ -360,7 +360,14 @@
     "summary": "Connects molecular models and statistical ensembles to fluid and materials applications.",
     "concepts": [
       "finite-reservoir-and-canonical-ensemble",
-      "partition-function-and-thermal-response"
+      "partition-function-and-thermal-response",
+      "gas-of-particles",
+      "matter-crossing-a-boundary",
+      "when-molecules-feel-each-other",
+      "pairs-and-the-virial-expansion",
+      "from-crowding-and-attraction-to-an-equation-of-state",
+      "equations-of-state-for-real-fluids",
+      "energy-entropy-and-fugacity-of-real-fluids"
     ],
     "type": "textbook",
     "level": "Advanced",
@@ -423,7 +430,12 @@
     "summary": "Connects molecular partition functions with thermodynamic properties.",
     "concepts": [
       "partition-function-and-thermal-response",
-      "ideal-gas"
+      "ideal-gas",
+      "gas-of-particles",
+      "molecular-rotation-and-vibration",
+      "matter-crossing-a-boundary",
+      "pairs-and-the-virial-expansion",
+      "from-crowding-and-attraction-to-an-equation-of-state"
     ],
     "type": "textbook",
     "level": "Advanced",
@@ -517,5 +529,243 @@
     "summary": "Develops Planck’s low-temperature entropy formulation. The Berlin-Brandenburg Academy bibliography identifies the 1911 edition.",
     "type": "original",
     "level": "Historical textbook"
+  },
+  "codata-key-values": {
+    "authors": "J. D. Cox, D. D. Wagman, and V. A. Medvedev",
+    "title": "CODATA Key Values for Thermodynamics",
+    "year": 1989,
+    "venue": "Hemisphere Publishing Corp., New York",
+    "url": "https://www.codata.info/resources/databases/key1.html",
+    "summary": "Provides internationally agreed standard entropies and enthalpies of formation, including the noble gases.",
+    "concepts": [
+      "sackur-tetrode-entropy",
+      "molecular-entropy"
+    ],
+    "type": "data",
+    "level": "Research data",
+    "access": "Open online table"
+  },
+  "grimus-2013": {
+    "authors": "Walter Grimus",
+    "title": "On the 100th anniversary of the Sackur–Tetrode equation",
+    "year": 2013,
+    "venue": "arXiv:1112.3748, version 2",
+    "url": "https://arxiv.org/abs/1112.3748",
+    "summary": "Derives the absolute entropy of a monatomic gas and tests it with mercury vapor-pressure data.",
+    "concepts": [
+      "sackur-tetrode-entropy"
+    ],
+    "type": "history",
+    "level": "Advanced",
+    "access": "Open access"
+  },
+  "janaf": {
+    "authors": "M. W. Chase, Jr.",
+    "title": "NIST-JANAF Thermochemical Tables",
+    "year": 1998,
+    "venue": "Journal of Physical and Chemical Reference Data, Monograph 9",
+    "url": "https://janaf.nist.gov/",
+    "summary": "Tabulates heat capacity, entropy, and enthalpy of substances over wide temperature ranges.",
+    "concepts": [
+      "ideal-gas-heat-capacity",
+      "molecular-entropy"
+    ],
+    "type": "data",
+    "level": "Research data",
+    "access": "Open online tables"
+  },
+  "shimanouchi-1972": {
+    "authors": "T. Shimanouchi",
+    "title": "Tables of Molecular Vibrational Frequencies, Consolidated Volume I",
+    "year": 1972,
+    "venue": "NSRDS-NBS 39, National Bureau of Standards",
+    "url": "https://nvlpubs.nist.gov/nistpubs/Legacy/NSRDS/nbsnsrds39.pdf",
+    "summary": "Compiles fundamental vibrational frequencies, including carbon dioxide and water.",
+    "concepts": [
+      "vibrational-states"
+    ],
+    "type": "data",
+    "level": "Research data",
+    "access": "Open report"
+  },
+  "cccbdb": {
+    "authors": "National Institute of Standards and Technology",
+    "title": "Computational Chemistry Comparison and Benchmark Database, SRD 101",
+    "year": 2022,
+    "venue": "National Institute of Standards and Technology",
+    "url": "https://cccbdb.nist.gov/expdiatomicsx.asp",
+    "summary": "Lists spectroscopic constants of diatomic molecules used to set rotational and vibrational temperatures.",
+    "concepts": [
+      "rotational-states",
+      "vibrational-states"
+    ],
+    "type": "data",
+    "level": "Research data",
+    "access": "Open database"
+  },
+  "perrin-1910": {
+    "authors": "Jean Perrin",
+    "title": "Brownian Movement and Molecular Reality (excerpt)",
+    "year": 1910,
+    "venue": "Taylor and Francis; excerpt at Le Moyne College",
+    "url": "https://web.lemoyne.edu/GIUNTA/perrin.html",
+    "summary": "Counts suspended grains at several heights and finds the exponential distribution expected for molecules.",
+    "concepts": [
+      "matter-crossing-a-boundary"
+    ],
+    "type": "original",
+    "level": "Advanced",
+    "access": "Open excerpt"
+  },
+  "tegeler-1999": {
+    "authors": "C. Tegeler, R. Span, and W. Wagner",
+    "title": "A New Equation of State for Argon Covering the Fluid Region",
+    "year": 1999,
+    "venue": "Journal of Physical and Chemical Reference Data 28, 779",
+    "url": "https://srd.nist.gov/jpcrdreprint/1.556037.pdf",
+    "summary": "Reference equation for argon used to test the pair model and cubic equations.",
+    "concepts": [
+      "pairs-and-the-virial-expansion",
+      "from-crowding-and-attraction-to-an-equation-of-state",
+      "equations-of-state-for-real-fluids",
+      "energy-entropy-and-fugacity-of-real-fluids"
+    ],
+    "type": "data",
+    "level": "Research paper",
+    "access": "Open reprint"
+  },
+  "span-wagner-1996": {
+    "authors": "R. Span and W. Wagner",
+    "title": "A New Equation of State for Carbon Dioxide Covering the Fluid Region",
+    "year": 1996,
+    "venue": "Journal of Physical and Chemical Reference Data 25, 1509",
+    "url": "https://srd.nist.gov/jpcrdreprint/1.555991.pdf",
+    "summary": "Reference equation for carbon dioxide.",
+    "concepts": [
+      "pairs-and-the-virial-expansion",
+      "from-crowding-and-attraction-to-an-equation-of-state",
+      "equations-of-state-for-real-fluids",
+      "energy-entropy-and-fugacity-of-real-fluids"
+    ],
+    "type": "data",
+    "level": "Research paper",
+    "access": "Open reprint"
+  },
+  "span-2000": {
+    "authors": "R. Span and coauthors",
+    "title": "A Reference Equation of State for the Thermodynamic Properties of Nitrogen",
+    "year": 2000,
+    "venue": "Journal of Physical and Chemical Reference Data 29, 1361",
+    "url": "https://srd.nist.gov/jpcrdreprint/1.1349047.pdf",
+    "summary": "Reference equation for nitrogen.",
+    "concepts": [
+      "pairs-and-the-virial-expansion",
+      "from-crowding-and-attraction-to-an-equation-of-state",
+      "equations-of-state-for-real-fluids",
+      "energy-entropy-and-fugacity-of-real-fluids"
+    ],
+    "type": "data",
+    "level": "Research paper",
+    "access": "Open reprint"
+  },
+  "setzmann-wagner-1991": {
+    "authors": "U. Setzmann and W. Wagner",
+    "title": "A New Equation of State and Tables of Thermodynamic Properties for Methane",
+    "year": 1991,
+    "venue": "Journal of Physical and Chemical Reference Data 20, 1061",
+    "url": "https://srd.nist.gov/jpcrdreprint/1.555898.pdf",
+    "summary": "Reference equation for methane.",
+    "concepts": [
+      "pairs-and-the-virial-expansion",
+      "from-crowding-and-attraction-to-an-equation-of-state",
+      "equations-of-state-for-real-fluids"
+    ],
+    "type": "data",
+    "level": "Research paper",
+    "access": "Open reprint"
+  },
+  "van-der-waals-1910": {
+    "authors": "J. D. van der Waals",
+    "title": "The Equation of State for Gases and Liquids",
+    "year": 1910,
+    "venue": "Nobel Lecture",
+    "url": "https://nobelprize.org/prizes/physics/1910/waals/lecture",
+    "summary": "Recounts how molecular size and attraction led to the equation of state.",
+    "concepts": [
+      "from-crowding-and-attraction-to-an-equation-of-state"
+    ],
+    "type": "original",
+    "level": "Advanced",
+    "access": "Open lecture"
+  },
+  "maxwell-1875": {
+    "authors": "James Clerk Maxwell",
+    "title": "On the Dynamical Evidence of the Molecular Constitution of Bodies",
+    "year": 1875,
+    "venue": "Journal of the Chemical Society; text at Le Moyne College",
+    "url": "https://web.lemoyne.edu/GIUNTA/maxwell1.html",
+    "summary": "Describes the conflict between the heat capacities of gases and classical equipartition.",
+    "concepts": [
+      "molecular-rotation-and-vibration"
+    ],
+    "type": "original",
+    "level": "Advanced",
+    "access": "Open text"
+  },
+  "catling-zahnle-2009": {
+    "authors": "David C. Catling and Kevin J. Zahnle",
+    "title": "The Planetary Air Leak",
+    "year": 2009,
+    "venue": "Scientific American",
+    "url": "https://faculty.washington.edu/dcatling/Catling2009_SciAm.pdf",
+    "summary": "Explains how light gases escape from the top of an atmosphere.",
+    "concepts": [
+      "speeds-of-molecules"
+    ],
+    "type": "history",
+    "level": "Introductory",
+    "access": "Open copy"
+  },
+  "kadanoff-2010": {
+    "authors": "Leo P. Kadanoff",
+    "title": "Theories of Matter: Infinities and Renormalization",
+    "year": 2010,
+    "venue": "arXiv 1002.2985",
+    "url": "https://arxiv.org/pdf/1002.2985",
+    "summary": "Reviews critical points, density fluctuations, and the limits of mean-field theory.",
+    "concepts": [
+      "critical-softening"
+    ],
+    "type": "history",
+    "level": "Advanced",
+    "access": "Open preprint"
+  },
+  "autumn-2002": {
+    "authors": "Kellar Autumn and coauthors",
+    "title": "Evidence for van der Waals Adhesion in Gecko Setae",
+    "year": 2002,
+    "venue": "Proceedings of the National Academy of Sciences 99, 12252",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC129431",
+    "summary": "Tests whether molecular attraction or water films explain how geckos climb.",
+    "concepts": [
+      "when-molecules-feel-each-other"
+    ],
+    "type": "original",
+    "level": "Research paper",
+    "access": "Open article"
+  },
+  "onnes-1913": {
+    "authors": "Heike Kamerlingh Onnes",
+    "title": "Investigations into the Properties of Substances at Low Temperatures",
+    "year": 1913,
+    "venue": "Nobel Lecture",
+    "url": "https://nobelprize.org/prizes/physics/1913/onnes/lecture",
+    "summary": "Describes how corresponding states guided the liquefaction of helium.",
+    "concepts": [
+      "corresponding-states"
+    ],
+    "type": "original",
+    "level": "Advanced",
+    "access": "Open lecture"
   }
 }

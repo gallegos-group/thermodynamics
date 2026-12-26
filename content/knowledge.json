@@ -612,6 +612,347 @@
       "description": "Compare two analytic relaxations with common equilibrium and distinct prescribed rates.",
       "theory": "kinetic-rates",
       "collection": "processes"
+    },
+    "gas-of-particles": {
+      "kind": "concept",
+      "page": "concepts/gas-of-particles.html"
+    },
+    "thermal-wavelength": {
+      "kind": "concept",
+      "page": "concepts/particle-in-a-box.html",
+      "anchor": "opening-the-ladder",
+      "title": "Thermal wavelength and translational states",
+      "description": "Count the states accessible to one moving atom by comparing box size with thermal wavelength."
+    },
+    "indistinguishable-particles": {
+      "kind": "concept",
+      "page": "concepts/gas-of-particles.html",
+      "anchor": "many-atoms-counting-without-labels",
+      "title": "Counting identical particles",
+      "description": "Correct the count for identical atoms and see why the entropy of a gas is extensive."
+    },
+    "sackur-tetrode-entropy": {
+      "kind": "concept",
+      "page": "concepts/gas-of-particles.html",
+      "anchor": "an-absolute-entropy",
+      "title": "Absolute entropy of a monatomic gas",
+      "description": "Calculate a measurable entropy from atomic mass, temperature, and pressure."
+    },
+    "ideal-gas-chemical-potential": {
+      "kind": "concept",
+      "page": "concepts/gas-of-particles.html",
+      "anchor": "chemical-potential-the-cost-of-adding-an-atom",
+      "title": "Chemical potential of an ideal gas",
+      "description": "Find how the free energy of a dilute gas changes when one atom is added."
+    },
+    "partition-and-indistinguishability": {
+      "kind": "experiment",
+      "page": "lab/gas-of-particles.html",
+      "anchor": "partition-and-indistinguishability",
+      "title": "Removing a wall between two gases",
+      "description": "Compare the entropy change for identical and different gases at finite size.",
+      "theory": "indistinguishable-particles",
+      "collection": "gases"
+    },
+    "translational-states-and-entropy": {
+      "kind": "experiment",
+      "page": "lab/gas-of-particles.html",
+      "anchor": "translational-states-and-entropy",
+      "title": "Translational states and absolute entropy",
+      "description": "Vary the gas, temperature, and pressure and compare counted entropies with tabulated values.",
+      "theory": "sackur-tetrode-entropy",
+      "collection": "gases"
+    },
+    "molecular-rotation-and-vibration": {
+      "kind": "concept",
+      "page": "concepts/molecular-rotation-and-vibration.html"
+    },
+    "vibrational-states": {
+      "kind": "concept",
+      "page": "concepts/molecular-rotation-and-vibration.html",
+      "anchor": "vibration-a-ladder-that-never-ends",
+      "title": "Vibrational states and frozen modes",
+      "description": "Sum an equally spaced ladder and find when a vibration begins to store energy."
+    },
+    "rotational-states": {
+      "kind": "concept",
+      "page": "concepts/molecular-rotation-and-vibration.html",
+      "anchor": "rotation-closely-spaced-levels",
+      "title": "Rotational states and symmetry number",
+      "description": "Count the rotational states of linear and nonlinear molecules."
+    },
+    "ideal-gas-heat-capacity": {
+      "kind": "concept",
+      "page": "concepts/molecular-rotation-and-vibration.html",
+      "anchor": "heat-capacity-of-a-real-gas",
+      "title": "Ideal-gas heat capacity and enthalpy",
+      "description": "Predict heat capacities and heating requirements from molecular frequencies."
+    },
+    "molecular-entropy": {
+      "kind": "concept",
+      "page": "concepts/molecular-rotation-and-vibration.html",
+      "anchor": "entropy-of-a-real-gas",
+      "title": "Entropy of molecular gases",
+      "description": "Add translational, rotational, vibrational, and electronic entropy and compare with reference data."
+    },
+    "level-ladders-and-heat-capacity": {
+      "kind": "experiment",
+      "page": "lab/molecular-motion.html",
+      "anchor": "level-ladders-and-heat-capacity",
+      "title": "Three energy ladders",
+      "description": "Compare the heat capacities of a two-state unit, an oscillator, and a rotor.",
+      "theory": "rotational-states",
+      "collection": "gases"
+    },
+    "molecular-heat-capacity": {
+      "kind": "experiment",
+      "page": "lab/molecular-motion.html",
+      "anchor": "molecular-heat-capacity",
+      "title": "Heat capacity from molecular data",
+      "description": "Predict heat capacities of five gases and compare with JANAF tables.",
+      "theory": "ideal-gas-heat-capacity",
+      "collection": "gases"
+    },
+    "particle-in-a-box": {
+      "kind": "concept",
+      "page": "concepts/particle-in-a-box.html"
+    },
+    "pressure-from-levels": {
+      "kind": "concept",
+      "page": "concepts/particle-in-a-box.html",
+      "anchor": "moving-a-wall-is-work",
+      "title": "Pressure as a response of energy levels",
+      "description": "Treat the position of a wall as the parameter that moves energy levels."
+    },
+    "from-two-levels-to-a-moving-atom": {
+      "kind": "experiment",
+      "page": "lab/gas-of-particles.html",
+      "anchor": "from-two-levels-to-a-moving-atom",
+      "title": "From two levels to a moving atom",
+      "description": "Warm an atom in a box and watch it leave the two-state curve.",
+      "theory": "thermal-wavelength",
+      "collection": "gases"
+    },
+    "matter-crossing-a-boundary": {
+      "kind": "concept",
+      "page": "concepts/matter-crossing-a-boundary.html"
+    },
+    "chemical-equilibrium-of-matter": {
+      "kind": "concept",
+      "page": "concepts/matter-crossing-a-boundary.html",
+      "anchor": "the-quantity-that-becomes-equal",
+      "title": "Equality of chemical potential",
+      "description": "Atoms move from high to low chemical potential until it is equal on both sides."
+    },
+    "grand-canonical-ensemble": {
+      "kind": "concept",
+      "page": "concepts/matter-crossing-a-boundary.html",
+      "anchor": "a-small-system-open-to-a-reservoir",
+      "title": "Grand canonical ensemble",
+      "description": "Weight the microstates of a system that exchanges both energy and matter with a reservoir."
+    },
+    "number-fluctuations": {
+      "kind": "concept",
+      "page": "concepts/matter-crossing-a-boundary.html",
+      "anchor": "how-many-atoms-are-in-the-window",
+      "title": "Fluctuations in the number of atoms",
+      "description": "Predict how the number of atoms in an open volume varies around its mean."
+    },
+    "atoms-choosing-between-two-boxes": {
+      "kind": "experiment",
+      "page": "lab/matter-exchange.html",
+      "anchor": "atoms-choosing-between-two-boxes",
+      "title": "Atoms choosing between two boxes",
+      "description": "Change the size and energy cost of one box and find what becomes equal.",
+      "theory": "chemical-equilibrium-of-matter",
+      "collection": "gases"
+    },
+    "a-window-in-a-gas": {
+      "kind": "experiment",
+      "page": "lab/matter-exchange.html",
+      "anchor": "a-window-in-a-gas",
+      "title": "A window in a gas",
+      "description": "Count the molecules inside a small open cube and see when density becomes steady.",
+      "theory": "number-fluctuations",
+      "collection": "gases"
+    },
+    "when-molecules-feel-each-other": {
+      "kind": "concept",
+      "page": "concepts/when-molecules-feel-each-other.html"
+    },
+    "pair-energy": {
+      "kind": "concept",
+      "page": "concepts/when-molecules-feel-each-other.html",
+      "anchor": "a-formula-for-the-pair-energy",
+      "title": "Pair energy of two molecules",
+      "description": "Describe attraction and repulsion with a diameter and a well depth."
+    },
+    "configurational-average": {
+      "kind": "concept",
+      "page": "concepts/when-molecules-feel-each-other.html",
+      "anchor": "scoring-random-arrangements",
+      "title": "Scoring random arrangements",
+      "description": "Write the effect of forces as an average over random placements."
+    },
+    "pairs-and-the-virial-expansion": {
+      "kind": "concept",
+      "page": "concepts/pairs-and-the-virial-expansion.html"
+    },
+    "second-virial-coefficient": {
+      "kind": "concept",
+      "page": "concepts/pairs-and-the-virial-expansion.html",
+      "anchor": "one-pair-at-a-time",
+      "title": "Second virial coefficient",
+      "description": "Compare the room molecules deny each other with their tendency to linger."
+    },
+    "from-crowding-and-attraction-to-an-equation-of-state": {
+      "kind": "concept",
+      "page": "concepts/from-crowding-and-attraction-to-an-equation-of-state.html"
+    },
+    "van-der-waals-equation": {
+      "kind": "concept",
+      "page": "concepts/from-crowding-and-attraction-to-an-equation-of-state.html",
+      "anchor": "the-van-der-waals-equation",
+      "title": "Van der Waals equation",
+      "description": "Combine reduced room and average attraction in one equation of state."
+    },
+    "critical-softening": {
+      "kind": "concept",
+      "page": "concepts/from-crowding-and-attraction-to-an-equation-of-state.html",
+      "anchor": "cool-it-down-and-it-becomes-soft",
+      "title": "Critical point as loss of stiffness",
+      "description": "Find where crowding and attraction balance and the fluid becomes soft."
+    },
+    "corresponding-states": {
+      "kind": "concept",
+      "page": "concepts/from-crowding-and-attraction-to-an-equation-of-state.html",
+      "anchor": "one-equation-for-many-fluids",
+      "title": "Corresponding states",
+      "description": "Explain why simple fluids agree when measured in critical units."
+    },
+    "equations-of-state-for-real-fluids": {
+      "kind": "concept",
+      "page": "concepts/equations-of-state-for-real-fluids.html"
+    },
+    "cubic-equations-of-state": {
+      "kind": "concept",
+      "page": "concepts/equations-of-state-for-real-fluids.html",
+      "anchor": "two-repairs",
+      "title": "Cubic equations of state",
+      "description": "Repair the attraction and density dependence of the van der Waals equation."
+    },
+    "energy-entropy-and-fugacity-of-real-fluids": {
+      "kind": "concept",
+      "page": "concepts/energy-entropy-and-fugacity-of-real-fluids.html"
+    },
+    "residual-properties": {
+      "kind": "concept",
+      "page": "concepts/energy-entropy-and-fugacity-of-real-fluids.html",
+      "anchor": "turn-on-the-density-gradually",
+      "title": "Residual properties",
+      "description": "Obtain energy and entropy of a real fluid from its equation of state."
+    },
+    "throttling": {
+      "kind": "concept",
+      "page": "concepts/energy-entropy-and-fugacity-of-real-fluids.html",
+      "anchor": "flow-through-a-valve",
+      "title": "Throttling and the Joule–Thomson effect",
+      "description": "Explain heating and cooling in a valve by attraction and crowding."
+    },
+    "fugacity": {
+      "kind": "concept",
+      "page": "concepts/energy-entropy-and-fugacity-of-real-fluids.html",
+      "anchor": "fugacity-the-eagerness-to-leave",
+      "title": "Fugacity",
+      "description": "Express the chemical potential of a real fluid as an effective pressure."
+    },
+    "two-molecules-at-a-distance": {
+      "kind": "experiment",
+      "page": "lab/real-fluids.html",
+      "anchor": "two-molecules-at-a-distance",
+      "title": "Two molecules at a distance",
+      "description": "Compare the pair energy with the chance of finding a neighbor.",
+      "theory": "pair-energy",
+      "collection": "fluids"
+    },
+    "crowding-against-lingering": {
+      "kind": "experiment",
+      "page": "lab/real-fluids.html",
+      "anchor": "crowding-against-lingering",
+      "title": "Crowding against lingering",
+      "description": "Watch two effects compete for the sign of the second virial coefficient.",
+      "theory": "second-virial-coefficient",
+      "collection": "fluids"
+    },
+    "room-and-attraction": {
+      "kind": "experiment",
+      "page": "lab/real-fluids.html",
+      "anchor": "room-and-attraction",
+      "title": "Room and attraction",
+      "description": "Split the pressure of a dense fluid into two parts and cool it until it goes soft.",
+      "theory": "van-der-waals-equation",
+      "collection": "fluids"
+    },
+    "compressibility-of-real-gases": {
+      "kind": "experiment",
+      "page": "lab/real-fluids.html",
+      "anchor": "compressibility-of-real-gases",
+      "title": "Compressibility of real gases",
+      "description": "Predict how real gases depart from ideal behavior and test two equations of state.",
+      "theory": "cubic-equations-of-state",
+      "collection": "fluids"
+    },
+    "throttling-a-real-gas": {
+      "kind": "experiment",
+      "page": "lab/real-fluids.html",
+      "anchor": "throttling-a-real-gas",
+      "title": "Throttling a real gas",
+      "description": "Predict whether a gas cools or warms in a valve.",
+      "theory": "throttling",
+      "collection": "fluids"
+    },
+    "mathematics-for-many-particles": {
+      "kind": "concept",
+      "page": "concepts/mathematics-for-many-particles.html"
+    },
+    "equipartition": {
+      "kind": "concept",
+      "page": "concepts/mathematics-for-many-particles.html",
+      "anchor": "energy-per-bell-curve",
+      "title": "Equipartition of energy",
+      "description": "Find why every squared coordinate carries the same average energy."
+    },
+    "speeds-of-molecules": {
+      "kind": "concept",
+      "page": "concepts/gas-of-particles.html",
+      "anchor": "how-fast-do-the-atoms-move",
+      "title": "Speeds of gas molecules",
+      "description": "Combine the number of directions with the Boltzmann factor to find how speeds are distributed."
+    },
+    "from-a-sum-to-an-integral": {
+      "kind": "experiment",
+      "page": "lab/gas-of-particles.html",
+      "anchor": "from-a-sum-to-an-integral",
+      "title": "From a sum to an integral",
+      "description": "See when a smooth curve can replace a sum over levels.",
+      "theory": "sums-and-integrals",
+      "collection": "gases"
+    },
+    "speeds-of-gas-molecules": {
+      "kind": "experiment",
+      "page": "lab/gas-of-particles.html",
+      "anchor": "speeds-of-gas-molecules",
+      "title": "Speeds of gas molecules",
+      "description": "Compare the speeds of light and heavy atoms and look at the fast tail.",
+      "theory": "speeds-of-molecules",
+      "collection": "gases"
+    },
+    "sums-and-integrals": {
+      "kind": "concept",
+      "page": "concepts/mathematics-for-many-particles.html",
+      "anchor": "when-can-a-sum-become-an-integral",
+      "title": "Sums and integrals",
+      "description": "Decide when many separate levels act like a smooth curve."
     }
   },
   "browse": {
@@ -1021,6 +1362,202 @@
       "label": "Thermal foundation",
       "reverse": "Application",
       "description": "The temperatures used by the feasibility test are equilibrium properties."
+    },
+    {
+      "from": "gas-of-particles",
+      "to": "ideal-gas",
+      "label": "Macroscopic result",
+      "reverse": "Statistical derivation",
+      "description": "Differentiating the free energy of independent atoms gives the ideal-gas equation of state."
+    },
+    {
+      "from": "gas-of-particles",
+      "to": "molecular-pressure",
+      "label": "Kinetic counterpart",
+      "reverse": "Statistical counterpart",
+      "description": "The level response and the collision argument give the same pressure and justify translational equipartition."
+    },
+    {
+      "from": "counting-and-fluctuations",
+      "to": "indistinguishable-particles",
+      "label": "Application to identical atoms",
+      "reverse": "Counting foundation",
+      "description": "The entropy gained by removing a wall is the logarithm of a binomial probability."
+    },
+    {
+      "from": "sackur-tetrode-entropy",
+      "to": "calorimetric-entropy",
+      "label": "Independent measurement",
+      "reverse": "Statistical prediction",
+      "description": "Heat measurements test the entropy counted from molecular states."
+    },
+    {
+      "from": "natural-variables-and-work",
+      "to": "ideal-gas-chemical-potential",
+      "label": "Extension to particle number",
+      "reverse": "Free-energy foundation",
+      "description": "The chemical potential is the derivative of Helmholtz free energy with respect to particle number."
+    },
+    {
+      "from": "gas-of-particles",
+      "to": "molecular-rotation-and-vibration",
+      "label": "Extension to molecules",
+      "reverse": "Translational foundation",
+      "description": "Internal motion multiplies the single-particle partition function and leaves the ideal-gas law unchanged."
+    },
+    {
+      "from": "partition-function-and-thermal-response",
+      "to": "vibrational-states",
+      "label": "Contrasting energy ladder",
+      "reverse": "Two-state comparison",
+      "description": "An unbounded ladder keeps absorbing energy where a two-state unit saturates."
+    },
+    {
+      "from": "indistinguishable-particles",
+      "to": "rotational-states",
+      "label": "Counting inside one molecule",
+      "reverse": "Counting foundation",
+      "description": "The symmetry number corrects repeated orientations as N! corrects repeated labels."
+    },
+    {
+      "from": "molecular-entropy",
+      "to": "calorimetric-entropy",
+      "label": "Independent measurement",
+      "reverse": "Spectroscopic prediction",
+      "description": "A difference between spectroscopic and calorimetric entropy reveals frozen disorder."
+    },
+    {
+      "from": "partition-function-and-thermal-response",
+      "to": "particle-in-a-box",
+      "label": "From two levels to many",
+      "reverse": "Two-state limit",
+      "description": "A cold confined atom is a two-state unit whose gap is set by the walls."
+    },
+    {
+      "from": "generalized-forces",
+      "to": "pressure-from-levels",
+      "label": "Volume as the parameter",
+      "reverse": "Work foundation",
+      "description": "Pressure is the generalized force conjugate to volume."
+    },
+    {
+      "from": "particle-in-a-box",
+      "to": "gas-of-particles",
+      "label": "From one atom to many",
+      "reverse": "Single-atom states",
+      "description": "The states of one atom become the factors in the partition function of a gas."
+    },
+    {
+      "from": "density-of-states",
+      "to": "thermal-wavelength",
+      "label": "Size of the reference cell",
+      "reverse": "Continuous-state counting",
+      "description": "Comparison with quantum levels assigns a volume of h cubed to each state."
+    },
+    {
+      "from": "ideal-gas-chemical-potential",
+      "to": "chemical-equilibrium-of-matter",
+      "label": "Condition for matter to stop moving",
+      "reverse": "Formula for a dilute gas",
+      "description": "The derivative found for a closed gas becomes the quantity that two open systems equalize."
+    },
+    {
+      "from": "finite-reservoir-and-canonical-ensemble",
+      "to": "grand-canonical-ensemble",
+      "label": "Add exchange of matter",
+      "reverse": "Energy exchange only",
+      "description": "The reservoir argument is repeated with a door that atoms can pass through."
+    },
+    {
+      "from": "counting-and-fluctuations",
+      "to": "number-fluctuations",
+      "label": "Application to atoms in space",
+      "reverse": "Coin model",
+      "description": "Each atom is a biased coin that lands inside or outside the volume."
+    },
+    {
+      "from": "molecular-rotation-and-vibration",
+      "to": "matter-crossing-a-boundary",
+      "label": "Let molecules leave the box",
+      "reverse": "Fixed number of molecules",
+      "description": "The last fixed quantity of the gas model becomes free to change."
+    },
+    {
+      "from": "matter-crossing-a-boundary",
+      "to": "when-molecules-feel-each-other",
+      "label": "Add forces between molecules",
+      "reverse": "Independent particles",
+      "description": "The last assumption of the ideal gas is removed."
+    },
+    {
+      "from": "ideal-gas",
+      "to": "when-molecules-feel-each-other",
+      "label": "Where the model breaks down",
+      "reverse": "Limit of large separation",
+      "description": "Attraction and crowding explain departures from the ideal-gas law."
+    },
+    {
+      "from": "configurational-average",
+      "to": "second-virial-coefficient",
+      "label": "Score one pair at a time",
+      "reverse": "General average",
+      "description": "In a dilute gas only pairs contribute to the average."
+    },
+    {
+      "from": "second-virial-coefficient",
+      "to": "van-der-waals-equation",
+      "label": "From pairs to a crowd",
+      "reverse": "Dilute limit",
+      "description": "The constants of the dense fluid appear in the warm-gas form of the pair result."
+    },
+    {
+      "from": "number-fluctuations",
+      "to": "critical-softening",
+      "label": "Fluctuations of a soft fluid",
+      "reverse": "Ideal-gas case",
+      "description": "The number of molecules in an open region fluctuates strongly when the fluid is soft."
+    },
+    {
+      "from": "van-der-waals-equation",
+      "to": "cubic-equations-of-state",
+      "label": "Repair the averages",
+      "reverse": "Physical structure",
+      "description": "Engineering equations keep the two terms and improve their form."
+    },
+    {
+      "from": "equations-of-state-for-real-fluids",
+      "to": "energy-entropy-and-fugacity-of-real-fluids",
+      "label": "Extract all properties",
+      "reverse": "Source of the pressure",
+      "description": "Integrating the equation of state over density gives energy, entropy, and fugacity."
+    },
+    {
+      "from": "ideal-gas-chemical-potential",
+      "to": "fugacity",
+      "label": "Extend to real fluids",
+      "reverse": "Ideal limit",
+      "description": "Fugacity keeps the form of the ideal-gas chemical potential."
+    },
+    {
+      "from": "mathematics-for-many-particles",
+      "to": "thermal-wavelength",
+      "label": "Used to count states",
+      "reverse": "Mathematical basis",
+      "description": "The bell-curve integral turns a sum over levels into a thermal wavelength."
+    },
+    {
+      "from": "equipartition",
+      "to": "vibrational-states",
+      "label": "High-temperature limit",
+      "reverse": "Where the rule fails",
+      "description": "Classical counting is recovered only when many levels are open."
+    },
+    {
+      "from": "speeds-of-molecules",
+      "to": "molecular-pressure",
+      "label": "Source of the mean square speed",
+      "reverse": "Pressure from collisions",
+      "description": "The distribution of speeds supplies the average that the collision argument needs."
     }
   ],
   "associations": {
@@ -1142,6 +1679,55 @@
     ],
     "kinetic-rates": [
       "same-equilibrium-different-rates"
+    ],
+    "indistinguishable-particles": [
+      "partition-and-indistinguishability"
+    ],
+    "sackur-tetrode-entropy": [
+      "translational-states-and-entropy"
+    ],
+    "thermal-wavelength": [
+      "from-two-levels-to-a-moving-atom",
+      "translational-states-and-entropy"
+    ],
+    "vibrational-states": [
+      "level-ladders-and-heat-capacity"
+    ],
+    "rotational-states": [
+      "level-ladders-and-heat-capacity"
+    ],
+    "ideal-gas-heat-capacity": [
+      "molecular-heat-capacity"
+    ],
+    "molecular-entropy": [
+      "molecular-heat-capacity"
+    ],
+    "chemical-equilibrium-of-matter": [
+      "atoms-choosing-between-two-boxes"
+    ],
+    "number-fluctuations": [
+      "a-window-in-a-gas"
+    ],
+    "pair-energy": [
+      "two-molecules-at-a-distance"
+    ],
+    "second-virial-coefficient": [
+      "crowding-against-lingering"
+    ],
+    "van-der-waals-equation": [
+      "room-and-attraction"
+    ],
+    "cubic-equations-of-state": [
+      "compressibility-of-real-gases"
+    ],
+    "throttling": [
+      "throttling-a-real-gas"
+    ],
+    "speeds-of-molecules": [
+      "speeds-of-gas-molecules"
+    ],
+    "sums-and-integrals": [
+      "from-a-sum-to-an-integral"
     ]
   }
 }
