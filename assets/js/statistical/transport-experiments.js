@@ -1,6 +1,6 @@
 import { range, select } from "./ui.js";
 import { blocked, compositionWave, droplet, interfaceProfile, latticeCritical, latticeDensity, latticeGas, walkers, waveRate } from "./transport-models.js";
-import { crimson, dot, gold, line, samples } from "./process-ui.js";
+import { blue, crimson, dot, gold, line, samples } from "./process-ui.js";
 
 // Half the density difference of liquid and vapor over the critical density, from the reference equations of state.
 const distances = [.003, .005, .01, .02, .03, .05, .08, .12, .2, .28];
@@ -16,7 +16,7 @@ const picture = ({ sites, width, height }) => {
     while (i < height && sites[i * width + j] > 0) i++;
     if (i > start) points.push([j + .5, i - start, start]);
   }
-  return { series: [{ style: "stack", step: 1.36, points }], domain: [0, width], yMin: 0, yMax: height, xTicks: [0, width / 2, width], yTicks: [0, height / 2, height], xLabel: "Site", yLabel: "Row" };
+  return { series: [{ style: "stack", step: 1.36, color: blue, points }], domain: [0, width], yMin: 0, yMax: height, xTicks: [0, width / 2, width], yTicks: [0, height / 2, height], xLabel: "Site", yLabel: "Row" };
 };
 
 export const transportDefinitions = {
@@ -57,7 +57,7 @@ export const transportDefinitions = {
           : "Molecules flow from poor to rich regions. They still move toward a lower chemical potential.",
         plots: [
           { series: [line(curve(start.u), crimson, { dash: true }), line(curve(now.u))], domain: [0, now.u.length - 1], yMin: 0, yMax: 1, xLabel: "Position", yLabel: "Mole fraction" },
-          { series: [line(curve(start.mu), crimson, { dash: true }), line(curve(now.mu))], domain: [0, now.u.length - 1], yMin: low - pad, yMax: high + pad, xLabel: "Position", yLabel: "Δμ / kT" }
+          { series: [line(curve(start.mu), crimson, { dash: true }), line(curve(now.mu))], domain: [0, now.u.length - 1], yMin: low - pad, yMax: high + pad, yTicks: [low, (low + high) / 2, high].map(value => Number(value.toFixed(3))), xLabel: "Position", yLabel: "Δμ / kT" }
         ],
         rows: [6, 8, 10, 15, 20, 30, 60].map(value => [value, waveRate({ x, chi, wavelength: value })])
       };
@@ -75,7 +75,7 @@ export const transportDefinitions = {
         stats: [["Surface tension / (Pc σ)", here.tension], ["Thickness (molecular diameters)", here.width], ["Liquid density / critical", here.liquid], ["Vapor density / critical", here.gas]],
         note: here.width < 4 ? "Only a few molecular layers separate liquid and vapor." : "The two phases become alike. The boundary spreads out and costs almost nothing.",
         plots: [
-          { series: [line(here.profile)], domain: [-12, 12], xTicks: [-12, -6, 0, 6, 12], yMin: 0, yMax: 2.6, xLabel: "Position (molecular diameters)", yLabel: "Density / critical" },
+          { series: [line([[-12, here.liquid], ...here.profile, [12, here.gas]].filter(([z]) => Math.abs(z) <= 12))], domain: [-12, 12], xTicks: [-12, -6, 0, 6, 12], yMin: 0, yMax: 2.6, xLabel: "Position (molecular diameters)", yLabel: "Density / critical" },
           { series: [line([...grid.map(value => [value, interfaceProfile(value).tension]), [1, 0]]), dot(t, here.tension)], domain: [.55, 1], xTicks: [.6, .7, .8, .9, 1], yMin: 0, xLabel: "T / Tc", yLabel: "Tension" }
         ],
         rows: [.6, .7, .8, .9, .95].map(value => { const s = interfaceProfile(value); return [value, s.tension, s.width, s.liquid, s.gas]; })
