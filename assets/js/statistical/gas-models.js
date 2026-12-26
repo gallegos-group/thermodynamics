@@ -33,6 +33,27 @@ export function boxPartitionSum(size) {
   }
 }
 
+// Maxwell–Boltzmann speeds in m/s for a molar mass in g/mol.
+export function molecularSpeeds(molarMass, temperature) {
+  const scale = Math.sqrt(2 * gasConstant * temperature / (molarMass / 1000));
+  return {
+    likely: scale, mean: 2 * scale / Math.sqrt(Math.PI), rms: scale * Math.sqrt(1.5),
+    // The number of velocities at a given speed and the Boltzmann weight, each scaled to one at the peak speed.
+    ways: speed => (speed / scale) ** 2, weight: speed => Math.exp(1 - (speed / scale) ** 2),
+    density: speed => 4 / Math.sqrt(Math.PI) * (speed / scale) ** 2 * Math.exp(-((speed / scale) ** 2)) / scale,
+    // Integrate the tail outward from the limit so that tiny fractions keep their relative accuracy.
+    faster(speed) {
+      const start = speed / scale, steps = 4000, width = 10 / steps;
+      let total = 0;
+      for (let i = 0; i < steps; i++) {
+        const x = start + (i + .5) * width;
+        total += x * x * Math.exp(start * start - x * x);
+      }
+      return Math.min(1, 4 / Math.sqrt(Math.PI) * total * width * Math.exp(-start * start));
+    }
+  };
+}
+
 export function translationalGas(molarMass, temperature, pressure) {
   const wavelength = thermalWavelength(molarMass, temperature);
   const volume = boltzmann * temperature / pressure;

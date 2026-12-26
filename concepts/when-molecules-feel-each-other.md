@@ -13,6 +13,8 @@ We know the real world better than that. Before writing any formula, use what yo
 
 The energy of two molecules must therefore be large and positive at short distance, negative at some intermediate distance, and zero far away. Three everyday observations have given us the shape of a molecular force law.
 
+The force is the slope of this energy curve, $-du/dr$. Think of a marble rolling on the curve. On the steep inner wall it is pushed outward. On the outer side of the well it rolls inward. At the bottom it feels no force. That separation is where two molecules at rest would sit.
+
 ## Two numbers set the scale
 
 A curve with that shape needs two numbers. The diameter $\sigma$ says where molecules begin to collide. The well depth $\varepsilon$ says how strongly they attract. We can estimate both for argon from its liquid.
@@ -31,9 +33,21 @@ $$
 \boxed{u(r)=4\varepsilon\left[\left(\frac{\sigma}{r}\right)^{12}-\left(\frac{\sigma}{r}\right)^{6}\right]}.
 $$
 
-The attractive part has a physical origin. The electrons of an atom are always shifting, so at any instant the atom is slightly lopsided. That lopsidedness induces a matching one in its neighbor, and the two attract. The effect falls as $1/r^6$. The repulsion is steep because electron clouds resist overlap. The power $12$ is a convenient choice and has no deeper meaning.
+The attractive part has a physical origin. The electrons of an atom are always shifting, so at any instant the atom is slightly lopsided. That lopsidedness induces a matching one in its neighbor, and the two attract. The effect falls as $1/r^6$. The power can be understood in two steps. The field of a lopsided charge falls as $1/r^3$. The response it induces in the neighbor is proportional to that field, and the response then sits in the same field. The energy contains the field twice, which gives $1/r^3\times1/r^3$.
+
+The repulsion is steep because electron clouds resist overlap. The power $12$ is a convenient choice and has no deeper meaning.
 
 The energy is zero at $r=\sigma$ and lowest at $r=2^{1/6}\sigma\approx1.12\sigma$, where it equals $-\varepsilon$.
+
+### Who does a molecule feel?
+
+An attraction that reaches to infinity might seem to connect a molecule with the whole container. Count the neighbors to see whether it does. The [number of molecules in a shell](mathematics-for-many-particles.html#how-much-space-lies-at-distance-r) grows as $r^2$, while the attraction of each falls as $1/r^6$. The shell at distance $r$ contributes as $1/r^4$. For molecules spread evenly outside the core, only about $6$ percent of the total attraction comes from beyond three diameters.
+
+A molecule feels its close neighbors and almost nobody else. This is why the energy of a large sample is proportional to its amount and does not depend on the shape of the container. Gravity falls so slowly that this argument fails for stars.
+
+### A weak force that holds up a lizard
+
+A single pair of molecules attracts weakly, but there can be very many pairs. A gecko's toe pads carry about $14{,}000$ fine hairs per square millimeter. Each hair ends in hundreds of tips, and these come close enough to a wall for ordinary molecular attraction to act. [Experiments published in 2002](https://pmc.ncbi.nlm.nih.gov/articles/PMC129431) tested the alternative that a film of water provides the grip and rejected it. The gecko climbs by the same attraction that condenses argon.
 
 ## Two comparisons decide everything
 
@@ -54,7 +68,7 @@ compared with random placement. Inside the core this is zero. In the well it exc
 
 ## Scoring random arrangements
 
-How do these forces enter the thermodynamics? Write the energy as kinetic plus potential, $E=K+U(\mathbf r_1,\ldots,\mathbf r_N)$. The Boltzmann factor splits into a product, and the kinetic part is the one we already know. It gives $\Lambda^{-3N}$ exactly as before. Each atom had a factor $V$ for its position, and that factor changes:
+How do these forces enter the thermodynamics? Write the energy as kinetic plus potential, $E=K+U(\mathbf r_1,\ldots,\mathbf r_N)$. The Boltzmann factor of a sum is a product, $e^{-K/(k_BT)}e^{-U/(k_BT)}$. The first factor contains only momenta and the second only positions, so the two can be added up separately. The kinetic part is the one we already know. It gives $\Lambda^{-3N}$ exactly as before. Each atom had a factor $V$ for its position, and that factor changes:
 
 $$
 Z=\frac{1}{N!\,\Lambda^{3N}}\int e^{-U/(k_BT)}\,d\mathbf r_1\cdots d\mathbf r_N .
@@ -66,7 +80,11 @@ $$
 \boxed{\frac{Z}{Z_{\rm ideal}}=\left\langle e^{-U/(k_BT)}\right\rangle_{\rm random}}.
 $$
 
-Read the right side as a game. Throw $N$ molecules into the box at random and give the arrangement a score. Any overlap scores zero. A molecule resting in a neighbor's well raises the score above one. Average the scores over all throws. The whole theory of real gases and liquids is contained in that average.
+Read the right side as a game. Throw $N$ molecules into the box at random and give the arrangement a score. Any overlap scores zero. A molecule resting in a neighbor's well raises the score above one. Average the scores over all throws.
+
+Try the smallest case. Two hard spheres are thrown into a box whose volume is $100$ times the region one sphere denies the other. One throw in a hundred overlaps and scores zero, and the rest score one. The average is $0.99$. Now add an attraction that gives a score of $1.5$ in a neighboring region five times as large as the core region. The average becomes $1+0.05\times0.5-0.01=1.015$. Attraction has won, although each pair in the well gains only a little.
+
+ The whole theory of real gases and liquids is contained in that average.
 
 Pressure is $k_BT\,\partial\ln Z/\partial V$, so it depends on how the score changes with volume.
 

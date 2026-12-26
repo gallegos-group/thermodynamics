@@ -46,6 +46,16 @@ The second estimate says that suspended grains should form an atmosphere small e
 
 Our estimate predicts a factor of $e^{-30/50}=0.55$ for each step. The observed falloff is somewhat steeper. Read in reverse, Perrin's counts give $k_B\approx1.2\times10^{-23}\,\mathrm{J/K}$, about $15$ percent below the modern value. Counting grains by eye had measured the constant that links temperature to molecular energy.
 
+### The same answer from forces
+
+A second route needs no probabilities. Take a thin layer of gas of thickness $dz$ and unit area. The pressure below must exceed the pressure above by enough to hold up the layer:
+
+$$
+dP=-\rho mg\,dz,\qquad P=\rho k_BT .
+$$
+
+Here $\rho$ is the number of molecules per volume. At constant temperature $k_BT\,d\rho=-\rho mg\,dz$, so $d\ln\rho=-mg\,dz/(k_BT)$. The relative loss is the same in every layer, and the density is an exponential. An argument about the weight of a gas and an argument about the choices of one molecule give the same formula. Molecules do not know about the layer above them. The balance of forces is what their separate choices look like from outside.
+
 ## The quantity that becomes equal
 
 We need a rule that works for any two systems, including those with interactions. At fixed temperature and volumes the total [Helmholtz free energy](helmholtz-variational-equilibrium.html) $F_A+F_B$ is a minimum at equilibrium. Move $dN$ atoms from A to B:
@@ -110,7 +120,7 @@ A real compressor needs more. The ratio of the two measures how well it is desig
 
 Part I put a small system in contact with a large energy reservoir and derived [the canonical distribution](finite-reservoir-and-canonical-ensemble.html). Repeat the argument with a door. The small system can hold any number of atoms $N$. When it is in a microstate $s$ with energy $E_s$ and $N_s$ atoms, the reservoir is left with less of both.
 
-Every microstate of the combined system is equally likely. The probability of $s$ is therefore proportional to the number of reservoir microstates that remain, $e^{S_R/k_B}$. Taking $E_s$ and $N_s$ from the reservoir changes its entropy by
+Every microstate of the combined system is equally likely. The probability of $s$ is therefore proportional to the number of reservoir microstates that remain, $e^{S_R/k_B}$. The system is tiny compared with the reservoir, so what it takes is a small step on the reservoir's entropy hillside. Only the slopes matter, and the differential above supplies them. They are $1/T$ for energy and $-\mu/T$ for atoms. Taking $E_s$ and $N_s$ from the reservoir changes its entropy by
 
 $$
 \Delta S_R=-\frac{E_s}{T}+\frac{\mu N_s}{T},
@@ -131,6 +141,25 @@ $$
 \boxed{\langle N\rangle=k_BT\left(\frac{\partial\ln\Xi}{\partial\mu}\right)_{T,V}},\qquad
 \boxed{\operatorname{Var}(N)=k_BT\left(\frac{\partial\langle N\rangle}{\partial\mu}\right)_{T,V}}.
 $$
+
+<details class="scientific-extension">
+<summary>Mathematics: where the two formulas come from</summary>
+
+Write $\beta=1/(k_BT)$. Differentiating $\Xi=\sum_se^{-\beta(E_s-\mu N_s)}$ with respect to $\mu$ brings down a factor $\beta N_s$ from every exponent:
+
+$$
+\frac{\partial\ln\Xi}{\partial\mu}=\frac{\sum_s\beta N_se^{-\beta(E_s-\mu N_s)}}{\Xi}=\beta\langle N\rangle .
+$$
+
+The derivative of a logarithm is an average. Differentiate once more. The derivative acts on the sum and on the $\Xi$ below it, and gives
+
+$$
+\frac{\partial\langle N\rangle}{\partial\mu}=\beta\left(\langle N^2\rangle-\langle N\rangle^2\right).
+$$
+
+The first derivative measures the center of a distribution and the second measures its width. Part I found the same pattern for energy.
+
+</details>
 
 The second result has the same form as the [link between energy fluctuations and heat capacity](partition-function-and-thermal-response.html). A system whose number of atoms responds strongly to $\mu$ also fluctuates strongly in number. Because a variance cannot be negative, adding matter at fixed $T$ and $V$ never lowers $\mu$.
 
@@ -174,9 +203,32 @@ P(N)=\frac{\langle N\rangle^Ne^{-\langle N\rangle}}{N!},\qquad
 \boxed{\frac{\sigma_N}{\langle N\rangle}=\frac{1}{\sqrt{\langle N\rangle}}}.
 $$
 
-This Poisson distribution is the limit of many coins that rarely land heads. Predict what a small window in a gas contains before using the experiment. At $298.15\,\mathrm K$ and $1\,\mathrm{bar}$ each atom has about $41\,\mathrm{nm^3}$ to itself. A cube with $1\,\mathrm{nm}$ sides should almost always be empty. A cube with $10\,\mathrm{nm}$ sides should hold about $24$ atoms, give or take $5$. A cube with $1\,\mathrm{\mu m}$ sides holds $2.4\times10^7$, with a spread of only $0.02$ percent.
+This Poisson distribution is the limit of many coins that rarely land heads.
+
+<details class="scientific-extension">
+<summary>Mathematics: from coins to the Poisson distribution</summary>
+
+Let $M$ atoms share a large container, and let a small window hold a fraction $p$ of the volume. The number in the window is binomial:
+
+$$
+P(N)=\frac{M!}{N!\,(M-N)!}\,p^N(1-p)^{M-N}.
+$$
+
+Make $M$ large and $p$ small while $Mp=\langle N\rangle$ stays fixed. For $N\ll M$ the ratio $M!/(M-N)!$ is a product of $N$ factors, each close to $M$, so it approaches $M^N$. The last factor is a [tiny effect repeated many times](mathematics-for-many-particles.html#what-happens-when-something-is-small), $(1-p)^M\to e^{-Mp}$. Together they give $\langle N\rangle^Ne^{-\langle N\rangle}/N!$.
+
+</details>
+
+ Predict what a small window in a gas contains before using the experiment. At $298.15\,\mathrm K$ and $1\,\mathrm{bar}$ each atom has about $41\,\mathrm{nm^3}$ to itself. A cube with $1\,\mathrm{nm}$ sides should almost always be empty. A cube with $10\,\mathrm{nm}$ sides should hold about $24$ atoms, give or take $5$. A cube with $1\,\mathrm{\mu m}$ sides holds $2.4\times10^7$, with a spread of only $0.02$ percent.
 
 {{experiment:a-window-in-a-gas}}
+
+### The sky is blue because air is uneven
+
+Consider a cube $400\,\mathrm{nm}$ on a side, about one wavelength of blue light. At room conditions it holds about $1.6$ million molecules, and the number wanders by about $0.08$ percent. That sounds negligible.
+
+If the air were perfectly even, the light scattered sideways by one small region would be cancelled by light from another region, and the sky away from the sun would look dark. The cancellation fails because neighboring regions hold slightly different numbers of molecules. Short waves scatter more strongly than long ones, so [the light that reaches us sideways is mostly blue](https://desy.de/user/projects/Physics/General/BlueSky/blue_sky.html). The color of the sky is a daily sign that air is made of a finite number of molecules.
+
+### When does density settle down?
 
 In a pore or a cell, a density is an average over rare visits. In a pipe or a tank it is as steady as any other property. The grand canonical and canonical descriptions then give the same thermodynamics, for the same reason that fixed energy and fixed temperature did in Part I.
 

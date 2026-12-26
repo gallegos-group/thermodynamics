@@ -23,6 +23,7 @@ The owner accepted the S001 local foundation checkpoint on December 3, 2026. The
 | C005-A, B | The owner chose on December 26, 2026 (UTC) to continue the textbook from the end of Part I. These packages close Part I with the questions it leaves open and begin Part II with one atom in a box, a gas of identical atoms, and molecular rotation and vibration. They add three articles, five experiments, seven problems, a pathway, and two numerical suites. Verified locally. Owner acceptance is pending. |
 | C005-C | Extends Part II with matter exchange, chemical potential, and the grand canonical ensemble. Adds one article, two experiments, two problems, and a numerical suite. Verified locally. Owner acceptance is pending. |
 | C005-D | Adds Part III, from the ideal gas to real fluids: molecular forces, the second virial coefficient, the van der Waals equation, cubic equations of state, and residual properties with fugacity. Adds five articles, five experiments, four problems, a pathway, and a numerical suite tested against reference equations. Verified locally. Owner acceptance is pending. |
+| C005-E | Revisits every step of Parts II and III for intuition and mathematical basis. Adds an article on mathematical tools, the distribution of molecular speeds, worked derivations, sourced side stories, two experiments, and two problems. Verified locally. Owner acceptance is pending. |
 
 ## Future work
 

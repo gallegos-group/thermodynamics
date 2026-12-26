@@ -1,7 +1,7 @@
 import { range, select, number } from "./ui.js";
 import { binomial } from "./models.js";
 import {
-  boxState, gasConstant, nobleGases, partitionRemoval, standardPressure, standardTemperature, translationalGas
+  boxPartitionSum, boxState, gasConstant, molecularSpeeds, nobleGases, partitionRemoval, standardPressure, standardTemperature, translationalGas
 } from "./gas-models.js";
 import { blue, crimson, gold, dot, line, samples } from "./process-ui.js";
 
@@ -29,7 +29,76 @@ function gasNote(gas, temperature, bar, states) {
 const boxTemperatures = samples(240).map(f => -.8 + 3.8 * f);
 const boxCurve = boxTemperatures.map(value => [value, boxState(10 ** value)]);
 
+const movers = {
+  "atomic-hydrogen": { name: "Atomic hydrogen", mass: 1.008 }, helium: nobleGases.helium,
+  "atomic-oxygen": { name: "Atomic oxygen", mass: 15.999 }, nitrogen: { name: "Nitrogen, N₂", mass: 28.0134 },
+  argon: nobleGases.argon, xenon: nobleGases.xenon
+};
+const escapeSpeed = 10800; // m/s, about 500 km above Earth
+const speedAxis = samples(200).map(f => 4000 * f);
+
 export const gasDefinitions = {
+  "from-a-sum-to-an-integral": {
+    fields: range("size", "Width of the curve in level numbers, L/Λ", .5, 12, 2, .1),
+    presets: [["Few levels", { size: .7 }], ["Many levels", { size: 10 }]],
+    prompt: "Bars show the terms of a sum and the curve shows the integral that replaces it. How wide must the curve be before the two areas agree within five percent?",
+    plots: [["Terms of the sum and the smooth curve", "Each bar has width one, so the sum is the area of the bars. The integral is the area under the crimson curve."]],
+    headings: ["L/Λ", "Sum", "Integral", "Integral − sum", "Relative error of the integral"],
+    evaluate({ size }) {
+      const sum = boxPartitionSum(size);
+      const height = value => Math.exp(-Math.PI * value * value / (4 * size * size));
+      const last = Math.max(6, Math.ceil(2.6 * size));
+      const error = size / sum - 1;
+      return {
+        stats: [["Sum over levels", sum], ["Integral L/Λ", size], ["Integral − sum", size - sum], ["Relative error (%)", 100 * error]],
+        note: error < .05
+          ? "Neighboring bars have nearly the same height. The integral is a good replacement, and the remaining difference is half of one bar."
+          : "Heights change noticeably from one bar to the next. The smooth curve overestimates the sum, and the separate levels matter.",
+        plots: [{ series: [{ style: "bars", color: blue, points: Array.from({ length: last }, (_, i) => [i + 1, height(i + 1)]) },
+          line(samples(200).map(f => [last * f, height(last * f)]), crimson)], domain: [0, last + .5], yMax: 1.1,
+          xLabel: "Level number n", yLabel: "Boltzmann factor" }],
+        rows: [.5, 1, 2, 5, 10, 100].map(value => {
+          const row = boxPartitionSum(value);
+          return [value, row, value, value - row, value / row - 1];
+        })
+      };
+    }
+  },
+  "speeds-of-gas-molecules": {
+    fields: select("gas", "Gas", Object.entries(movers).map(([key, gas]) => [key, gas.name]), "argon")
+      + range("t", "Temperature (K)", 50, 2000, 300, 10),
+    presets: [["Helium in a room", { gas: "helium", t: 300 }], ["Hydrogen at the edge of space", { gas: "atomic-hydrogen", t: 1000 }],
+      ["Oxygen at the edge of space", { gas: "atomic-oxygen", t: 1000 }]],
+    prompt: "Zero is the most likely velocity in any one direction. Is zero also the most likely speed? Predict what changes when you double the temperature or choose a heavier atom.",
+    plots: [
+      ["Distribution of speeds", "The crimson line marks the most likely speed. The area under the curve is one."],
+      ["Two competing factors", "Gold counts the directions available at each speed. Blue is the Boltzmann factor. Both are scaled to one at the most likely speed."]
+    ],
+    headings: ["Gas", "Molar mass (g/mol)", "Most likely speed (m/s)", "Mean speed (m/s)", "Root-mean-square speed (m/s)", "Fraction above 10.8 km/s"],
+    evaluate({ gas, t }) {
+      const speeds = molecularSpeeds(movers[gas].mass, t);
+      const limit = Math.max(1500, 3 * speeds.likely);
+      const axis = speedAxis.map(value => value / 4000 * limit);
+      const fast = speeds.faster(escapeSpeed);
+      return {
+        stats: [["Most likely speed (m/s)", speeds.likely], ["Mean speed (m/s)", speeds.mean], ["Root-mean-square speed (m/s)", speeds.rms],
+          ["Fraction faster than 10.8 km/s", fast]],
+        note: fast > 1e-6
+          ? "A small but real fraction of these atoms moves faster than the escape speed high above Earth. Such atoms can leave the planet."
+          : "Almost no atom at rest and almost none very fast. Few directions are available at low speed, and high speed costs too much energy.",
+        plots: [
+          { series: [line(axis.map(value => [value, 1000 * speeds.density(value)]))], marks: [{ value: speeds.likely, color: crimson }],
+            domain: [0, limit], xLabel: "Speed (m/s)", yLabel: "Probability per km/s" },
+          { series: [line(axis.map(value => [value, speeds.ways(value)]), gold), line(axis.map(value => [value, speeds.weight(value)])), dot(speeds.likely, 1)],
+            domain: [0, limit], yMax: 4, xLabel: "Speed (m/s)", yLabel: "Factor" }
+        ],
+        rows: Object.values(movers).map(item => {
+          const row = molecularSpeeds(item.mass, t);
+          return [item.name, item.mass, row.likely, row.mean, row.rms, row.faster(escapeSpeed)];
+        })
+      };
+    }
+  },
   "from-two-levels-to-a-moving-atom": {
     fields: range("logT", "log₁₀ of the reduced temperature kBT/ε₁", -.8, 3, 0, .05),
     presets: [["Two-state regime", { logT: -.2 }], ["Third level opens", { logT: .4 }], ["Many levels open", { logT: 2.5 }]],

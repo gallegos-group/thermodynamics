@@ -697,5 +697,75 @@
     "type": "original",
     "level": "Advanced",
     "access": "Open lecture"
+  },
+  "maxwell-1875": {
+    "authors": "James Clerk Maxwell",
+    "title": "On the Dynamical Evidence of the Molecular Constitution of Bodies",
+    "year": 1875,
+    "venue": "Journal of the Chemical Society; text at Le Moyne College",
+    "url": "https://web.lemoyne.edu/GIUNTA/maxwell1.html",
+    "summary": "Describes the conflict between the heat capacities of gases and classical equipartition.",
+    "concepts": [
+      "molecular-rotation-and-vibration"
+    ],
+    "type": "original",
+    "level": "Advanced",
+    "access": "Open text"
+  },
+  "catling-zahnle-2009": {
+    "authors": "David C. Catling and Kevin J. Zahnle",
+    "title": "The Planetary Air Leak",
+    "year": 2009,
+    "venue": "Scientific American",
+    "url": "https://faculty.washington.edu/dcatling/Catling2009_SciAm.pdf",
+    "summary": "Explains how light gases escape from the top of an atmosphere.",
+    "concepts": [
+      "speeds-of-molecules"
+    ],
+    "type": "history",
+    "level": "Introductory",
+    "access": "Open copy"
+  },
+  "kadanoff-2010": {
+    "authors": "Leo P. Kadanoff",
+    "title": "Theories of Matter: Infinities and Renormalization",
+    "year": 2010,
+    "venue": "arXiv 1002.2985",
+    "url": "https://arxiv.org/pdf/1002.2985",
+    "summary": "Reviews critical points, density fluctuations, and the limits of mean-field theory.",
+    "concepts": [
+      "critical-softening"
+    ],
+    "type": "history",
+    "level": "Advanced",
+    "access": "Open preprint"
+  },
+  "autumn-2002": {
+    "authors": "Kellar Autumn and coauthors",
+    "title": "Evidence for van der Waals Adhesion in Gecko Setae",
+    "year": 2002,
+    "venue": "Proceedings of the National Academy of Sciences 99, 12252",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC129431",
+    "summary": "Tests whether molecular attraction or water films explain how geckos climb.",
+    "concepts": [
+      "when-molecules-feel-each-other"
+    ],
+    "type": "original",
+    "level": "Research paper",
+    "access": "Open article"
+  },
+  "onnes-1913": {
+    "authors": "Heike Kamerlingh Onnes",
+    "title": "Investigations into the Properties of Substances at Low Temperatures",
+    "year": 1913,
+    "venue": "Nobel Lecture",
+    "url": "https://nobelprize.org/prizes/physics/1913/onnes/lecture",
+    "summary": "Describes how corresponding states guided the liquefaction of helium.",
+    "concepts": [
+      "corresponding-states"
+    ],
+    "type": "original",
+    "level": "Advanced",
+    "access": "Open lecture"
   }
 }

@@ -74,3 +74,5 @@ Part II takes these questions in order and keeps the same method: list the state
 [Previous: Third law and absolute entropy](third-law-and-absolute-entropy.html)
 
 [Continue to Part II: One atom in a box](particle-in-a-box.html)
+
+[Prepare the tools first: Mathematics for many particles](mathematics-for-many-particles.html)

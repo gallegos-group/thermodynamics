@@ -218,6 +218,15 @@
     "prerequisites": "The canonical partition function, Helmholtz free energy, and generalized forces from the statistical foundations pathway.",
     "steps": [
       {
+        "id": "tools",
+        "resource": "mathematics-for-many-particles",
+        "prompt": "Decide which tools you already know. Return to the others when an article uses them.",
+        "excursions": [
+          "from-a-sum-to-an-integral",
+          "how-small-is-small-enough"
+        ]
+      },
+      {
         "id": "one-atom",
         "resource": "particle-in-a-box",
         "prompt": "Find the two-state unit inside a confined atom, then open its ladder of levels and move a wall.",
@@ -235,7 +244,9 @@
           "partition-and-indistinguishability",
           "removing-a-wall-between-gases",
           "translational-states-and-entropy",
-          "argon-entropy-from-atomic-mass"
+          "argon-entropy-from-atomic-mass",
+          "speeds-of-gas-molecules",
+          "which-gases-does-a-planet-keep"
         ]
       },
       {

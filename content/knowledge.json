@@ -910,6 +910,49 @@
       "description": "Predict whether a gas cools or warms in a valve.",
       "theory": "throttling",
       "collection": "fluids"
+    },
+    "mathematics-for-many-particles": {
+      "kind": "concept",
+      "page": "concepts/mathematics-for-many-particles.html"
+    },
+    "equipartition": {
+      "kind": "concept",
+      "page": "concepts/mathematics-for-many-particles.html",
+      "anchor": "energy-per-bell-curve",
+      "title": "Equipartition of energy",
+      "description": "Find why every squared coordinate carries the same average energy."
+    },
+    "speeds-of-molecules": {
+      "kind": "concept",
+      "page": "concepts/gas-of-particles.html",
+      "anchor": "how-fast-do-the-atoms-move",
+      "title": "Speeds of gas molecules",
+      "description": "Combine the number of directions with the Boltzmann factor to find how speeds are distributed."
+    },
+    "from-a-sum-to-an-integral": {
+      "kind": "experiment",
+      "page": "lab/gas-of-particles.html",
+      "anchor": "from-a-sum-to-an-integral",
+      "title": "From a sum to an integral",
+      "description": "See when a smooth curve can replace a sum over levels.",
+      "theory": "sums-and-integrals",
+      "collection": "gases"
+    },
+    "speeds-of-gas-molecules": {
+      "kind": "experiment",
+      "page": "lab/gas-of-particles.html",
+      "anchor": "speeds-of-gas-molecules",
+      "title": "Speeds of gas molecules",
+      "description": "Compare the speeds of light and heavy atoms and look at the fast tail.",
+      "theory": "speeds-of-molecules",
+      "collection": "gases"
+    },
+    "sums-and-integrals": {
+      "kind": "concept",
+      "page": "concepts/mathematics-for-many-particles.html",
+      "anchor": "when-can-a-sum-become-an-integral",
+      "title": "Sums and integrals",
+      "description": "Decide when many separate levels act like a smooth curve."
     }
   },
   "browse": {
@@ -1494,6 +1537,27 @@
       "label": "Extend to real fluids",
       "reverse": "Ideal limit",
       "description": "Fugacity keeps the form of the ideal-gas chemical potential."
+    },
+    {
+      "from": "mathematics-for-many-particles",
+      "to": "thermal-wavelength",
+      "label": "Used to count states",
+      "reverse": "Mathematical basis",
+      "description": "The bell-curve integral turns a sum over levels into a thermal wavelength."
+    },
+    {
+      "from": "equipartition",
+      "to": "vibrational-states",
+      "label": "High-temperature limit",
+      "reverse": "Where the rule fails",
+      "description": "Classical counting is recovered only when many levels are open."
+    },
+    {
+      "from": "speeds-of-molecules",
+      "to": "molecular-pressure",
+      "label": "Source of the mean square speed",
+      "reverse": "Pressure from collisions",
+      "description": "The distribution of speeds supplies the average that the collision argument needs."
     }
   ],
   "associations": {
@@ -1658,6 +1722,12 @@
     ],
     "throttling": [
       "throttling-a-real-gas"
+    ],
+    "speeds-of-molecules": [
+      "speeds-of-gas-molecules"
+    ],
+    "sums-and-integrals": [
+      "from-a-sum-to-an-integral"
     ]
   }
 }

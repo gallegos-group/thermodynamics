@@ -5,17 +5,21 @@ Part I described matter with units that have two energy levels separated by a ga
 
 For an atom in a container, the walls set it. This article follows one atom and changes one thing at a time. First we find the familiar two-state unit inside the box. Then we move a wall, which is the gap change of Part I in physical form. Finally we warm the atom until many levels open. The result is a gas law for a single atom.
 
+The mathematics needed here and later is collected in [Mathematics for many particles](mathematics-for-many-particles.html). Each tool there comes with a picture.
+
 ## A two-state unit made of walls
 
 Think of a guitar string. A shorter string must bend more sharply, and its lowest note is higher. A confined atom is similar. Squeezing it into less space forces its wave to bend, and that costs energy. A heavy atom resists less than a light one, because the same wavelength carries less kinetic energy when the mass is large. So we expect the levels to rise as $L$ or $m$ decreases.
 
-An atom confined to a line of length $L$ behaves as a standing wave that vanishes at both walls. Only a whole number of half wavelengths fits, so its momentum has magnitude $hn/(2L)$ and its energy is
+An atom confined to a line of length $L$ behaves as a standing wave that vanishes at both walls. Only a whole number of half wavelengths fits, so the allowed wavelengths are $\lambda=2L/n$. Quantum mechanics links wavelength to momentum by $p=h/\lambda$. A short wave means a large momentum. The momentum therefore has magnitude $hn/(2L)$, and the kinetic energy $p^2/(2m)$ is
 
 $$
 \varepsilon_n=n^2\varepsilon_1,\qquad \varepsilon_1=\frac{h^2}{8mL^2},\qquad n=1,2,3,\ldots
 $$
 
-Here $h$ is Planck's constant and $m$ is the mass of the atom. We take this result from quantum mechanics. Everything after it is the statistical method of Part I.
+Here $h$ is Planck's constant and $m$ is the mass of the atom. We take the link $p=h/\lambda$ from quantum mechanics. Everything after it is the statistical method of Part I.
+
+Notice that the lowest level is not zero. A wave that fits in a box must bend, so a confined atom can never be completely at rest. The energy also grows as $n^2$, so the rungs of this ladder get farther apart as you climb.
 
 The lowest two levels are separated by the gap $\epsilon=\varepsilon_2-\varepsilon_1=3\varepsilon_1$. The third level lies much higher, $8\varepsilon_1$ above the first. When the atom is cold enough, the third level is almost never occupied. The atom is then, in effect, the two-state unit of Part I, with excitation probability
 
@@ -24,6 +28,10 @@ x=\frac{1}{1+e^{\epsilon/(k_BT)}},\qquad \boxed{\epsilon=\frac{3h^2}{8mL^2}}.
 $$
 
 The gap is no longer a free parameter. A lighter atom or a tighter box has a larger gap. For a helium atom on a line of $1\,\mathrm{nm}$, $\varepsilon_1/k_B=0.60\,\mathrm K$. At $0.6\,\mathrm K$, where $k_BT\approx\varepsilon_1$, the two lowest levels hold $99.97$ percent of the probability.
+
+### You can see this gap
+
+Electrons are thousands of times lighter than atoms, so their gaps in a small box are thousands of times larger. In a crystal a few nanometers across, this confinement adds noticeably to the gap that the crystal already has, and the total can fall in the range of visible light. The rule is the one above. A smaller box has a larger gap and absorbs light of higher frequency. These crystals are called quantum dots. A chemist can [tune their color by changing only their size](https://physics.aps.org/articles/v16/174), and they are used in displays and in imaging of living cells. The discovery earned the 2023 Nobel Prize in Chemistry. Real dots need corrections for the crystal and for the attraction between charges, but the size of the box sets the trend.
 
 ## Moving a wall is work
 
@@ -42,6 +50,10 @@ All levels scale by the same factor. If the wall moves slowly and the atom is is
 $$
 \frac{T_2}{T_1}=\left(\frac{L_1}{L_2}\right)^2.
 $$
+
+The same result follows from a bouncing ball, with no quantum mechanics. A ball that hits a wall moving away from it at speed $u$ returns slower by $2u$. It makes $v/(2L)$ such hits per second, so its speed falls at the rate $uv/L$. Since $u=dL/dt$, the product $vL$ stays constant, and the kinetic energy falls as $1/L^2$. Levels sliding down and a ball losing speed at a retreating wall are two descriptions of the same work.
+
+If the wall is pulled away suddenly, the ball has no time to hit it. No work is done, and the energy stays the same. In the language of levels, a sudden change scrambles the populations. The word *slowly* in this section means slowly enough that the atom strikes the wall many times during the move.
 
 Expansion cools the atom because its levels move down together. Magnetic cooling in Part I worked the same way, with a field in place of a wall.
 
@@ -72,11 +84,27 @@ $$
 
 The length $\Lambda$ is the thermal wavelength. It is comparable to the quantum wavelength of an atom moving at a typical thermal speed. When $L$ is several times $\Lambda$ or more, the exact sum is $L/\Lambda-\tfrac12$ with an exponentially small error.
 
+<details class="scientific-extension">
+<summary>Mathematics: from the sum to the thermal wavelength</summary>
+
+Replacing the sum by an integral requires neighboring terms to be nearly equal. The gap between levels near a typical $n$ must be much smaller than $k_BT$. This holds when $L\gg\Lambda$.
+
+The integral is half of a [bell curve](mathematics-for-many-particles.html#the-bell-curve) with $a=h^2/(8mL^2k_BT)$:
+
+$$
+\int_0^\infty e^{-an^2}dn=\frac12\sqrt{\frac\pi a}=\frac12\sqrt{\frac{8\pi mL^2k_BT}{h^2}}=\frac{L\sqrt{2\pi mk_BT}}{h}.
+$$
+
+Everything except $L$ is collected into one length, $\Lambda$.
+
+</details>
+
+
 At ordinary conditions the ladder is wide open. For argon at $298.15\,\mathrm K$, $\Lambda=16.0\,\mathrm{pm}$. On a line of $1\,\mathrm{cm}$, $L/\Lambda\approx6\times10^8$ levels are accessible. We can no longer list the states, but we can still count them.
 
 ## Pressure from a single atom
 
-Motion in three directions is independent, so the weights multiply. In a cubic box of volume $V=L^3$,
+Motion in three directions is independent. A state is a choice of three numbers, one for each direction, and its energy is the sum of three energies. The Boltzmann factor of a sum is a product, so the total over all states factors into three equal sums. In a cubic box of volume $V=L^3$,
 
 $$
 \boxed{q=\frac{V}{\Lambda^3}}.
@@ -100,7 +128,7 @@ $$
 
 ### Pressure follows from how levels move
 
-The pressure can be guessed up to a number. Pressure is energy per volume. When many levels are open, the only energy scale left is $k_BT$ and the only volume is $V$, so $P$ must be a number times $k_BT/V$. The levels fix the number. Each level scales as $V^{-2/3}$, so the mean pressure on the walls is
+The pressure can be guessed up to a number. Pressure is energy per volume. When many levels are open, the only energy scale left is $k_BT$ and the only volume is $V$, so $P$ must be a number times $k_BT/V$. The levels fix the number. Each level scales as $L^{-2}$, which is $V^{-2/3}$. Its slope is $\partial\varepsilon/\partial V=-2\varepsilon/(3V)$, so the mean pressure on the walls is
 
 $$
 \boxed{P=-\left\langle\frac{\partial\varepsilon}{\partial V}\right\rangle=\frac{2\langle\varepsilon\rangle}{3V}=\frac{k_BT}{V}}.

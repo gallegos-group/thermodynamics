@@ -53,7 +53,7 @@ If the two sides hold different gases, each gas expands into twice its volume an
 
 Before using any formula, ask what happens when the volume doubles at fixed temperature. Every atom has twice as many places to be. The number of arrangements grows by $2^N$, whatever the atoms are made of. The energy does not change, because the atoms do not interact and their temperature is the same. The gas therefore pushes outward only because expansion offers more arrangements. Its entropy contains $Nk_B\ln V$, and Part I related the pressure of a system to this growth. At fixed temperature the energy is constant, so $dF=-T\,dS$ and $P=T\,(\partial S/\partial V)_{T,N}=Nk_BT/V$.
 
-Now confirm this and obtain the other properties. The [Helmholtz identity](gibbs-entropy-and-helmholtz-identity.html) $F=-k_BT\ln Z$ contains the equilibrium properties of the gas. For large $N$ use Stirling's approximation, $\ln N!\approx N\ln N-N$:
+Now confirm this and obtain the other properties. The [Helmholtz identity](gibbs-entropy-and-helmholtz-identity.html) $F=-k_BT\ln Z$ contains the equilibrium properties of the gas. For large $N$ use Stirling's approximation, $\ln N!\approx N\ln N-N$. It says that $N!$ is roughly $(N/e)^N$, so dividing by $N!$ replaces $V$ by the volume per atom, $V/N$, apart from a factor of $e$:
 
 $$
 \boxed{F=-Nk_BT\left[\ln\frac{V}{N\Lambda^3}+1\right]}.
@@ -78,6 +78,34 @@ The energy of this gas depends on temperature alone. Per mole the heat capacity 
 
 The relation $P=2U/(3V)$ found from the levels of one atom still holds. The [collision argument](molecular-pressure.html) reaches the same pressure from the outside, by adding the momentum that atoms deliver to a wall: $P=\tfrac13(N/V)m\langle v^2\rangle$. Setting the two equal gives $\tfrac12m\langle v^2\rangle=\tfrac32k_BT$, the equipartition result that the collision argument had to assume.
 
+### How fast do the atoms move?
+
+The mean energy says how much motion there is in total. The Boltzmann factor says how it is shared. The energy of motion along $x$ is $\tfrac12mv_x^2$, so the chance of a velocity $v_x$ is proportional to $e^{-mv_x^2/(2k_BT)}$. It is a bell curve centered on zero. No direction is preferred, and small velocities are the most common.
+
+Yet almost no atom is nearly at rest. To be nearly at rest an atom must have small velocity in all three directions at once. A larger speed can point in many directions. The number of ways to have speed $v$ grows as the area of a sphere of radius $v$, so
+
+$$
+\boxed{f(v)=4\pi v^2\left(\frac{m}{2\pi k_BT}\right)^{3/2}e^{-mv^2/(2k_BT)}}.
+$$
+
+This is the Maxwell–Boltzmann distribution. Two factors compete, as in Part I. The $v^2$ counts the ways, and the exponential charges for the energy. Their product peaks at $v=\sqrt{2k_BT/m}$. The typical speed is
+
+$$
+\sqrt{\langle v^2\rangle}=\sqrt{\frac{3k_BT}{m}} .
+$$
+
+For argon at $298\,\mathrm K$ this is $431\,\mathrm{m/s}$, and for helium $1360\,\mathrm{m/s}$. Predict the ratio before checking. The two gases have the same mean energy, and argon is ten times heavier, so helium must be $\sqrt{10}$ times faster.
+
+{{experiment:speeds-of-gas-molecules}}
+
+### Why Earth keeps its oxygen and loses its hydrogen
+
+About $500\,\mathrm{km}$ above the ground the air is so thin that a fast atom moving upward may never hit another. The temperature there is typically [about $1000\,\mathrm K$, and an atom needs $10.8\,\mathrm{km/s}$ to escape](https://faculty.washington.edu/dcatling/Catling2009_SciAm.pdf). A typical hydrogen atom moves at only $5\,\mathrm{km/s}$. The distribution has a tail, however. About $0.3$ percent of hydrogen atoms are fast enough. For oxygen atoms the fraction is about $10^{-48}$.
+
+Sixteen times the mass appears in an exponent, and the consequence is that hydrogen leaks into space while oxygen stays. Other processes also remove gas from planets, so this is only part of the story. It shows how much can depend on the rare members of a population.
+
+### Why the pressure is steady
+
 Large numbers make this pressure steady. The energy fluctuation formula of Part I, $\operatorname{Var}(E)=k_BT^2C_V$, gives a relative spread $\sigma_E/U=\sqrt{2/(3N)}$. For one atom it is about $82$ percent. For a mole it is about $10^{-12}$. The predictability that began with coins now applies to a gas.
 
 ## An absolute entropy
@@ -88,7 +116,7 @@ $$
 \boxed{S=Nk_B\left[\ln\frac{V}{N\Lambda^3}+\frac52\right]}.
 $$
 
-This is the Sackur–Tetrode equation. The logarithm contains the number of accessible states per atom. Entropy increases with volume, temperature, and atomic mass because each increases that number.
+This is the Sackur–Tetrode equation. To check the algebra, note that $U/T=\tfrac32Nk_B$ and $-F/T=Nk_B[\ln(V/N\Lambda^3)+1]$. The two constants add to $\tfrac52$. The logarithm contains the number of accessible states per atom. Entropy increases with volume, temperature, and atomic mass because each increases that number.
 
 The result has a direct reading. Write $S=Nk_B\ln w$. The gas then has as many microstates as if each atom chose independently among $w=e^{5/2}V/(N\Lambda^3)$ states. For argon at room conditions $w$ is about $10^8$. Because entropy is a logarithm, changing the gas or the temperature by a factor of two changes $S$ by less than ten percent. Monatomic gases should therefore have standard entropies within a few tens of $R\ln10^8\approx150\,\mathrm{J/(mol\,K)}$. We can say this before looking at any table.
 
@@ -112,6 +140,8 @@ Otto Sackur and Hugo Tetrode developed the equation in 1911 and 1912 and tested 
 ### Where the equation fails
 
 As $T\to0$ at fixed density, the logarithm tends to negative infinity and the predicted entropy becomes negative. That is impossible for a count of states. The failure signals that $V/(N\Lambda^3)$ is no longer large, so the $1/N!$ correction has lost its justification. In practice nearly all substances condense long before this point, because real atoms attract each other.
+
+A very dilute gas can be cooled past this limit for a while without condensing in the ordinary way. In 1995 a group in Colorado cooled rubidium atoms to [about $170\,\mathrm{nK}$](https://nobelprize.org/prizes/physics/2001/popular-information). At that temperature $\Lambda$ is about $0.45\,\mathrm{\mu m}$, almost thirty thousand times larger than for argon in a room, and comparable to the distance between the atoms. The waves of neighboring atoms overlapped, and a large fraction of the atoms gathered in a single state. This is Bose–Einstein condensation. It begins where our counting formula ends.
 
 {{experiment:translational-states-and-entropy}}
 

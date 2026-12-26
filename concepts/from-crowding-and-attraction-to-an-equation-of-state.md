@@ -21,13 +21,23 @@ Compare this with the ideal gas. One factor has less room and the other has a lo
 
 ## The van der Waals equation
 
-Differentiate $\ln Z$ with respect to volume and express the result per mole:
+Only two parts of $\ln Z$ depend on volume, $N\ln(V-nb)$ and $an^2/(Vk_BT)$. Differentiate them, multiply by $k_BT$, and express the result per mole:
 
 $$
 \boxed{P=\frac{RT}{v-b}-\frac{a}{v^2}}.
 $$
 
 Read it aloud. The first term is thermal motion in the room that remains. The second is the pull of the neighbors. The first grows with temperature, and the second does not depend on temperature at all.
+
+### How hard do the neighbors pull?
+
+The attraction term is easy to overlook in a gas, so estimate it for a liquid. Liquid argon at its boiling point has $v=28.6\,\mathrm{cm^3/mol}$, and $a=0.136\,\mathrm{Pa\,m^6/mol^2}$. The pull is
+
+$$
+\frac{a}{v^2}=\frac{0.136}{(28.6\times10^{-6})^2}\approx1.7\times10^8\,\mathrm{Pa}\approx1700\,\mathrm{bar}.
+$$
+
+The liquid sits quietly in an open vessel at one bar. Inside, thermal motion pushes outward with about $1700\,\mathrm{bar}$, and the neighbors pull inward by almost the same amount. The pressure on the gauge is the small difference between two enormous effects. This is why liquids are hard to compress, and why a small error in either term of an equation of state gives a large error in the pressure of a liquid.
 
 Johannes van der Waals proposed this form in 1873 and [later described](https://nobelprize.org/prizes/physics/1910/waals/lecture) how the idea of molecules with size and attraction guided him. At the time, many scientists still doubted that molecules existed.
 
@@ -65,6 +75,21 @@ $$
 \left(\frac{\partial P}{\partial v}\right)_T=0,\qquad\left(\frac{\partial^2P}{\partial v^2}\right)_T=0 .
 $$
 
+<details class="scientific-extension">
+<summary>Mathematics: solving for the critical point</summary>
+
+Set the first and second derivatives of $P=RT/(v-b)-a/v^2$ to zero:
+
+$$
+\frac{RT}{(v-b)^2}=\frac{2a}{v^3},\qquad \frac{2RT}{(v-b)^3}=\frac{6a}{v^4}.
+$$
+
+Divide the first by the second. Everything cancels except $(v-b)/2=v/3$, so $v_c=3b$. Substitute this into the first condition to find $RT_c=2a(2b)^2/(27b^3)=8a/(27b)$. The pressure follows from the equation of state.
+
+The first condition says that the push and the pull change equally fast. The second says that this happens at only one density. Slightly above $T_c$ the push always wins. Slightly below, the pull wins over a range of densities.
+
+</details>
+
 Solving these two conditions with the van der Waals equation gives
 
 $$
@@ -83,7 +108,11 @@ $$
 \frac{\operatorname{Var}(N)}{\langle N\rangle}=k_BT\left(\frac{\partial\rho}{\partial P}\right)_T .
 $$
 
-For the ideal gas the right side is one, which is the Poisson result. Near the critical point $\partial P/\partial\rho$ approaches zero and the fluctuations grow without limit in this theory. Dense and thin patches become large enough to scatter light, and a clear fluid turns milky. A soft fluid is a restless fluid.
+For the ideal gas the right side is one, which is the Poisson result. Near the critical point $\partial P/\partial\rho$ approaches zero and the fluctuations grow without limit in this theory. In the van der Waals fluid at the critical density, the ratio is about $5$ when $T$ is ten percent above $T_c$ and about $45$ when it is one percent above.
+
+This can be seen by eye. The uneven air that colors the sky blue scatters very little light. Near a critical point the dense and thin patches become so strong and so large that [a clear fluid turns milky](https://arxiv.org/pdf/1002.2985). The effect is called critical opalescence. Marian Smoluchowski in 1908 and Albert Einstein in 1910 explained it by density fluctuations. A soft fluid is a restless fluid.
+
+The same restlessness marks the limit of our theory. We replaced the neighbors by an average, and near the critical point there is no typical neighborhood. The van der Waals picture tells us correctly that the critical point exists and why. Close to it the exact shape of the curves is different from what any average can predict.
 
 ## One equation for many fluids
 
@@ -105,6 +134,12 @@ Test the principle with reference values of $\mathcal Z$ for four real fluids:
 | $T_r=2,\;P_r=5$ | $0.969$ | $0.986$ | $0.972$ | $1.015$ |
 
 The first three have small, nearly round molecules, and their values agree within about two and a half percent. Their critical temperatures range from $126$ to $191\,\mathrm K$. Carbon dioxide is long and has uneven charge, so its pair energy has a different shape, and it stands apart. The pattern of agreement and disagreement follows the molecules.
+
+### The idea that led to liquid helium
+
+Corresponding states can guide you to a substance that nobody has ever seen condense. Measure the warm gas, compare it with a known fluid, and read off where its liquid should appear. Heike Kamerlingh Onnes worked this way in Leiden. In his [Nobel lecture](https://nobelprize.org/prizes/physics/1913/onnes/lecture) he said that he let himself be led by the theories of van der Waals, "particularly by the law of corresponding states". He studied isotherms of helium gas to learn whether it follows the law, and applied similarity to the design of the apparatus as well. He liquefied helium in 1908, near $4\,\mathrm K$.
+
+Repeat the reasoning with the numbers we have. For argon $T_c$ is $151\,\mathrm K$ and $\varepsilon/k_B$ is $120\,\mathrm K$. If helium belongs to the same family, its critical temperature of $5.2\,\mathrm K$ corresponds to a well about $4\,\mathrm K$ deep. That is some thirty times shallower than argon's. For an atom this light, quantum effects make the estimate rough. The [calculated well](https://arxiv.org/pdf/1706.05687) is deeper, about $11\,\mathrm K$, because the restless motion of a light atom in its well weakens the binding.
 
 The principle holds better than the van der Waals equation does. That equation predicts $\mathcal Z_c=3/8=0.375$ for every fluid. The same three gases have values near $0.29$. They agree with each other but not with the equation. The simple averages capture the right physics with the wrong numbers.
 

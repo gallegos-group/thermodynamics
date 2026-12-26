@@ -26,13 +26,17 @@ $$
 \boxed{B_2(T)=-\frac12\int_0^\infty\left[e^{-u(r)/(k_BT)}-1\right]4\pi r^2\,dr}.
 $$
 
-There are about $N^2/2$ pairs. In a dilute gas they score independently, so their scores multiply and their logarithms add:
+The factor $4\pi r^2\,dr$ is the volume of a [thin shell](mathematics-for-many-particles.html#how-much-space-lies-at-distance-r) at distance $r$. The factor of one half shares each pair between its two members.
+
+There are about $N^2/2$ pairs. In a dilute gas they score independently, like separate coins, so their scores multiply and their logarithms add. Each pair contributes a factor $1-2B_2/V$, which differs from one by an unnoticeable amount because $V$ is enormous. For such a small number $\ln(1+x)\approx x$, and
 
 $$
 \ln\frac{Z}{Z_{\rm ideal}}\approx\frac{N^2}{2}\cdot\left(-\frac{2B_2}{V}\right)=-\frac{N^2B_2}{V}.
 $$
 
-Differentiate with respect to volume:
+One pair does almost nothing. Its effect is of order $1/V$. The number of pairs is so large that together they shift the pressure.
+
+Differentiate with respect to volume. The ideal part of $\ln Z$ contributes $N/V$ and the new part contributes $+N^2B_2/V^2$. Multiply by $k_BT$:
 
 $$
 P=\frac{Nk_BT}{V}\left(1+\frac{N}{V}B_2\right).
@@ -58,6 +62,12 @@ $$
 
 It does not depend on temperature. Hard spheres have no energy scale for $k_BT$ to be compared with.
 
+### See the two sides of the balance
+
+Split the integral where the energy changes sign, at $r=\sigma$. For argon at $300\,\mathrm K$ the inside contributes $+43\,\mathrm{cm^3/mol}$ and the outside contributes $-58\,\mathrm{cm^3/mol}$. The sum is only $-15$. A small correction can hide two large effects that nearly cancel.
+
+The outside is also less extreme than it looks. At $300\,\mathrm K$ a neighbor is at most $1.5$ times more likely than chance. The core denies its region completely. Lingering can still win because the shells around the core contain more volume than the core does. This is geometry at work, not strong attraction.
+
 ## Predict argon from two numbers
 
 Now use the Lennard-Jones energy with $\sigma=0.34\,\mathrm{nm}$ and $\varepsilon/k_B=120\,\mathrm K$. These are close to the values we estimated from liquid argon, $0.36\,\mathrm{nm}$ and $115\,\mathrm K$, and are tuned slightly to the gas.
@@ -78,7 +88,7 @@ The temperature where $B=0$ is the Boyle temperature. In the pair model it is $3
 
 ### Warm gases reveal two separate constants
 
-At high temperature the exponential in the well can be expanded, since $|u|\ll k_BT$ there. The core contributes a constant and the well contributes a term proportional to $1/T$:
+At high temperature the exponential in the well can be [replaced by its tangent line](mathematics-for-many-particles.html#what-happens-when-something-is-small), $e^{-u/(k_BT)}-1\approx-u/(k_BT)$, since $|u|\ll k_BT$ there. The core contributes a constant and the well contributes a term proportional to $1/T$:
 
 $$
 B(T)\approx b-\frac{a}{RT}.
@@ -101,6 +111,12 @@ At $298.15\,\mathrm K$ carbon dioxide has $B=-123\,\mathrm{cm^3/mol}$.
 3. **Calculate.** $\mathcal Z=1-123/2479=0.950$. The [reference equation](https://srd.nist.gov/jpcrdreprint/1.555991.pdf) gives $0.949$.
 
 The gas holds five percent more moles per tank than the ideal-gas law says. Whether five percent matters depends on the purpose. It is negligible for sizing a pipe and unacceptable for selling gas.
+
+## What a virial coefficient can teach
+
+The argument also runs backward. We cannot watch two argon atoms collide in a tank, but we can measure pressure, volume, and temperature with great care. The curve $B(T)$ carries information about the pair energy. Its high-temperature end reflects the size of the core. The steepness of its low-temperature end reflects the depth of the well. For many years measurements like these were one of the main ways to learn about molecular forces. Today the pair energy can often be calculated from quantum mechanics, and gas measurements test the result.
+
+The curve does not determine everything. A narrow deep well and a wide shallow one can give similar values of $B$ over a limited range, because $B$ adds up the whole neighborhood in one number. Agreement with data supports a model of forces. It does not prove that the model is the only one.
 
 ## Where pairs are not enough
 

@@ -1,5 +1,5 @@
 import {
-  boxPartitionSum, boxState, gasConstant, nobleGases, partitionRemoval, thermalWavelength, translationalGas
+  boxPartitionSum, boxState, gasConstant, molecularSpeeds, nobleGases, partitionRemoval, thermalWavelength, translationalGas
 } from "../assets/js/statistical/gas-models.js";
 
 const check = (condition, message) => { if (!condition) throw new Error(message); };
@@ -53,6 +53,26 @@ export function runGasChecks() {
   let integral = 0;
   for (let i = -800; i <= 800; i++) integral += Math.exp(-((i / 100) ** 2) / 2) * width / 100;
   relative(6.62607015e-34 / integral, thermalWavelength(20, 300), 1e-10, "Momentum integral");
+
+  for (const [molarMass, temperature] of [[1.008, 1000], [39.948, 298.15]]) {
+    const speeds = molecularSpeeds(molarMass, temperature);
+    const scale = Math.sqrt(kB * temperature / (molarMass * atom));
+    let area = 0, first = 0, second = 0;
+    const width = scale / 200;
+    for (let i = 0; i < 2400; i++) {
+      const v = (i + .5) * width, share = speeds.density(v) * width;
+      area += share; first += share * v; second += share * v * v;
+    }
+    close(area, 1, 1e-6, "Speed normalization");
+    relative(first, speeds.mean, 1e-5, "Mean speed");
+    relative(second, speeds.rms ** 2, 1e-5, "Mean square speed");
+    relative(molarMass * atom * second / 2, 1.5 * kB * temperature, 1e-5, "Kinetic energy");
+    close(speeds.faster(0), 1, 1e-5, "All speeds are above zero");
+    // Leading asymptotic behavior of the tail: (2/√π)(x + 1/(2x)) e^(−x²).
+    const x = 6;
+    relative(speeds.faster(x * speeds.likely), 2 / Math.sqrt(Math.PI) * (x + 1 / (2 * x) - 1 / (4 * x ** 3)) * Math.exp(-x * x), 1e-3, "Fast tail");
+    cases++;
+  }
 
   const count = 20000;
   for (const [mass, temperature, pressure] of [[4.002602, 77, 2e4], [39.948, 298.15, 1e5], [131.293, 800, 1e6]]) {

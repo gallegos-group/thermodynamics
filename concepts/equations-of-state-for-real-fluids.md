@@ -13,7 +13,9 @@ Then ask where the averages were too crude.
 
 ## Two repairs
 
-**The attraction should fade as the fluid warms.** The mean-field picture spreads the neighbors evenly at every temperature. Real molecules linger near each other more at low temperature, as the factor $e^{-u/(k_BT)}$ shows. The effective attraction must therefore be larger when the fluid is cold and smaller when it is hot. Replace the constant $a$ by $a\,\alpha(T)$, where $\alpha$ decreases with temperature and equals one at $T_c$.
+**The attraction should fade as the fluid warms.** The mean-field picture spreads the neighbors evenly at every temperature. Real molecules linger near each other more at low temperature, as the factor $e^{-u/(k_BT)}$ shows. The effective attraction must therefore be larger when the fluid is cold and smaller when it is hot. The pair energy of argon shows how much this matters. The mean-field picture weighs the bottom of the well by $\varepsilon/(k_BT)$, while the true gain is $e^{\varepsilon/(k_BT)}-1$. At $300\,\mathrm K$ the true gain is $1.23$ times larger. At $150\,\mathrm K$ it is $1.53$ times larger. Cold molecules find their neighbors more often than chance allows.
+
+Replace the constant $a$ by $a\,\alpha(T)$, where $\alpha$ decreases with temperature and equals one at $T_c$.
 
 **The density dependence should be corrected.** The term $a/v^2$ assumes that the number of neighbors grows in proportion to density without limit. Changing the denominator slightly adjusts how the attraction behaves in a dense fluid and moves $\mathcal Z_c$ closer to real values.
 
@@ -57,6 +59,12 @@ A $50\,\mathrm L$ tank holds methane at $300\,\mathrm K$ and $200\,\mathrm{bar}$
 
 The tank holds about $20$ percent more gas than the ideal estimate. Peng–Robinson is off by two percent. An ideal-gas calculation would have been wrong in a direction that we predicted before starting.
 
+### A solvent you can tune
+
+Density is what a dense gas offers as a solvent, because dissolving means surrounding a molecule with attractive neighbors. Look at carbon dioxide at $320\,\mathrm K$, slightly above its critical temperature. Raising the pressure from $50$ to $150\,\mathrm{bar}$ multiplies the pressure by three. The factor $\mathcal Z$ falls from $0.77$ to $0.34$, so the density rises by a factor of $6.8$.
+
+Near its critical point a fluid turns from a poor solvent into a good one with a modest change in pressure, and back again when the pressure is released. Nothing has to be boiled off. In 1967 Kurt Zosel [noticed that supercritical carbon dioxide dissolves caffeine](https://www.mpg.de/8365156/coffee-decaffeination-processes). His patented process treats coffee beans at $70\,^\circ\mathrm C$ and about $160\,\mathrm{bar}$. The softness of a fluid near its critical point became a way to make decaffeinated coffee.
+
 ## How much should you trust it?
 
 Compare Peng–Robinson with reference equations for the seven isotherms in the experiment. Up to $100\,\mathrm{bar}$ most values of $\mathcal Z$ agree within four percent. Near the critical point, for carbon dioxide at $320\,\mathrm K$, the error reaches six percent. For nitrogen at $150\,\mathrm K$ and $400\,\mathrm{bar}$, where the fluid is nearly as dense as a liquid, it reaches eleven percent.
@@ -74,6 +82,25 @@ The pattern makes sense. Errors are small when molecules are far apart and grow 
 ## Three roots, and what they mean
 
 At a given $T$ and $P$ a cubic equation can have three real volumes. The physical picture tells you what each one is.
+
+<details class="scientific-extension">
+<summary>Mathematics: solving the cubic</summary>
+
+Write the Peng–Robinson equation in terms of $\mathcal Z$ with two dimensionless numbers:
+
+$$
+A=\frac{a\alpha P}{(RT)^2},\qquad B=\frac{bP}{RT}.
+$$
+
+$B$ compares the room denied by molecules with the ideal molar volume. $A$ measures the attraction on the same scale. The equation becomes
+
+$$
+\mathcal Z^3-(1-B)\mathcal Z^2+(A-3B^2-2B)\mathcal Z-(AB-B^2-B^3)=0 .
+$$
+
+As a check, let the pressure go to zero. Then $A$ and $B$ vanish and $\mathcal Z^3-\mathcal Z^2=0$, whose nonzero root is the ideal gas. To find a gas root by hand or by program, start from $\mathcal Z=1$ and improve the guess. To find a liquid root, start slightly above $\mathcal Z=B$. The starting point expresses what you believe about the state, which is why a careless start can return the wrong phase.
+
+</details>
 
 - The **largest** volume is gas-like. Molecules are far apart.
 - The **smallest** volume is liquid-like and only slightly larger than $b$. Molecules are packed.

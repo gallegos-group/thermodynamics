@@ -27,6 +27,19 @@ $$
 \boxed{\frac{F-F^{ig}}{RT}=\int_0^\rho\frac{\mathcal Z-1}{\rho'}\,d\rho'}.
 $$
 
+<details class="scientific-extension">
+<summary>Mathematics: where the integral comes from</summary>
+
+At constant temperature $dF=-P\,dv$. Use the density instead of the volume. Since $v=1/\rho$, $dv=-d\rho/\rho^2$ and $dF=P\,d\rho/\rho^2$. With $P=\mathcal Z\rho RT$ this becomes
+
+$$
+\frac{dF}{RT}=\frac{\mathcal Z}{\rho}\,d\rho .
+$$
+
+For the ideal gas $\mathcal Z=1$. Subtract the two and integrate from zero density, where the real and ideal gases are the same. Each integral alone would be infinite, because it takes unlimited work to compress a gas from zero density. The difference is finite, since $\mathcal Z-1$ vanishes in proportion to $\rho$.
+
+</details>
+
 Everything follows from this one integral. For the van der Waals fluid it can be done by hand:
 
 $$
@@ -38,6 +51,8 @@ The two terms are the two ideas that built the equation. Differentiate with resp
 $$
 U-U^{ig}=-\frac av,\qquad S-S^{ig}=R\ln\frac{v-b}{v}.
 $$
+
+To see this, use $S=-(\partial F/\partial T)_v$ on the first line. Only the term with $RT$ depends on temperature, so it alone gives entropy. Then $U=F+TS$ cancels that term and leaves $-a\rho$.
 
 Attraction appears only in the energy. Lost room appears only in the entropy. For real fluids the separation is not this clean, because lingering also orders the molecules, but the picture is a good guide.
 
@@ -75,13 +90,36 @@ $$
 \left(\frac{\partial T}{\partial P}\right)_h=\frac1{C_P}\left(T\frac{dB}{dT}-B\right)\approx\frac{1}{C_P}\left(\frac{2a}{RT}-b\right).
 $$
 
+<details class="scientific-extension">
+<summary>Mathematics: the temperature change in a valve</summary>
+
+Near ideal conditions $\mathcal Z=1+BP/(RT)$, so the molar volume is $v=RT/P+B$. At constant temperature the free energy $G=H-TS$ changes by $v\,dP$, and its residual part is therefore $G^r=BP$. Since $S=-(\partial G/\partial T)_P$, the residual entropy is $S^r=-P\,dB/dT$, and
+
+$$
+H^r=G^r+TS^r=P\left(B-T\frac{dB}{dT}\right).
+$$
+
+Constant enthalpy along the flow means that the ideal and residual changes cancel. To first order in $P$,
+
+$$
+C_P\,dT+\left(B-T\frac{dB}{dT}\right)dP=0 .
+$$
+
+With $B\approx b-a/(RT)$, the derivative term is $T\,dB/dT=a/(RT)$, and the attraction counts twice.
+
+</details>
+
 The two terms are our two ideas once more. Attraction cools the gas on expansion, and crowding warms it. They balance at the inversion temperature, where the van der Waals form predicts $T=2a/(Rb)$, twice its Boyle temperature. Below the inversion temperature gases cool in a valve. Room temperature is far below that of argon, nitrogen, and carbon dioxide, and above that of helium and hydrogen.
 
 For argon at $298\,\mathrm K$ the pair model with $\varepsilon/k_B=120\,\mathrm K$ and $\sigma=0.34\,\mathrm{nm}$ predicts cooling of $0.369\,\mathrm K$ per bar. The reference equation gives $0.367$. Two numbers that describe one pair of atoms predict the behavior of a valve.
 
 {{experiment:throttling-a-real-gas}}
 
-Repeated cooling of this kind, with the cold gas used to precool the incoming gas, is how air is liquefied.
+### From a small effect to an industry
+
+For air near room temperature the cooling is only about a quarter of a kelvin per bar. Expanding from $100\,\mathrm{bar}$ cools it by a few tens of kelvins, far short of the $80\,\mathrm K$ or so at which air liquefies. The solution is to let the cooling build on itself. Send the cold expanded gas back past the incoming gas and cool it before it reaches the valve. Each round starts colder than the last, and colder gas is stickier, so the valve works better.
+
+Carl von Linde used a coiled double tube $100$ meters long for this exchange. After three days of cooling, on 29 May 1895, his apparatus [produced about three liters of liquid air per hour](https://www.thechemicalengineer.com/features/cewctw-carl-von-linde-and-william-hampson-cool-inventions/). The oxygen in hospitals and the nitrogen in laboratories come from an industry that grew out of this experiment. The attraction between molecules did the cooling.
 
 ## Fugacity: the eagerness to leave
 
@@ -97,13 +135,13 @@ $$
 \boxed{\mu=\mu^\circ(T)+RT\ln\frac{f}{P^\circ}},\qquad f=\phi P .
 $$
 
-The number $f$ is the fugacity, from a Latin word for fleeing. It is the pressure that an ideal gas would need for its molecules to be equally eager to leave. The ratio $\phi$ is the fugacity coefficient.
+Gilbert N. Lewis [introduced this quantity in 1901](https://www.chemistry.as.miami.edu/_assets/pdf/murthy-group/gn-lewis-jensen.pdf). The number $f$ is the fugacity, from a Latin word for fleeing. It is the pressure that an ideal gas would need for its molecules to be equally eager to leave. The ratio $\phi$ is the fugacity coefficient.
 
 - $\phi<1$: neighbors hold the molecule back. Attraction dominates.
 - $\phi>1$: neighbors squeeze it out. Crowding dominates.
 - $\phi\to1$ as $P\to0$: there are no neighbors.
 
-At constant temperature $d\mu=v\,dP$. Subtracting the ideal gas and integrating from zero pressure gives
+At constant temperature $d\mu=v\,dP$. For the real gas $v=\mathcal ZRT/P$ and for the ideal gas $v=RT/P$. Subtracting the ideal gas and integrating from zero pressure gives
 
 $$
 \boxed{\ln\phi=\int_0^P\frac{\mathcal Z-1}{P'}\,dP'},\qquad

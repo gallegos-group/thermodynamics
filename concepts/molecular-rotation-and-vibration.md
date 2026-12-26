@@ -42,7 +42,15 @@ The internal energy of any ideal gas therefore depends on temperature alone.
 
 ## Vibration: a ladder that never ends
 
-Near its equilibrium length a chemical bond acts like a spring. For small vibrations the levels are equally spaced by $h\nu$, where $\nu$ is the vibrational frequency. Measure energy from the lowest vibrational level and define the vibrational temperature $\theta_v=h\nu/k_B$. The sum over levels is a geometric series:
+Near its equilibrium length a chemical bond acts like a spring. For small vibrations the levels are equally spaced by $h\nu$, where $\nu$ is the vibrational frequency. The frequency follows from everyday experience with springs. A stiff spring with light weights vibrates quickly. For bond stiffness $k$ and two atoms of masses $m_1$ and $m_2$,
+
+$$
+\nu=\frac1{2\pi}\sqrt{\frac k\mu},\qquad \mu=\frac{m_1m_2}{m_1+m_2}.
+$$
+
+The reduced mass $\mu$ appears because both atoms move. Replace the hydrogen in a molecule by deuterium. The bond is just as stiff, the moving mass is nearly doubled, and the step on the ladder shrinks by a factor of about $\sqrt2$. A heavier isotope opens its vibration at a lower temperature.
+
+Measure energy from the lowest vibrational level and define the vibrational temperature $\theta_v=h\nu/k_B$. The sum over levels is a [geometric series](mathematics-for-many-particles.html#adding-up-an-endless-ladder), in which each rung is $e^{-\theta_v/T}$ times as likely as the one below:
 
 $$
 q_{\rm vib}=\sum_{n=0}^{\infty}e^{-n\theta_v/T}=\frac{1}{1-e^{-\theta_v/T}}.
@@ -60,9 +68,27 @@ Compare this with the [two-state unit](partition-function-and-thermal-response.h
 
 The nitrogen bond is stiff. Its first vibrational step is $2330\,\mathrm{cm^{-1}}$ in spectroscopic units, which corresponds to $\theta_v=3352\,\mathrm K$. At $298\,\mathrm K$ only about one molecule in $76{,}000$ is vibrationally excited, and vibration contributes almost nothing to the heat capacity. We say the mode is *frozen*. It opens gradually as the temperature approaches $\theta_v$.
 
+### What an open vibration is worth
+
+At high temperature the exact formula gives $\langle\varepsilon\rangle\to k_BT$. We could have known this. A spring stores energy in two ways, in its stretch and in its motion, and each enters the energy as a square. [Each square is worth](mathematics-for-many-particles.html#energy-per-bell-curve) $\tfrac12k_BT$ when many levels are open. Two squares give $k_BT$.
+
+This counting rule, equipartition, predicts every fully open motion. Translation has three squares, rotation of a linear molecule has two, and each vibration has two.
+
+### The difficulty that troubled Maxwell
+
+Apply the rule to nitrogen without knowing about levels. Three squares for translation, two for rotation, and two for the vibration give $C_V=\tfrac72R$. Measurements near room temperature gave about $\tfrac52R$. In 1875 James Clerk Maxwell called the heat capacities of gases ["the greatest difficulty which the molecular theory has yet encountered"](https://web.lemoyne.edu/GIUNTA/maxwell1.html). Classical mechanics has no way to switch a motion off. Its spring always accepts a little energy.
+
+You now know what was missing. Energy comes in steps, and at room temperature the thermal energy is less than a tenth of nitrogen's first step. The heat capacity of ordinary air was evidence for quantum mechanics decades before quantum mechanics existed.
+
+### The same ladder absorbs light
+
+A molecule can also climb its vibrational ladder by absorbing light whose energy matches a step. For the bending of carbon dioxide the step of $667\,\mathrm{cm^{-1}}$ corresponds to infrared light with a wavelength of $15\,\mathrm{\mu m}$. A body near $288\,\mathrm K$, such as the surface of the Earth, radiates most strongly near $10\,\mathrm{\mu m}$ and strongly at $15\,\mathrm{\mu m}$ too. Bending makes the molecule lopsided in its charge, which lets light push it. Stretching nitrogen or oxygen leaves the molecule symmetric, so these gases hardly absorb such light. The step that stores heat in carbon dioxide at room temperature also makes it [a greenhouse gas](https://gml.noaa.gov/outreach/info_activities/pdfs/LA_whats_so_special_about_co2.pdf).
+
 ## Rotation: closely spaced levels
 
-A linear molecule rotates about two axes. A rigid rotor has levels labeled by $J=0,1,2,\ldots$ with energy and degeneracy
+A linear molecule rotates about two axes. Turning it about its own long axis moves almost no mass, so that rotation has an enormous first step and stays frozen.
+
+In classical mechanics a rotating body has energy $L^2/(2I)$, where $L$ is its angular momentum and $I$ its moment of inertia. Quantum mechanics allows only $L^2=J(J+1)(h/2\pi)^2$ and gives each $J$ a set of $2J+1$ orientations. Faster rotation can point its axis in more ways, just as faster atoms can point their velocity in more ways. A rigid rotor therefore has levels labeled by $J=0,1,2,\ldots$ with energy and degeneracy
 
 $$
 \varepsilon_J=k_B\theta_rJ(J+1),\qquad g_J=2J+1.
