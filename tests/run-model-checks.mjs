@@ -9,12 +9,14 @@ import { runPhaseChecks } from "./phase-models.mjs";
 import { runProcessChecks } from "./process-models.mjs";
 import { runTransportChecks } from "./transport-models.mjs";
 import { runExplorationChecks } from "./exploration-models.mjs";
+import { runAssistantChecks } from "./assistant-models.mjs";
 import { runFlowChecks } from "./flow-models.mjs";
 import { runReactionChecks } from "./reaction-models.mjs";
 import { runRealFluidChecks } from "./real-fluid-models.mjs";
 import { runVariationalChecks } from "./variational-models.mjs";
 
 const suites = {
+  assistant: runAssistantChecks,
   exchange: runExchangeChecks,
   finiteBath: runFiniteBathChecks,
   gas: runGasChecks,

@@ -146,4 +146,4 @@ Only by breaking one of the known facts. More freedom needs fewer constraints. W
 
 [Previous: Thinking like a researcher](thinking-like-a-researcher.html)
 
-[Next: Microscopic configurations and macroscopic predictability](counting-and-fluctuations.html)
+[Next: Learning with an AI](learning-with-an-ai.html)

@@ -235,4 +235,4 @@ There remains a crucial limitation. We assigned p arbitrarily. In a physical sys
 
 [Continue: Energy constraints and statistical equilibrium](energy-and-statistical-equilibrium.html)
 
-[Previous: Playing with probability](playing-with-probability.html)
+[Previous: Learning with an AI](learning-with-an-ai.html)

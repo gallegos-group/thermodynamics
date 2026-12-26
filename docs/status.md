@@ -31,6 +31,7 @@ The owner accepted the S001 local foundation checkpoint on December 3, 2026. The
 | C005-J | Adds Part VIII, beyond uniform averages: diffusion, interfaces, nucleation, and the critical point. Adds three articles, six experiments, four activities, a pathway, and a numerical suite. Verified locally. Awaiting the owner's review. Not published. |
 | C005-K | Adds five workbooks and five thought experiments for Parts II to VI, and a core pathway of 22 articles for undergraduate chemical engineers. Verified locally. Awaiting the owner's review. Not published. |
 | C005-L | Turns the book toward guess, predict, look, build, and attack. Adds a research guide, a probability playground, and four side trails (crystals, rubber, information, light) with eight experiments, six activities, two pathways, and a numerical suite. Adds "Play first" openings to 14 Part I articles and "Right for the wrong reason?" sections to 31 later articles. Copper data come from NSRDS-NBS 18. Verified locally. Awaiting the owner's review. Not published. |
+| AI-A | Adds a guide to learning with an AI, three workbooks, three supplied programs, one experiment, and an authoring pattern for AI activities. Tests cover the supplied programs and the experiment. Verified locally. Awaiting the owner's review. Not published. |
 
 ## Future work
 

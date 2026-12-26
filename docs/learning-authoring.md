@@ -59,3 +59,17 @@ The work into the gas is $W=-P(V_f-V_i)=-(100\,\mathrm{kPa})(2\,\mathrm{L})
 ## Preview and connect
 
 Run `python tools/check.py` in the configured environment with Node 22.7 or later. It builds the site and runs every test suite, including the standalone numerical checker tests in `tests/learning-checks.mjs`. Inspect the page and its catalog entry, follow theory and laboratory links, and try the check as well as the written solution. The build derives registry entries and reciprocal theory links from each header. Use the filename ID in an optional pathway excursion in `content/pathways.json` when it supports that step. The existing registry continues to own scientific relationships and lab identities.
+
+## Activities that use an AI
+
+Students may use an AI in any activity. Some activities are built around it. The aim is that the understanding ends up with the student, as [Learning with an AI](../concepts/learning-with-an-ai.md) explains. Follow the same pattern so that students meet one routine throughout the book.
+
+1. **Guess.** Ask for a prediction with a reason before the AI is mentioned.
+2. **Known case.** Have the student work out, by hand, one case that will test the result. Put it before the brief.
+3. **Brief.** Give the AI a task whose result can be checked, such as a small program, a plot, or a rival explanation. Show a sample brief in the solution, in a blockquote. Have it ask for the choices that were left open.
+4. **Test and question.** Use the known case first, then one thing that it cannot notice. Ask for a question that would expose a wrong reason without giving away the answer.
+5. **Close.** End with an explanation written with everything closed, then a changed situation to predict. The solution says what a complete explanation contains.
+
+Supply a program in `downloads/working-with-ai/` or a text that replaces the AI, so that nobody needs an account. Say plainly that a supplied text or a planted mistake was written for the exercise. Do not present it as the output of an AI, and do not name a product. A planted mistake should be one that a careful person could make, should survive the obvious tests, and should teach physics when it is found. Add the values that the workbook quotes to `tests/test_downloads.py`.
+
+In an article, a short section named `Work with an AI` is enough. Give one task to hand over, one known case, and one changed situation to answer with everything closed. Leave it out where the best task is to think.

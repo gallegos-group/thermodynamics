@@ -1190,5 +1190,47 @@
     "type": "history",
     "level": "General",
     "access": "Open"
+  },
+  "rozenblit-keil-2002": {
+    "authors": "L. Rozenblit and F. Keil",
+    "title": "The misunderstood limits of folk science: an illusion of explanatory depth",
+    "year": 2002,
+    "venue": "Cognitive Science 26, 521–562",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3062901",
+    "summary": "Shows that people rate their understanding lower after they try to explain something in detail.",
+    "concepts": [
+      "understanding-with-everything-closed"
+    ],
+    "type": "original",
+    "level": "Research paper",
+    "access": "Open"
+  },
+  "bastani-2025": {
+    "authors": "H. Bastani, O. Bastani, A. Sungu, H. Ge, Ö. Kabakcı, and R. Mariman",
+    "title": "Generative AI without guardrails can harm learning: Evidence from high school mathematics",
+    "year": 2025,
+    "venue": "Proceedings of the National Academy of Sciences 122, e2422633122",
+    "url": "https://ideas.repec.org/a/nas/journl/v122y2025pe2422633122.html",
+    "summary": "Compares students who practice with an open AI, with a guarded AI tutor, and without either.",
+    "concepts": [
+      "learning-with-an-ai"
+    ],
+    "type": "original",
+    "level": "Research paper",
+    "access": "Abstract open"
+  },
+  "kestin-2025": {
+    "authors": "G. Kestin, K. Miller, A. Klales, T. Milbourne, and G. Ponti",
+    "title": "AI tutoring outperforms in-class active learning: an RCT introducing a novel research-based design in an authentic educational setting",
+    "year": 2025,
+    "venue": "Scientific Reports 15, 17458",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12179260/",
+    "summary": "Tests a carefully designed AI tutor in a university physics course.",
+    "concepts": [
+      "learning-with-an-ai"
+    ],
+    "type": "original",
+    "level": "Research paper",
+    "access": "Open"
   }
 }

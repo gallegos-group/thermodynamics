@@ -811,6 +811,16 @@
           "let-chance-decide",
           "the-loaded-die"
         ]
+      },
+      {
+        "id": "helper",
+        "resource": "learning-with-an-ai",
+        "prompt": "Let an AI help you, and check that the understanding is yours.",
+        "excursions": [
+          "compare-two-programs",
+          "two-programs-one-histogram",
+          "three-fluent-answers"
+        ]
       }
     ]
   },

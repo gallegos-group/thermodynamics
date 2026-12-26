@@ -1908,6 +1908,40 @@
       "description": "Predict the temperature of a planet and find what is missing.",
       "theory": "planetary-energy-balance",
       "collection": "explorations"
+    },
+    "learning-with-an-ai": {
+      "kind": "concept",
+      "page": "concepts/learning-with-an-ai.html"
+    },
+    "understanding-with-everything-closed": {
+      "kind": "concept",
+      "page": "concepts/learning-with-an-ai.html",
+      "anchor": "three-questions",
+      "title": "Three questions with everything closed",
+      "description": "Find out whether you understand an idea or only repeat it."
+    },
+    "testing-an-ai": {
+      "kind": "concept",
+      "page": "concepts/learning-with-an-ai.html",
+      "anchor": "five-moves",
+      "title": "Working with an AI in five moves",
+      "description": "Guess, brief, test, question, and close."
+    },
+    "two-histograms": {
+      "kind": "concept",
+      "page": "concepts/learning-with-an-ai.html",
+      "anchor": "try-it-two-programs",
+      "title": "Testing on a case you can count",
+      "description": "Find a hidden mistake with a small example."
+    },
+    "compare-two-programs": {
+      "kind": "experiment",
+      "page": "lab/working-with-ai.html",
+      "anchor": "compare-two-programs",
+      "title": "Compare two programs",
+      "description": "Find out which of two programs to believe.",
+      "theory": "two-histograms",
+      "collection": "explorations"
     }
   },
   "browse": {
@@ -3024,6 +3058,27 @@
       "label": "Planets",
       "reverse": "Light in an oven",
       "description": "A planet balances sunlight against its own light."
+    },
+    {
+      "from": "the-research-loop",
+      "to": "testing-an-ai",
+      "label": "The loop with a helper",
+      "reverse": "The loop on its own",
+      "description": "An AI can help with some steps of the loop, and others stay yours."
+    },
+    {
+      "from": "ways-to-be-wrong",
+      "to": "understanding-with-everything-closed",
+      "label": "Wrong reasons",
+      "reverse": "Lucky fits",
+      "description": "A changed question exposes a right answer with a wrong reason."
+    },
+    {
+      "from": "stochastic-energy-exchange",
+      "to": "two-histograms",
+      "label": "Test the program",
+      "reverse": "Rules of exchange",
+      "description": "A small change of the rule changes the equilibrium."
     }
   ],
   "associations": {
@@ -3302,6 +3357,9 @@
     ],
     "planetary-energy-balance": [
       "a-planet-in-balance"
+    ],
+    "two-histograms": [
+      "compare-two-programs"
     ]
   }
 }
