@@ -1728,5 +1728,475 @@
     "people": [
       "james-prescott-joule"
     ]
+  },
+  "haber-1920": {
+    "authors": "Fritz Haber",
+    "title": "The Synthesis of Ammonia from Its Elements",
+    "year": 1920,
+    "venue": "Nobel Lecture",
+    "url": "https://www.nobelprize.org/uploads/2018/06/haber-lecture.pdf",
+    "summary": "Explains why high pressure and a moderate temperature were needed, and how the gas was sent round in a loop.",
+    "concepts": [],
+    "type": "original",
+    "level": "Historical primary source",
+    "access": "Open lecture text"
+  },
+  "bosch-1932": {
+    "authors": "Carl Bosch",
+    "title": "The Development of the Chemical High Pressure Method during the Establishment of the New Ammonia Industry",
+    "year": 1932,
+    "venue": "Nobel Lecture",
+    "url": "https://www.nobelprize.org/uploads/2018/06/bosch-lecture.pdf",
+    "summary": "Tells how the first steel reactors burst and how a lining and small holes solved the problem.",
+    "concepts": [],
+    "type": "original",
+    "level": "Historical primary source",
+    "access": "Open lecture text"
+  },
+  "friedrich-hoffmann-2016": {
+    "authors": "Bretislav Friedrich and Dieter Hoffmann",
+    "title": "Clara Haber, nee Immerwahr (1870–1915): Life, Work and Legacy",
+    "year": 2016,
+    "venue": "Zeitschrift für anorganische und allgemeine Chemie 642, 437–448",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4825402",
+    "summary": "Compares the popular story of Clara Immerwahr with the surviving sources.",
+    "concepts": [
+      "equilibrium-constant"
+    ],
+    "type": "history",
+    "level": "Introductory",
+    "access": "Open access",
+    "people": [
+      "clara-immerwahr",
+      "fritz-haber"
+    ]
+  },
+  "erisman-2008": {
+    "authors": "Jan Willem Erisman and coauthors",
+    "title": "How a century of ammonia synthesis changed the world",
+    "year": 2008,
+    "venue": "Nature Geoscience 1, 636–639",
+    "url": "https://doi.org/10.1038/ngeo325",
+    "summary": "Weighs what nitrogen from the air has done for food, war, and the environment.",
+    "concepts": [
+      "reaction-pressure"
+    ],
+    "type": "history",
+    "level": "Introductory",
+    "people": [
+      "fritz-haber",
+      "carl-bosch"
+    ]
+  },
+  "vant-hoff-1887": {
+    "authors": "Jacobus Henricus van ’t Hoff",
+    "title": "The Role of Osmotic Pressure in the Analogy between Solutions and Gases",
+    "year": 1887,
+    "venue": "Zeitschrift für physikalische Chemie 1, 481–508",
+    "url": "https://chemteam.info/Chem-History/vantHoff.1887.html",
+    "summary": "Shows that a dilute solute presses on a membrane as an ideal gas would press on a wall.",
+    "concepts": [],
+    "type": "original",
+    "level": "Historical primary source",
+    "access": "English translation"
+  },
+  "raoult-1887": {
+    "authors": "François-Marie Raoult",
+    "title": "General Law of the Vapor Pressure of Solvents",
+    "year": 1887,
+    "venue": "Comptes rendus 104, 1430–1433",
+    "url": "https://web.lemoyne.edu/~giunta/raoult2.html",
+    "summary": "Finds the same relative lowering of vapor pressure in twelve different solvents.",
+    "concepts": [],
+    "type": "original",
+    "level": "Historical primary source",
+    "access": "English translation"
+  },
+  "henry-1803": {
+    "authors": "William Henry",
+    "title": "Experiments on the Quantity of Gases Absorbed by Water, at Different Temperatures, and under Different Pressures",
+    "year": 1803,
+    "venue": "Philosophical Transactions of the Royal Society 93, 29–42",
+    "url": "https://scilit.com/publications/a82efc5b6a29d4725873531781d19d52",
+    "summary": "Measures how much gas water takes up as the pressure rises.",
+    "concepts": [],
+    "type": "original",
+    "level": "Historical primary source",
+    "access": "Publication index"
+  },
+  "debye-huckel-1923": {
+    "authors": "Peter Debye and Erich Hückel",
+    "title": "The Theory of Electrolytes. I. Freezing Point Depression and Related Phenomena",
+    "year": 1923,
+    "venue": "Physikalische Zeitschrift 24, 185–206",
+    "url": "https://minds.wisc.edu/items/985c8142-501d-4c1f-96e2-d364d65c5a9c",
+    "summary": "Calculates the energy of an ion inside the cloud of opposite charge that surrounds it.",
+    "concepts": [],
+    "type": "original",
+    "level": "Historical primary source",
+    "access": "English translation"
+  },
+  "flory-1942": {
+    "authors": "Paul J. Flory",
+    "title": "Thermodynamics of High Polymer Solutions",
+    "year": 1942,
+    "venue": "Journal of Chemical Physics 10, 51–61",
+    "url": "https://doi.org/10.1063/1.1723621",
+    "summary": "Counts the ways to place long chains on a lattice and finds volume fractions in the entropy of mixing.",
+    "concepts": [],
+    "type": "original",
+    "level": "Historical primary source"
+  },
+  "hildebrand-1929": {
+    "authors": "Joel H. Hildebrand",
+    "title": "Solubility. XII. Regular Solutions",
+    "year": 1929,
+    "venue": "Journal of the American Chemical Society 51, 66–80",
+    "url": "https://doi.org/10.1021/ja01376a009",
+    "summary": "Names the mixtures whose entropy of mixing is ideal although their energy is not.",
+    "concepts": [],
+    "type": "original",
+    "level": "Historical primary source"
+  },
+  "renon-prausnitz-1968": {
+    "authors": "Henri Renon and John M. Prausnitz",
+    "title": "Local Compositions in Thermodynamic Excess Functions for Liquid Mixtures",
+    "year": 1968,
+    "venue": "AIChE Journal 14, 135–144",
+    "url": "https://doi.org/10.1002/aic.690140124",
+    "summary": "Introduces the NRTL model for strongly nonideal liquid mixtures.",
+    "concepts": [],
+    "type": "original",
+    "level": "Historical primary source"
+  },
+  "abrams-prausnitz-1975": {
+    "authors": "Denis S. Abrams and John M. Prausnitz",
+    "title": "Statistical Thermodynamics of Liquid Mixtures: A New Expression for the Excess Gibbs Energy of Partly or Completely Miscible Systems",
+    "year": 1975,
+    "venue": "AIChE Journal 21, 116–128",
+    "url": "https://doi.org/10.1002/aic.690210115",
+    "summary": "Introduces the UNIQUAC model from a lattice picture of molecules of different size.",
+    "concepts": [],
+    "type": "original",
+    "level": "Historical primary source"
+  },
+  "bernal-1959": {
+    "authors": "J. D. Bernal",
+    "title": "A Geometrical Approach to the Structure of Liquids",
+    "year": 1959,
+    "venue": "Nature 183, 141–147",
+    "url": "https://doi.org/10.1038/183141a0",
+    "summary": "Treats a simple liquid as a heap of molecules with no regular order.",
+    "concepts": [],
+    "type": "original",
+    "level": "Historical primary source"
+  },
+  "kirkwood-1935": {
+    "authors": "John G. Kirkwood",
+    "title": "Statistical Mechanics of Fluid Mixtures",
+    "year": 1935,
+    "venue": "Journal of Chemical Physics 3, 300–313",
+    "url": "https://doi.org/10.1063/1.1749657",
+    "summary": "Relates the chemical potential to the pair distribution by switching one molecule on gradually.",
+    "concepts": [],
+    "type": "original",
+    "level": "Historical primary source"
+  },
+  "aip-hard-spheres": {
+    "authors": "American Institute of Physics",
+    "title": "Hard-Sphere Crystallization",
+    "year": 2020,
+    "venue": "AIP Library and History",
+    "url": "https://www.aip.org/hard-sphere-crystallization",
+    "summary": "Follows the question from Kirkwood’s suspicion of 1939 to two undecided votes and the simulations of 1957.",
+    "concepts": [
+      "entropic-freezing"
+    ],
+    "type": "history",
+    "level": "Introductory",
+    "access": "Open web page",
+    "people": [
+      "john-kirkwood",
+      "berni-alder"
+    ]
+  },
+  "wood-jacobson-1957": {
+    "authors": "W. W. Wood and J. D. Jacobson",
+    "title": "Preliminary Results from a Recalculation of the Monte Carlo Equation of State of Hard Spheres",
+    "year": 1957,
+    "venue": "Journal of Chemical Physics 27, 1207–1208",
+    "url": "https://doi.org/10.1063/1.1743956",
+    "summary": "Finds two classes of states at the same density and traces an earlier error to runs that were too short.",
+    "concepts": [],
+    "type": "original",
+    "level": "Historical primary source"
+  },
+  "alder-wainwright-1957": {
+    "authors": "B. J. Alder and T. E. Wainwright",
+    "title": "Phase Transition for a Hard Sphere System",
+    "year": 1957,
+    "venue": "Journal of Chemical Physics 27, 1208–1209",
+    "url": "https://doi.org/10.1063/1.1743957",
+    "summary": "Follows colliding spheres on a computer and sees the system jump between two branches of the pressure.",
+    "concepts": [],
+    "type": "original",
+    "level": "Historical primary source"
+  },
+  "hoover-ree-1968": {
+    "authors": "William G. Hoover and Francis H. Ree",
+    "title": "Melting Transition and Communal Entropy for Hard Spheres",
+    "year": 1968,
+    "venue": "Journal of Chemical Physics 49, 3609–3617",
+    "url": "https://doi.org/10.1063/1.1670641",
+    "summary": "Calculates the entropy of the solid and locates the densities at which fluid and crystal coexist.",
+    "concepts": [],
+    "type": "original",
+    "level": "Historical primary source"
+  },
+  "metropolis-1953": {
+    "authors": "Nicholas Metropolis, Arianna W. Rosenbluth, Marshall N. Rosenbluth, Augusta H. Teller, and Edward Teller",
+    "title": "Equation of State Calculations by Fast Computing Machines",
+    "year": 1953,
+    "venue": "Journal of Chemical Physics 21, 1087–1092",
+    "url": "https://doi.org/10.1063/1.1699114",
+    "summary": "Introduces the sampling rule now called the Metropolis algorithm and tries it on hard disks.",
+    "concepts": [],
+    "type": "original",
+    "level": "Historical primary source"
+  },
+  "rosenbluth-1955": {
+    "authors": "Marshall N. Rosenbluth and Arianna W. Rosenbluth",
+    "title": "Monte Carlo Calculation of the Average Extension of Molecular Chains",
+    "year": 1955,
+    "venue": "Journal of Chemical Physics 23, 356–359",
+    "url": "https://doi.org/10.1063/1.1741967",
+    "summary": "Grows chains on a lattice step by step to find how far they extend.",
+    "concepts": [],
+    "type": "original",
+    "level": "Historical primary source"
+  },
+  "gubernatis-2005": {
+    "authors": "J. E. Gubernatis",
+    "title": "Marshall Rosenbluth and the Metropolis algorithm",
+    "year": 2005,
+    "venue": "Physics of Plasmas 12, 057303",
+    "url": "https://www.osti.gov/biblio/20736632",
+    "summary": "Records Marshall Rosenbluth’s recollections of who did what in the paper of 1953.",
+    "concepts": [
+      "pair-distribution"
+    ],
+    "type": "history",
+    "level": "Introductory",
+    "people": [
+      "arianna-rosenbluth",
+      "edward-teller"
+    ]
+  },
+  "wertheim-1984": {
+    "authors": "M. S. Wertheim",
+    "title": "Fluids with Highly Directional Attractive Forces. I. Statistical Thermodynamics",
+    "year": 1984,
+    "venue": "Journal of Statistical Physics 35, 19–34",
+    "url": "https://doi.org/10.1007/BF01017362",
+    "summary": "Begins a theory of molecules that bond at only a few places on their surface.",
+    "concepts": [],
+    "type": "original",
+    "level": "Historical primary source"
+  },
+  "wertheim-1963": {
+    "authors": "M. S. Wertheim",
+    "title": "Exact Solution of the Percus–Yevick Integral Equation for Hard Spheres",
+    "year": 1963,
+    "venue": "Physical Review Letters 10, 321–323",
+    "url": "https://doi.org/10.1103/PhysRevLett.10.321",
+    "summary": "Solves an approximate equation for the structure of a hard-sphere fluid in closed form.",
+    "concepts": [],
+    "type": "original",
+    "level": "Historical primary source"
+  },
+  "onsager-1931": {
+    "authors": "Lars Onsager",
+    "title": "Reciprocal Relations in Irreversible Processes. I",
+    "year": 1931,
+    "venue": "Physical Review 37, 405–426",
+    "url": "https://doi.org/10.1103/PhysRev.37.405",
+    "summary": "Derives a symmetry between coupled flows from the reversibility of molecular motion.",
+    "concepts": [],
+    "type": "original",
+    "level": "Historical primary source"
+  },
+  "pockels-1891": {
+    "authors": "Agnes Pockels, introduced by Lord Rayleigh",
+    "title": "Surface Tension",
+    "year": 1891,
+    "venue": "Nature 43, 437–439",
+    "url": "https://doi.org/10.1038/043437c0",
+    "summary": "A letter that describes a trough with a sliding barrier and the sudden drop of tension under a film.",
+    "concepts": [],
+    "type": "original",
+    "level": "Historical primary source"
+  },
+  "franklin-1774": {
+    "authors": "Benjamin Franklin",
+    "title": "Of the Stilling of Waves by Means of Oil",
+    "year": 1774,
+    "venue": "Philosophical Transactions 64, 445–460",
+    "url": "https://founders.archives.gov/documents/Franklin/01-20-02-0250",
+    "summary": "Reports how a teaspoon of oil calmed half an acre of a pond.",
+    "concepts": [],
+    "type": "original",
+    "level": "Historical primary source",
+    "access": "Open edition of the letter of 1773"
+  },
+  "langmuir-1917": {
+    "authors": "Irving Langmuir",
+    "title": "The Constitution and Fundamental Properties of Solids and Liquids. II. Liquids",
+    "year": 1917,
+    "venue": "Journal of the American Chemical Society 39, 1848–1906",
+    "url": "https://zenodo.org/records/1429064",
+    "summary": "Finds the width and length of single molecules from the area of oil films.",
+    "concepts": [],
+    "type": "original",
+    "level": "Historical primary source",
+    "access": "Open scan"
+  },
+  "wang-2013": {
+    "authors": "Da-Neng Wang, Heather Stieglitz, Jennifer Marden, and Lukas K. Tamm",
+    "title": "Benjamin Franklin, Philadelphia’s Favorite Son, was a Membrane Biophysicist",
+    "year": 2013,
+    "venue": "Biophysical Journal 104, 287–291",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3552257/",
+    "summary": "Follows oil films from Franklin to Rayleigh, Pockels, Langmuir, and the cell membrane.",
+    "concepts": [
+      "surface-tension"
+    ],
+    "type": "history",
+    "level": "Introductory",
+    "access": "Open access",
+    "people": [
+      "agnes-pockels",
+      "irving-langmuir"
+    ]
+  },
+  "cahn-1961": {
+    "authors": "John W. Cahn",
+    "title": "On Spinodal Decomposition",
+    "year": 1961,
+    "venue": "Acta Metallurgica 9, 795–801",
+    "url": "https://doi.org/10.1016/0001-6160(61)90182-1",
+    "summary": "Shows which waves of composition grow when a mixture is quenched into its unstable region.",
+    "concepts": [],
+    "type": "original",
+    "level": "Historical primary source"
+  },
+  "wilson-1971": {
+    "authors": "Kenneth G. Wilson",
+    "title": "Renormalization Group and Critical Phenomena. I. Renormalization Group and the Kadanoff Scaling Picture",
+    "year": 1971,
+    "venue": "Physical Review B 4, 3174–3183",
+    "url": "https://doi.org/10.1103/PhysRevB.4.3174",
+    "summary": "Handles fluctuations of all sizes by removing them one scale at a time.",
+    "concepts": [],
+    "type": "original",
+    "level": "Historical primary source"
+  },
+  "bet-1938": {
+    "authors": "Stephen Brunauer, P. H. Emmett, and Edward Teller",
+    "title": "Adsorption of Gases in Multimolecular Layers",
+    "year": 1938,
+    "venue": "Journal of the American Chemical Society 60, 309–319",
+    "url": "https://doi.org/10.1021/ja01269a023",
+    "summary": "Extends Langmuir’s single layer to a pile of layers and uses it to measure surface area.",
+    "concepts": [],
+    "type": "original",
+    "level": "Historical primary source"
+  },
+  "gouy-1910": {
+    "authors": "Georges Gouy",
+    "title": "Sur la constitution de la charge électrique à la surface d’un électrolyte",
+    "year": 1910,
+    "venue": "Journal de Physique Théorique et Appliquée 9, 457–468",
+    "url": "https://doi.org/10.1051/jphystap:019100090045700",
+    "summary": "Replaces a fixed layer of ions at a charged wall by a cloud that thermal motion spreads out.",
+    "concepts": [],
+    "type": "original",
+    "level": "Historical primary source"
+  },
+  "chapman-1913": {
+    "authors": "David Leonard Chapman",
+    "title": "A Contribution to the Theory of Electrocapillarity",
+    "year": 1913,
+    "venue": "Philosophical Magazine 25, 475–481",
+    "url": "https://doi.org/10.1080/14786440408634187",
+    "summary": "Calculates the cloud of ions next to a charged surface.",
+    "concepts": [],
+    "type": "original",
+    "level": "Historical primary source"
+  },
+  "bungenberg-kruyt-1929": {
+    "authors": "H. G. Bungenberg de Jong and H. R. Kruyt",
+    "title": "Coacervation (Partial Miscibility in Colloid Systems)",
+    "year": 1929,
+    "venue": "Proceedings of the Royal Academy Amsterdam 32, 849–856",
+    "url": "https://dwc.knaw.nl/DL/publications/PU00015781.pdf",
+    "summary": "Names the separation of a colloid solution into two liquids.",
+    "concepts": [],
+    "type": "original",
+    "level": "Historical primary source",
+    "access": "Open scan"
+  },
+  "overbeek-voorn-1957": {
+    "authors": "J. Th. G. Overbeek and M. J. Voorn",
+    "title": "Phase Separation in Polyelectrolyte Solutions. Theory of Complex Coacervation",
+    "year": 1957,
+    "venue": "Journal of Cellular and Comparative Physiology 49, 7–26",
+    "url": "https://scilit.com/publications/67df9623f1eb9fb48f868039521b89aa",
+    "summary": "Combines the entropy of chains on a lattice with the Debye–Hückel attraction of charges.",
+    "concepts": [],
+    "type": "original",
+    "level": "Historical primary source",
+    "access": "Publication index"
+  },
+  "petit-dulong-1819": {
+    "authors": "Alexis Thérèse Petit and Pierre Louis Dulong",
+    "title": "Research on Some Important Points of the Theory of Heat",
+    "year": 1819,
+    "venue": "Annales de Chimie et de Physique 10, 395–413",
+    "url": "https://web.lemoyne.edu/Giunta/petit.html",
+    "summary": "Compares the heat capacities of thirteen elements atom by atom.",
+    "concepts": [],
+    "type": "original",
+    "level": "Historical primary source",
+    "access": "English translation"
+  },
+  "piazza-2018": {
+    "authors": "Roberto Piazza",
+    "title": "The strange case of Dr. Petit and Mr. Dulong",
+    "year": 2018,
+    "venue": "arXiv:1807.02270",
+    "url": "https://arxiv.org/abs/1807.02270",
+    "summary": "Asks whether some of the data behind the famous law were invented, and finds the charge unproven.",
+    "concepts": [
+      "einstein-crystal"
+    ],
+    "type": "history",
+    "level": "Introductory",
+    "access": "Open access",
+    "people": [
+      "pierre-louis-dulong",
+      "alexis-therese-petit"
+    ]
+  },
+  "gough-1805": {
+    "authors": "John Gough",
+    "title": "A Description of a Property of Caoutchouc, or Indian Rubber",
+    "year": 1805,
+    "venue": "Memoirs of the Literary and Philosophical Society of Manchester, series 2, volume 1, 288–295",
+    "url": "https://biodiversitylibrary.org/part/304904",
+    "summary": "Reports that rubber warms when it is stretched and shortens when it is heated.",
+    "concepts": [],
+    "type": "original",
+    "level": "Historical primary source",
+    "access": "Open scan"
   }
 }

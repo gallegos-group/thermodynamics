@@ -77,6 +77,11 @@ def portrait(person, caption=False):
     return f'<figure>{photo}<figcaption>{image_credit(image)}</figcaption></figure>'
 
 
+def lifespan(person):
+    """Give the years of a life; a null death year marks a living person."""
+    return f'{person["birth"]}–{person["death"]}' if person["death"] else f'born {person["birth"]}'
+
+
 class History:
     def __init__(self, root, page_factory, stories):
         content = root / "content"
@@ -89,8 +94,8 @@ class History:
         future = {item["id"]: item["title"] for item in registry(content / "future-investigations.json")}
         self.pages = []
         for key, person in self.people.items():
-            if (type(person["birth"]) is not int or type(person["death"]) is not int
-                    or person["birth"] >= person["death"] or not person["sources"]
+            if (type(person["birth"]) is not int or type(person["death"]) not in (int, type(None))
+                    or person["death"] and person["birth"] >= person["death"] or not person["sources"]
                     or not person["contributions"] or not person["categories"]
                     or set(person["categories"]) - CATEGORIES.keys()):
                 raise ValueError(f"Invalid biographical metadata: {key}")
@@ -122,7 +127,7 @@ class History:
 
     def biography(self, person, future):
         lines = [
-            f'{person["birth"]}–{person["death"]} · {person["discipline"]}',
+            f'{lifespan(person)} · {person["discipline"]}',
             f'{person["region"]} · {person["affiliation"]}',
         ]
         if person.get("aliases"):
@@ -234,7 +239,7 @@ class History:
                 f'data-birth="{person["birth"]}" data-categories="{tags}" data-aliases="{aliases}">'
                 + portrait(person)
                 + f'<div><h2>{knowledge.resource_link(key)}</h2>'
-                f'<p>{person["birth"]}–{person["death"]} · {escape(person["discipline"])}</p>'
+                f'<p>{lifespan(person)} · {escape(person["discipline"])}</p>'
                 f'<p>{escape(person["summary"])}</p><p class="person-categories">{escape(category_names)}</p>'
                 f'<ul class="history-tags">{attributes}</ul></div></article>'
             )
