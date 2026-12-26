@@ -2230,6 +2230,27 @@
         ]
       },
       {
+        "id": "calculate-the-edge",
+        "resource": "calculate-the-edge-of-a-liquid",
+        "prompt": "Calculate a surface tension and a contact angle layer by layer.",
+        "excursions": [
+          "guess-the-edge",
+          "argon-at-its-edge",
+          "will-it-spread",
+          "an-edge-in-a-spreadsheet",
+          "a-jacket-that-breathes"
+        ]
+      },
+      {
+        "id": "cracks",
+        "resource": "when-a-crack-fills-and-empties",
+        "prompt": "Predict when a crack fills below saturation and when it stays dry above it.",
+        "excursions": [
+          "a-crack-that-fills-and-empties",
+          "keep-the-violin-from-cracking"
+        ]
+      },
+      {
         "id": "critical",
         "resource": "near-the-critical-point",
         "prompt": "Decide where theories of averages fail.",

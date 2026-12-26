@@ -74,6 +74,9 @@ export function runEquationChecks() {
     check(pressure, p, tp, `${system} ${equation} pressure`); check(vapor, y, ty, `${system} ${equation} vapor`);
   }
 
+  // Neither fitted equation finds the azeotrope of ethanol and water, measured near x = 0.89.
+  for (const [equation, k, gap] of [["peng-robinson", -.09, .0175], ["pc-saft", -.02, .0049]]) check(bubble(model(equation, ["ethanol", "water"], k), 351.33, .899).y - .899, gap, .0003, `${equation} ethanol gap`);
+
   // Azeotrope of R-32 and propane, and its absence without a correction.
   const blend = model("peng-robinson", ["r32", "propane"], .19), plain = model("peng-robinson", ["r32", "propane"], 0);
   for (const [t, x] of [[278.1, .682], [294.83, .7], [303.23, .709], [313.26, .72]]) check(bubble(blend, t, x).y, x, .0015, `Azeotrope at ${t} K`);

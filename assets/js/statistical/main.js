@@ -24,6 +24,7 @@ import { surfaceDefinitions } from "./surface-experiments.js";
 import { chargeDefinitions } from "./charge-experiments.js";
 import { scaleDefinitions } from "./scale-experiments.js";
 import { chainFilmDefinitions } from "./chain-film-experiments.js";
+import { layerDefinitions } from "./layer-experiments.js";
 import { benchLabs } from "./bench-experiments.js";
 import { ladderDefinitions } from "./ladder-experiments.js";
 import { equationDefinitions } from "./equation-experiments.js";
@@ -41,7 +42,7 @@ const experiments = {
   ...foundationLabs,
   ...variationalLabs,
   ...benchLabs,
-  ...Object.fromEntries(Object.entries({ ...transferDefinitions, ...cycleDefinitions, ...limitDefinitions, ...gasDefinitions, ...moleculeDefinitions, ...exchangeDefinitions, ...realFluidDefinitions, ...phaseDefinitions, ...liquidDefinitions, ...mixtureDefinitions, ...reactionDefinitions, ...flowDefinitions, ...transportDefinitions, ...explorationDefinitions, ...assistantDefinitions, ...surfaceDefinitions, ...chargeDefinitions, ...scaleDefinitions, ...chainFilmDefinitions, ...ladderDefinitions, ...equationDefinitions })
+  ...Object.fromEntries(Object.entries({ ...transferDefinitions, ...cycleDefinitions, ...limitDefinitions, ...gasDefinitions, ...moleculeDefinitions, ...exchangeDefinitions, ...realFluidDefinitions, ...phaseDefinitions, ...liquidDefinitions, ...mixtureDefinitions, ...reactionDefinitions, ...flowDefinitions, ...transportDefinitions, ...explorationDefinitions, ...assistantDefinitions, ...surfaceDefinitions, ...chargeDefinitions, ...scaleDefinitions, ...chainFilmDefinitions, ...ladderDefinitions, ...layerDefinitions, ...equationDefinitions })
     .map(([name, definition]) => [name, root => makeLab(root, definition)]))
 };
 

@@ -45,7 +45,7 @@ This last stop is open. Choose one of three trials.
 - **B. A new substance.** Bring one that is not in the league and find out which equation serves it.
 - **C. A new design.** Take a problem from your life, such as a camping stove in winter, a fire extinguisher, or a spray can.
 
-## [tools] What you have
+**What you have:**
 
 - [A program](../downloads/equations-of-state/try_your_equation.py) with one cubic equation, a solver for the vapor pressure, and the error against the data. It needs only plain Python.
 - [Saturation data](../downloads/equations-of-state/saturation.csv) for eight fluids and [mixture data](../downloads/equations-of-state/mixtures.csv). Each row says whether it was measured, comes from a reference equation, or was simulated, and gives the source.

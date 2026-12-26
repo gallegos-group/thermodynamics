@@ -34,6 +34,14 @@ class WorkbookPrograms(unittest.TestCase):
             for temperature, value in ((150, -86.3), (200, -48.0), (300, -15.2), (400, -0.8), (600, 11.9)):
                 self.assertAlmostEqual(program.virial(program.lennard_jones, temperature), value, delta=0.3)
 
+    def test_layer_program(self):
+        program = load("layers_at_an_edge")
+        for temperature, value in ((0.05, 0.5), (0.5, 0.408), (0.6, 0.331), (0.7, 0.237), (0.8, 0.139), (0.9, 0.052)):
+            self.assertAlmostEqual(program.tension(temperature), value, delta=0.0006)
+        self.assertAlmostEqual(program.balance(0.6, 0.7), 0.495, delta=0.002)
+        self.assertLess(program.crack(0.75, 1, 6, 0.96, 0)[0], 0.5)
+        self.assertGreater(program.crack(0.75, 1, 6, 0.98, 0)[0], 0.8)
+
     def test_hard_sphere_program(self):
         program = load("hard_spheres")
         # Thin gas: virial series. Crowded box: small moves keep the crystal, larger ones melt it.

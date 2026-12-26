@@ -107,15 +107,25 @@ Distillation needs the difference between vapor and liquid. Look at the right en
 
 {{notebook:azeotrope|What each equation says near 90 percent}}
 
-### Hint: Zoom in with the table of points
+### Hint: Which side of the diagonal?
 
-At $351.33\,\mathrm K$ the liquid with $0.899$ ethanol has a vapor with $0.898$. Compare which side of the diagonal each curve is on.
+At $351.33\,\mathrm K$ the liquid with $0.899$ ethanol has a vapor with $0.898$. So the measured point lies just below the diagonal. Is each calculated curve above or below it there?
 
 ### Solution
 
-Both curves come very close to the diagonal there, but neither error is small on this scale. The difference between vapor and liquid near the azeotrope is about $0.01$. The errors are two to three times larger. A column designed from these equations could have too few trays, or it could promise a purity that does not exist.
+Neither equation finds it, even with its best $k_{12}$. At $x=0.899$, near the measured crossing, they say:
 
-This is why distilleries are designed with an [activity model](../concepts/local-composition-and-activity-models.html) that has been fitted to these very measurements. At $1\,\mathrm{bar}$ nobody needs one equation for both phases.
+| | Vapor minus liquid |
+|---|---|
+| Measured | $-0.001$ |
+| PC-SAFT, $k_{12}=-0.02$ | $+0.005$ |
+| Peng–Robinson, $k_{12}=-0.09$ | $+0.018$ |
+
+PC-SAFT misses by only $0.006$, which looks excellent on the graph. But the *sign* is wrong. Both equations still promise a vapor that is richer in ethanol than the liquid, at every measured point up to $95\%$. If you believed them, you would design a column that reaches nearly pure ethanol, and it would stop near $89\%$ no matter how many trays you added.
+
+**A small error can still give the wrong answer.** It depends on what you ask.
+
+This is why distilleries are designed with an [activity model](../concepts/local-composition-and-activity-models.html) that has been fitted to measurements like these. At $1\,\mathrm{bar}$ nobody needs one equation for both phases.
 
 ## [attack] Is it really the bonds?
 
@@ -143,6 +153,6 @@ Your friend always uses Peng–Robinson because "it worked for natural gas". Exp
 
 It is wise for molecules that attract without direction, such as methane, propane, or nitrogen. It becomes doubtful when molecules hold on to each other. The warning signs are errors that change strongly with temperature, large corrections $k_{12}$, and corrections that must be changed with temperature.
 
-You have now seen eight equations and four designs. The last step is to bring a fluid or an equation of your own.
+You have now seen eight equations and three designs. The last step is to bring a fluid or an equation of your own.
 
 *The theory:* [sticky spots and association](../concepts/sticky-spots-and-association.html) and [assembling SAFT](../concepts/assembling-saft.html). *Data:* Lai and coworkers, [Journal of Chemical Thermodynamics 68, 13 (2014)](https://trc.nist.gov/ThermoML/10.1016/j.jct.2013.08.020.html).
