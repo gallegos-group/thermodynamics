@@ -44,7 +44,7 @@ $$
 cMF=-D\frac{dc}{dz}.
 $$
 
-We already know this final state. It is equilibrium, so it must follow [Boltzmann's law](molecular-pressure.html): $c\propto e^{-mgz/(k_BT)}$, which gives $dc/dz=-cF/(k_BT)$. Insert it, and the concentration cancels:
+We already know this final state. It is equilibrium, so it must follow [Boltzmann's law](finite-reservoir-and-canonical-ensemble.html): $c\propto e^{-mgz/(k_BT)}$, which gives $dc/dz=-cF/(k_BT)$. Insert it, and the concentration cancels:
 
 $$
 \boxed{D=Mk_BT}.
