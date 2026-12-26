@@ -504,6 +504,13 @@
         "to": "room-for-one-rod",
         "text": "A theory passes an exact test and fails in a corridor for one rod."
       }
+    ],
+    "rubber-bands-and-entropy": [
+      {
+        "kind": "further",
+        "to": "chains-in-a-narrow-place",
+        "text": "A wall also takes freedom from a chain. What does the chain do about it?"
+      }
     ]
   },
   "names": {
