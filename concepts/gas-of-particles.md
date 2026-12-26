@@ -197,4 +197,6 @@ This logarithm is the starting point for much of chemical engineering thermodyna
 
 Each omission is a separate correction to the same partition function. The ideal gas is the reference from which real behavior is measured.
 
-[Return to ideal-gas isotherms and work](../lectures/01-ideal-gas.html)
+[Previous: Ideal-gas isotherms and work](../lectures/01-ideal-gas.html)
+
+[Continue: Molecules that rotate and vibrate](molecular-rotation-and-vibration.html)

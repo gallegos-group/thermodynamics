@@ -1,6 +1,7 @@
 import { runExchangeChecks } from "./exchange-model.mjs";
 import { runFiniteBathChecks } from "./finite-bath-model.mjs";
 import { runGasChecks } from "./gas-models.mjs";
+import { runMoleculeChecks } from "./molecule-models.mjs";
 import { runProcessChecks } from "./process-models.mjs";
 import { runVariationalChecks } from "./variational-models.mjs";
 
@@ -8,6 +9,7 @@ const suites = {
   exchange: runExchangeChecks,
   finiteBath: runFiniteBathChecks,
   gas: runGasChecks,
+  molecule: runMoleculeChecks,
   process: runProcessChecks,
   variational: runVariationalChecks,
 };

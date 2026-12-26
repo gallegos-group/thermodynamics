@@ -425,7 +425,8 @@
     "concepts": [
       "partition-function-and-thermal-response",
       "ideal-gas",
-      "gas-of-particles"
+      "gas-of-particles",
+      "molecular-rotation-and-vibration"
     ],
     "type": "textbook",
     "level": "Advanced",
@@ -528,7 +529,8 @@
     "url": "https://www.codata.info/resources/databases/key1.html",
     "summary": "Provides internationally agreed standard entropies and enthalpies of formation, including the noble gases.",
     "concepts": [
-      "sackur-tetrode-entropy"
+      "sackur-tetrode-entropy",
+      "molecular-entropy"
     ],
     "type": "data",
     "level": "Research data",
@@ -547,5 +549,49 @@
     "type": "history",
     "level": "Advanced",
     "access": "Open access"
+  },
+  "janaf": {
+    "authors": "M. W. Chase, Jr.",
+    "title": "NIST-JANAF Thermochemical Tables",
+    "year": 1998,
+    "venue": "Journal of Physical and Chemical Reference Data, Monograph 9",
+    "url": "https://janaf.nist.gov/",
+    "summary": "Tabulates heat capacity, entropy, and enthalpy of substances over wide temperature ranges.",
+    "concepts": [
+      "ideal-gas-heat-capacity",
+      "molecular-entropy"
+    ],
+    "type": "data",
+    "level": "Research data",
+    "access": "Open online tables"
+  },
+  "shimanouchi-1972": {
+    "authors": "T. Shimanouchi",
+    "title": "Tables of Molecular Vibrational Frequencies, Consolidated Volume I",
+    "year": 1972,
+    "venue": "NSRDS-NBS 39, National Bureau of Standards",
+    "url": "https://nvlpubs.nist.gov/nistpubs/Legacy/NSRDS/nbsnsrds39.pdf",
+    "summary": "Compiles fundamental vibrational frequencies, including carbon dioxide and water.",
+    "concepts": [
+      "vibrational-states"
+    ],
+    "type": "data",
+    "level": "Research data",
+    "access": "Open report"
+  },
+  "cccbdb": {
+    "authors": "National Institute of Standards and Technology",
+    "title": "Computational Chemistry Comparison and Benchmark Database, SRD 101",
+    "year": 2022,
+    "venue": "National Institute of Standards and Technology",
+    "url": "https://cccbdb.nist.gov/expdiatomicsx.asp",
+    "summary": "Lists spectroscopic constants of diatomic molecules used to set rotational and vibrational temperatures.",
+    "concepts": [
+      "rotational-states",
+      "vibrational-states"
+    ],
+    "type": "data",
+    "level": "Research data",
+    "access": "Open database"
   }
 }

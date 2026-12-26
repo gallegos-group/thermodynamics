@@ -662,6 +662,56 @@
       "description": "Vary the gas, temperature, and pressure and compare counted entropies with tabulated values.",
       "theory": "sackur-tetrode-entropy",
       "collection": "gases"
+    },
+    "molecular-rotation-and-vibration": {
+      "kind": "concept",
+      "page": "concepts/molecular-rotation-and-vibration.html"
+    },
+    "vibrational-states": {
+      "kind": "concept",
+      "page": "concepts/molecular-rotation-and-vibration.html",
+      "anchor": "vibration-a-ladder-that-never-ends",
+      "title": "Vibrational states and frozen modes",
+      "description": "Sum an equally spaced ladder and find when a vibration begins to store energy."
+    },
+    "rotational-states": {
+      "kind": "concept",
+      "page": "concepts/molecular-rotation-and-vibration.html",
+      "anchor": "rotation-closely-spaced-levels",
+      "title": "Rotational states and symmetry number",
+      "description": "Count the rotational states of linear and nonlinear molecules."
+    },
+    "ideal-gas-heat-capacity": {
+      "kind": "concept",
+      "page": "concepts/molecular-rotation-and-vibration.html",
+      "anchor": "heat-capacity-of-a-real-gas",
+      "title": "Ideal-gas heat capacity and enthalpy",
+      "description": "Predict heat capacities and heating requirements from molecular frequencies."
+    },
+    "molecular-entropy": {
+      "kind": "concept",
+      "page": "concepts/molecular-rotation-and-vibration.html",
+      "anchor": "entropy-of-a-real-gas",
+      "title": "Entropy of molecular gases",
+      "description": "Add translational, rotational, vibrational, and electronic entropy and compare with reference data."
+    },
+    "level-ladders-and-heat-capacity": {
+      "kind": "experiment",
+      "page": "lab/molecular-motion.html",
+      "anchor": "level-ladders-and-heat-capacity",
+      "title": "Three energy ladders",
+      "description": "Compare the heat capacities of a two-state unit, an oscillator, and a rotor.",
+      "theory": "rotational-states",
+      "collection": "gases"
+    },
+    "molecular-heat-capacity": {
+      "kind": "experiment",
+      "page": "lab/molecular-motion.html",
+      "anchor": "molecular-heat-capacity",
+      "title": "Heat capacity from molecular data",
+      "description": "Predict heat capacities of five gases and compare with JANAF tables.",
+      "theory": "ideal-gas-heat-capacity",
+      "collection": "gases"
     }
   },
   "browse": {
@@ -676,8 +726,7 @@
     "reading": [
       "molecular-pressure",
       "ideal-gas",
-      "isothermal-work",
-      "gas-of-particles"
+      "isothermal-work"
     ]
   },
   "connections": [
@@ -1121,6 +1170,34 @@
       "label": "Extension to particle number",
       "reverse": "Free-energy foundation",
       "description": "The chemical potential is the derivative of Helmholtz free energy with respect to particle number."
+    },
+    {
+      "from": "gas-of-particles",
+      "to": "molecular-rotation-and-vibration",
+      "label": "Extension to molecules",
+      "reverse": "Translational foundation",
+      "description": "Internal motion multiplies the single-particle partition function and leaves the ideal-gas law unchanged."
+    },
+    {
+      "from": "partition-function-and-thermal-response",
+      "to": "vibrational-states",
+      "label": "Contrasting energy ladder",
+      "reverse": "Two-state comparison",
+      "description": "An unbounded ladder keeps absorbing energy where a two-state unit saturates."
+    },
+    {
+      "from": "indistinguishable-particles",
+      "to": "rotational-states",
+      "label": "Counting inside one molecule",
+      "reverse": "Counting foundation",
+      "description": "The symmetry number corrects repeated orientations as N! corrects repeated labels."
+    },
+    {
+      "from": "molecular-entropy",
+      "to": "calorimetric-entropy",
+      "label": "Independent measurement",
+      "reverse": "Spectroscopic prediction",
+      "description": "A difference between spectroscopic and calorimetric entropy reveals frozen disorder."
     }
   ],
   "associations": {
@@ -1251,6 +1328,18 @@
     ],
     "thermal-wavelength": [
       "translational-states-and-entropy"
+    ],
+    "vibrational-states": [
+      "level-ladders-and-heat-capacity"
+    ],
+    "rotational-states": [
+      "level-ladders-and-heat-capacity"
+    ],
+    "ideal-gas-heat-capacity": [
+      "molecular-heat-capacity"
+    ],
+    "molecular-entropy": [
+      "molecular-heat-capacity"
     ]
   }
 }

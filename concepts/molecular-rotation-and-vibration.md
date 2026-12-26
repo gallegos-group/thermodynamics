@@ -1,0 +1,159 @@
+<!-- Molecules that rotate and vibrate | Derive heat capacities, enthalpies, and entropies of real gases from the internal motion of their molecules. -->
+## Why does nitrogen store more energy than argon?
+
+Heat one mole of argon at constant volume and it takes $12.5\,\mathrm J$ to raise the temperature by one kelvin near $298\,\mathrm K$. Nitrogen takes $20.8\,\mathrm J$, and carbon dioxide takes $28.8\,\mathrm J$. All three obey the same ideal-gas law at low pressure. The difference must come from inside the molecules.
+
+The [gas of particles](gas-of-particles.html) had only translational motion. A molecule can also rotate and vibrate. Each motion has its own ladder of energy levels, and each ladder opens at its own temperature. This article counts those levels and turns them into the property data used in energy balances.
+
+## Internal states multiply the partition function
+
+Write the energy of a molecule as the sum of the motion of its center of mass and an internal energy. Neglect any coupling between rotation, vibration, and the electrons. The Boltzmann weight of a sum of energies is a product of weights, so
+
+$$
+q=\frac{V}{\Lambda^3}\,q_{\rm int}(T),\qquad
+q_{\rm int}=q_{\rm rot}\,q_{\rm vib}\,q_{\rm el}.
+$$
+
+The counting argument for identical molecules is unchanged, so $Z=q^N/N!$ and
+
+$$
+F=-Nk_BT\left[\ln\frac{V}{N\Lambda^3}+1\right]-Nk_BT\ln q_{\rm int}(T).
+$$
+
+The internal factor does not depend on volume. Two results follow at once:
+
+- **The ideal-gas law is unchanged.** The derivative $P=-(\partial F/\partial V)_{T,N}$ does not see $q_{\rm int}$. Independent molecules of any shape obey $PV=Nk_BT$.
+- **Energies and entropies add.** Each factor contributes its own term to $U$, $C_V$, and $S$, and none of those internal terms depends on pressure.
+
+The internal energy of any ideal gas therefore depends on temperature alone.
+
+## Vibration: a ladder that never ends
+
+Near its equilibrium length a chemical bond acts like a spring. For small vibrations the levels are equally spaced by $h\nu$, where $\nu$ is the vibrational frequency. Measure energy from the lowest vibrational level and define the vibrational temperature $\theta_v=h\nu/k_B$. The sum over levels is a geometric series:
+
+$$
+q_{\rm vib}=\sum_{n=0}^{\infty}e^{-n\theta_v/T}=\frac{1}{1-e^{-\theta_v/T}}.
+$$
+
+The methods of [Part I](partition-function-and-thermal-response.html) give the mean energy and heat capacity of one vibrational mode. With $x=\theta_v/T$,
+
+$$
+\langle n\rangle=\frac{1}{e^x-1},\qquad
+\langle\varepsilon\rangle=k_B\theta_v\langle n\rangle,\qquad
+\boxed{\frac{c_{\rm vib}}{k_B}=\frac{x^2e^x}{(e^x-1)^2}}.
+$$
+
+Compare this with the [two-state unit](partition-function-and-thermal-response.html#16-a-first-encounter-with-the-schottky-anomaly), whose heat capacity is $x^2e^x/(e^x+1)^2$. Only a sign differs. At low temperature the two agree, because only the first step of either ladder is ever used. At high temperature they part. The two-state unit runs out of levels and its heat capacity falls to zero. The oscillator always has a higher level available, and its heat capacity rises to $k_B$.
+
+The nitrogen bond is stiff. Its first vibrational step is $2330\,\mathrm{cm^{-1}}$ in spectroscopic units, which corresponds to $\theta_v=3352\,\mathrm K$. At $298\,\mathrm K$ only about one molecule in $76{,}000$ is vibrationally excited, and vibration contributes almost nothing to the heat capacity. We say the mode is *frozen*. It opens gradually as the temperature approaches $\theta_v$.
+
+## Rotation: closely spaced levels
+
+A linear molecule rotates about two axes. A rigid rotor has levels labeled by $J=0,1,2,\ldots$ with energy and degeneracy
+
+$$
+\varepsilon_J=k_B\theta_rJ(J+1),\qquad g_J=2J+1.
+$$
+
+The rotational temperature $\theta_r$ is small because molecules are heavy on the scale of quantum rotation. It is $2.86\,\mathrm K$ for nitrogen and $0.56\,\mathrm K$ for carbon dioxide. At ordinary temperatures many levels are occupied and the sum becomes an integral. Let $u=J(J+1)$, so that $du=(2J+1)\,dJ$:
+
+$$
+\sum_J(2J+1)e^{-J(J+1)\theta_r/T}\approx\int_0^\infty e^{-u\theta_r/T}\,du=\frac{T}{\theta_r}.
+$$
+
+### Symmetry and counting
+
+Turn a nitrogen molecule by half a turn and its two identical atoms exchange places. The result is the same physical state, yet the sum above counts it separately. This is the $1/N!$ problem again, now inside one molecule. In the high-temperature limit the correction divides by the symmetry number $\sigma$, the number of rotations that leave the molecule looking the same:
+
+$$
+\boxed{q_{\rm rot}=\frac{T}{\sigma\theta_r}}\quad\text{(linear molecule)}.
+$$
+
+Nitrogen, oxygen, and carbon dioxide have $\sigma=2$. Carbon monoxide has $\sigma=1$ because its ends differ.
+
+A nonlinear molecule such as water rotates about three axes with rotational temperatures $\theta_A$, $\theta_B$, and $\theta_C$. The corresponding result is
+
+$$
+q_{\rm rot}=\frac{\sqrt\pi}{\sigma}\left(\frac{T^3}{\theta_A\theta_B\theta_C}\right)^{1/2}.
+$$
+
+Since $U=Nk_BT^2\,d\ln q/dT$, rotation contributes $Nk_BT$ to the energy of a linear gas and $\tfrac32Nk_BT$ to that of a nonlinear gas. The contributions to $C_V$ are $Nk_B$ and $\tfrac32Nk_B$. Neither the moment of inertia nor the symmetry number appears in them. Both do appear in the entropy.
+
+Hydrogen is the important exception. Its rotational temperature is about $85\,\mathrm K$, so the integral is a poor approximation well below room temperature. Its nuclear spins also restrict which levels each molecule can occupy.
+
+{{experiment:level-ladders-and-heat-capacity}}
+
+## Heat capacity of a real gas
+
+Add the contributions. A molecule with $n_v$ vibrational modes has the molar heat capacity
+
+$$
+\boxed{\frac{C_V}{R}=\frac32+\begin{cases}1&\text{linear}\\[2pt]\tfrac32&\text{nonlinear}\end{cases}
++\sum_{i=1}^{n_v}\frac{x_i^2e^{x_i}}{(e^{x_i}-1)^2}},\qquad x_i=\frac{\theta_{v,i}}{T}.
+$$
+
+A molecule of $M$ atoms needs $3M$ coordinates. Translation takes three. Rotation takes two for a linear molecule and three for a nonlinear one. The rest are vibrations. Nitrogen has one mode, carbon dioxide four, and water three.
+
+Carbon dioxide shows why frequencies matter. Its bending motion has $\theta_v=960\,\mathrm K$ and occurs twice, once in each of two perpendicular planes. Each bending mode already contributes $0.45R$ at $298\,\mathrm K$. That is why carbon dioxide stores more energy than nitrogen at room temperature.
+
+### Heating at constant pressure
+
+Process streams are usually heated at constant pressure, not constant volume. A gas that expands reversibly at constant pressure sends out work $P\Delta V$. With heat and work positive into the gas, $\Delta U=Q-P\Delta V$, so
+
+$$
+Q=\Delta U+P\Delta V=\Delta H,\qquad H=U+PV.
+$$
+
+The enthalpy $H$ is defined so that its change equals the heat added at constant pressure when expansion is the only work. For an ideal gas the molar enthalpy is $H=U+RT$. It depends only on temperature, and
+
+$$
+\boxed{C_P=\left(\frac{\partial H}{\partial T}\right)_P=C_V+R}.
+$$
+
+The extra $R$ is the expansion work per mole and per kelvin.
+
+### Worked example: heating nitrogen
+
+Find the enthalpy change of nitrogen between $298.15$ and $1000\,\mathrm K$. Use $\theta_v=3352.2\,\mathrm K$.
+
+1. Translation, rotation, and expansion contribute a constant $\tfrac72R$. Over $701.85\,\mathrm K$ this gives $20.42\,\mathrm{kJ/mol}$.
+2. At $1000\,\mathrm K$ the vibrational energy is $R\theta_v/(e^{3.3522}-1)=1.01\,\mathrm{kJ/mol}$. At $298.15\,\mathrm K$ it is negligible.
+3. The total is $\Delta H=21.43\,\mathrm{kJ/mol}$.
+
+The [JANAF tables](https://janaf.nist.gov/tables/N-023.html) give $21.463\,\mathrm{kJ/mol}$. The model is low by $0.13$ percent. It used one measured frequency and no thermal data. Treating $C_P$ as constant would miss the vibrational term and give a result nearly five percent low.
+
+Polynomial heat-capacity correlations in engineering handbooks describe the same curves. They are convenient fits. The partition function explains their shape, and it shows why extrapolating a polynomial beyond its fitted range is unsafe while the molecular formula levels off correctly.
+
+{{experiment:molecular-heat-capacity}}
+
+## Entropy of a real gas
+
+Entropy adds in the same way. For a linear molecule,
+
+$$
+\frac{S}{R}=\left[\ln\frac{V}{N\Lambda^3}+\frac52\right]+\left[\ln\frac{T}{\sigma\theta_r}+1\right]
++\sum_i\left[\frac{x_i}{e^{x_i}-1}-\ln(1-e^{-x_i})\right]+\ln g_{\rm el}.
+$$
+
+Here $g_{\rm el}$ is the degeneracy of the electronic ground state. It is one for most stable molecules. Oxygen is the familiar exception with $g_{\rm el}=3$, which adds $R\ln3=9.13\,\mathrm{J/(mol\,K)}$.
+
+For nitrogen at $298.15\,\mathrm K$ and $1\,\mathrm{bar}$, translation gives $150.42$ and rotation gives $41.18\,\mathrm{J/(mol\,K)}$. The sum is $191.60\,\mathrm{J/(mol\,K)}$, compared with the [CODATA value](https://www.codata.info/resources/databases/key1.html) of $191.609\pm0.004$.
+
+As with argon, reference entropies of simple gases are calculated from spectroscopic levels, using more detailed models than this one. The small differences measure what the rigid-rotor and harmonic approximations leave out. By convention these entropies also omit contributions from nuclear spin and isotope mixing, which cancel in ordinary chemical processes.
+
+### When heat and spectroscopy disagree
+
+The [calorimetric entropy](third-law-and-absolute-entropy.html) of Part I is an independent measurement. For most gases it agrees with the spectroscopic value. For carbon monoxide it falls short.
+
+The two ends of the molecule are nearly alike. As the crystal forms, molecules settle in either of two directions, and [the disorder is frozen in](https://www.nature.com/articles/130775a0) on further cooling. A calorimeter records only the entropy gained on heating from that state. If each molecule pointed at random, the missing entropy would be $R\ln2=5.76\,\mathrm{J/(mol\,K)}$. Any partial ordering makes it smaller. The two-state coin of Part I is now a molecule trapped in a crystal.
+
+## Where the model needs help
+
+- **High temperature.** Real bonds are not perfect springs. Their levels crowd together as the energy rises, and rotation stretches the molecule. The model gives $C_P=36.6\,\mathrm{J/(mol\,K)}$ for nitrogen at $3000\,\mathrm K$, while the tables give $37.0$. For oxygen the gap is larger because low-lying electronic states also become occupied.
+- **Low temperature.** Rotation must be summed level by level when $T$ is not much larger than $\theta_r$.
+- **Flexible molecules.** Groups that turn about a single bond are neither free rotors nor harmonic vibrations.
+- **Interactions.** The model describes independent molecules. Heat capacities of dense gases and liquids also contain the energy of attraction and repulsion.
+
+Within these limits, a few spectroscopic numbers supply the ideal-gas heat capacity, enthalpy, and entropy of a molecule at any temperature. Together with the chemical potential, they will also determine how far a chemical reaction proceeds.
+
+[Previous: From two-state units to a gas of particles](gas-of-particles.html)
