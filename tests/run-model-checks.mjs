@@ -14,6 +14,8 @@ import { runFlowChecks } from "./flow-models.mjs";
 import { runReactionChecks } from "./reaction-models.mjs";
 import { runRealFluidChecks } from "./real-fluid-models.mjs";
 import { runVariationalChecks } from "./variational-models.mjs";
+import { runSurfaceChecks } from "./surface-models.mjs";
+import { runChargeChecks } from "./charge-models.mjs";
 
 const suites = {
   assistant: runAssistantChecks,
@@ -32,6 +34,8 @@ const suites = {
   reaction: runReactionChecks,
   realFluid: runRealFluidChecks,
   variational: runVariationalChecks,
+  surface: runSurfaceChecks,
+  charge: runChargeChecks,
 };
 
 export const results = {};
