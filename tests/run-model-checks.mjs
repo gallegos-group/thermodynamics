@@ -22,6 +22,7 @@ import { runLayerChecks } from "./layer-models.mjs";
 import { runBenchChecks } from "./bench-models.mjs";
 import { runOneSumChecks } from "./one-sum-models.mjs";
 import { runEquationChecks } from "./equation-models.mjs";
+import { runCourseChecks } from "./course-models.mjs";
 import { runSelfChecks } from "./self-check.mjs";
 
 const suites = {
@@ -49,6 +50,7 @@ const suites = {
   bench: runBenchChecks,
   oneSum: runOneSumChecks,
   equation: runEquationChecks,
+  course: runCourseChecks,
   selfCheck: runSelfChecks,
 };
 

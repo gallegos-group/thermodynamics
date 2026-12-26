@@ -25,7 +25,7 @@
     const saved = sessionStorage.getItem(key);
     if (!saved) return;
     const url = new URL(saved);
-    if (url.origin !== siteRoot.origin || !url.pathname.startsWith(siteRoot.pathname + "pathways/")) return;
+    if (url.origin !== siteRoot.origin || !["pathways/", "courses/"].some(folder => url.pathname.startsWith(siteRoot.pathname + folder))) return;
 
     const link = banner.querySelector("a");
     link.href = url.href;
