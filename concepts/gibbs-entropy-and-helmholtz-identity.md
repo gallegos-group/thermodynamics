@@ -1,5 +1,5 @@
 <!-- Gibbs entropy and the Helmholtz identity | Generalize entropy to unequal probabilities and derive the canonical free-energy identity. -->
-**Play first.** Four states are open to a system. In one case it visits all of them equally. In another it spends nearly all of its time in one of them. Are both "four states"? Invent a number that says how many states are really in use, then compare it with the [experiment](#gibbs-entropy).
+**Play first.** Four states are open to a system. In one case it visits all of them equally. In another it spends nearly all of its time in one of them. Are both "four states"? Invent a number that says how many states are really in use, then compare it with the [experiment](../lab/gibbs-entropy.html).
 
 ## 17. Generalizing entropy beyond equal probabilities
 

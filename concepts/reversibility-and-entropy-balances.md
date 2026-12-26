@@ -1,5 +1,5 @@
 <!-- Reversible heat and entropy balances | Derive the integrating factor and distinguish reversible transfers from entropy generation. -->
-**Play first.** A joule leaves a hot body and enters a cold one. Nothing is lost, since the energy is still there. Has anything happened that cannot be undone? Guess how the answer depends on the two temperatures, then try [heat between two reservoirs](#reservoir-entropy-generation).
+**Play first.** A joule leaves a hot body and enters a cold one. Nothing is lost, since the energy is still there. Has anything happened that cannot be undone? Guess how the answer depends on the two temperatures, then try [heat between two reservoirs](../lab/entropy-production.html#reservoir-entropy-generation).
 
 ## 5. Reversible heat and entropy: an integrating factor
 

@@ -1,5 +1,5 @@
 <!-- Finite reservoirs and the canonical ensemble | Count the environment, derive canonical weights, and compare exact predictions with Metropolis sampling. -->
-**Play first.** One small unit touches a huge bath. Every arrangement of the whole is equally likely. So is the unit equally likely to have low and high energy? Guess the shape of the answer, then let the bath grow in the [first experiment](#finite-environment). You may recognize the shape from [Playing with probability](playing-with-probability.html#why-an-exponential).
+**Play first.** One small unit touches a huge bath. Every arrangement of the whole is equally likely. So is the unit equally likely to have low and high energy? Guess the shape of the answer, then let the bath grow in the [first experiment](../lab/finite-environment.html). You may recognize the shape from [Playing with probability](playing-with-probability.html#why-an-exponential).
 
 ## 9. Making one system progressively larger
 
