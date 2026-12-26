@@ -1,7 +1,20 @@
 <!-- Mathematics for many particles | Build the few mathematical tools used from one atom to equations of state, each with a picture of what it means. -->
+**Play first.** In the [experiment on sums and integrals](../lab/gas-of-particles.html#from-a-sum-to-an-integral), make the curve wider and wider, until the tops of the bars look smooth. When would you be willing to forget that there are steps at all?
+
+## In plain words
+
+There are only four ideas on this page. You already use all of them.
+
+- **Change one thing at a time.** You ask how the taste of a soup depends on salt while the pepper stays the same. That is a partial derivative.
+- **Count zeros instead of numbers.** From 10 to 100 is one step, and from 100 to 1000 is one more. That is a logarithm.
+- **A small thing done often is not small.** One percent interest seems like nothing. After a hundred years at one percent you have not twice your money but $1.01^{100}=2.7$ times. That is an exponential.
+- **From far away, stairs look like a ramp.** That is an integral.
+
+Each section below turns one such idea into a tool, and shows you when it fails.
+
 ## Mathematics as a way of asking questions
 
-The next articles use calculus often, but they use only a few ideas again and again. Each idea answers a physical question. This page builds them slowly. Read it first, or return when a step elsewhere goes by too quickly.
+The next articles use these tools again and again. You do not have to master the page now. Read it once, and return when a step elsewhere goes by too quickly.
 
 ## What does a partial derivative ask?
 
@@ -22,6 +35,8 @@ dP=\left(\frac{\partial P}{\partial T}\right)_VdT+\left(\frac{\partial P}{\parti
 $$
 
 Think of walking on a hillside. Your change in height is the eastward slope times the distance east, plus the northward slope times the distance north. For small steps the corner between them does not matter.
+
+**Try it.** One mole of gas fills 24.8 L at 298 K and 1 bar. Warm it by 3 K and squeeze it by 0.25 L. For $P=RT/V$ the first effect is $P\,dT/T=+1.0\%$, and the second is $-P\,dV/V=+1.0\%$. Together they give $2.0\%$. The exact answer is $2.03\%$. The missing $0.03\%$ is the corner.
 
 This also works in reverse. Part I found that the free energy of a fluid at fixed composition obeys $dF=-S\,dT-P\,dV$. Compare this with the hillside formula. The number multiplying $dV$ must be the slope in the $V$ direction, so $P=-(\partial F/\partial V)_T$. Reading properties from the coefficients of a differential is one of the most common steps in thermodynamics.
 

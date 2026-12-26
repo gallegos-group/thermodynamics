@@ -1,4 +1,18 @@
 <!-- A gas of identical atoms | Count atoms that carry no labels to derive the ideal-gas law, an extensive entropy, and the chemical potential. -->
+**Play first.** In the [experiment on indistinguishable atoms](../lab/gas-of-particles.html#partition-and-indistinguishability), take a wall out of a box with the same gas on both sides. Has anything happened? Now put different gases on the two sides.
+
+## In plain words
+
+Two guests arrive at a hotel with four rooms, and they may share a room. How many ways are there to house them?
+
+If the guests are Anna and Ben, there are $4\times4=16$ ways. Anna in room 1 and Ben in room 2 is not the same as the reverse.
+
+Now let the guests be twins that nobody can tell apart, not even their mother. You look through the doors and see only which rooms are taken. Of the 16 ways, 12 put the twins into different rooms, and these form pairs that look the same. So there are 6. In the other 4 the twins share a room. You can see $6+4=10$ different pictures.
+
+**Atoms of one gas are perfect twins.** This changes how we count, and it is the only new idea in this article.
+
+One more look at the hotel makes life easy. If it has a hundred rooms, there are 10,000 ways for Anna and Ben, and only 100 of them share a room. So you may simply divide by 2 and be almost right. A gas at room conditions has about ten million rooms for each guest. Sharing practically never happens, and dividing is excellent.
+
 ## From one atom to many
 
 [One atom in a box](particle-in-a-box.html) has about $q=V/\Lambda^3$ accessible states and already obeys $PV=k_BT$ on average. A real container holds something like $10^{23}$ atoms. Part I moved from one two-state unit to many by multiplying partition functions, and large numbers then made the averages predictable. We now take the same step for moving atoms.
@@ -16,9 +30,7 @@ The model makes these assumptions:
 
 For distinguishable, independent units, such as the spins of Part I fixed at different sites of a crystal, the partition functions multiply and $Z=q^N$. Atoms of one gas are different. Nothing identifies which atom is which, and exchanging two of them leaves the same microscopic state.
 
-Try it with two atoms and four states. Labeled atoms have $4\times4=16$ arrangements. In $12$ of them the atoms occupy different states, and swapping the labels pairs these up into $6$ distinct arrangements. In the other $4$ both atoms share a state, and there is nothing to swap. With $100$ states, the labeled count is $10{,}000$ and only $100$ arrangements have a shared state. Dividing the whole count by two is then nearly exact.
-
-The same reasoning works for $N$ atoms. The product $q^N$ assigns a state to atom 1, atom 2, and so on. If every atom occupies a different state, the product counts each physical arrangement $N!$ times, once for each way of attaching labels. Therefore
+The rooms of the hotel are the states, and the twins are the atoms. The same reasoning works for $N$ atoms. The product $q^N$ assigns a state to atom 1, atom 2, and so on. If every atom occupies a different state, the product counts each physical arrangement $N!$ times, once for each way of attaching labels. Therefore
 
 $$
 \boxed{Z=\frac{q^N}{N!}=\frac{1}{N!}\left(\frac{V}{\Lambda^3}\right)^N}.
@@ -177,9 +189,11 @@ Each omission is a separate correction to the same partition function. The ideal
 
 **You see:** the predicted entropy of argon agrees with calorimetry.
 
+**Your explanation:** atoms are identical, and we counted them correctly.
+
 **A rival:** we chose the factor $1/N!$ because it repairs the answer, and it means nothing.
 
-The rival is worth a test, since a repair can always be fitted once. So ask for something that was not used to find it. The same $1/N!$ predicts that mixing argon with argon changes nothing, while mixing argon with neon does. The same formula gives the entropies of neon, krypton, and xenon from their atomic masses, without another constant. One factor that is right in several unrelated places is hard to explain as a repair.
+**What would decide?** A repair can always be fitted once. So ask for something that was not used to find it. The same $1/N!$ predicts that mixing argon with argon changes nothing, while mixing argon with neon does. The same formula gives the entropies of neon, krypton, and xenon from their atomic masses, without another constant. One factor that is right in several unrelated places is hard to explain as a repair.
 
 ## Test your intuition
 
