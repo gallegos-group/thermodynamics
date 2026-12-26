@@ -421,6 +421,11 @@
         "kind": "further",
         "to": "crowds-against-a-wall",
         "text": "Press the hard spheres against a wall, and layers appear without any attraction."
+      },
+      {
+        "kind": "ai",
+        "to": "a-simulation-that-remembers",
+        "text": "Let an AI simulate the crowd, and find out what the result has not forgotten."
       }
     ],
     "assembling-saft": [
@@ -470,6 +475,27 @@
         "kind": "ai",
         "to": "a-program-you-can-trust",
         "text": "Let an AI write the integral for B, and decide whether you can trust it."
+      }
+    ],
+    "boiling-a-mixture": [
+      {
+        "kind": "ai",
+        "to": "a-diagram-that-looks-right",
+        "text": "A program draws a perfect azeotrope. Find out why it cannot be true."
+      }
+    ],
+    "when-molecules-react": [
+      {
+        "kind": "ai",
+        "to": "the-pressure-that-went-missing",
+        "text": "Every atom is accounted for, and the yield is still wrong."
+      }
+    ],
+    "crowds-against-a-wall": [
+      {
+        "kind": "ai",
+        "to": "room-for-one-rod",
+        "text": "A theory passes an exact test and fails in a corridor for one rod."
       }
     ]
   },
