@@ -10,6 +10,8 @@ const B = [
   [.0976883116, -.2557574982, -9.155856153, 20.642075974, -38.804430052, 93.626774077, -29.666905585]
 ];
 
+export const saftConstants = { A, B };
+
 // m: segments, sigma in Å, epsilon/k in K, and bonding energy (K) with bonding volume for one donor and one acceptor.
 export const saftFluids = {
   methane: { name: "Methane", m: 1, sigma: 3.7039, epsilon: 150.03 },

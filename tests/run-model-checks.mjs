@@ -20,6 +20,7 @@ import { runScaleChecks } from "./scale-models.mjs";
 import { runChainFilmChecks } from "./chain-film-models.mjs";
 import { runBenchChecks } from "./bench-models.mjs";
 import { runOneSumChecks } from "./one-sum-models.mjs";
+import { runEquationChecks } from "./equation-models.mjs";
 import { runSelfChecks } from "./self-check.mjs";
 
 const suites = {
@@ -45,6 +46,7 @@ const suites = {
   chainFilm: runChainFilmChecks,
   bench: runBenchChecks,
   oneSum: runOneSumChecks,
+  equation: runEquationChecks,
   selfCheck: runSelfChecks,
 };
 

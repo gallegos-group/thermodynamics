@@ -2433,6 +2433,51 @@
     "ready-for-thermodynamics-again": {
       "kind": "workbook",
       "page": "workbooks/ready-for-thermodynamics-again.html"
+    },
+    "equation-league": {
+      "kind": "experiment",
+      "page": "lab/equations-and-data.html",
+      "anchor": "equation-league",
+      "title": "League of equations",
+      "description": "Rank eight equations of state against measured, reference, and simulated data for eight fluids.",
+      "theory": "cubic-equations-of-state",
+      "collection": "equations"
+    },
+    "build-an-equation": {
+      "kind": "experiment",
+      "page": "lab/equations-and-data.html",
+      "anchor": "build-an-equation",
+      "title": "Build an equation of state",
+      "description": "Exchange the parts of the van der Waals equation and see which error each repair removes.",
+      "theory": "cubic-equations-of-state",
+      "collection": "equations"
+    },
+    "fit-a-mixture": {
+      "kind": "experiment",
+      "page": "lab/equations-and-data.html",
+      "anchor": "fit-a-mixture",
+      "title": "Fit a mixture",
+      "description": "Calculate how a mixture boils, and adjust one number for the unlike pairs against measured data.",
+      "theory": "modified-raoult",
+      "collection": "equations"
+    },
+    "size-a-flash-drum": {
+      "kind": "experiment",
+      "page": "lab/equations-and-data.html",
+      "anchor": "size-a-flash-drum",
+      "title": "Choose a flash drum",
+      "description": "Pick the temperature and pressure that split carbon dioxide from propane, with seven equations.",
+      "theory": "flash-calculation",
+      "collection": "equations"
+    },
+    "fill-a-cylinder": {
+      "kind": "experiment",
+      "page": "lab/equations-and-data.html",
+      "anchor": "fill-a-cylinder",
+      "title": "Fill a gas cylinder",
+      "description": "Heat a closed cylinder and watch the liquid level and the pressure.",
+      "theory": "vapor-pressure",
+      "collection": "equations"
     }
   },
   "browse": {
@@ -3939,7 +3984,9 @@
       "bench-squeezed-methane"
     ],
     "cubic-equations-of-state": [
-      "compressibility-of-real-gases"
+      "compressibility-of-real-gases",
+      "equation-league",
+      "build-an-equation"
     ],
     "throttling": [
       "throttling-a-real-gas"
@@ -3955,7 +4002,8 @@
     ],
     "vapor-pressure": [
       "vapor-pressure-from-an-equation-of-state",
-      "bench-closed-kettle"
+      "bench-closed-kettle",
+      "fill-a-cylinder"
     ],
     "pair-distribution": [
       "looking-around-a-molecule"
@@ -3986,7 +4034,8 @@
     ],
     "modified-raoult": [
       "boiling-diagram",
-      "bench-two-liquids"
+      "bench-two-liquids",
+      "fit-a-mixture"
     ],
     "osmotic-pressure": [
       "strangers-in-a-crowd",
@@ -4132,6 +4181,16 @@
       "ready-for-thermodynamics-again",
       "isotherm",
       "two-molecules-at-a-distance"
+    ],
+    "flash-calculation": [
+      "size-a-flash-drum"
+    ],
+    "choosing-a-model": [
+      "equation-league",
+      "size-a-flash-drum"
+    ],
+    "azeotrope": [
+      "fit-a-mixture"
     ]
   }
 }

@@ -9,6 +9,7 @@ from history import registry
 KINDS = {
     "story": ("The story behind it", "people", "Stories"),
     "ai": ("Work with an AI", "workbooks", "Work with an AI"),
+    "data": ("Test it on real data", "workbooks", "Test it on real data"),
     "trail": ("Side trail", "concepts", "Side trails"),
     "depth": ("In depth", "concepts", "In depth"),
     "further": ("Go further", "concepts", "Go further"),

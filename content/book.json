@@ -117,7 +117,10 @@
       "id": "part-4",
       "title": "Part IV — Phase equilibrium from the liquid state",
       "text": "A cold fluid splits in two. Follow that event into the structure of liquids and use it to build models of phase equilibrium.",
-      "pathway": "liquids-and-phases",
+      "pathways": [
+        "liquids-and-phases",
+        "equations-of-state-and-real-data"
+      ],
       "sections": [
         {
           "articles": [
@@ -136,7 +139,10 @@
       "id": "part-5",
       "title": "Part V — Mixtures and solutions",
       "text": "Put different molecules together. Find what each one contributes, whom it prefers, and when it leaves.",
-      "pathway": "mixtures-and-solutions",
+      "pathways": [
+        "mixtures-and-solutions",
+        "equations-of-state-and-real-data"
+      ],
       "sections": [
         {
           "articles": [
@@ -493,6 +499,11 @@
         "kind": "further",
         "to": "chains-in-a-narrow-place",
         "text": "Bring the chains of SAFT to a wall and into a pore. Do they like it there?"
+      },
+      {
+        "kind": "data",
+        "to": "when-molecules-hold-on",
+        "text": "Bring water to an equation that knows bonds and to one that does not."
       }
     ],
     "ions-in-solution": [
@@ -542,6 +553,21 @@
         "kind": "ai",
         "to": "a-diagram-that-looks-right",
         "text": "A program draws a perfect azeotrope. Find out why it cannot be true."
+      },
+      {
+        "kind": "data",
+        "to": "one-number-for-two-strangers",
+        "text": "You know both substances perfectly. Do you know their mixture?"
+      },
+      {
+        "kind": "data",
+        "to": "a-drum-that-splits-a-stream",
+        "text": "Design a flash drum, and see what a forgotten number would cost."
+      },
+      {
+        "kind": "data",
+        "to": "a-refrigerant-that-cannot-drift",
+        "text": "Find a blend that keeps its composition when it leaks."
       }
     ],
     "when-molecules-react": [
@@ -584,6 +610,11 @@
         "kind": "ai",
         "to": "a-fluid-that-cannot-decide",
         "text": "A solver finds a liquid that is the same as its vapor."
+      },
+      {
+        "kind": "data",
+        "to": "a-cylinder-in-the-sun",
+        "text": "How much propane may go into a cylinder that lies in the sun?"
       }
     ],
     "dilute-solutions": [
@@ -605,6 +636,25 @@
         "kind": "ai",
         "to": "a-question-of-your-own",
         "text": "Carry your own question through, with an AI as the critic."
+      }
+    ],
+    "equations-of-state-for-real-fluids": [
+      {
+        "kind": "data",
+        "to": "eight-equations-one-substance",
+        "text": "Eight equations meet measured data. Which one would you bet on?"
+      },
+      {
+        "kind": "data",
+        "to": "repair-an-equation",
+        "text": "Repair every weak part of the van der Waals equation. Why does it get worse?"
+      }
+    ],
+    "choosing-a-model": [
+      {
+        "kind": "data",
+        "to": "an-equation-on-trial",
+        "text": "Put an equation of your own on trial."
       }
     ]
   },
