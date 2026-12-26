@@ -8,6 +8,7 @@ import { runMoleculeChecks } from "./molecule-models.mjs";
 import { runPhaseChecks } from "./phase-models.mjs";
 import { runProcessChecks } from "./process-models.mjs";
 import { runTransportChecks } from "./transport-models.mjs";
+import { runExplorationChecks } from "./exploration-models.mjs";
 import { runFlowChecks } from "./flow-models.mjs";
 import { runReactionChecks } from "./reaction-models.mjs";
 import { runRealFluidChecks } from "./real-fluid-models.mjs";
@@ -24,6 +25,7 @@ const suites = {
   phase: runPhaseChecks,
   process: runProcessChecks,
   transport: runTransportChecks,
+  exploration: runExplorationChecks,
   flow: runFlowChecks,
   reaction: runReactionChecks,
   realFluid: runRealFluidChecks,

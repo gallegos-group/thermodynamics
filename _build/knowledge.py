@@ -287,6 +287,9 @@ class Knowledge:
             "pattern_experiments": self.listing(
                 key for key, resource in self.resources.items() if resource.get("collection") == "patterns"
             ),
+            "exploration_experiments": self.listing(
+                key for key, resource in self.resources.items() if resource.get("collection") == "explorations"
+            ),
             "thermal_experiments": self.listing(
                 key for key, resource in self.resources.items() if resource.get("collection") == "thermal"
             ),

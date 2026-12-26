@@ -1133,5 +1133,62 @@
     "type": "history",
     "level": "General",
     "access": "Open"
+  },
+  "van-enk-2014": {
+    "authors": "S. J. van Enk",
+    "title": "The Brandeis Dice Problem and Statistical Mechanics",
+    "year": 2014,
+    "venue": "arXiv:1408.6803",
+    "url": "https://arxiv.org/abs/1408.6803",
+    "summary": "Discusses the loaded die of Jaynes and what it does and does not say about statistical mechanics.",
+    "concepts": [
+      "maximum-entropy-by-play"
+    ],
+    "type": "original",
+    "level": "Research paper",
+    "access": "Open"
+  },
+  "furukawa-1968": {
+    "authors": "G. T. Furukawa, W. G. Saba, and M. L. Reilly",
+    "title": "Critical Analysis of the Heat-Capacity Data of the Literature and Evaluation of Thermodynamic Properties of Copper, Silver, and Gold from 0 to 300 K",
+    "year": 1968,
+    "venue": "NSRDS-NBS 18",
+    "url": "https://nvlpubs.nist.gov/nistpubs/Legacy/NSRDS/nbsnsrds18.pdf",
+    "summary": "Tables of evaluated heat capacities, used for copper in the crystal experiment.",
+    "concepts": [
+      "debye-waves",
+      "electron-heat-capacity"
+    ],
+    "type": "data",
+    "level": "Data",
+    "access": "Open"
+  },
+  "berut-2015": {
+    "authors": "A. Bérut, A. Petrosyan, and S. Ciliberto",
+    "title": "Information and thermodynamics: Experimental verification of Landauer’s erasure principle",
+    "year": 2015,
+    "venue": "arXiv:1503.06537",
+    "url": "https://arxiv.org/abs/1503.06537",
+    "summary": "Measures the heat released when a bit stored by a colloidal particle is erased.",
+    "concepts": [
+      "landauer-principle"
+    ],
+    "type": "original",
+    "level": "Research paper",
+    "access": "Open"
+  },
+  "planck-physics-world": {
+    "authors": "H. Kragh",
+    "title": "Max Planck: the reluctant revolutionary",
+    "year": 2000,
+    "venue": "Physics World",
+    "url": "https://physicsworld.com/a/max-planck-the-reluctant-revolutionary/",
+    "summary": "Tells how Planck arrived at his radiation law and what he thought of it.",
+    "concepts": [
+      "planck-law"
+    ],
+    "type": "history",
+    "level": "General",
+    "access": "Open"
   }
 }

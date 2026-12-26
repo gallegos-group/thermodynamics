@@ -232,3 +232,5 @@ Near $p$, Taylor expansion gives $D(x\Vert p)=(x-p)^2/[2p(1-p)]+O((x-p)^3)$ for 
 There remains a crucial limitation. We assigned p arbitrarily. In a physical system, can we derive statistical weights from physical information rather than prescribe them?
 
 [Continue: Energy constraints and statistical equilibrium](energy-and-statistical-equilibrium.html)
+
+[Previous: Playing with probability](playing-with-probability.html)

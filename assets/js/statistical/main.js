@@ -12,6 +12,7 @@ import { exchangeDefinitions } from "./exchange-experiments.js";
 import { gasDefinitions } from "./gas-experiments.js";
 import { moleculeDefinitions } from "./molecule-experiments.js";
 import { transportDefinitions } from "./transport-experiments.js";
+import { explorationDefinitions } from "./exploration-experiments.js";
 import { flowDefinitions } from "./flow-experiments.js";
 import { reactionDefinitions } from "./reaction-experiments.js";
 import { mixtureDefinitions } from "./mixture-experiments.js";
@@ -31,7 +32,7 @@ const experiments = {
   "canonical-monte-carlo": canonicalMonteCarlo,
   ...foundationLabs,
   ...variationalLabs,
-  ...Object.fromEntries(Object.entries({ ...transferDefinitions, ...cycleDefinitions, ...limitDefinitions, ...gasDefinitions, ...moleculeDefinitions, ...exchangeDefinitions, ...realFluidDefinitions, ...phaseDefinitions, ...liquidDefinitions, ...mixtureDefinitions, ...reactionDefinitions, ...flowDefinitions, ...transportDefinitions })
+  ...Object.fromEntries(Object.entries({ ...transferDefinitions, ...cycleDefinitions, ...limitDefinitions, ...gasDefinitions, ...moleculeDefinitions, ...exchangeDefinitions, ...realFluidDefinitions, ...phaseDefinitions, ...liquidDefinitions, ...mixtureDefinitions, ...reactionDefinitions, ...flowDefinitions, ...transportDefinitions, ...explorationDefinitions })
     .map(([name, definition]) => [name, root => makeLab(root, definition)]))
 };
 

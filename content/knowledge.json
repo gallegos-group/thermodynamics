@@ -1693,6 +1693,221 @@
       "description": "Test the exponent of the density gap.",
       "theory": "universality",
       "collection": "patterns"
+    },
+    "thinking-like-a-researcher": {
+      "kind": "concept",
+      "page": "concepts/thinking-like-a-researcher.html"
+    },
+    "the-research-loop": {
+      "kind": "concept",
+      "page": "concepts/thinking-like-a-researcher.html",
+      "anchor": "the-loop",
+      "title": "The research loop",
+      "description": "Guess, predict, look, build, and attack."
+    },
+    "rival-explanations": {
+      "kind": "concept",
+      "page": "concepts/thinking-like-a-researcher.html",
+      "anchor": "a-sealed-box",
+      "title": "Rival explanations",
+      "description": "Find the measurement on which two explanations disagree."
+    },
+    "ways-to-be-wrong": {
+      "kind": "concept",
+      "page": "concepts/thinking-like-a-researcher.html",
+      "anchor": "four-ways-to-be-wrong",
+      "title": "Four ways to be wrong",
+      "description": "Tell a missing piece from a false idea and from a lucky fit."
+    },
+    "playing-with-probability": {
+      "kind": "concept",
+      "page": "concepts/playing-with-probability.html"
+    },
+    "entropy-as-freedom": {
+      "kind": "concept",
+      "page": "concepts/playing-with-probability.html",
+      "anchor": "count-the-ways",
+      "title": "Entropy as freedom",
+      "description": "Measure how little a distribution claims."
+    },
+    "maximum-entropy-by-play": {
+      "kind": "concept",
+      "page": "concepts/playing-with-probability.html",
+      "anchor": "bend-it",
+      "title": "The top of the entropy hill",
+      "description": "Bend a distribution and find the shape with the most entropy."
+    },
+    "chance-climbs-the-hill": {
+      "kind": "concept",
+      "page": "concepts/playing-with-probability.html",
+      "anchor": "nobody-maximizes-anything",
+      "title": "Chance climbs the hill",
+      "description": "Watch blind events lead to the most likely shape."
+    },
+    "the-crystal-that-would-not-warm": {
+      "kind": "concept",
+      "page": "concepts/the-crystal-that-would-not-warm.html"
+    },
+    "einstein-crystal": {
+      "kind": "concept",
+      "page": "concepts/the-crystal-that-would-not-warm.html",
+      "anchor": "second-guess-vibrations-have-steps",
+      "title": "Einstein crystal",
+      "description": "Explain why diamond has a small heat capacity."
+    },
+    "debye-waves": {
+      "kind": "concept",
+      "page": "concepts/the-crystal-that-would-not-warm.html",
+      "anchor": "third-guess-atoms-vibrate-together",
+      "title": "Debye waves",
+      "description": "Explain the cube law of cold crystals."
+    },
+    "electron-heat-capacity": {
+      "kind": "concept",
+      "page": "concepts/the-crystal-that-would-not-warm.html",
+      "anchor": "fourth-guess-something-else-is-inside",
+      "title": "Electrons in a cold metal",
+      "description": "Find the electrons with a thermometer."
+    },
+    "rubber-bands-and-entropy": {
+      "kind": "concept",
+      "page": "concepts/rubber-bands-and-entropy.html"
+    },
+    "entropic-spring": {
+      "kind": "concept",
+      "page": "concepts/rubber-bands-and-entropy.html",
+      "anchor": "how-strong-is-a-chain",
+      "title": "A spring made of entropy",
+      "description": "Derive the pull of a folded chain."
+    },
+    "energy-or-entropy-in-a-force": {
+      "kind": "concept",
+      "page": "concepts/rubber-bands-and-entropy.html",
+      "anchor": "two-explanations",
+      "title": "Energy or entropy in a force",
+      "description": "Decide with a heater what makes a spring pull."
+    },
+    "the-demon-and-the-price-of-forgetting": {
+      "kind": "concept",
+      "page": "concepts/the-demon-and-the-price-of-forgetting.html"
+    },
+    "maxwell-demon": {
+      "kind": "concept",
+      "page": "concepts/the-demon-and-the-price-of-forgetting.html",
+      "anchor": "three-guesses",
+      "title": "Maxwell’s demon",
+      "description": "Ask what stops a being that sorts molecules."
+    },
+    "information-and-work": {
+      "kind": "concept",
+      "page": "concepts/the-demon-and-the-price-of-forgetting.html",
+      "anchor": "an-engine-with-one-molecule",
+      "title": "Information and work",
+      "description": "Turn one bit into work."
+    },
+    "landauer-principle": {
+      "kind": "concept",
+      "page": "concepts/the-demon-and-the-price-of-forgetting.html",
+      "anchor": "the-price-of-forgetting",
+      "title": "Landauer’s principle",
+      "description": "Find the least heat of erasing a bit."
+    },
+    "light-as-a-gas": {
+      "kind": "concept",
+      "page": "concepts/light-as-a-gas.html"
+    },
+    "planck-law": {
+      "kind": "concept",
+      "page": "concepts/light-as-a-gas.html",
+      "anchor": "what-is-missing",
+      "title": "Planck’s law",
+      "description": "Explain the color of hot objects."
+    },
+    "photon-gas": {
+      "kind": "concept",
+      "page": "concepts/light-as-a-gas.html",
+      "anchor": "a-gas-with-a-changing-number-of-particles",
+      "title": "Photon gas",
+      "description": "Find the energy and pressure of light."
+    },
+    "planetary-energy-balance": {
+      "kind": "concept",
+      "page": "concepts/light-as-a-gas.html",
+      "anchor": "the-temperature-of-a-planet",
+      "title": "Temperature of a planet",
+      "description": "Balance sunlight against infrared light."
+    },
+    "shape-a-distribution": {
+      "kind": "experiment",
+      "page": "lab/playground.html",
+      "anchor": "shape-a-distribution",
+      "title": "Shape a distribution",
+      "description": "Bend the bars and watch the entropy fall or rise.",
+      "theory": "maximum-entropy-by-play",
+      "collection": "explorations"
+    },
+    "let-chance-decide": {
+      "kind": "experiment",
+      "page": "lab/playground.html",
+      "anchor": "let-chance-decide",
+      "title": "Let chance decide",
+      "description": "Let blind events act on a crowd and see which shape appears.",
+      "theory": "chance-climbs-the-hill",
+      "collection": "explorations"
+    },
+    "two-stories-one-curve": {
+      "kind": "experiment",
+      "page": "lab/playground.html",
+      "anchor": "two-stories-one-curve",
+      "title": "Two stories, one curve",
+      "description": "Choose between rival explanations of a sealed sample.",
+      "theory": "rival-explanations",
+      "collection": "explorations"
+    },
+    "which-model-of-a-crystal": {
+      "kind": "experiment",
+      "page": "lab/side-trails.html",
+      "anchor": "which-model-of-a-crystal",
+      "title": "Which model of a crystal?",
+      "description": "Break four models with real data for copper and diamond.",
+      "theory": "debye-waves",
+      "collection": "explorations"
+    },
+    "pull-a-chain": {
+      "kind": "experiment",
+      "page": "lab/side-trails.html",
+      "anchor": "pull-a-chain",
+      "title": "Pull a chain",
+      "description": "Pull and heat a chain of freely turning links.",
+      "theory": "entropic-spring",
+      "collection": "explorations"
+    },
+    "a-demon-at-the-door": {
+      "kind": "experiment",
+      "page": "lab/side-trails.html",
+      "anchor": "a-demon-at-the-door",
+      "title": "A demon at the door",
+      "description": "Try to beat the second law, with and without blank paper.",
+      "theory": "landauer-principle",
+      "collection": "explorations"
+    },
+    "the-color-of-heat": {
+      "kind": "experiment",
+      "page": "lab/side-trails.html",
+      "anchor": "the-color-of-heat",
+      "title": "The color of heat",
+      "description": "Heat a black object and compare Planck with equal shares.",
+      "theory": "planck-law",
+      "collection": "explorations"
+    },
+    "a-planet-in-balance": {
+      "kind": "experiment",
+      "page": "lab/side-trails.html",
+      "anchor": "a-planet-in-balance",
+      "title": "A planet in balance",
+      "description": "Predict the temperature of a planet and find what is missing.",
+      "theory": "planetary-energy-balance",
+      "collection": "explorations"
     }
   },
   "browse": {
@@ -2718,6 +2933,97 @@
       "label": "Einstein’s starting point",
       "reverse": "Pressure of a solute",
       "description": "Einstein began his argument with osmotic pressure."
+    },
+    {
+      "from": "the-research-loop",
+      "to": "counting-and-fluctuations",
+      "label": "A first prediction",
+      "reverse": "How to test it",
+      "description": "Use the loop on the first model of the book."
+    },
+    {
+      "from": "maximum-entropy-by-play",
+      "to": "maximum-entropy-and-conjugate-variables",
+      "label": "The proof",
+      "reverse": "By hand",
+      "description": "Prove what the bent bars show."
+    },
+    {
+      "from": "entropy-as-freedom",
+      "to": "gibbs-entropy-and-helmholtz-identity",
+      "label": "The derivation",
+      "reverse": "In pictures",
+      "description": "Derive the entropy formula from counting."
+    },
+    {
+      "from": "chance-climbs-the-hill",
+      "to": "stochastic-energy-exchange",
+      "label": "With exact rates",
+      "reverse": "With a crowd",
+      "description": "Study a swap rule that conserves energy."
+    },
+    {
+      "from": "rival-explanations",
+      "to": "debye-waves",
+      "label": "A real case",
+      "reverse": "The method",
+      "description": "Crystals show how rival models are separated."
+    },
+    {
+      "from": "molecular-rotation-and-vibration",
+      "to": "einstein-crystal",
+      "label": "Vibrations in a solid",
+      "reverse": "Vibrations in a molecule",
+      "description": "The same energy steps explain cold crystals."
+    },
+    {
+      "from": "particle-in-a-box",
+      "to": "debye-waves",
+      "label": "Counting waves",
+      "reverse": "Counting states",
+      "description": "Sound waves are counted like states in a box."
+    },
+    {
+      "from": "molecules-that-are-chains",
+      "to": "entropic-spring",
+      "label": "A chain that pulls",
+      "reverse": "A chain in solution",
+      "description": "The freedom of links makes rubber elastic."
+    },
+    {
+      "from": "molecular-pressure",
+      "to": "entropic-spring",
+      "label": "Pull instead of push",
+      "reverse": "Push of a gas",
+      "description": "Entropy gives both forces."
+    },
+    {
+      "from": "entropy-as-freedom",
+      "to": "information-and-work",
+      "label": "Knowledge at work",
+      "reverse": "Counting freedom",
+      "description": "The same formula measures messages and heat."
+    },
+    {
+      "from": "exergy",
+      "to": "landauer-principle",
+      "label": "The smallest payment",
+      "reverse": "Lost work",
+      "description": "Erasing a bit has a least cost."
+    },
+    {
+      "from": "einstein-crystal",
+      "to": "planck-law",
+      "label": "Where steps began",
+      "reverse": "Steps in matter",
+      "description": "Light needed energy steps first."
+    },
+    {
+      "from": "photon-gas",
+      "to": "planetary-energy-balance",
+      "label": "Planets",
+      "reverse": "Light in an oven",
+      "description": "A planet balances sunlight against its own light."
     }
   ],
   "associations": {
@@ -2972,6 +3278,30 @@
     ],
     "universality": [
       "one-curve-for-many-fluids"
+    ],
+    "maximum-entropy-by-play": [
+      "shape-a-distribution"
+    ],
+    "chance-climbs-the-hill": [
+      "let-chance-decide"
+    ],
+    "rival-explanations": [
+      "two-stories-one-curve"
+    ],
+    "debye-waves": [
+      "which-model-of-a-crystal"
+    ],
+    "entropic-spring": [
+      "pull-a-chain"
+    ],
+    "landauer-principle": [
+      "a-demon-at-the-door"
+    ],
+    "planck-law": [
+      "the-color-of-heat"
+    ],
+    "planetary-energy-balance": [
+      "a-planet-in-balance"
     ]
   }
 }

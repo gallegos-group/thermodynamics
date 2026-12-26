@@ -76,3 +76,5 @@ Part II takes these questions in order and keeps the same method: list the state
 [Continue to Part II: One atom in a box](particle-in-a-box.html)
 
 [Prepare the tools first: Mathematics for many particles](mathematics-for-many-particles.html)
+
+[Side trail: The crystal that would not warm](the-crystal-that-would-not-warm.html)

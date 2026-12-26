@@ -787,5 +787,75 @@
         ]
       }
     ]
+  },
+  "playing-and-research": {
+    "title": "Start by playing",
+    "objective": "Learn to guess, test, and doubt, and see where Boltzmann’s law comes from.",
+    "prerequisites": "None.",
+    "steps": [
+      {
+        "id": "loop",
+        "resource": "thinking-like-a-researcher",
+        "prompt": "Learn the loop and use it on a sealed sample.",
+        "excursions": [
+          "two-stories-one-curve",
+          "the-sealed-samples"
+        ]
+      },
+      {
+        "id": "play",
+        "resource": "playing-with-probability",
+        "prompt": "Bend distributions until you can predict the shape at the top.",
+        "excursions": [
+          "shape-a-distribution",
+          "let-chance-decide",
+          "the-loaded-die"
+        ]
+      }
+    ]
+  },
+  "side-trails": {
+    "title": "Side trails",
+    "objective": "Follow one idea, that energy has steps and that ways can be counted, into crystals, rubber, information, and light.",
+    "prerequisites": "Boltzmann’s law and entropy. Each trail can be read alone.",
+    "steps": [
+      {
+        "id": "crystal",
+        "resource": "the-crystal-that-would-not-warm",
+        "prompt": "Repair a model four times.",
+        "excursions": [
+          "which-model-of-a-crystal",
+          "crystal-detective"
+        ]
+      },
+      {
+        "id": "rubber",
+        "resource": "rubber-bands-and-entropy",
+        "prompt": "Decide between a spring of bonds and a spring of entropy.",
+        "excursions": [
+          "pull-a-chain",
+          "a-spring-under-suspicion"
+        ]
+      },
+      {
+        "id": "demon",
+        "resource": "the-demon-and-the-price-of-forgetting",
+        "prompt": "Try to beat the second law.",
+        "excursions": [
+          "a-demon-at-the-door",
+          "hire-a-demon"
+        ]
+      },
+      {
+        "id": "light",
+        "resource": "light-as-a-gas",
+        "prompt": "Give light a temperature and a pressure.",
+        "excursions": [
+          "the-color-of-heat",
+          "a-planet-in-balance",
+          "too-good-to-be-true"
+        ]
+      }
+    ]
   }
 }
