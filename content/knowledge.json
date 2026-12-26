@@ -1908,6 +1908,268 @@
       "description": "Predict the temperature of a planet and find what is missing.",
       "theory": "planetary-energy-balance",
       "collection": "explorations"
+    },
+    "layers-upon-layers": {
+      "kind": "concept",
+      "page": "concepts/layers-upon-layers.html"
+    },
+    "fluids-in-an-external-field": {
+      "kind": "concept",
+      "page": "concepts/fluids-in-an-external-field.html"
+    },
+    "how-influence-spreads": {
+      "kind": "concept",
+      "page": "concepts/how-influence-spreads.html"
+    },
+    "crowds-against-a-wall": {
+      "kind": "concept",
+      "page": "concepts/crowds-against-a-wall.html"
+    },
+    "condensation-in-a-pore": {
+      "kind": "concept",
+      "page": "concepts/condensation-in-a-pore.html"
+    },
+    "charged-walls": {
+      "kind": "concept",
+      "page": "concepts/charged-walls.html"
+    },
+    "chains-that-attract-by-charge": {
+      "kind": "concept",
+      "page": "concepts/chains-that-attract-by-charge.html"
+    },
+    "coacervates-in-a-pore": {
+      "kind": "concept",
+      "page": "concepts/coacervates-in-a-pore.html"
+    },
+    "bet-isotherm": {
+      "kind": "concept",
+      "page": "concepts/layers-upon-layers.html",
+      "anchor": "add-up-all-piles",
+      "title": "BET isotherm",
+      "description": "Sum piles of molecules on a surface."
+    },
+    "bet-area": {
+      "kind": "concept",
+      "page": "concepts/layers-upon-layers.html",
+      "anchor": "the-same-equation-on-trial",
+      "title": "What a BET area means",
+      "description": "Test the measured area of a surface that is known."
+    },
+    "external-potential": {
+      "kind": "concept",
+      "page": "concepts/fluids-in-an-external-field.html",
+      "anchor": "why-is-the-air-thinner-on-a-mountain",
+      "title": "Fluids in an external potential",
+      "description": "Balance a field against the chemical potential."
+    },
+    "wall-potential": {
+      "kind": "concept",
+      "page": "concepts/fluids-in-an-external-field.html",
+      "anchor": "the-landscape-near-a-wall",
+      "title": "Potential of a solid wall",
+      "description": "Add up the forces of all atoms of a solid."
+    },
+    "classical-density-functional": {
+      "kind": "concept",
+      "page": "concepts/fluids-in-an-external-field.html",
+      "anchor": "one-quantity-that-knows-everything",
+      "title": "Classical density functional theory",
+      "description": "Minimize a free energy that depends on a whole density profile."
+    },
+    "ornstein-zernike": {
+      "kind": "concept",
+      "page": "concepts/how-influence-spreads.html",
+      "anchor": "direct-and-total-influence",
+      "title": "Ornstein–Zernike equation",
+      "description": "Split correlations into direct and passed-on influence."
+    },
+    "closure-relation": {
+      "kind": "concept",
+      "page": "concepts/how-influence-spreads.html",
+      "anchor": "a-second-equation",
+      "title": "Closures for liquids",
+      "description": "Obtain structure from the Percus–Yevick and hypernetted-chain guesses."
+    },
+    "layering-at-a-wall": {
+      "kind": "concept",
+      "page": "concepts/crowds-against-a-wall.html",
+      "anchor": "a-line-that-can-be-solved-exactly",
+      "title": "Layering at a wall",
+      "description": "Find order next to a wall without attraction."
+    },
+    "contact-theorem": {
+      "kind": "concept",
+      "page": "concepts/crowds-against-a-wall.html",
+      "anchor": "the-wall-feels-the-pressure",
+      "title": "Contact theorem",
+      "description": "Read the pressure from the density at a hard wall."
+    },
+    "fundamental-measure-theory": {
+      "kind": "concept",
+      "page": "concepts/crowds-against-a-wall.html",
+      "anchor": "from-rods-to-spheres",
+      "title": "Fundamental measure theory",
+      "description": "Describe crowding with averages over a sphere."
+    },
+    "depletion": {
+      "kind": "concept",
+      "page": "concepts/crowds-against-a-wall.html",
+      "anchor": "a-force-that-swings",
+      "title": "Solvation and depletion forces",
+      "description": "Find forces between walls that come from crowding."
+    },
+    "capillary-condensation": {
+      "kind": "concept",
+      "page": "concepts/condensation-in-a-pore.html",
+      "anchor": "what-the-pore-does",
+      "title": "Capillary condensation",
+      "description": "See a gas condense in a pore below its saturation pressure."
+    },
+    "adsorption-hysteresis": {
+      "kind": "concept",
+      "page": "concepts/condensation-in-a-pore.html",
+      "anchor": "a-pore-that-remembers",
+      "title": "Adsorption hysteresis",
+      "description": "Explain why filling and emptying follow different paths."
+    },
+    "poisson-boltzmann": {
+      "kind": "concept",
+      "page": "concepts/charged-walls.html",
+      "anchor": "the-same-functional-with-a-long-range-force",
+      "title": "Poisson–Boltzmann equation",
+      "description": "Find the ion layer at a strongly charged wall."
+    },
+    "crowded-double-layer": {
+      "kind": "concept",
+      "page": "concepts/charged-walls.html",
+      "anchor": "watch-the-theory-leave-the-world",
+      "title": "Ion size in the double layer",
+      "description": "Limit the number of ions that fit at a wall."
+    },
+    "complex-coacervation": {
+      "kind": "concept",
+      "page": "concepts/chains-that-attract-by-charge.html",
+      "anchor": "what-do-the-chains-gain",
+      "title": "Complex coacervation",
+      "description": "Explain why oppositely charged chains form a liquid."
+    },
+    "voorn-overbeek": {
+      "kind": "concept",
+      "page": "concepts/chains-that-attract-by-charge.html",
+      "anchor": "the-free-energy-of-voorn-and-overbeek",
+      "title": "Voorn–Overbeek theory",
+      "description": "Combine chain mixing with clouds of charge."
+    },
+    "counterion-release": {
+      "kind": "concept",
+      "page": "concepts/chains-that-attract-by-charge.html",
+      "anchor": "two-stories-and-evidence",
+      "title": "Released ions and clouds",
+      "description": "Compare two explanations for the same droplets."
+    },
+    "chain-walks": {
+      "kind": "concept",
+      "page": "concepts/coacervates-in-a-pore.html",
+      "anchor": "build-the-functional",
+      "title": "Self-consistent field theory of chains",
+      "description": "Count all walks of a chain in the field of the others."
+    },
+    "confined-coacervate": {
+      "kind": "concept",
+      "page": "concepts/coacervates-in-a-pore.html",
+      "anchor": "what-you-find",
+      "title": "Coacervates in confinement",
+      "description": "See charged chains condense in a narrow crack."
+    },
+    "one-layer-or-many": {
+      "kind": "experiment",
+      "page": "lab/surfaces.html",
+      "anchor": "one-layer-or-many",
+      "title": "One layer or many",
+      "description": "Let molecules pile up on a surface and read the laboratory plot.",
+      "theory": "bet-isotherm",
+      "collection": "advanced"
+    },
+    "is-the-area-true": {
+      "kind": "experiment",
+      "page": "lab/surfaces.html",
+      "anchor": "is-the-area-true",
+      "title": "Is the area true?",
+      "description": "Test the BET method on a surface of known area.",
+      "theory": "bet-area",
+      "collection": "advanced"
+    },
+    "a-gas-in-a-field": {
+      "kind": "experiment",
+      "page": "lab/surfaces.html",
+      "anchor": "a-gas-in-a-field",
+      "title": "A gas in a field",
+      "description": "Move two walls together and watch the gas gather.",
+      "theory": "external-potential",
+      "collection": "advanced"
+    },
+    "how-influence-spreads-lab": {
+      "kind": "experiment",
+      "page": "lab/surfaces.html",
+      "anchor": "how-influence-spreads-lab",
+      "title": "How far does influence reach?",
+      "description": "Solve for the structure of a liquid and test two guesses against each other.",
+      "theory": "ornstein-zernike",
+      "collection": "advanced"
+    },
+    "a-crowd-in-a-corridor": {
+      "kind": "experiment",
+      "page": "lab/surfaces.html",
+      "anchor": "a-crowd-in-a-corridor",
+      "title": "A crowd in a corridor",
+      "description": "Find layers and forces that come from crowding alone.",
+      "theory": "layering-at-a-wall",
+      "collection": "advanced"
+    },
+    "fill-a-pore": {
+      "kind": "experiment",
+      "page": "lab/surfaces.html",
+      "anchor": "fill-a-pore",
+      "title": "Fill a pore",
+      "description": "Fill and empty a carbon slit with nitrogen.",
+      "theory": "capillary-condensation",
+      "collection": "advanced"
+    },
+    "a-tank-full-of-holes": {
+      "kind": "experiment",
+      "page": "lab/surfaces.html",
+      "anchor": "a-tank-full-of-holes",
+      "title": "A tank full of holes",
+      "description": "Choose the pore that gives back the most methane.",
+      "theory": "capillary-condensation",
+      "collection": "advanced"
+    },
+    "ions-at-a-charged-wall": {
+      "kind": "experiment",
+      "page": "lab/charges-and-chains.html",
+      "anchor": "ions-at-a-charged-wall",
+      "title": "Ions at a charged wall",
+      "description": "Charge a wall until the theory puts ions inside each other.",
+      "theory": "poisson-boltzmann",
+      "collection": "advanced"
+    },
+    "when-opposite-chains-meet": {
+      "kind": "experiment",
+      "page": "lab/charges-and-chains.html",
+      "anchor": "when-opposite-chains-meet",
+      "title": "When opposite chains meet",
+      "description": "Draw the phase diagram of a coacervate and dissolve it with salt.",
+      "theory": "voorn-overbeek",
+      "collection": "advanced"
+    },
+    "a-coacervate-in-a-crack": {
+      "kind": "experiment",
+      "page": "lab/charges-and-chains.html",
+      "anchor": "a-coacervate-in-a-crack",
+      "title": "A coacervate in a crack",
+      "description": "Fill a crack with charged chains and look for a loop.",
+      "theory": "confined-coacervate",
+      "collection": "advanced"
     }
   },
   "browse": {
@@ -3024,6 +3286,111 @@
       "label": "Planets",
       "reverse": "Light in an oven",
       "description": "A planet balances sunlight against its own light."
+    },
+    {
+      "from": "langmuir-isotherm",
+      "to": "bet-isotherm",
+      "label": "Let them pile up",
+      "reverse": "One layer only",
+      "description": "Allowing more than one molecule per site turns the Langmuir curve into the BET curve."
+    },
+    {
+      "from": "grand-canonical-ensemble",
+      "to": "external-potential",
+      "label": "Add a field",
+      "reverse": "No field",
+      "description": "A field shifts the chemical potential from place to place."
+    },
+    {
+      "from": "second-virial-coefficient",
+      "to": "external-potential",
+      "label": "A wall as partner",
+      "reverse": "A molecule as partner",
+      "description": "The same integral counts pairs of molecules and molecules at a wall."
+    },
+    {
+      "from": "pair-distribution",
+      "to": "ornstein-zernike",
+      "label": "Where the shells come from",
+      "reverse": "The measured pattern",
+      "description": "Direct influence and messengers build up the pair distribution."
+    },
+    {
+      "from": "critical-fluctuations",
+      "to": "ornstein-zernike",
+      "label": "Explained by a series",
+      "reverse": "When the series diverges",
+      "description": "Influence that is passed on without loss makes a fluid milky."
+    },
+    {
+      "from": "carnahan-starling",
+      "to": "fundamental-measure-theory",
+      "label": "Near a wall",
+      "reverse": "In the bulk",
+      "description": "The theory of neighborhoods contains the equation of the uniform fluid."
+    },
+    {
+      "from": "surface-tension",
+      "to": "classical-density-functional",
+      "label": "The full functional",
+      "reverse": "The simplest functional",
+      "description": "Square-gradient theory is the first step toward density functional theory."
+    },
+    {
+      "from": "kelvin-equation",
+      "to": "capillary-condensation",
+      "label": "Down to molecules",
+      "reverse": "For wide pores",
+      "description": "The Kelvin equation fails when a pore is a few molecules wide."
+    },
+    {
+      "from": "metastability",
+      "to": "adsorption-hysteresis",
+      "label": "In a pore",
+      "reverse": "In the bulk",
+      "description": "A pore can stay full or empty beyond the point of equal grand potential."
+    },
+    {
+      "from": "debye-length",
+      "to": "poisson-boltzmann",
+      "label": "Strong charges",
+      "reverse": "Weak charges",
+      "description": "At a strongly charged wall the exponential cannot be replaced by a line."
+    },
+    {
+      "from": "debye-huckel",
+      "to": "voorn-overbeek",
+      "label": "Charges on a string",
+      "reverse": "Free charges",
+      "description": "The cloud term of dilute salt is used for the charges on chains."
+    },
+    {
+      "from": "flory-huggins",
+      "to": "voorn-overbeek",
+      "label": "Add charges",
+      "reverse": "Neutral chains",
+      "description": "Chain mixing on a lattice is combined with the energy of clouds."
+    },
+    {
+      "from": "capillary-condensation",
+      "to": "confined-coacervate",
+      "label": "Same picture, new fluid",
+      "reverse": "The simplest fluid",
+      "description": "A coacervate fills a crack as nitrogen fills a pore."
+    },
+    {
+      "from": "random-walk-diffusion",
+      "to": "chain-walks",
+      "label": "A chain is a walk",
+      "reverse": "A walker in time",
+      "description": "Counting chain shapes uses the equation of a random walker."
+    },
+    {
+      "from": "saft",
+      "to": "classical-density-functional",
+      "label": "Molecules near a wall",
+      "reverse": "Molecules in bulk",
+      "description": "The molecular free energy of the bulk can be used in a functional."
     }
   ],
   "associations": {
@@ -3302,6 +3669,34 @@
     ],
     "planetary-energy-balance": [
       "a-planet-in-balance"
+    ],
+    "bet-isotherm": [
+      "one-layer-or-many"
+    ],
+    "bet-area": [
+      "is-the-area-true"
+    ],
+    "external-potential": [
+      "a-gas-in-a-field"
+    ],
+    "ornstein-zernike": [
+      "how-influence-spreads-lab"
+    ],
+    "layering-at-a-wall": [
+      "a-crowd-in-a-corridor"
+    ],
+    "capillary-condensation": [
+      "fill-a-pore",
+      "a-tank-full-of-holes"
+    ],
+    "poisson-boltzmann": [
+      "ions-at-a-charged-wall"
+    ],
+    "voorn-overbeek": [
+      "when-opposite-chains-meet"
+    ],
+    "confined-coacervate": [
+      "a-coacervate-in-a-crack"
     ]
   }
 }

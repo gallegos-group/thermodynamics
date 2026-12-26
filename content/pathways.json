@@ -857,5 +857,141 @@
         ]
       }
     ]
+  },
+  "from-a-parking-lot-to-a-pore": {
+    "title": "From a parking lot to a fluid in a pore",
+    "objective": "Start from molecules that occupy sites and arrive at the density functional theory of a confined fluid. The first four steps are the articles you need from the main road.",
+    "prerequisites": "Part I and an idea of what a chemical potential is. Every other tool is listed as a step.",
+    "steps": [
+      {
+        "id": "matter-crossing-a-boundary",
+        "resource": "matter-crossing-a-boundary",
+        "prompt": "Learn how a reservoir decides how many molecules a small system holds.",
+        "excursions": []
+      },
+      {
+        "id": "sites-that-fill",
+        "resource": "sites-that-fill",
+        "prompt": "Fill independent sites and find the Langmuir curve.",
+        "excursions": [
+          "filling-sites-together"
+        ]
+      },
+      {
+        "id": "hard-spheres-the-skeleton-of-liquids",
+        "resource": "hard-spheres-the-skeleton-of-liquids",
+        "prompt": "See what crowding does before any attraction acts.",
+        "excursions": [
+          "hard-spheres-under-pressure"
+        ]
+      },
+      {
+        "id": "why-a-fluid-splits-in-two",
+        "resource": "why-a-fluid-splits-in-two",
+        "prompt": "Understand why a fluid condenses and why it can hesitate.",
+        "excursions": []
+      },
+      {
+        "id": "layers-upon-layers",
+        "resource": "layers-upon-layers",
+        "prompt": "Let molecules pile up, and put a famous measuring method on trial.",
+        "excursions": [
+          "is-the-area-true",
+          "a-surface-you-already-know"
+        ]
+      },
+      {
+        "id": "fluids-in-an-external-field",
+        "resource": "fluids-in-an-external-field",
+        "prompt": "Replace sites by a landscape and meet the density functional.",
+        "excursions": [
+          "a-gas-in-a-field"
+        ]
+      },
+      {
+        "id": "how-influence-spreads",
+        "resource": "how-influence-spreads",
+        "prompt": "Find the structure of a liquid from direct and passed-on influence.",
+        "excursions": [
+          "two-roads-to-one-pressure"
+        ]
+      },
+      {
+        "id": "crowds-against-a-wall",
+        "resource": "crowds-against-a-wall",
+        "prompt": "Solve a crowded line exactly and find order without attraction.",
+        "excursions": [
+          "a-crowd-in-a-corridor",
+          "two-rods-in-a-corridor"
+        ]
+      },
+      {
+        "id": "condensation-in-a-pore",
+        "resource": "condensation-in-a-pore",
+        "prompt": "Combine everything, fill a pore, and design a fuel tank.",
+        "excursions": [
+          "fill-a-pore",
+          "a-sponge-for-methane"
+        ]
+      }
+    ]
+  },
+  "charge-chains-and-confinement": {
+    "title": "Charge, chains, and confinement",
+    "objective": "Walk from the cloud around one ion to a liquid of charged polymers inside a crack, and arrive at questions that are still open.",
+    "prerequisites": "The pathway from a parking lot to a pore helps for the last step.",
+    "steps": [
+      {
+        "id": "ions-in-solution",
+        "resource": "ions-in-solution",
+        "prompt": "Meet the cloud that hides a charge.",
+        "excursions": [
+          "ions-and-their-clouds"
+        ]
+      },
+      {
+        "id": "liquids-on-a-lattice",
+        "resource": "liquids-on-a-lattice",
+        "prompt": "Learn why long chains hardly care for mixing.",
+        "excursions": [
+          "mixing-on-a-lattice"
+        ]
+      },
+      {
+        "id": "charged-walls",
+        "resource": "charged-walls",
+        "prompt": "Charge a wall and find where the theory leaves the physical world.",
+        "excursions": [
+          "ions-at-a-charged-wall",
+          "ghost-ions"
+        ]
+      },
+      {
+        "id": "chains-that-attract-by-charge",
+        "resource": "chains-that-attract-by-charge",
+        "prompt": "Form a liquid from two charged polymers and test two stories about it.",
+        "excursions": [
+          "when-opposite-chains-meet",
+          "which-way-does-the-salt-go"
+        ]
+      },
+      {
+        "id": "condensation-in-a-pore",
+        "resource": "condensation-in-a-pore",
+        "prompt": "See how walls move a phase transition.",
+        "excursions": [
+          "fill-a-pore"
+        ]
+      },
+      {
+        "id": "coacervates-in-a-pore",
+        "resource": "coacervates-in-a-pore",
+        "prompt": "Join both roads, test an analogy, and choose your own question.",
+        "excursions": [
+          "a-coacervate-in-a-crack",
+          "a-crack-that-collects-chains"
+        ]
+      }
+    ]
   }
 }

@@ -290,6 +290,9 @@ class Knowledge:
             "exploration_experiments": self.listing(
                 key for key, resource in self.resources.items() if resource.get("collection") == "explorations"
             ),
+            "advanced_experiments": self.listing(
+                key for key, resource in self.resources.items() if resource.get("collection") == "advanced"
+            ),
             "thermal_experiments": self.listing(
                 key for key, resource in self.resources.items() if resource.get("collection") == "thermal"
             ),

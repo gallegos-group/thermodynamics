@@ -1190,5 +1190,187 @@
     "type": "history",
     "level": "General",
     "access": "Open"
+  },
+  "emmett-memoir": {
+    "authors": "National Academy of Sciences",
+    "title": "Paul Hugh Emmett, in Biographical Memoirs 67",
+    "year": 1995,
+    "venue": "National Academies Press",
+    "url": "https://www.nationalacademies.org/read/4894/chapter/7",
+    "summary": "Describes how the search for the surface area of ammonia catalysts led to the BET method.",
+    "concepts": [
+      "bet-isotherm"
+    ],
+    "type": "history",
+    "level": "General reader",
+    "access": "Open"
+  },
+  "bet-reproducibility-2022": {
+    "authors": "J. W. M. Osterrieth and coauthors",
+    "title": "How Reproducible are Surface Areas Calculated from the BET Equation?",
+    "year": 2022,
+    "venue": "Advanced Materials 34, 2201502",
+    "url": "https://collaborate.princeton.edu/en/publications/how-reproducible-are-surface-areas-calculated-from-the-bet-equati/",
+    "summary": "Sixty-one laboratories analyze the same isotherms and obtain different areas.",
+    "concepts": [
+      "bet-area"
+    ],
+    "type": "original",
+    "level": "Research paper",
+    "access": "Abstract open"
+  },
+  "evans-1979": {
+    "authors": "R. Evans",
+    "title": "The nature of the liquid-vapour interface and other topics in the statistical mechanics of non-uniform, classical fluids",
+    "year": 1979,
+    "venue": "Advances in Physics 28, 143–200",
+    "url": "https://scilit.com/publications/9d1e3e3f99a90ac8a9cd7ad5ed39336f",
+    "summary": "A review that established density functional methods for classical fluids.",
+    "concepts": [
+      "classical-density-functional"
+    ],
+    "type": "original",
+    "level": "Research paper",
+    "access": "Abstract open"
+  },
+  "ornstein-zernike-1916": {
+    "authors": "L. S. Ornstein and F. Zernike",
+    "title": "The influence of accidental deviations of density on the equation of state",
+    "year": 1917,
+    "venue": "Proceedings of the KNAW 19 II, 1312–1315",
+    "url": "https://dwc.knaw.nl/DL/publications/PU00012463.pdf",
+    "summary": "Applies the correlation function of their work on critical opalescence to the equation of state.",
+    "concepts": [
+      "ornstein-zernike"
+    ],
+    "type": "original",
+    "level": "Research paper",
+    "access": "Open"
+  },
+  "rosenfeld-1989": {
+    "authors": "Y. Rosenfeld",
+    "title": "Free-energy model for the inhomogeneous hard-sphere fluid mixture and density-functional theory of freezing",
+    "year": 1989,
+    "venue": "Physical Review Letters 63, 980–983",
+    "url": "https://scilit.com/publications/13094ec90781fc19c95cab56b43010ad",
+    "summary": "Builds the free energy of hard spheres from the geometry of a sphere.",
+    "concepts": [
+      "fundamental-measure-theory"
+    ],
+    "type": "original",
+    "level": "Research paper",
+    "access": "Abstract open"
+  },
+  "white-bear-ii-2006": {
+    "authors": "H. Hansen-Goos and R. Roth",
+    "title": "Density functional theory for hard-sphere mixtures: the White-Bear version Mark II",
+    "year": 2006,
+    "venue": "Preprint cond-mat/0606658",
+    "url": "https://arxiv.org/pdf/cond-mat/0606658",
+    "summary": "Reviews and refines the version of fundamental measure theory used in our experiments.",
+    "concepts": [
+      "fundamental-measure-theory"
+    ],
+    "type": "original",
+    "level": "Research paper",
+    "access": "Open"
+  },
+  "machin-2002": {
+    "authors": "W. D. Machin",
+    "title": "Capillary condensation of hexafluoroethane in an ordered mesoporous silica",
+    "year": 2002,
+    "venue": "Physical Chemistry Chemical Physics",
+    "url": "https://pubs.rsc.org/en/content/articlehtml/2003/cp/b207515f",
+    "summary": "Measures how confinement lowers the critical temperature.",
+    "concepts": [
+      "capillary-condensation"
+    ],
+    "type": "original",
+    "level": "Research paper",
+    "access": "Open"
+  },
+  "kilic-bazant-ajdari-2007": {
+    "authors": "M. S. Kilic, M. Z. Bazant, and A. Ajdari",
+    "title": "Steric effects in the dynamics of electrolytes at large applied voltages. I. Double-layer charging",
+    "year": 2007,
+    "venue": "Physical Review E 75, 021502",
+    "url": "https://www.mit.edu/~bazant/papers/pdf/Kilic_2007_Phys_Rev_E_DD3.pdf",
+    "summary": "Shows where point ions fail and how their size limits the double layer.",
+    "concepts": [
+      "crowded-double-layer"
+    ],
+    "type": "original",
+    "level": "Research paper",
+    "access": "Open"
+  },
+  "coacervate-salt-2018": {
+    "authors": "L. Li, S. Srivastava, M. Andreev, A. B. Marciel, J. J. de Pablo, and M. V. Tirrell",
+    "title": "Phase Behavior and Salt Partitioning in Polyelectrolyte Complex Coacervates",
+    "year": 2018,
+    "venue": "Macromolecules 51, 2988–2995",
+    "url": "https://experts.umn.edu/en/publications/phase-behavior-and-salt-partitioning-in-polyelectrolyte-complex-c/",
+    "summary": "Finds that salt prefers the dilute phase, against the classic theory.",
+    "concepts": [
+      "voorn-overbeek"
+    ],
+    "type": "original",
+    "level": "Research paper",
+    "access": "Abstract open"
+  },
+  "coacervate-salt-theory-2018": {
+    "authors": "P. Zhang, K. Shen, N. M. Alsaifi, and Z.-G. Wang",
+    "title": "Salt Partitioning in Complex Coacervation of Symmetric Polyelectrolytes",
+    "year": 2018,
+    "venue": "Macromolecules 51, 5586–5593",
+    "url": "https://authors.library.caltech.edu/records/s6egs-mce48",
+    "summary": "Traces the wrong salt prediction to the missing connection of charges along a chain.",
+    "concepts": [
+      "voorn-overbeek"
+    ],
+    "type": "original",
+    "level": "Research paper",
+    "access": "Abstract open"
+  },
+  "coacervate-driving-force-2022": {
+    "authors": "S. Chen and Z.-G. Wang",
+    "title": "Driving force and pathway in polyelectrolyte complex coacervation",
+    "year": 2022,
+    "venue": "Proceedings of the National Academy of Sciences 119, e2209975119",
+    "url": "https://authors.library.caltech.edu/records/vxjm8-vmf10",
+    "summary": "Separates the entropy of water from that of released ions.",
+    "concepts": [
+      "counterion-release"
+    ],
+    "type": "original",
+    "level": "Research paper",
+    "access": "Abstract open"
+  },
+  "coacervate-wetting-2022": {
+    "authors": "C. Balzer, P. Zhang, and Z.-G. Wang",
+    "title": "Wetting behavior of polyelectrolyte complex coacervates on solid surfaces",
+    "year": 2022,
+    "venue": "Soft Matter 18",
+    "url": "https://www.osti.gov/biblio/1978914",
+    "summary": "Studies when a coacervate spreads on a wall.",
+    "concepts": [
+      "confined-coacervate"
+    ],
+    "type": "original",
+    "level": "Research paper",
+    "access": "Abstract open"
+  },
+  "scheutjens-fleer-thesis": {
+    "authors": "J. van Male",
+    "title": "Self-consistent-field theory for chain molecules: extensions, computational aspects, and applications",
+    "year": 2003,
+    "venue": "Wageningen University",
+    "url": "https://edepot.wur.nl/192211",
+    "summary": "Explains the lattice theory of Scheutjens and Fleer and its extensions.",
+    "concepts": [
+      "chain-walks"
+    ],
+    "type": "research",
+    "level": "Graduate thesis",
+    "access": "Open"
   }
 }
