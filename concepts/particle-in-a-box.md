@@ -1,0 +1,113 @@
+<!-- One atom in a box | Find the two-state unit inside a confined atom, open its full ladder of levels, and recover pressure as the response of energy to volume. -->
+## Where do energy levels come from?
+
+Part I described matter with units that have two energy levels separated by a gap $\epsilon$. We chose the gap, and an external agent could change it. We never asked what sets its size.
+
+For an atom in a container, the walls set it. This article follows one atom and changes one thing at a time. First we find the familiar two-state unit inside the box. Then we move a wall, which is the gap change of Part I in physical form. Finally we warm the atom until many levels open. The result is a gas law for a single atom.
+
+## A two-state unit made of walls
+
+An atom confined to a line of length $L$ behaves as a standing wave that vanishes at both walls. Only a whole number of half wavelengths fits, so its momentum has magnitude $hn/(2L)$ and its energy is
+
+$$
+\varepsilon_n=n^2\varepsilon_1,\qquad \varepsilon_1=\frac{h^2}{8mL^2},\qquad n=1,2,3,\ldots
+$$
+
+Here $h$ is Planck's constant and $m$ is the mass of the atom. We take this result from quantum mechanics. Everything after it is the statistical method of Part I.
+
+The lowest two levels are separated by the gap $\epsilon=\varepsilon_2-\varepsilon_1=3\varepsilon_1$. The third level lies much higher, $8\varepsilon_1$ above the first. When the atom is cold enough, the third level is almost never occupied. The atom is then, in effect, the two-state unit of Part I, with excitation probability
+
+$$
+x=\frac{1}{1+e^{\epsilon/(k_BT)}},\qquad \boxed{\epsilon=\frac{3h^2}{8mL^2}}.
+$$
+
+The gap is no longer a free parameter. A lighter atom or a tighter box has a larger gap. For a helium atom on a line of $1\,\mathrm{nm}$, $\varepsilon_1/k_B=0.60\,\mathrm K$. At $0.6\,\mathrm K$, where $k_BT\approx\varepsilon_1$, the two lowest levels hold $99.97$ percent of the probability.
+
+## Moving a wall is work
+
+Part I defined work as energy transferred by [moving the levels at fixed populations](microscopic-energy-transfer.html). The controlled parameter was the gap. Now the parameter is the length $L$, and the agent that changes it is a piston.
+
+Every level is proportional to $L^{-2}$. The force that the atom exerts on the movable wall is the [generalized force](microscopic-energy-transfer.html#4-generalized-forces-and-the-meaning-of-free-energy-derivatives) conjugate to $L$:
+
+$$
+f=-\left\langle\frac{\partial\varepsilon}{\partial L}\right\rangle=\frac{2\langle\varepsilon\rangle}{L}.
+$$
+
+Shortening the box raises every level, so the piston does positive work on the atom. This also settles a point that Part I left open. Volume can be treated as an ordinary parameter with fixed state labels, because the labels $n$ stay the same while the energies move.
+
+All levels scale by the same factor. If the wall moves slowly and the atom is isolated from heat, the populations stay fixed and the distribution remains canonical at a new temperature. The two-state result $T_2/T_1=\epsilon_2/\epsilon_1$ from Part I becomes
+
+$$
+\frac{T_2}{T_1}=\left(\frac{L_1}{L_2}\right)^2.
+$$
+
+Expansion cools the atom because its levels move down together. Magnetic cooling in Part I worked the same way, with a field in place of a wall.
+
+## Opening the ladder
+
+Now warm the atom at fixed $L$. A two-state unit fills both levels equally and then stops absorbing energy, which produces the [Schottky peak](partition-function-and-thermal-response.html#16-a-first-encounter-with-the-schottky-anomaly). The atom begins along the same curve. Near $k_BT=\varepsilon_1$ the third level starts to fill and the curves separate. There is always another level above, so the heat capacity does not return to zero.
+
+An unlimited ladder has another consequence. The sum of $e^{-\beta\varepsilon_n}$ converges only for $\beta>0$. The [negative temperatures](thermal-equilibrium-and-temperature.html#7-temperature-emerges-from-the-two-state-entropy) possible for two-state units are impossible for a moving atom.
+
+{{experiment:from-two-levels-to-a-moving-atom}}
+
+At high temperature the partition function
+
+$$
+q_1=\sum_{n=1}^{\infty}e^{-\varepsilon_n/(k_BT)}
+$$
+
+contains so many terms, with neighbors so nearly equal, that it becomes an integral:
+
+$$
+q_1\approx\int_0^\infty e^{-h^2n^2/(8mL^2k_BT)}\,dn=\frac{L}{\Lambda},\qquad
+\boxed{\Lambda=\frac{h}{\sqrt{2\pi mk_BT}}}.
+$$
+
+The length $\Lambda$ is the thermal wavelength. It is comparable to the quantum wavelength of an atom moving at a typical thermal speed. When $L$ is several times $\Lambda$ or more, the exact sum is $L/\Lambda-\tfrac12$ with an exponentially small error.
+
+At ordinary conditions the ladder is wide open. For argon at $298.15\,\mathrm K$, $\Lambda=16.0\,\mathrm{pm}$. On a line of $1\,\mathrm{cm}$, $L/\Lambda\approx6\times10^8$ levels are accessible. We can no longer list the states, but we can still count them.
+
+## Pressure from a single atom
+
+Motion in three directions is independent, so the weights multiply. In a cubic box of volume $V=L^3$,
+
+$$
+\boxed{q=\frac{V}{\Lambda^3}}.
+$$
+
+Read $q$ as the approximate number of translational states that are thermally accessible to one atom. A larger box, a heavier atom, or a higher temperature makes more states accessible.
+
+The two tools of Part I now apply. Since $q\propto V\beta^{-3/2}$, the mean energy is
+
+$$
+\langle\varepsilon\rangle=-\frac{\partial\ln q}{\partial\beta}=\frac32k_BT.
+$$
+
+Each level scales as $V^{-2/3}$, so the mean pressure on the walls is
+
+$$
+\boxed{P=-\left\langle\frac{\partial\varepsilon}{\partial V}\right\rangle=\frac{2\langle\varepsilon\rangle}{3V}=\frac{k_BT}{V}}.
+$$
+
+This is the ideal-gas law for one atom. It is an average over the canonical ensemble. The instantaneous force on a wall fluctuates enormously, just as the energy of one two-state unit does. The derivation used no collisions and no equation of motion. It needed only levels that respond to volume.
+
+Slow compression without heat keeps the populations fixed, so $TV^{2/3}$ is constant. Combined with the gas law this gives $PV^{5/3}=\text{constant}$, the reversible adiabat of a monatomic gas.
+
+## The same count from position and momentum
+
+Classical mechanics describes the atom by its position $\mathbf r$ and momentum $\mathbf p$. Part I noted that counting such continuous states requires a [reference cell](statistical-equilibrium-foundations.html#discrete-levels-and-continuous-shells) but did not say how large it is. Integrating the Boltzmann weight over position and momentum gives
+
+$$
+\int d^3r\int d^3p\;e^{-\beta p^2/(2m)}=V(2\pi mk_BT)^{3/2}=h^3\,\frac{V}{\Lambda^3}.
+$$
+
+Comparison with $q$ gives the answer. One quantum state occupies a volume $h^3$ of position and momentum space. The cell sets the absolute scale of entropy, while pressure and energy do not depend on it.
+
+## What one atom cannot tell us
+
+Part I built large systems by multiplying independent units. For $N$ units on fixed sites, $Z=z^N$. It is tempting to write $q^N$ for $N$ atoms sharing one box. The pressure would come out right, but the entropy would not. Atoms in a gas have no sites to identify them, and that changes the count.
+
+[Previous: The four laws and the limits of equilibrium predictions](thermodynamic-laws-and-kinetic-limits.html)
+
+[Continue: A gas of identical atoms](gas-of-particles.html)

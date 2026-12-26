@@ -96,7 +96,7 @@ $$
 \partial_\lambda\ln Z=-\beta\langle\partial_\lambda E\rangle=\beta Y.
 $$
 
-At finite nonzero $T$, $Y=k_BT(\partial\ln Z/\partial\lambda)_T=-(\partial F/\partial\lambda)_T$. This supplements the earlier statistical interpretation of $F=-k_BT\ln Z$: its derivatives predict physical forces. For $\lambda=V$ this previews $P=-(\partial F/\partial V)_{T,N}$. A changing integration domain or measure in continuous phase space needs a separate treatment.
+At finite nonzero $T$, $Y=k_BT(\partial\ln Z/\partial\lambda)_T=-(\partial F/\partial\lambda)_T$. This supplements the earlier statistical interpretation of $F=-k_BT\ln Z$: its derivatives predict physical forces. For $\lambda=V$ this previews $P=-(\partial F/\partial V)_{T,N}$. A changing integration domain or measure in continuous phase space needs a separate treatment. [One atom in a box](particle-in-a-box.html#moving-a-wall-is-work) shows how quantum levels avoid the difficulty.
 
 With fixed state labels and measure, differentiate the canonical weights at fixed $T$. Write $E_i'=\partial_\lambda E_i$ for a differentiable, temperature-independent spectrum. For any differentiable microscopic observable $A_i(\lambda)$,
 

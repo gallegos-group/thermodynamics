@@ -55,4 +55,22 @@ The logarithm is the difference of the increasing log-odds function at $x$ and $
 
 Near equilibrium the leading term is $D(x\Vert q)\simeq (x-q)^2/[2q(1-q)]$. Thus for a nonstationary preparation the deficit falls asymptotically as $e^{-2t/\tau}$, compared with $e^{-t/\tau}$ for the population deviation. This factor of two follows from the quadratic relative entropy and the specified exponential relaxation model. The experiment compares both the remaining deficit and the entropy already produced.
 
+## 23. From two-state units to matter
+
+Part I began with a glass of water whose molecules move, rotate, and interact. We set those complications aside and studied units with two states. That was enough to build entropy, temperature, the partition function, free energy, heat, work, and the four laws. None of those definitions depended on there being only two levels.
+
+The two-state unit left several questions about matter unanswered:
+
+| What Part I assumed | The question it leaves |
+|---|---|
+| A gap $\epsilon$ chosen by us and changed by an external agent | What sets the energy levels, and what does moving a wall do to them? |
+| Two levels per unit | What changes when the ladder of levels has no top? |
+| Units labeled by their positions | How do we count identical atoms that share one container? |
+| A fixed number of units | What happens when matter can cross the boundary? |
+| Independent units | What do forces between molecules change? |
+
+Part II takes these questions in order and keeps the same method: list the states, weight them, sum them, and differentiate the logarithm. It starts with a single atom, because a cold atom in a small box turns out to be a two-state unit.
+
 [Previous: Third law and absolute entropy](third-law-and-absolute-entropy.html)
+
+[Continue to Part II: One atom in a box](particle-in-a-box.html)

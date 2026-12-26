@@ -619,8 +619,8 @@
     },
     "thermal-wavelength": {
       "kind": "concept",
-      "page": "concepts/gas-of-particles.html",
-      "anchor": "the-states-of-one-atom-in-a-box",
+      "page": "concepts/particle-in-a-box.html",
+      "anchor": "opening-the-ladder",
       "title": "Thermal wavelength and translational states",
       "description": "Count the states accessible to one moving atom by comparing box size with thermal wavelength."
     },
@@ -711,6 +711,26 @@
       "title": "Heat capacity from molecular data",
       "description": "Predict heat capacities of five gases and compare with JANAF tables.",
       "theory": "ideal-gas-heat-capacity",
+      "collection": "gases"
+    },
+    "particle-in-a-box": {
+      "kind": "concept",
+      "page": "concepts/particle-in-a-box.html"
+    },
+    "pressure-from-levels": {
+      "kind": "concept",
+      "page": "concepts/particle-in-a-box.html",
+      "anchor": "moving-a-wall-is-work",
+      "title": "Pressure as a response of energy levels",
+      "description": "Treat the position of a wall as the parameter that moves energy levels."
+    },
+    "from-two-levels-to-a-moving-atom": {
+      "kind": "experiment",
+      "page": "lab/gas-of-particles.html",
+      "anchor": "from-two-levels-to-a-moving-atom",
+      "title": "From two levels to a moving atom",
+      "description": "Warm an atom in a box and watch it leave the two-state curve.",
+      "theory": "thermal-wavelength",
       "collection": "gases"
     }
   },
@@ -1123,13 +1143,6 @@
       "description": "The temperatures used by the feasibility test are equilibrium properties."
     },
     {
-      "from": "finite-reservoir-and-canonical-ensemble",
-      "to": "gas-of-particles",
-      "label": "Application to moving atoms",
-      "reverse": "Statistical method",
-      "description": "Boltzmann weights of translational states give the partition function of a monatomic gas."
-    },
-    {
       "from": "gas-of-particles",
       "to": "ideal-gas",
       "label": "Macroscopic result",
@@ -1149,13 +1162,6 @@
       "label": "Application to identical atoms",
       "reverse": "Counting foundation",
       "description": "The entropy gained by removing a wall is the logarithm of a binomial probability."
-    },
-    {
-      "from": "population-and-parameter-work",
-      "to": "gas-of-particles",
-      "label": "Application to gas pressure",
-      "reverse": "Work foundation",
-      "description": "Pressure is the response of translational energy levels to volume."
     },
     {
       "from": "sackur-tetrode-entropy",
@@ -1198,6 +1204,34 @@
       "label": "Independent measurement",
       "reverse": "Spectroscopic prediction",
       "description": "A difference between spectroscopic and calorimetric entropy reveals frozen disorder."
+    },
+    {
+      "from": "partition-function-and-thermal-response",
+      "to": "particle-in-a-box",
+      "label": "From two levels to many",
+      "reverse": "Two-state limit",
+      "description": "A cold confined atom is a two-state unit whose gap is set by the walls."
+    },
+    {
+      "from": "generalized-forces",
+      "to": "pressure-from-levels",
+      "label": "Volume as the parameter",
+      "reverse": "Work foundation",
+      "description": "Pressure is the generalized force conjugate to volume."
+    },
+    {
+      "from": "particle-in-a-box",
+      "to": "gas-of-particles",
+      "label": "From one atom to many",
+      "reverse": "Single-atom states",
+      "description": "The states of one atom become the factors in the partition function of a gas."
+    },
+    {
+      "from": "density-of-states",
+      "to": "thermal-wavelength",
+      "label": "Size of the reference cell",
+      "reverse": "Continuous-state counting",
+      "description": "Comparison with quantum levels assigns a volume of h cubed to each state."
     }
   ],
   "associations": {
@@ -1327,6 +1361,7 @@
       "translational-states-and-entropy"
     ],
     "thermal-wavelength": [
+      "from-two-levels-to-a-moving-atom",
       "translational-states-and-entropy"
     ],
     "vibrational-states": [

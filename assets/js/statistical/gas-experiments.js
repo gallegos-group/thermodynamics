@@ -1,7 +1,7 @@
 import { range, select, number } from "./ui.js";
 import { binomial } from "./models.js";
 import {
-  gasConstant, nobleGases, partitionRemoval, standardPressure, standardTemperature, translationalGas
+  boxState, gasConstant, nobleGases, partitionRemoval, standardPressure, standardTemperature, translationalGas
 } from "./gas-models.js";
 import { blue, crimson, gold, dot, line, samples } from "./process-ui.js";
 
@@ -26,7 +26,48 @@ function gasNote(gas, temperature, bar, states) {
   return "Accessible states greatly outnumber atoms, so two atoms rarely compete for the same state.";
 }
 
+const boxTemperatures = samples(240).map(f => -.8 + 3.8 * f);
+const boxCurve = boxTemperatures.map(value => [value, boxState(10 ** value)]);
+
 export const gasDefinitions = {
+  "from-two-levels-to-a-moving-atom": {
+    fields: range("logT", "log₁₀ of the reduced temperature kBT/ε₁", -.8, 3, 0, .05),
+    presets: [["Two-state regime", { logT: -.2 }], ["Third level opens", { logT: .4 }], ["Many levels open", { logT: 2.5 }]],
+    prompt: "A cold atom in a box occupies only its lowest two levels. As it warms, will its heat capacity rise and fall like that of a two-state unit?",
+    plots: [
+      ["Heat capacity of one atom on a line", "Blue is the atom with all its levels. Dashed gold keeps only the lowest two. The dashed crimson line is the classical value 1/2."],
+      ["Occupied levels", "Bars show the probability of the first twenty levels."]
+    ],
+    headings: ["kBT/ε₁", "Length / Λ", "Exact sum q₁", "Heat capacity / kB", "Two-state heat capacity / kB", "Wall force × L / (kBT)"],
+    evaluate({ logT }) {
+      const reduced = 10 ** logT;
+      const state = boxState(reduced);
+      const masses = Array.from({ length: 20 }, (_, i) => state.masses[i] ?? 0);
+      const pair = state.masses[0] + state.masses[1];
+      return {
+        stats: [["Reduced temperature kBT/ε₁", reduced], ["Box length / thermal wavelength", state.size], ["Exact partition sum q₁", state.states],
+          ["Probability in the lowest two levels", pair], ["Heat capacity / kB", state.capacity],
+          ["Two-state heat capacity / kB", state.twoStateCapacity], ["Wall force × L / (kBT)", state.wall]],
+        note: pair > .999
+          ? "The atom is above the second level less than 0.1% of the time. It behaves as a two-state unit with gap 3ε₁, set by the length of the box."
+          : reduced < 30
+            ? "More levels are opening. The two-state heat capacity falls, while the atom keeps finding new levels to occupy."
+            : "Many levels are open. The heat capacity approaches 1/2 and the wall force approaches kBT/L, the ideal-gas law on a line.",
+        plots: [
+          { series: [line([[-.8, .5], [3, .5]], crimson, { dash: true }),
+            line(boxCurve.map(([value, item]) => [value, item.twoStateCapacity]), gold, { dash: true }),
+            line(boxCurve.map(([value, item]) => [value, item.capacity])), dot(logT, state.capacity)],
+            domain: [-.8, 3], xTicks: [0, 1, 2, 3], yMax: .65, xLabel: "log₁₀ of kBT/ε₁", yLabel: "Heat capacity / kB" },
+          { series: [{ style: "bars", color: blue, points: masses.map((mass, i) => [i + 1, mass]) }], domain: [.5, 20.5],
+            xTicks: [1, 5, 10, 15, 20], yMax: 1, xLabel: "Level n", yLabel: "Probability" }
+        ],
+        rows: [.5, 1, 2, 5, 10, 100, 1000].map(value => {
+          const row = boxState(value);
+          return [value, row.size, row.states, row.capacity, row.twoStateCapacity, row.wall];
+        })
+      };
+    }
+  },
   "translational-states-and-entropy": {
     fields: select("gas", "Gas", gases.map(([key, gas]) => [key, gas.name]), "argon")
       + range("t", "Temperature (K)", minimumTemperature, maximumTemperature, standardTemperature, "any")

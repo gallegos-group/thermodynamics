@@ -1,5 +1,5 @@
 import {
-  boxPartitionSum, gasConstant, nobleGases, partitionRemoval, thermalWavelength, translationalGas
+  boxPartitionSum, boxState, gasConstant, nobleGases, partitionRemoval, thermalWavelength, translationalGas
 } from "../assets/js/statistical/gas-models.js";
 
 const check = (condition, message) => { if (!condition) throw new Error(message); };
@@ -35,6 +35,19 @@ export function runGasChecks() {
     relative(boxPartitionSum(size), size - .5, 1e-9, "Box level sum");
     cases++;
   }
+  for (const reduced of [.4, 1, 6, 400]) {
+    const state = boxState(reduced);
+    const q = value => boxPartitionSum(Math.sqrt(Math.PI * value / 4));
+    const step = reduced * 1e-4;
+    relative(state.states, q(reduced), 1e-12, "Box sum in two reductions");
+    // d ln q / d ln T gives the mean energy over kB T, and the wall force is twice that.
+    const slope = (Math.log(q(reduced + step)) - Math.log(q(reduced - step))) / Math.log((reduced + step) / (reduced - step));
+    relative(state.wall, 2 * slope, 1e-6, "Wall force from the partition sum");
+    relative(state.capacity, (boxState(reduced + step).energy - boxState(reduced - step).energy) / (2 * step), 1e-6, "Box heat capacity");
+    cases++;
+  }
+  close(boxState(.4).capacity, boxState(.4).twoStateCapacity, 1e-6, "Cold atom is a two-state unit");
+  close(boxState(1e4).capacity, .5, 2e-3, "Classical heat capacity on a line");
   // One quantum state per h: compare with the momentum integral by the trapezoidal rule.
   const mass = 20 * atom, temperature = 300, width = Math.sqrt(mass * kB * temperature);
   let integral = 0;

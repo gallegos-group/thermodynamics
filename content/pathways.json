@@ -194,8 +194,7 @@
         "prompt": "Identify what the ideal-gas model assumes about particle volume and intermolecular interactions.",
         "excursions": [
           "molecular-pressure",
-          "gas-of-particles",
-          "molecular-rotation-and-vibration"
+          "gas-of-particles"
         ]
       },
       {
@@ -209,6 +208,60 @@
         "prompt": "Relate the pressure–volume curve to work and follow the expansion calculation.",
         "branches": [
           "compression"
+        ]
+      }
+    ]
+  },
+  "molecules-and-gases": {
+    "title": "From two-state units to the properties of gases",
+    "objective": "Carry the statistical method of Part I to one atom, many identical atoms, and molecules, and derive the properties of gases at low pressure.",
+    "prerequisites": "The canonical partition function, Helmholtz free energy, and generalized forces from the statistical foundations pathway.",
+    "steps": [
+      {
+        "id": "one-atom",
+        "resource": "particle-in-a-box",
+        "prompt": "Find the two-state unit inside a confined atom, then open its ladder of levels and move a wall.",
+        "excursions": [
+          "from-two-levels-to-a-moving-atom",
+          "helium-in-a-nanometer-box",
+          "helium-accessible-states"
+        ]
+      },
+      {
+        "id": "many-atoms",
+        "resource": "gas-of-particles",
+        "prompt": "Count atoms without labels and explain which properties depend on the correction.",
+        "excursions": [
+          "partition-and-indistinguishability",
+          "removing-a-wall-between-gases",
+          "translational-states-and-entropy",
+          "argon-entropy-from-atomic-mass"
+        ]
+      },
+      {
+        "id": "pressure-from-collisions",
+        "resource": "molecular-pressure",
+        "prompt": "Reach the same pressure from momentum transfer at a wall and identify what that argument has to assume."
+      },
+      {
+        "id": "gas-as-a-working-fluid",
+        "resource": "isothermal-work",
+        "prompt": "Use the derived equation of state to calculate reversible work.",
+        "excursions": [
+          "isotherm",
+          "compression"
+        ]
+      },
+      {
+        "id": "molecules",
+        "resource": "molecular-rotation-and-vibration",
+        "prompt": "Add rotational and vibrational ladders and predict heat capacities from molecular data.",
+        "excursions": [
+          "level-ladders-and-heat-capacity",
+          "molecular-heat-capacity",
+          "when-does-a-bond-start-to-vibrate",
+          "heating-carbon-dioxide",
+          "entropy-of-nitrogen-and-carbon-monoxide"
         ]
       }
     ]

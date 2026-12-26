@@ -1,9 +1,9 @@
 <!-- Molecules that rotate and vibrate | Derive heat capacities, enthalpies, and entropies of real gases from the internal motion of their molecules. -->
 ## Why does nitrogen store more energy than argon?
 
-Heat one mole of argon at constant volume and it takes $12.5\,\mathrm J$ to raise the temperature by one kelvin near $298\,\mathrm K$. Nitrogen takes $20.8\,\mathrm J$, and carbon dioxide takes $28.8\,\mathrm J$. All three obey the same ideal-gas law at low pressure. The difference must come from inside the molecules.
+The [gas of identical atoms](gas-of-particles.html) has a heat capacity of $\tfrac32R$, whatever the atom and whatever the temperature. Argon agrees. Heat one mole of argon at constant volume and it takes $12.5\,\mathrm J$ to raise the temperature by one kelvin near $298\,\mathrm K$. Nitrogen takes $20.8\,\mathrm J$, and carbon dioxide takes $28.8\,\mathrm J$. All three obey the same ideal-gas law at low pressure. The difference must come from inside the molecules.
 
-The [gas of particles](gas-of-particles.html) had only translational motion. A molecule can also rotate and vibrate. Each motion has its own ladder of energy levels, and each ladder opens at its own temperature. This article counts those levels and turns them into the property data used in energy balances.
+An atom in a box had one ladder of levels, set by the walls. A molecule carries further ladders of its own. Its mass distribution sets the rotational levels, and the stiffness of its bonds sets the vibrational levels. Each ladder opens at its own temperature, as the box did. This article counts those levels and turns them into the property data used in energy balances.
 
 ## Internal states multiply the partition function
 
@@ -154,6 +154,8 @@ The two ends of the molecule are nearly alike. As the crystal forms, molecules s
 - **Flexible molecules.** Groups that turn about a single bond are neither free rotors nor harmonic vibrations.
 - **Interactions.** The model describes independent molecules. Heat capacities of dense gases and liquids also contain the energy of attraction and repulsion.
 
-Within these limits, a few spectroscopic numbers supply the ideal-gas heat capacity, enthalpy, and entropy of a molecule at any temperature. Together with the chemical potential, they will also determine how far a chemical reaction proceeds.
+Within these limits, a few spectroscopic numbers supply the ideal-gas heat capacity, enthalpy, and entropy of a molecule at any temperature.
 
-[Previous: From two-state units to a gas of particles](gas-of-particles.html)
+The glass of water that opened Part I held molecules that were moving, rotating, and interacting. We have now counted the first two motions. Interactions remain, and so does a question that comes first: what happens when molecules can leave the box? Letting energy cross a boundary led to temperature. Letting molecules cross will give the [chemical potential](gas-of-particles.html#chemical-potential-the-cost-of-adding-an-atom) its full meaning.
+
+[Previous: A gas of identical atoms](gas-of-particles.html)

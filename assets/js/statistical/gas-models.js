@@ -53,3 +53,23 @@ export function partitionRemoval(count) {
     equalSplit: Math.exp(-identical)
   };
 }
+
+// One particle on a line between hard walls. Energies n² are in units of the ground energy
+// ε₁ = h²/(8mL²) and the reduced temperature is kB T/ε₁. The two-state result keeps only n = 1 and 2.
+export function boxState(reduced) {
+  const count = Math.ceil(4 + 7 * Math.sqrt(reduced));
+  const energies = Array.from({ length: count }, (_, i) => (i + 1) ** 2);
+  const weights = energies.map(energy => Math.exp(-(energy - 1) / reduced));
+  const total = weights.reduce((sum, weight) => sum + weight, 0);
+  const masses = weights.map(weight => weight / total);
+  const mean = masses.reduce((sum, mass, i) => sum + mass * energies[i], 0);
+  const variance = masses.reduce((sum, mass, i) => sum + mass * (energies[i] - mean) ** 2, 0);
+  const upper = 1 / (1 + Math.exp(3 / reduced));
+  return {
+    masses, energy: mean, capacity: variance / reduced ** 2,
+    size: Math.sqrt(Math.PI * reduced / 4), states: total * Math.exp(-1 / reduced),
+    // Force on a wall times length, divided by kB T. Every level scales as 1/L².
+    wall: 2 * mean / reduced,
+    twoStateUpper: upper, twoStateCapacity: (3 / reduced) ** 2 * upper * (1 - upper)
+  };
+}
