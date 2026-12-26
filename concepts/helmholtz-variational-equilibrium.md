@@ -19,76 +19,65 @@ Pure thrift, $x=0$, loses. Pure freedom, half and half, does better. The comprom
 
 You will use this again and again. Ice melts, rubber pulls, polymers fold, and mixtures separate by the same bargain.
 
-## 5. Why Helmholtz free energy governs equilibrium
+## Any guess is too high {#5-why-helmholtz-free-energy-governs-equilibrium}
 
-For a fixed Hamiltonian in contact with a reservoir at fixed finite inverse temperature $\beta$, the canonical distribution is $q_i=e^{-\beta E_i}/Z$. For an arbitrary normalized trial distribution $p$, define
-
-$$
-U[p]=\sum_i p_i E_i,\qquad S[p]=-k_B\sum_i p_i\ln p_i,
-$$
-$$
-F_T[p]=U[p]-TS[p].
-$$
-
-The temperature here is the reservoir temperature, not a temperature assigned to an arbitrary nonequilibrium trial distribution. From $\ln q_i=-\beta E_i-\ln Z$,
+A system sits in a bath at the temperature $T$. We know the true distribution: $q_i=e^{-\beta E_i}/Z$. Now take *any other* distribution $p$. Perhaps the system has just been prepared and has not settled yet. Perhaps we simply made a guess. Give it a free energy as well, with the temperature of the bath:
 
 $$
-D(p\Vert q)=-S[p]/k_B+\beta U[p]+\ln Z.
+F[p]=\sum_ip_iE_i+k_BT\sum_ip_i\ln p_i=U[p]-T\,S[p].
 $$
 
-The equilibrium free energy is $F_{\rm eq}=-k_BT\ln Z$ as derived from the [canonical entropy](gibbs-entropy-and-helmholtz-identity.html#18-canonical-entropy-and-the-emergence-of-a-new-thermodynamic-quantity). At finite nonzero $T$,
+How does it compare with the true value $F_{\rm eq}=-k_BT\ln Z$? Measure how wrong $p$ is with the relative entropy, and insert $\ln q_i=-\beta E_i-\ln Z$:
 
 $$
-F_T[p]-F_{\rm eq}=k_BT D(p\Vert q).
+D(p\Vert q)=\sum_ip_i\ln p_i+\beta\sum_ip_iE_i+\ln Z .
 $$
 
-For positive $T$, Gibbs' inequality proves a unique global minimum at the equilibrium distribution. This is a variational principle on probability distributions at fixed spectrum, temperature, volume and particle number where applicable. It is not yet a statement about maximum work or monotonic relaxation under arbitrary dynamics.
-
-If only a family $\mathcal P$ of normalized trial distributions is tractable, then at positive temperature
+Multiply by $k_BT$. The first two terms are $F[p]$, and the last is $-F_{\rm eq}$:
 
 $$
-\inf_{p\in\mathcal P} F_T[p]\ge F_{\rm eq}.
+\boxed{F[p]-F_{\rm eq}=k_BT\,D(p\Vert q)\ge0}.
 $$
 
-Enlarging the family cannot raise this infimum. For a chosen trial, the exact gap is the relative-entropy term above. Factorized distributions are one possible trial family. The [fixed-marginal comparison for a binary pair](information-and-correlated-fluctuations.html#4-correlations-entropy-and-collective-fluctuations) does not establish that the product of the exact marginals minimizes $D(p\Vert q)$ over all factorized trials.
+This is one of the most useful lines in the book. Read it in three ways.
 
-### The physical reservoir interpretation
+- **As a principle.** At fixed temperature and volume, equilibrium is the state with the lowest free energy, and there is only one.
+- **As a measure.** The excess free energy says how far a system is from equilibrium, in joules.
+- **As a method.** Any guess gives a value that is too high. So among several guesses, the lowest is the best. When a problem is too hard to solve, invent a simple distribution with a few adjustable numbers and make $F$ as low as you can. Theories of magnets, polymers, and liquids are made in this way.
 
-For an energy-conserving composite with weak coupling, changing a system's mean energy by $\Delta U$ changes the reservoir's energy by $-\Delta U$. For a large reservoir of essentially constant $T$, its thermodynamic entropy change is approximately $-\Delta U/T$. In a description where system and reservoir entropy can be added (neglect mutual information changes),
+### Why the bath makes it so {#the-physical-reservoir-interpretation}
 
-$$
-\Delta S_{\rm total}\simeq\Delta S-\Delta U/T=-\Delta F_T/T.
-$$
-
-At positive temperature the tendency toward greater total entropy is the tendency toward lower system free energy. The exact canonical KL identity above does not require this approximate entropy accounting. The [reservoir construction](finite-reservoir-and-canonical-ensemble.html#10-counting-the-environment-for-a-specified-microstate) gives the physical reason to use the canonical reference in the first place.
-
-### Single two-state unit
-
-For excited-state trial probability $x$, $U=\epsilon x$, $S=-k_B[x\ln x+(1-x)\ln(1-x)]$, and
+The mathematics is short, but where is the physics? Nothing inside the system wants a low $F$. Look at the whole. When the system takes the energy $\Delta U$, the bath loses it, and with it the entropy $\Delta U/T$. The change for both together is
 
 $$
-F_T(x)=\epsilon x+k_BT[x\ln x+(1-x)\ln(1-x)].
+\boxed{\Delta S_{\rm total}=\Delta S-\frac{\Delta U}{T}=-\frac{\Delta F}{T}}.
 $$
 
-At positive temperature, energy favors the lower state and the entropy term favors a broad distribution. Differentiate:
+So "$F$ falls" and "the total entropy rises" are the same sentence. We have one principle and not two. $F$ is the total entropy, seen by somebody who can only observe the system.
+
+### Watch the bargain {#single-two-state-unit}
+
+For one two-state unit that is excited with the probability $x$,
 
 $$
-F_T'(x)=\epsilon+k_BT\ln[x/(1-x)],\qquad F_T''(x)=\frac{k_BT}{x(1-x)}.
+F(x)=\underbrace{\epsilon x}_{\text{energy}}+\underbrace{k_BT\,[x\ln x+(1-x)\ln(1-x)]}_{-T\times\text{entropy}} .
 $$
 
-The stationary probability is $x_{\rm eq}=1/(1+e^{\beta\epsilon})$. Positive curvature proves the minimum. Low positive temperature favors the lower state; high temperature approaches equal populations. Compare these two contributions in the free-energy landscape.
+The first term is a straight ramp that pushes $x$ to zero. The second is a bowl with its lowest point at one half. Their sum is a tilted bowl. The slope is zero where
+
+$$
+\epsilon=k_BT\ln\frac{1-x}{x},
+$$
+
+which is Boltzmann's ratio once more. Heating deepens the bowl, so the ramp matters less, and the minimum slides toward one half.
+
+Look at the slope near $x=0$. The logarithm is infinite there. However high the energy, *a few* units will always be excited. It is the same reason why nothing is perfectly pure.
 
 {{experiment:free-energy-landscape}}
 
 ### Negative and infinite temperatures (short qualification)
 
-For a bounded finite spectrum, negative $T$ reverses the sign of $k_BT D$, so equilibrium maximizes $F_T[p]$ rather than minimizing it. The dimensionless functional
-
-$$
-\Phi_\beta[p]=\beta U[p]-S[p]/k_B
-$$
-
-obeys $\Phi_\beta[p]+\ln Z=D(p\Vert q)\ge0$ at any finite $\beta$, including zero. Thus it always has a unique minimum for the finite canonical model. At $\beta=0$ it is just negative dimensionless entropy; the temperature representation is singular. Negative temperature requires an appropriate bounded spectrum and realizable thermal constraints. The generalized mode of the experiment shows the dimensionless functional across both signs of inverse temperature.
+At negative temperature the factor $k_BT$ changes its sign, and equilibrium has the *highest* $F$. A form without this trap is $\beta U-S/k_B$. It is lowest at equilibrium for every $\beta$, also at zero. You will only need it for systems such as inverted spins.
 
 <details class="scientific-extension">
 <summary>Optional: other signs of temperature, and updates that never raise the free energy</summary>
@@ -104,6 +93,20 @@ $$
 For each output state $i$, the log-sum inequality applied to $K_{ij}p_j$ and $K_{ij}q_j$ bounds its contribution by the sum over inputs $j$. Summing over outputs uses the unit column sums. This is the same relative-entropy contraction discussed for the [uniform shell](entropy-of-coarse-graining.html#deterministic-motion-stochastic-motion-and-coarse-graining), now with a canonical stationary reference. The dimensionless functional is nonincreasing at any finite $\beta$. At fixed positive $T$ the trial free energy is nonincreasing, while at fixed negative $T$ it is nondecreasing. Stationarity alone gives neither strict decrease of the divergence nor convergence to $q$. These are statements about ensemble distributions after updates. A physical kinetic model is needed to connect update counts to elapsed time or to study individual trajectories.
 
 </details>
+
+## Worked example: when does a protein unfold?
+
+A small protein has a folded state and an unfolded one. Unfolding breaks bonds and costs $200\ \mathrm{kJ/mol}$. It also frees the chain, which gains $610\ \mathrm{J/(mol\,K)}$. At which temperature does it unfold, and how sharp is the change?
+
+1. **Reason.** Cold favors the bonds and heat favors the freedom. The balance lies where the two sides are worth the same: $\Delta U=T\Delta S$.
+2. **Midpoint.** $T=200{,}000/610=328\,\mathrm K$, or $55\,^\circ\mathrm C$.
+3. **Ten degrees below.** At $318\,\mathrm K$, $\Delta F=200-318\times0.610=6.0\ \mathrm{kJ/mol}$. The ratio of unfolded to folded is $e^{-6020/(8.314\times318)}=0.10$, so $9$ percent are unfolded.
+4. **Ten degrees above.** At $338\,\mathrm K$, $90$ percent are unfolded.
+5. **Judge.** Both sides of the bargain are more than seventy times larger than $RT$, and they nearly cancel. So a small change in temperature tips the balance. That is why an egg stays liquid at $50\,^\circ\mathrm C$ and is firm at $80$, and why a fever of a few degrees is dangerous. **Sharp changes come from large quantities that almost balance.** (We used $\Delta U$ where a chemist would write $\Delta H$. In water at normal pressure the difference is negligible.)
+
+## What we have, and what is missing
+
+A system in a bath minimizes $F=U-TS$, because this maximizes the entropy of the whole. We know where the system ends up. We have not asked what it costs, or yields, to move it there. For this we need to look closely at how energy enters.
 
 ## Right for the wrong reason?
 

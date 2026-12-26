@@ -13,48 +13,31 @@ That is why $Z$ knows so much. If you warm the system and $Z$ hardly changes, no
 
 **How large is the tremble?** A liter of water at room temperature has a heat capacity of about 4200 J/K. The article gives the typical wander as $\sqrt{k_BT^2C}\approx7\times10^{-8}$ J. That is why nobody has ever seen a glass of water change its temperature by itself.
 
-## 14. Extracting properties from Z: mean and fluctuations
+## What the sum remembers {#14-extracting-properties-from-z-mean-and-fluctuations}
 
-Knowing all microscopic probabilities would seem to contradict our original goal of describing matter without resolving every configuration. Can we obtain collective properties directly from Z? Define internal energy $U=\langle E\rangle=\sum_i p_i E_i$. At fixed spectrum and constraints, assuming derivatives and sums can be interchanged,
+$Z$ adds up one term for each state. It looks as if all details were lost in the sum. They are not. Change the temperature a little, and each term shrinks or grows at a rate given by *its own energy*. So the way in which $Z$ responds must tell us about the energies.
+
+Do it. The derivative of $e^{-\beta E_i}$ with respect to $\beta$ is $-E_ie^{-\beta E_i}$. Sum over all states and divide by $Z$:
 
 $$
-\frac{\partial Z}{\partial\beta}=-\sum_i E_i e^{-\beta E_i},\qquad
-U=\frac{1}{Z}\sum_i E_i e^{-\beta E_i},
+-\frac1Z\frac{\partial Z}{\partial\beta}=\sum_iE_i\frac{e^{-\beta E_i}}{Z}=\sum_iE_iP_i .
 $$
+
+The right side is the average energy $U$. The left side is the derivative of a logarithm:
 
 $$
 \boxed{U=-\frac{\partial\ln Z}{\partial\beta}}.
 $$
 
-For N independent two-state units, $\ln Z=N\ln(1+e^{-\beta\epsilon})$ so
+For the crowd of two-state units, $\ln Z=N\ln(1+e^{-\beta\epsilon})$, and we get $U=N\epsilon/(1+e^{\beta\epsilon})$, as expected.
+
+**Differentiate once more.** The same steps produce the average of $E^2$ and the square of the average:
 
 $$
-U=\frac{N\epsilon}{1+e^{\beta\epsilon}}=N\epsilon x.
+\boxed{\frac{\partial^2\ln Z}{\partial\beta^2}=\langle E^2\rangle-\langle E\rangle^2=\operatorname{Var}(E)}.
 $$
 
-Differentiate again:
-
-$$
-\frac{\partial^2\ln Z}{\partial\beta^2}=\frac{1}{Z}\frac{\partial^2Z}{\partial\beta^2}-\frac{1}{Z^2}\left(\frac{\partial Z}{\partial\beta}\right)^2.
-$$
-
-Since $\partial^2Z/\partial\beta^2=\sum_i E_i^2e^{-\beta E_i}$, this becomes
-
-$$
-\boxed{\frac{\partial^2\ln Z}{\partial\beta^2}=\langle E^2\rangle-\langle E\rangle^2=\operatorname{Var}(E)},
-$$
-
-$$
-\boxed{\frac{\partial U}{\partial\beta}=-\operatorname{Var}(E)\le0}.
-$$
-
-The logarithmic partition function is convex in beta; average energy cannot increase with beta for a fixed Hamiltonian. The response of mean energy to beta is precisely the negative of the energy variance. We have returned to the mathematical variance introduced with coins, now as a physical fluctuation. For two-state units with $b=\beta\epsilon$,
-
-$$
-\frac{\ln Z}{N}=\ln(1+e^{-b}),\quad \frac{U}{N\epsilon}=\frac{1}{1+e^b},\quad \frac{\sigma_E^2}{N\epsilon^2}=x(1-x).
-$$
-
-The variance is largest at beta zero, where populations are equal. The [partition-function derivatives lab](../lab/partition-derivatives.html) synchronizes the three curves and compares total and per-unit values.
+The first slope is the average, and the second is the scatter. **The logarithm of $Z$ is a machine: turn the crank once for the mean, twice for the fluctuation.** We will use it for pressure, for the number of molecules, and for magnetization. Only the handle changes.
 
 <details class="scientific-extension">
 <summary>Optional: skewness and higher fluctuations from the same function</summary>
@@ -86,48 +69,57 @@ The standardized skewness is $\gamma_1=(1-2x)/\sqrt{Nx(1-x)}$. It is positive be
 
 {{experiment:partition-derivatives}}
 
-## 15. Heat capacity and fluctuation-response
+## Trembling and responding are the same thing {#15-heat-capacity-and-fluctuation-response}
 
-Use $\beta=1/(k_BT)$, so $d\beta/dT=-1/(k_BT^2)$. The chain rule gives
-
-$$
-\left(\frac{\partial U}{\partial T}\right)_{V,N}=\frac{\operatorname{Var}(E)}{k_BT^2}.
-$$
-
-Define the constant-volume heat capacity $C_V=(\partial U/\partial T)_{V,N}$ (all other relevant external controls also fixed). For a temperature-independent microscopic Hamiltonian in the canonical ensemble,
+Put the two results together. The scatter is the second derivative of $\ln Z$, and the energy is the first. So the scatter says how fast $U$ changes with $\beta$. Convert $\beta$ to $T$ with $d\beta=-dT/(k_BT^2)$. The heat capacity $C_V=(\partial U/\partial T)_V$ is then
 
 $$
-\boxed{C_V=\frac{\langle E^2\rangle-\langle E\rangle^2}{k_BT^2}},\qquad \boxed{\operatorname{Var}(E)=k_BT^2 C_V}.
+\boxed{C_V=\frac{\operatorname{Var}(E)}{k_BT^2}}.
 $$
 
-The beta derivative is well defined at beta zero; use limits for the T formula there. This fluctuation-response identity is exact under the fixed-Hamiltonian canonical assumptions. The [finite-system entropy curvature calculation](thermal-equilibrium-and-temperature.html#8-what-does-hotter-mean-thermal-equilibrium-and-stability) instead estimates fluctuations around a stable interior allocation by a Gaussian. Later compressibility, susceptibility and particle-number fluctuations will exhibit similar structure. This canonical nonnegative heat capacity does not establish the same result for arbitrary isolated systems. Explicitly temperature-dependent effective Hamiltonians require a different derivation.
+Look at the two sides. On the right, nobody touches the system. We watch how its energy trembles by itself at a constant temperature. On the left, we heat it and measure how much it takes. These are two different experiments, and they give the same number.
 
-For the independent units, $\operatorname{Var}(E)=N\epsilon^2x(1-x)$, so
+Why must it be so? A system trembles widely if it has many states at nearly the same price, a little above and a little below its present energy. These are just the states that it moves into when the temperature rises. If it has no such states, it can neither tremble nor respond.
+
+Computer simulations use this every day. To find the heat capacity of a liquid, one simulates it at a *single* temperature and records the trembling. The formula also shows that a heat capacity at constant volume can never be negative in a bath, because a variance cannot.
+
+For the crowd of two-state units, with $b=\epsilon/(k_BT)$,
 
 $$
-\boxed{\frac{C_V}{Nk_B}=b^2\frac{e^b}{(1+e^b)^2}=\frac{b^2}{4\cosh^2(b/2)}}.
+\boxed{\frac{C_V}{Nk_B}=\frac{b^2e^b}{(1+e^b)^2}}.
 $$
-
-At low positive T the upper state is almost empty; both variance and heat capacity approach zero. At intermediate T the population responds strongly. At high positive T the populations saturate at one half: variance approaches $N\epsilon^2/4$, while heat capacity tends to zero. Large variance does not imply large heat capacity when comparing different temperatures, because the factor $T^2$ matters. On the negative-temperature branch the same dimensionless heat capacity is even in b, with corresponding mirrored behavior and inverted populations. The [Schottky peak lab](../lab/schottky-peak.html) compares mean energy, variance, and heat capacity on the positive-temperature branch. The [partition-function derivatives lab](../lab/partition-derivatives.html) compares mean energy and variance at positive, zero, and negative inverse temperature.
 
 {{experiment:schottky-peak}}
 
-## 16. A first encounter with the Schottky anomaly
+## A peak without any drama {#16-a-first-encounter-with-the-schottky-anomaly}
 
-The broad heat-capacity peak of the two-level model is the Schottky anomaly. Locate it by setting the logarithmic derivative of $c(b)=b^2/[4\cosh^2(b/2)]$ to zero for positive b:
+The curve rises, has a peak, and falls again. Read it from left to right.
 
-$$
-\frac{d\ln c}{db}=\frac2b-\tanh(b/2)=0,
-\qquad b\tanh(b/2)=2.
-$$
+- **Cold.** The upper state is out of reach. A small rise in temperature changes nothing. The units do not take energy.
+- **Around $k_BT\approx0.42\,\epsilon$.** The upper state becomes affordable. Units move up in great numbers and take energy. The peak has a height of $0.44\,k_B$ per unit.
+- **Hot.** Half of the units are already up, and heating cannot bring up more than half. The places are taken.
 
-Numerically $b_{\max}=2.39936$ and
+The peak is named after Walter Schottky. It is a fingerprint. Whenever a material shows such a broad bump, you may suspect a small group of levels, and the position of the bump gives their distance: $\epsilon\approx2.4\,k_BT_{\rm peak}$. You learn the size of a quantum gap with a heater and a thermometer.
 
-$$
-\boxed{k_BT_{\max}/\epsilon=0.41678},\qquad \boxed{C_{V,\max}/(Nk_B)=0.43923}.
-$$
+## Worked example: the odd heat capacity of nitric oxide
 
-The peak occurs between low-temperature activation and high-temperature saturation, both limits where the population responds weakly to temperature. A smooth redistribution of population between discrete levels suffices to produce the peak without a phase transition. It offers an optional connection to experiments on materials with discrete internal levels. A full experimental or historical excursion is deferred rather than inventing citations or claiming a particular real material has exactly this model.
+Nitrogen gas has a heat capacity of $C_P=29.1\ \mathrm{J/(mol\,K)}$, which is $\tfrac72R$. Nitric oxide, NO, is almost the same molecule. Its [measured values](https://janaf.nist.gov/tables/N-005.html) are higher, and strangely, they rise when the gas is *cooled*: $29.8$ at $298\,\mathrm K$, $30.4$ at $200\,\mathrm K$, and $32.3$ at $100\,\mathrm K$. Why?
+
+1. **Reason.** Something takes up extra energy at low temperature. NO has an unpaired electron, and light shows that this electron has two levels, separated by an energy of $174\,\mathrm K$ times $k_B$. Each level has the same number of states, so the electron is one of our units.
+2. **Predict the peak.** It should lie at $0.42\times174\approx73\,\mathrm K$. So on cooling from room temperature we climb the hot side of the bump.
+3. **Calculate** the extra heat capacity from the boxed formula, and add it to $29.1$:
+
+| $T$ (K) | $b=174/T$ | Extra (J/(mol K)) | Predicted $C_P$ | Measured $C_P$ |
+|---:|---:|---:|---:|---:|
+| $100$ | $1.74$ | $3.20$ | $32.3$ | $32.3$ |
+| $200$ | $0.87$ | $1.31$ | $30.4$ | $30.4$ |
+| $298$ | $0.58$ | $0.65$ | $29.8$ | $29.8$ |
+
+4. **Judge.** One gap, no fitting, and three correct numbers. A crowd of coins with two faces describes the electrons of a real gas. (At $298\,\mathrm K$ the first trace of vibration adds another $0.08$. In Part II we calculate that too.)
+
+## What we have, and what is missing
+
+One sum gives the energy, its trembling, and the response to heating. But we have lost something on the way. Entropy was the logarithm of a number of *equally likely* states. In a bath the states are not equally likely. What is the entropy now?
 
 ## Right for the wrong reason?
 

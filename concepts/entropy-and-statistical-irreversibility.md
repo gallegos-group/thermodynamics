@@ -11,58 +11,55 @@ So the gas does not return to the left half, but no law forbids it. There are ju
 
 This also answers a question that worried physicists for decades. If every collision could run backward, why can the world not? Because the *start* was special. Somebody had pushed the gas to one side.
 
-## 4. Three entropy descriptions during energy exchange
+## Which entropy do you mean? {#4-three-entropy-descriptions-during-energy-exchange}
 
-Return to two subsystems, with $n_A+n_B=n$, identical gaps and fixed total energy. For a particular energy allocation k in A,
+Let two crowds A and B share $n$ portions of energy, isolated from the rest of the world. Suppose that at this moment A holds $k$ of them. Three different entropies can now be written down, and much confusion comes from mixing them up.
 
-$$
-S_A(k)=k_B\ln\binom{N_A}{k},\qquad S_B(n-k)=k_B\ln\binom{N_B}{n-k},
-$$
+| Entropy | What it counts | Does it change? |
+|---|---|---|
+| Of A alone, $S_A(k)=k_B\ln\binom{N_A}{k}$ | ways inside A | up and down |
+| Of the present split, $S_{AB}(k)=S_A(k)+S_B(n-k)$ | ways with exactly this split | rises on average, but trembles |
+| Of everything allowed, $S_{\rm all}=k_B\ln\binom{N_A+N_B}{n}$ | all splits together | never |
 
-$$
-S_{AB}(k)=S_A(k)+S_B(n-k)=k_B\ln\left[\binom{N_A}{k}\binom{N_B}{n-k}\right].
-$$
+The third one is constant, because the energy rule never changes what is *allowed*. The system does not create new ways. It wanders from a small room of the house into a large one, and the house stays as it is.
 
-The full shell has entropy
-
-$$
-S_{\mathrm{shell}}=k_B\ln\binom{N_A+N_B}{n}.
-$$
-
-Subsystem entropies and the instantaneous allocation entropy can fluctuate. The complete shell entropy stays fixed during the exchange. Since the initial macrostate may have exceptionally few compatible configurations, the system can evolve toward far more probable macrostates without changing the underlying shell. We are not manufacturing extra microstates. For each allowed k,
+Since every way is equally likely, the chance of a split is its share of the house:
 
 $$
-P(k)=\exp[(S_{AB}(k)-S_{\mathrm{shell}})/k_B].
+\boxed{P(k)=e^{\,[S_{AB}(k)-S_{\rm all}]/k_B}}.
 $$
 
-Thus the shell entropy is greater than or equal to the largest allocation entropy, and their difference is the log-normalization correction. The largest allocation is not an absorbing state; it is simply the most probable allocation (possibly tied). The [isolated entropy trajectory](../lab/isolated-entropy-trajectory.html) extends the energy-exchange Monte Carlo simulation to plot both energy and entropy and count increasing, decreasing and unchanged steps. Start far from equilibrium, then examine fluctuations after equilibration. The entropy of the instantaneous allocation can decrease during individual steps.
+When people say "entropy increases", they usually mean the middle row. Watch it in the experiment. It climbs quickly, and then it does *not* stay at the top. It dips, again and again.
 
 {{experiment:isolated-entropy-trajectory}}
 
-## 5. Statistical irreversibility and the magnitude of fluctuations
+## How deep can it dip? {#5-statistical-irreversibility-and-the-magnitude-of-fluctuations}
 
-For two equal subsystems of N units each and n=N excitations, all excitations initially in A is a single compatible configuration, $S_{\mathrm{initial}}=0$. For even N the most probable allocation is equal sharing,
+By the last formula, a split whose entropy lies $\Delta S$ below the peak is $e^{-\Delta S/k_B}$ times as likely as the peak. Dips of one or two $k_B$ happen all the time. The question is how large a dip we would *notice*.
 
-$$
-\Omega_{\mathrm{mode}}=\binom{N}{N/2}^2,
-\qquad \Delta S/k_B=2\ln\binom{N}{N/2}.
-$$
+Take two equal crowds of $N$ units with $N$ portions. The start with all portions in A has a single way. The even split has $\binom{N}{N/2}^2$. The ratio tells how likely it is that the system returns to the start:
 
-The equilibrium probability ratio of the initial allocation to the modal allocation is
-
-$$
-\frac{P_{\mathrm{initial}}}{P_{\mathrm{mode}}}=\binom{N}{N/2}^{-2}=e^{-\Delta S/k_B}.
-$$
-
-| Units per subsystem N | Probability ratio |
+| Units in each crowd | Start compared with the even split |
 |---:|---:|
-| 4 | 2.78e-2 |
-| 10 | 1.57e-5 |
-| 20 | 2.93e-11 |
-| 100 | 9.82e-59 |
-| 1000 | 1.37e-599 |
+| $4$ | $1$ in $36$ |
+| $10$ | $1$ in $64{,}000$ |
+| $20$ | $1$ in $3\times10^{10}$ |
+| $100$ | $1$ in $10^{58}$ |
+| $1000$ | $1$ in $10^{599}$ |
 
-The absolute stationary probability of the initial allocation is instead $1/\binom{2N}{N}$. These are equilibrium probabilities, not times to recur or probabilities of a specific time-dependent trajectory. A few hundred constituents already produce overwhelming statistical preferences. The [macroscopic reversal lab](../lab/macroscopic-reversal.html) plots the ratio on a logarithmic scale.
+Between ten units and a hundred, "you will see it if you wait" turns into "never". No new law entered at some size. The odds simply ran away.
+
+{{experiment:macroscopic-reversal}}
+
+## Where does the arrow of time come from?
+
+We can now state the **second law** in the language of counting: *an isolated system that starts in a rare macrostate will, almost certainly, be found later in more common ones.* Let us be careful about what is inside this sentence.
+
+- **"Almost certainly"** is honest. The law is about odds. For anything large enough to see, the odds are so extreme that no exception will ever be recorded.
+- **"Starts in a rare macrostate"** is where the direction comes from. Our swapping rule works the same forward and backward. If you begin at the peak, a film of the system looks the same in both directions. Only the rare start gives the film a direction.
+- **A decrease is allowed in a part.** Water in a freezer loses entropy, because the kitchen gains more.
+
+So the question "why does entropy increase?" becomes "why was it low before?" For an ink drop, somebody put it there. For the Earth, the hot Sun and the cold sky keep it away from equilibrium. Follow this chain back, and you end at the beginning of the universe, where physics does not yet have an answer.
 
 <details class="scientific-extension">
 <summary>Optional: which entropy increases, and which stays the same?</summary>
@@ -73,9 +70,18 @@ The ensemble entropy deficit measures departure from uniform equilibrium on the 
 
 </details>
 
-A preliminary statistical interpretation of the second law is that the overwhelmingly dominant macroscopic equilibrium states maximize the relevant entropy for the given constraints. The exact relation between probability and entropy establishes equilibrium preference, not monotonicity of every trajectory and not a kinetic theorem. The initially constrained preparation matters. Large systems concentrate near the maximum under the usual stability and concentration conditions. Our model illustrates the emergence of effectively irreversible behavior from reversible-in-distribution stochastic rules. It does not constitute a general dynamical proof of the second law.
+## Worked example: a gas returns to its corner
 
-{{experiment:macroscopic-reversal}}
+A mole of gas is let out of one half of a box into the whole. What are the odds that you find it back in the first half?
+
+1. **Reason.** For each molecule the chance is one half, independent of the others. For all of them it is $(1/2)^{N}$.
+2. **In entropy.** The gas gained $\Delta S=k_B\ln2^{N}=R\ln2=5.8\ \mathrm{J/K}$ when it expanded. This is a modest number, about what you give a glass of water when you warm it by one or two kelvins.
+3. **In odds.** $\Delta S/k_B=4\times10^{23}$. The chance is one in $10^{1.8\times10^{23}}$.
+4. **Judge.** To print this number you would need more paper than all forests of the Earth could supply. "One mole gained six joules per kelvin" and "this will never undo itself" are the same statement.
+
+## What we have, and what is missing
+
+Entropy can dip, but never enough to see. The direction of time enters through the start. Now return to the two crowds and ask the practical question: when two bodies touch, which one gives and which one receives? The answer is the slope of the entropy.
 
 ## Right for the wrong reason?
 

@@ -13,27 +13,19 @@ A fixed factor for each step is a geometric series: $1,\ 0.11,\ 0.11^2,\ 0.11^3\
 
 **Learn one number by heart.** At room temperature $k_BT$ is about $0.026$ eV, or $2.5$ kJ/mol. A state that lies one $k_BT$ higher is 37% as likely. At ten $k_BT$ it is one in 22,000. Compare any energy with $k_BT$ first, and you know whether molecules can afford it.
 
-## 9. Making one system progressively larger
+## Let the neighbor grow {#9-making-one-system-progressively-larger}
 
-Return to a system A exchanging energy with B. We may wish to study A without describing all of B. If A stays fixed and B grows, an energy exchange substantial for A can be negligible relative to B. A thermal reservoir is an environment whose inverse temperature changes negligibly over the relevant system energy exchanges. Weak coupling is essential to treating energy as additive. Merely being large is not enough near singular points or if the system's exchange range grows too rapidly.
+An experiment in the laboratory is rarely isolated. A flask stands in a water bath, and the bath is much larger than the flask. We care about the flask. Can we forget the bath?
 
-For identical two-state gaps the finite-system answer is exact:
-
-$$
-P(n_A)=\frac{\binom{N_A}{n_A}\binom{N_B}{n-n_A}}{\binom{N_A+N_B}{n}}.
-$$
-
-Let $x=n/(N_A+N_B)$, hold $N_A$ fixed and increase $N_B$ with x approaching a fixed interior value. The mean and variance are
+Take our two crowds, keep A small, and let B grow at a fixed fraction $x$ of excited units. We know the exact result for the scatter in A:
 
 $$
-\langle E_A\rangle=N_A\epsilon x,
+\operatorname{Var}(n_A)=N_Ax(1-x)\,\frac{N_B}{N_A+N_B-1}.
 $$
 
-$$
-\operatorname{Var}(E_A)=\epsilon^2N_Ax(1-x)\frac{N_B}{N_A+N_B-1}.
-$$
+As B grows, the last factor goes to one. What remains is the scatter of independent coins with the bias $x$. The whole distribution does the same. **When the neighbor is huge, all that A notices of it is one number.** We call such a neighbor a **reservoir**, or a bath, and the number is its temperature.
 
-In the limit the finite population correction tends to one, giving the independent binomial variance. Indeed, any specified pattern in A with k excitations has probability $(n)_k(N-n)_{N_A-k}/(N)_{N_A}$, where $N=N_A+N_B$ and $(m)_j=m(m-1)\cdots(m-j+1)$. With fixed $N_A$ this tends to $x^k(1-x)^{N_A-k}$. Summing over patterns gives the binomial distribution. This provides an exact finite-to-infinite bridge, independent of a Taylor expansion. The [finite-environment lab](../lab/finite-environment.html) compares the hypergeometric and binomial distributions at the actual rounded total fraction. The mean at fixed x is unchanged; fluctuations increase as the environment's finite energy constraint weakens (for $N_A>1$ and interior x). There is no contradiction between greater fluctuations in A and a more nearly constant environment.
+A bath does not need to be infinite. It must be so large that giving away the energy which A may ask for does not change its temperature noticeably.
 
 <details class="scientific-extension">
 <summary>Optional: how good is the Gaussian estimate?</summary>
@@ -50,36 +42,33 @@ The same result at $\beta=0$ follows directly from the smooth entropy curvature.
 
 {{experiment:finite-environment}}
 
-## 10. Counting the environment for a specified microstate
+## Ask the bath {#10-counting-the-environment-for-a-specified-microstate}
 
-We shift perspective from an energy allocation to one specified microstate i of A, with energy $E_i$. There is no multiplicity factor for A because we have already selected its precise microscopic configuration. All remaining possibilities lie in B:
+Now let A be *anything*: one atom, a protein, a crystal. Pick one particular microstate $i$ of A, with the energy $E_i$. How likely is it?
 
-$$
-\boxed{P_i=\frac{\Omega_B(E_{\mathrm{total}}-E_i)}{\Omega_{AB}(E_{\mathrm{total}})}}.
-$$
-
-This is exact under the weak-coupling, common shell and equal-a-priori-weight assumptions. If the remaining energy is not accessible in B, the probability is zero. The statistical preference of a microstate of A is determined by the multiplicity of its surroundings. Thus
+The whole, A with its bath, is isolated, so all its microstates are equally likely. We have fixed the state of A completely. What remains open is the state of the bath, which now has the energy $E-E_i$. So the probability is the share of bath states:
 
 $$
-P_i\propto \exp[S_B(E_{\mathrm{total}}-E_i)/k_B].
+P_i\propto\Omega_B(E-E_i)=e^{S_B(E-E_i)/k_B}.
 $$
 
-Choose a reference energy $E_B^*$ and corresponding $E_A^*$ with $E_B^*+E_A^*=E_{\mathrm{total}}$, and define $\Delta E_i=E_i-E_A^*$. Expand the smooth reservoir entropy:
+**A state of A is likely if it leaves the bath many ways.** The inner life of A does not appear at all, only the energy that it takes.
+
+Now use that the bath is large. On the scale of $E_i$, its entropy curve is a straight line, and we know its slope. It is $1/T$:
 
 $$
-\begin{aligned}
-S_B(E_B^*-\Delta E_i)/k_B={}&S_B(E_B^*)/k_B-\beta_B^*\Delta E_i\\
-&+\frac12\left(\frac{\partial\beta_B}{\partial E_B}\right)_*(\Delta E_i)^2+\cdots.
-\end{aligned}
+S_B(E-E_i)\approx S_B(E)-\frac{E_i}{T}.
 $$
 
-For the two-state bath,
+The first term is the same for all states. The second one gives
 
 $$
-\frac{\partial\beta_B}{\partial E_B}=-\frac{1}{N_B\epsilon^2 x_B(1-x_B)}.
+\boxed{P_i\propto e^{-E_i/(k_BT)}}.
 $$
 
-At fixed interior $x_B$, this curvature is of order $1/N_B$. Over a fixed exchange range the nonlinear correction vanishes as the environment grows. The [reservoir approximation lab](../lab/reservoir-approximation.html) compares the smooth entropy difference with its tangent over a fixed exchange window. The smooth curve approximates the discrete bath shell count.
+This is the **Boltzmann factor**, now for any system with any energy levels. Notice what the exponent means. $E_i/T$ is the entropy that the bath loses when it pays for the state $i$. The factor is a price in freedom.
+
+It is not a law about laziness. Molecules do not strive downward. High states are rare because the energy is worth more in the bath.
 
 <details class="scientific-extension">
 <summary>Optional: how large must a reservoir be?</summary>
@@ -94,104 +83,88 @@ Normalize these weights over accessible microstates. Energy-level probabilities 
 
 </details>
 
-In the reservoir limit,
-
-$$
-P_i\propto e^{-\beta_B^*(E_i-E_A^*)}\propto e^{-\beta E_i}.
-$$
-
-The reference term is independent of i and disappears upon normalization. The exponential weight originates from counting the environment; it is not an arbitrary preference for low energy. Negative beta reverses the preference for individual microstates if a normalizable equilibrium exists.
-
 {{experiment:reservoir-approximation}}
 
-## 11. The canonical distribution and partition function
+## The partition function {#11-the-canonical-distribution-and-partition-function}
 
-Normalize $P_i=C e^{-\beta E_i}$ by requiring $\sum_iP_i=1$. Then $C^{-1}=\sum_j e^{-\beta E_j}$. Define
-
-$$
-\boxed{Z=\sum_i e^{-\beta E_i}},\qquad
-\boxed{P_i=\frac{e^{-\beta E_i}}{Z}}.
-$$
-
-This is the canonical distribution for a system with fixed particle number and external constraints in weak thermal contact with a reservoir. It describes an ensemble of possible microscopic states, not a prescribed time evolution. Z must be finite. At this stage Z is simply the total statistical weight and normalizing factor. Its deeper significance will emerge through derivatives.
-
-If distinct energy levels $E_j$ have degeneracies $g_j$,
+Probabilities must add up to one. So divide each factor by the sum of all:
 
 $$
-Z=\sum_j g_j e^{-\beta E_j},\qquad P(E_j)=\frac{g_j e^{-\beta E_j}}{Z}.
+\boxed{P_i=\frac{e^{-\beta E_i}}{Z},\qquad Z=\sum_ie^{-\beta E_i}},\qquad\beta=\frac{1}{k_BT}.
 $$
 
-Each particular microstate within level j has probability $e^{-\beta E_j}/Z$. An energy-level probability is multiplicity times individual statistical weight divided by Z. This returns us to [biased coins](counting-and-fluctuations.html#6-multiplicity-and-statistical-preference-biased-coins). The [canonical degeneracy lab](../lab/canonical-degeneracy.html) uses a five-level spectrum with variable degeneracies to illustrate the competition between multiplicity and weight; at beta zero all individual states are equiprobable, but energy levels are not generally equiprobable. For negative beta, high energies have greater per-state weight, provided the spectrum permits normalization. Shifting every energy by a constant changes Z by a common factor but leaves the normalized probabilities unchanged.
+This is the **canonical distribution**, and the sum $Z$ is the **partition function**. At the moment $Z$ is only a divisor. The next article shows that almost everything we want to know is hidden in it.
+
+**States and levels.** Often several states have the same energy. Suppose that $g_j$ states share the level $E_j$. Each of them has the same probability, so the level as a whole has
+
+$$
+P(E_j)=\frac{g_j\,e^{-\beta E_j}}{Z}.
+$$
+
+Here is the bent coin again: how many ways, times how likely each. A level can be expensive and still be popular, if it has enough states. Always ask whether a question is about *one state* or about *one energy*.
 
 {{experiment:canonical-degeneracy}}
 
-## 12. One unit, many units, and the return to biased coins
+## Back to the coins {#12-one-unit-many-units-and-the-return-to-biased-coins}
 
-For one two-state unit,
-
-$$
-z=1+e^{-\beta\epsilon},\quad P_0=1/z,\quad P_1=e^{-\beta\epsilon}/z=\frac{1}{1+e^{\beta\epsilon}}.
-$$
-
-The result matches the entropy slope derivation. The isolated description specifies energy and infers inverse temperature; the reservoir description specifies beta and infers mean energy, with fluctuations. Finite systems need not have identical distributions in different ensembles. Their agreement in suitable limits is a deeper subject for later.
-
-For two independent units the four states 00, 10, 01, 11 have energies $0,\epsilon,\epsilon,2\epsilon$. Therefore
+For one two-state unit, $z=1+e^{-\beta\epsilon}$, and the unit is excited with the probability
 
 $$
-Z_2=1+2e^{-\beta\epsilon}+e^{-2\beta\epsilon}=(1+e^{-\beta\epsilon})^2.
+p=\frac{e^{-\beta\epsilon}}{1+e^{-\beta\epsilon}}=\frac{1}{1+e^{\beta\epsilon}}.
 $$
 
-For independent distinguishable units with additive energies and a product state space,
+This agrees with the crowd in the last article. There we knew the energy and found the temperature. Here we know the temperature and find the energy.
+
+What about two units? The states $00$, $10$, $01$, $11$ give $1+2e^{-\beta\epsilon}+e^{-2\beta\epsilon}$. This is $z^2$. And in general, for units that do not influence each other,
 
 $$
-\begin{aligned}
-Z_N&=\sum_{s_1}\cdots\sum_{s_N} e^{-\beta\sum_i E_i(s_i)}\\
-&=\prod_i\sum_{s_i}e^{-\beta E_i(s_i)}.
-\end{aligned}
+\boxed{Z_N=z^N}.
 $$
 
-For identical units, $Z_N=z^N=(1+e^{-\beta\epsilon})^N$. The factorization fails in general for interacting units or nonproduct state spaces. The logarithm is additive just as logarithmic multiplicity was for independent collections.
+**Independent parts multiply.** The reason is simple: the energy is a sum, the exponential of a sum is a product, and each unit can be summed by itself. This is the greatest relief in statistical mechanics. We solve one unit and have solved them all. It ends as soon as molecules feel each other, and that is why liquids are difficult.
 
-Alternatively, grouping by n,
-
-$$
-Z_N=\sum_{n=0}^N\binom{N}{n}e^{-\beta n\epsilon},
-$$
-
-which by the binomial theorem gives the same result. The population probability is
+Collect the terms with $n$ excited units, and you find the biased coins:
 
 $$
-P(n)=\binom{N}{n}\frac{e^{-\beta n\epsilon}}{(1+e^{-\beta\epsilon})^N}=\binom{N}{n}p^n(1-p)^{N-n},
+P(n)=\binom Nn\,p^n(1-p)^{N-n}.
 $$
 
-$$
-p=\frac{1}{1+e^{\beta\epsilon}},\qquad 1-p=\frac{1}{1+e^{-\beta\epsilon}}.
-$$
+The bias that we once chose is now an answer. It follows from a gap and a temperature.
 
-We have closed a loop: originally p was prescribed for biased coins; now it is predicted from a microscopic energy difference and the thermal environment. <figure class="theory-sequence">
+<figure class="theory-sequence">
 <ol><li><a href="counting-and-fluctuations.html#6-multiplicity-and-statistical-preference-biased-coins">Prescribed coin bias</a></li><li><a href="energy-and-statistical-equilibrium.html">Energy constraints</a></li><li><a href="logarithmic-multiplicity-and-entropy.html">Entropy</a></li><li><a href="thermal-equilibrium-and-temperature.html">Temperature</a></li><li><a href="#10-counting-the-environment-for-a-specified-microstate">Reservoir counting</a></li><li><a href="#12-one-unit-many-units-and-the-return-to-biased-coins">Physically derived bias</a></li></ol>
 <figcaption>The binomial population count is unchanged. Reservoir counting determines the probability assigned to each unit.</figcaption>
 </figure>
 
-## 13. Canonical Monte Carlo: replacing the explicit reservoir
+## Let the computer play the bath {#13-canonical-monte-carlo-replacing-the-explicit-reservoir}
 
-Previously we simulated two systems and conserved energy by exchanging excitations. Now simulate only A, with an implicit environment at fixed beta. Randomly select a unit and propose $s_i\to1-s_i$. The proposed energy change is $+\epsilon$ for excitation and $-\epsilon$ for de-excitation. The target probability ratio of the new and old microscopic states is $e^{-\beta\Delta E}$.
+Suppose that a system has too many states to list. We can still *visit* them with the right frequencies. We use the recipe from the [swapping rule](stochastic-energy-exchange.html#why-does-it-end-in-the-right-place): make sure that the wanted distribution balances the traffic between any two states.
 
-For symmetric proposals choose the Metropolis acceptance probability
+1. Propose a random change, for example, flip one unit.
+2. If the energy falls, accept.
+3. If it rises by $\Delta E$, accept only with the probability $e^{-\beta\Delta E}$. Otherwise stay, and count the old state once more.
 
-$$
-A(i\to j)=\min(1,e^{-\beta(E_j-E_i)}).
-$$
+Check the traffic between a low state and a high one. Going down is always accepted. Going up is accepted with $e^{-\beta\Delta E}$. For balance, the low state must be $e^{\beta\Delta E}$ times more populated, and this is just Boltzmann's ratio. The unknown sum $Z$ cancels, and that is why the method is so powerful.
 
-For a symmetric proposal probability $q_{ij}=q_{ji}$, the stationary probability flux is
-
-$$
-p_i q_{ij} A(i\to j)=\frac{q_{ij}}{Z}\min(e^{-\beta E_i},e^{-\beta E_j}),
-$$
-
-which is symmetric under exchanging i and j. This proves detailed balance for the canonical distribution. For finite beta, single flips connect the binary state space. Introduce an independent probability 1/2 of doing nothing to ensure aperiodicity even at beta zero. Rejected proposals and lazy updates must be sampled as unchanged states. The algorithm thereby samples the target distribution in the long-run limit. It is a constructed sampling procedure, not physical kinetics. Other transition rules can have the same equilibrium distribution. The [canonical Monte Carlo lab](../lab/canonical-monte-carlo.html) displays microscopic states, energy trajectory, empirical distribution and exact canonical prediction. Energy of A fluctuates; the implicit bath accounts for the exchange. MC time is fictitious. Compare this experiment with [isolated energy exchange](../lab/monte-carlo-exchange.html).
+Nicholas Metropolis, Marshall and Arianna Rosenbluth, and Augusta and Edward Teller published this rule in 1953. The random number that decides about step 3 plays the role of the bath.
 
 {{experiment:canonical-monte-carlo}}
+
+## Worked example: how is butane folded
+
+The carbon chain of butane can be stretched (called *anti*) or bent (called *gauche*). The bent shape costs [about $3.8\,\mathrm{kJ/mol}$](https://en.wikipedia.org/wiki/Rotamer). It exists in a left and a right version. What share of the molecules is bent at room temperature?
+
+1. **Reason.** Compare the cost with $RT=2.48\,\mathrm{kJ/mol}$. It is about one and a half times larger, so a single bent state is noticeably less likely than the stretched one. But there are two of them.
+2. **Weights.** Stretched: $1$. Bent: $2\,e^{-3.8/2.48}=2\times0.216=0.43$.
+3. **Calculate.** $Z=1.43$, and the bent share is $0.43/1.43=30$ percent.
+4. **Test.** The same source gives $31$ percent.
+5. **Use.** At $400\,\mathrm K$ the share is $39$ percent, and at $200\,\mathrm K$ it is $17$. A long chain has such a choice at every bond. That is why warm polymers are soft coils and not stiff rods, and why oil flows more easily when it is hot.
+
+You have just predicted the shape of a molecule from one energy and one count.
+
+## What we have, and what is missing
+
+A bath turns energies into probabilities, by $e^{-\beta E}$. The whole system is described by one sum. What does this sum know?
 
 ## Right for the wrong reason?
 

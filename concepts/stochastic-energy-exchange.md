@@ -11,29 +11,34 @@ When do the two streams match? Count the pairs that move a card from A to B, and
 
 A blind rule has produced a direction. That is worth a moment of wonder, because heat flows for the same reason.
 
-## 13. Probability versus dynamics: watching energy redistribute
+## Probabilities do not move by themselves {#13-probability-versus-dynamics-watching-energy-redistribute}
 
-Our equilibrium distribution says nothing by itself about how the system evolves. An initially atypical configuration does not become typical merely because we calculated a multiplicity.
+The last article counted arrangements and found where most of them are. That is a map, and a map does not travel. To see the energy spread, we need a rule for motion.
 
-Introduce a deliberately simplified stochastic dynamics. Select two distinct units uniformly from the combined system, and swap their binary states. If their states agree, nothing changes. If their states differ, an excitation moves from one position to another. The total excitation count remains exactly conserved.
+Real atoms exchange energy in complicated ways. We choose the simplest rule that respects the physics:
 
-For any distinct connected pair of configurations the transition probability is symmetric. Thus the uniform measure on the fixed-excitation sector satisfies detailed balance. Any two configurations with the same count are connected by a finite sequence of swaps. Use an explicitly lazy update (with probability 1/2, do nothing; otherwise propose the swap) so the chain is aperiodic even for small edge cases. For n=0 or n=M the state space has a single configuration.
+1. Pick two units at random from the whole system.
+2. Toss a coin. On heads, let them swap their states. On tails, do nothing.
 
-This defines a Monte Carlo model sampling the equilibrium distribution. The simulation clock counts attempted updates, not seconds. It is **fictitious time**, not a prediction of molecular relaxation rates. The choice of transition mechanism affects how quickly the distribution is approached, although the specified symmetric ergodic mechanism preserves the same equilibrium distribution.
+If both units are excited, or neither is, a swap changes nothing. If one is excited, a portion moves. Energy is never made or lost. Nobody looks at the balance, and no step has a goal.
 
-For intuition, when an unordered cross-system pair is selected, the numbers of eligible excitation transfers from A to B and B to A are
+### Which way does it drift?
 
-$$
-n_A(N_B-n_B),\qquad (N_A-n_A)n_B.
-$$
-
-Their difference in the direction B to A is $N_A n_B-N_B n_A=N_A n-Mn_A$. The expected one-step change is therefore
+Count the pairs that matter. A portion moves from B to A if we pick an excited unit in B and an unexcited one in A. There are $(N_A-n_A)\,n_B$ such pairs. For the opposite direction there are $n_A(N_B-n_B)$. Subtract, and use $n_A+n_B=n$ and $M=N_A+N_B$ units in total:
 
 $$
-\mathbb E[\Delta n_A\mid n_A]=\frac{N_A n-Mn_A}{2\binom M2},
+(N_A-n_A)n_B-n_A(N_B-n_B)=N_An-Mn_A .
 $$
 
-for the lazy full-pair proposal defined above. The expected drift points toward $N_A n/M$. Individual updates fluctuate in either direction. This drift describes the chosen algorithm, not a universal physical law.
+Divide by the number of all pairs, $M(M-1)/2$, and by two for the coin. This is the average change in one step:
+
+$$
+\boxed{\langle\Delta n_A\rangle=\frac{1}{M-1}\left(\frac{N_An}{M}-n_A\right)}.
+$$
+
+The bracket is the distance to $N_An/M$, exactly the average that we found by counting. If A has too little, it gains on average. If it has too much, it loses. The farther away, the faster. **A rule without a goal has produced a drift with a destination.**
+
+The approach therefore has a familiar shape. A quantity that closes a fixed share of its remaining distance in every step approaches exponentially, like a cooling cup of coffee.
 
 <details class="scientific-extension">
 <summary>Optional: how the average approaches equilibrium, exactly</summary>
@@ -64,11 +69,32 @@ Convergence of the mean alone does not establish convergence of the entire distr
 
 </details>
 
-At equilibrium there is still microscopic motion under this stochastic model. The subsystem energy fluctuates even though the total energy remains exactly constant. The long-run histogram of allocations should converge toward the analytical hypergeometric distribution, subject to finite sampling and correlations. The instantaneous energy need not equal the mean or the mode; neither the energy of an individual subsystem nor the multiplicity of its allocation must vary monotonically.
+### Why does it end in the right place?
+
+There is a deeper reason why this rule must agree with counting. Look at two microstates that differ by one swap. The rule goes from the first to the second exactly as often as from the second to the first, because picking the pair does not depend on who is excited. So if all microstates are equally likely, the traffic between any two of them is balanced, and nothing changes any more.
+
+This is called **detailed balance**. It gives a recipe that we will use again: *if you want a random process to end in a certain distribution, make sure that this distribution balances the traffic on every road.* You also need roads between all states, and the lazy coin toss makes sure that the process does not hop back and forth in step forever.
+
+### Arrival is not rest
+
+After the approach, the number of portions in A keeps trembling around its average. The equilibrium is a busy place in which arrivals and departures cancel. If you record $n_A$ for a long time and draw the histogram, you get the distribution of the last article.
 
 {{experiment:monte-carlo-exchange}}
 
-What general physical meaning should we assign to the additive logarithmic measure and its energy derivative? The next theoretical development will address this question.
+One warning about the horizontal axis. It counts attempts, and not seconds. We invented the rule for swapping, so its speed means nothing. The *destination* is physics. The *journey* belongs to our rule. This way of computing, with random steps that lead to a known distribution, is called the **Monte Carlo method**. Today it is one of the main tools for predicting the properties of liquids.
+
+## Worked example: how long until it is settled?
+
+A has $20$ units and B has $40$. All $24$ portions start in B. How many attempts does it take until A is close to its balance?
+
+1. **Reason.** The balance is $20\times24/60=8$ portions. Every unit must be picked at least about once before the memory of the start can fade. There are $60$ units, so expect something like $60$ attempts, and a few times that to be safe.
+2. **First step.** The formula gives an average gain of $8/59=0.14$ portions per attempt. At this speed, $8$ portions would take $59$ attempts.
+3. **But it slows down.** After $59$ attempts only $37$ percent of the distance is left, since the gain shrinks with the distance. A then holds about $5.1$ portions on average. After $180$ attempts it holds $7.6$.
+4. **Compare with one run.** The equilibrium scatter is $1.8$ portions. After about $90$ attempts the remaining distance is smaller than that. From then on a *single* run looks settled, although the average is still moving.
+
+## What we have, and what is missing
+
+Blind swaps lead to the most common macrostates and stay near them. There is no force behind this, only traffic. But we still describe the destination with huge products of binomials. Before we can speak about real matter, we need a better way to measure how many ways there are.
 
 ## Right for the wrong reason?
 

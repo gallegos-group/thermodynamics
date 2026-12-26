@@ -14,73 +14,69 @@ The same energy is worth twice as much freedom in the cold body. The world has g
 
 What helps is to let the heat *do something* on its way down. An engine placed between the bodies can take part of the energy as work, and then less freedom is created. **Entropy generation is the measure of a missed opportunity.** You will meet it again in every pump, pipe, and distillation column.
 
-## 5. Reversible heat and entropy: an integrating factor
+## Divide by the temperature {#5-reversible-heat-and-entropy-an-integrating-factor}
 
-Differentiate Gibbs entropy for a smooth positive probability distribution:
+Heat depends on the path. Climbing costs little while the rungs are low, and more when they are high. But entropy counts only who stands where. So the same climb brings the same entropy, whatever the height of the rungs. There should be a factor that converts one into the other.
 
-$$
-dS=-k_B\sum_i(\ln p_i+1)dp_i=-k_B\sum_i\ln p_i\,dp_i,
-$$
-
-where normalization implies $\sum_i dp_i=0$. For a sequence of canonical equilibrium states, insert $\ln p_i=-\beta E_i-\ln Z$:
+Find it. Change the populations of a system by small amounts $dp_i$. The entropy changes by $dS=-k_B\sum_i\ln p_i\,dp_i$. If the system is at equilibrium with a bath, $\ln p_i=-\beta E_i-\ln Z$. The term with $\ln Z$ drops out, because the $dp_i$ add up to zero, and
 
 $$
-dS=k_B\beta\sum_i E_i dp_i+k_B\ln Z\sum_i dp_i=k_B\beta\sum_i E_i dp_i.
+dS=k_B\beta\sum_iE_i\,dp_i .
 $$
 
-Under reversible thermal contact with the matching reservoir and reversible parameter work, the population contribution is heat. Thus
+The sum is the heat. So
 
 $$
-\delta Q_{\rm rev}=T dS,\qquad dS=\delta Q_{\rm rev}/T.
+\boxed{dS=\frac{\delta Q_{\rm rev}}{T}}.
 $$
 
-The identity is not a general equality for irreversible heat. A path through internal equilibrium states alone does not prove that thermal contact is reversible. For the two-state model on the positive branch,
+This is how Rudolf Clausius *defined* entropy in 1865, long before anybody counted states. For him it was a strange observation: heat depends on the path, and heat divided by temperature does not. For us it is almost obvious. $1/T$ is the slope of the entropy, so it converts energy into freedom.
+
+Check it with the two paths of the [last article](microscopic-energy-transfer.html#2-different-paths-between-the-same-states). On path B the rungs are twice as high as on path A, and the climb takes twice the heat. But for the same populations the temperature is twice as high too. The ratio is the same.
+
+**The small letters "rev" matter.** The system must be at equilibrium with the body that gives it heat, at each moment. Then both have the same temperature, and there is no doubt about which $T$ to use. If they differ, something else happens.
+
+[See both entropy integrals in the experiment](../lab/energy-transfers-and-paths.html#path-and-cycle-transfers).
+
+## Heat that falls {#6-reversibility-and-driving-forces}
+
+Let the heat $Q$ pass from a body at $T_H$ to a body at $T_C$. The first loses the entropy $Q/T_H$, and the second gains $Q/T_C$. Together:
 
 $$
-dS=Nk_B\ln[(1-x)/x]dx,\qquad 1/T=(k_B/\epsilon)\ln[(1-x)/x].
+\boxed{\Delta S_{\rm total}=Q\left(\frac1{T_C}-\frac1{T_H}\right)>0}.
 $$
 
-Hence $1/T$ is an integrating factor for the reversible heat form $N\epsilon dx$. Although heat is inexact, its temperature-weighted reversible integral depends only on endpoints. Revisit paths A and B for $0<x_1,x_2<1/2$; continuously adjust the reservoir temperature during each population-changing stroke. Along the fixed-population strokes, $dS=0$; along either heat stroke, $\int\delta Q_{\rm rev}/T=Nk_B[h(x_2)-h(x_1)]$. The entropy overlay in the path lab compares the two reversible integrals. At zero inverse temperature, use the entropy differential directly rather than numerical multiplication by divergent $T$.
+No energy was lost, and yet the world has changed for good. We say that entropy has been **generated**. It did not come from anywhere. The number of ways for the world has grown.
 
-[Open the integrating-factor overlay](../lab/energy-transfers-and-paths.html#path-and-cycle-transfers).
+Make the difference in temperature smaller, and less is generated. If the temperatures are equal, nothing is generated, and the heat could just as well go back. This limit is called **reversible**. It has a price. Without any difference, nothing drives the heat, and the transfer takes forever. *A process that wastes nothing never finishes. A process that finishes has wasted something.*
 
-## 6. Reversibility and driving forces
+**Three words that are often confused.**
 
-Consider two internally equilibrated positive-temperature bodies, with $T_A>T_B$. Transfer an infinitesimal quantity of heat $\delta Q>0$ from A to B. Their entropy changes are $-\delta Q/T_A$ and $+\delta Q/T_B$, giving
+| Word | Meaning | Example |
+|---|---|---|
+| Slow (quasistatic) | the system stays near equilibrium | heat creeps through a thick wall |
+| Adiabatic | no heat crosses the boundary | quick compression in a pump |
+| Reversible | nothing is generated, in the system or outside | the ideal limit of both |
 
-$$
-dS_{\rm total}=\delta Q(1/T_B-1/T_A)>0.
-$$
-
-For ideal constant-temperature reservoirs this holds exactly for finite $Q$. If 1000 J moves from 600 K to 300 K, the changes are -1.666667 and +3.333333 J/K; total +1.666667 J/K. Energy is conserved while entropy is generated. In the limit of infinitesimal thermal driving force the entropy generated per transferred energy vanishes. This is a reversible idealization, not spontaneous finite-rate conduction at exactly equal temperatures.
-
-A reversible process can be reversed with no net change left in either system or surroundings. A quasistatic process keeps the system arbitrarily near internal equilibrium, but can still involve friction, finite thermal differences or other dissipation. Slowing a fixed amount of heat transfer between fixed-temperature reservoirs does not change its total entropy generation. Examples: frictionless quasistatic compression with matched forces can be reversible; slow frictional motion and slow heat transfer across a finite temperature difference need not be; free expansion is irreversible and generally not quasistatic. Distinguish restoring only the working system from restoring its entire surroundings. The reservoir lab compares the signed entropy changes and the equal-temperature limit.
+The first example is slow and generates entropy all the time, in the wall. An adiabatic process can generate entropy too: let a gas rush into an empty bottle.
 
 {{experiment:reservoir-entropy-generation}}
 
-## 7. Statistical origin of entropy production in relaxation
+## Why settling down makes entropy {#7-statistical-origin-of-entropy-production-in-relaxation}
 
-Apply the [canonical variational identity](helmholtz-variational-equilibrium.html#5-why-helmholtz-free-energy-governs-equilibrium) to a single two-state unit initially at probability $x_0$. Hold the gap fixed and bring it into weak contact with an ideal reservoir at $T_R>0$. The final equilibrium probability is $x_e=1/(1+e^{\epsilon/(k_BT_R)})$. For a current probability $x$,
-
-$$
-Q=\epsilon(x-x_0),\quad \Delta S_{\rm sys}=k_B[h(x)-h(x_0)],\quad \Delta S_R=-Q/T_R.
-$$
-
-The thermodynamic entropy production accounting (neglecting coupling/correlation changes with the ideal reservoir) gives
+Put a cold unit into a warm bath and wait. It settles, and entropy is generated. How much? Add the change of the unit and the change of the bath. The bath gives the heat $Q$ and so loses $Q/T$:
 
 $$
-S_{\rm gen}=\Delta S_{\rm sys}-Q/T_R.
+S_{\rm gen}=\Delta S-\frac{Q}{T}.
 $$
 
-With $F_{T_R}[p]=U[p]-T_RS[p]$, $T_RS_{\rm gen}=F_{T_R}[p_0]-F_{T_R}[p]$. Using the exact canonical identity at fixed spectrum,
+Since $Q=\Delta U$ here, the right side is $-\Delta F/T$. In the [article on free energy](helmholtz-variational-equilibrium.html#5-why-helmholtz-free-energy-governs-equilibrium) we found that the excess of $F$ over its lowest value is $k_BT$ times the relative entropy. So for a unit that starts with the populations $p_0$ and settles completely,
 
 $$
-S_{\rm gen}=k_B[D(p_0\Vert p_e)-D(p\Vert p_e)].
+\boxed{S_{\rm gen}=k_B\,D(p_0\Vert p_{\rm eq})\ge0}.
 $$
 
-For complete relaxation, $S_{\rm gen}=k_BD(p_0\Vert p_e)\ge0$. For $N$ independent identically distributed units multiply by $N$. For an illustrative intermediate path $x=(1-a)x_0+ax_e$, $0\le a\le1$, convexity of KL ensures it decreases monotonically along the segment. This path is not a prediction of physical time; see the final kinetic example for a model with explicit rates. The monotonicity argument applies to this interpolation. An arbitrary probability path need not decrease KL, and actual dynamics must be consistent with the specified thermal contact.
-
-A cooling example begins at $x_0=1/2$ with $k_BT_R/\epsilon=0.3$; the system entropy decreases but the reservoir gains more. A heating example begins at $x_0=0$ with $k_BT_R/\epsilon=1$. At equilibrium no net changes occur. The relaxation lab compares the signed entropy changes with an independently calculated relative-entropy difference. The ensemble thermodynamic entropy in this balance is a different description from the [instantaneous allocation entropy](entropy-and-statistical-irreversibility.html#4-three-entropy-descriptions-during-energy-exchange) in a fluctuating composite.
+This is beautiful. *The entropy generated in settling down is the wrongness of the initial state.* The more a system's populations surprise its bath, the more is lost when it adapts. It also proves that $S_{\rm gen}$ cannot be negative, whether the unit is warmed or cooled.
 
 {{experiment:thermal-relaxation-entropy}}
 
@@ -107,17 +103,35 @@ The ideal work stroke preserves ensemble entropy. The entropy generation arises 
 
 </details>
 
-## 8. Entropy balances and process feasibility
+## The entropy account {#8-entropy-balances-and-process-feasibility}
 
-For a closed system exchanging heat at boundary temperatures $T_{b,j}$,
+Now we can write a balance for any closed system, in the way an accountant would. Entropy enters and leaves with heat, and some is made inside:
 
 $$
-dS=\sum_j\frac{\delta Q_j}{T_{b,j}}+dS_{\rm gen},\qquad dS_{\rm gen}\ge0.
+\boxed{\Delta S=\sum_j\frac{Q_j}{T_j}+S_{\rm gen},\qquad S_{\rm gen}\ge0}.
 $$
 
-Entropy can cross a boundary with heat and can be generated by irreversible processes; work carries no entropy in this macroscopic bookkeeping. If reservoir temperatures are used instead of actual boundary temperatures, generation must include the intervening thermal irreversibilities. The definition of the boundary matters. For a single constant ideal reservoir, $\Delta S=Q/T_R+S_{\rm gen}$ with this inclusive accounting. For a finite process, $\Delta S\ge\int\sum_j\delta Q_j/T_{b,j}$. These are macroscopic thermodynamic balances, not trajectory-wise laws for finite stochastic systems. The statistical arguments motivate the second law under their stated assumptions; they do not derive its unrestricted validity for every physical model.
+Here $T_j$ is the temperature of the boundary where the heat $Q_j$ crosses. This is the **second law** in its working form. Four remarks make it useful.
 
-A closed adiabatic system has $Q=0$; entropy can still increase due to internal irreversibility. Reversible + adiabatic implies isentropic. Isentropic by itself does not imply adiabatic: outward entropy transfer may compensate generation. For a reversible process at nonzero temperature, isentropic implies no heat transfer. The distinction matters whenever an isentropic reference is used to compare actual equipment performance.
+- **Work brings no entropy.** It moves levels, and not populations. This is what makes work more valuable than heat.
+- **The entropy of the system may fall.** It only needs to send out more with heat than it makes.
+- **The generated part never falls.** If your calculation gives a negative $S_{\rm gen}$, either the numbers are wrong or the process is impossible.
+- **The boundary decides where the loss appears.** Draw it around the hot body only, and nothing seems to be generated. Draw it around both bodies, and there it is.
+
+## Worked example: quenching steel
+
+A smith drops $1\,\mathrm{kg}$ of steel at $800\,\mathrm K$ into a lake at $300\,\mathrm K$. The heat capacity of steel is about $0.46\ \mathrm{kJ/(kg\,K)}$. How much entropy is generated, and what was missed?
+
+1. **Reason.** The heat leaves the steel at high temperatures and enters the lake at a low one. So the lake gains more entropy than the steel loses.
+2. **Heat.** $0.46\times500=230\,\mathrm{kJ}$.
+3. **Steel.** Its temperature changes along the way, so add up small steps: $\Delta S=0.46\int dT/T=0.46\ln(300/800)=-0.45\ \mathrm{kJ/K}$.
+4. **Lake.** It is so large that it stays at $300\,\mathrm K$: $230/300=+0.77\ \mathrm{kJ/K}$.
+5. **Generated.** $0.77-0.45=0.32\ \mathrm{kJ/K}$.
+6. **What was missed?** An ideal engine placed between steel and lake could have thrown just $300\times0.45=135\,\mathrm{kJ}$ into the lake. The other $95\,\mathrm{kJ}$ could have been work. Notice that this is $300\,\mathrm K$ times the generated entropy, $300\times0.32$. This is no accident. We will prove it in the next article and use it to find waste in whole factories.
+
+## What we have, and what is missing
+
+Heat divided by temperature is a change of entropy when nothing is wasted. When something is, entropy is generated. We suspect that this has to do with lost work. The free energy will make the connection exact.
 
 ## Right for the wrong reason?
 

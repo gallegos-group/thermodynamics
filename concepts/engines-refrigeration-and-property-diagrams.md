@@ -13,58 +13,48 @@ This argument did not mention steam, pistons, or molecules. That is why the limi
 
 **And backward?** A refrigerator uses work to pump entropy uphill. The kitchen has to receive the heat from the food *and* the work of the compressor. Put your hand behind your refrigerator and feel both.
 
-## 12. A microscopic heat engine: the two-level Otto cycle
+## An engine made of switches {#12-a-microscopic-heat-engine-the-two-level-otto-cycle}
 
-Consider a cyclic working substance of $N$ independent two-state units whose gap can be controlled externally. It exchanges heat with two reservoirs, $T_H>T_C>0$, at fixed gaps $\epsilon_H>\epsilon_C>0$ respectively. Thermal strokes completely equilibrate the units; adiabatic strokes preserve their populations. Define
+We know how to lift the rungs and how to let units climb. An engine does both in a clever order: *let the units climb where the rungs are high, and let them fall where the rungs are low.* Each unit then takes in a large portion of heat and gives back a small one. The difference comes out as work. You can also see it in the strokes between. When many units are up, we lower the rungs, and the crowd pushes: we receive work. When few units are up, we raise the rungs again, and this costs little.
 
-$$
-x_H=(1+e^{\epsilon_H/(k_BT_H)})^{-1},\qquad x_C=(1+e^{\epsilon_C/(k_BT_C)})^{-1}.
-$$
+There is a hot reservoir at $T_H$ and a cold one at $T_C$, and the gap switches between $\epsilon_H$ (large) and $\epsilon_C$ (small).
 
-Start at $(x_C,\epsilon_H)$. Four strokes:
+| Stroke | What happens | Heat into the units | Work done by the units |
+|---|---|---:|---:|
+| 1. Hot contact | units climb, $x_C\to x_H$, at the large gap | $N\epsilon_H(x_H-x_C)$ | $0$ |
+| 2. Lower the rungs | isolated, many units up | $0$ | $+Nx_H(\epsilon_H-\epsilon_C)$ |
+| 3. Cold contact | units fall, $x_H\to x_C$, at the small gap | $-N\epsilon_C(x_H-x_C)$ | $0$ |
+| 4. Raise the rungs | isolated, few units up | $0$ | $-Nx_C(\epsilon_H-\epsilon_C)$ |
 
-1. Hot contact at fixed $\epsilon_H$: $x_C\to x_H$, heat into the system $Q_H^{\rm signed}=N\epsilon_H(x_H-x_C)$; $W=0$.
-2. Isolated gap reduction: $\epsilon_H\to\epsilon_C$ at $x_H$; $Q=0$, $W=Nx_H(\epsilon_C-\epsilon_H)$.
-3. Cold contact at fixed $\epsilon_C$: $x_H\to x_C$; signed heat into the system $Q_C^{\rm signed}=N\epsilon_C(x_C-x_H)$; $W=0$.
-4. Isolated gap increase: $\epsilon_C\to\epsilon_H$ at $x_C$; $Q=0$, $W=Nx_C(\epsilon_H-\epsilon_C)$.
-
-The cycle returns to its initial state. Thus $\Delta U_{\rm cycle}=0$ and
+Here $x_H$ and $x_C$ are the equilibrium populations at each contact, $x=1/(1+e^{\epsilon/k_BT})$. Add up the last column:
 
 $$
-W_{\rm out}=N(\epsilon_H-\epsilon_C)(x_H-x_C).
+\boxed{W_{\rm out}=N(\epsilon_H-\epsilon_C)(x_H-x_C)}.
 $$
 
-Positive output requires $x_H>x_C$, equivalently $\epsilon_H/T_H<\epsilon_C/T_C$ or $T_H/T_C>\epsilon_H/\epsilon_C$. Simply having two reservoirs at different temperatures does not guarantee that a given cycle produces work. In engine mode define positive heat input $Q_H=N\epsilon_H(x_H-x_C)$ and rejected heat magnitude $Q_C=N\epsilon_C(x_H-x_C)$. Then
+The work is the area of a rectangle, as in every [loop](microscopic-energy-transfer.html#3-cycles-and-the-geometrical-meaning-of-work). A petrol engine follows the same four steps, with a volume instead of a gap. It is called the **Otto cycle**.
+
+**When does it work?** We need $x_H>x_C$: more units must be up after the hot contact, although the rungs are higher there. That requires $\epsilon_H/T_H<\epsilon_C/T_C$. So a hot and a cold body are not enough. If the gap is stretched too far, the machine swallows work, takes heat from the *cold* side, and has become a refrigerator.
+
+**How good is it?** Divide the work by the heat from the hot side. The populations cancel:
 
 $$
-\eta=\frac{W_{\rm out}}{Q_H}=1-\frac{\epsilon_C}{\epsilon_H}.
+\boxed{\eta=\frac{W_{\rm out}}{Q_H}=1-\frac{\epsilon_C}{\epsilon_H}}.
 $$
 
-For the engine condition $\epsilon_C/\epsilon_H>T_C/T_H$, so $\eta<1-T_C/T_H$. At equality populations are identical, the rectangle collapses and both heat and net work vanish. The expression for efficiency has a limiting value, but the actual ratio at the zero-output state is undefined. For $x_H<x_C$, the same prescribed contact sequence runs as a refrigerator with positive input work $N(\epsilon_H-\epsilon_C)(x_C-x_H)$ and cold heat extraction $N\epsilon_C(x_C-x_H)$, hence $\mathrm{COP}_R=\epsilon_C/(\epsilon_H-\epsilon_C)$. This is not obtained by reversing irreversible thermal strokes in time; it is a different parameter regime in which the heat-flow directions change. The model has no predicted cycle duration or power.
+The condition for running gives $\epsilon_C/\epsilon_H>T_C/T_H$. So the efficiency always stays below $1-T_C/T_H$. This limit has appeared by itself, from a machine of switches.
 
-### Entropy production of the Otto cycle
+### Where is the loss? {#entropy-production-of-the-otto-cycle}
 
-The working substance has zero net entropy change. The net reservoir entropy change, valid using signed system heats in either operating mode, is
-
-$$
-S_{\rm gen}=-\frac{Q_H^{\rm signed}}{T_H}-\frac{Q_C^{\rm signed}}{T_C}=N(x_H-x_C)\left(\frac{\epsilon_C}{T_C}-\frac{\epsilon_H}{T_H}\right)\ge0.
-$$
-
-The two factors always have the same sign, since the excitation probability decreases monotonically with the gap divided by temperature. Furthermore, the fixed-gap relaxation result gives
+The strokes with work are perfect. The contacts are not. At the beginning of stroke 1 the units are colder than the hot reservoir, and heat falls across the difference. The same happens at the cold side. The entropy generated in one cycle is
 
 $$
-S_{\rm gen}=Nk_B[D(x_C\Vert x_H)+D(x_H\Vert x_C)],
+S_{\rm gen}=N(x_H-x_C)\left(\frac{\epsilon_C}{T_C}-\frac{\epsilon_H}{T_H}\right)\ge0 .
 $$
 
-where each divergence is between Bernoulli distributions. This identifies the irreversibility with the statistical mismatch at thermal contact. Adiabatic strokes preserve entropy in the ideal model. Inspect each stroke and compare the three operating regimes in the Otto lab.
+Both factors have the same sign, so the product is never negative. Bring $\epsilon_H/T_H$ and $\epsilon_C/T_C$ close together, and the loss vanishes. Then $x_H$ approaches $x_C$, and the work vanishes too. **The perfect version of this engine does nothing.**
 
 {{experiment:two-level-otto-cycle}}
-
-The rectangle expresses the cycle balance geometrically. Since $U=N\epsilon x$, this protocol separates $dU=N\epsilon\,dx+Nx\,d\epsilon$ into heat and work into the system. Hence the signed area is
-
-$$
-W_{\rm out}=N\oint\epsilon\,dx=-N\oint x\,d\epsilon.
-$$
 
 <details class="scientific-extension">
 <summary>Optional: close to the edge where the engine stops</summary>
@@ -84,107 +74,113 @@ The exact efficiency deficit on this engine branch is $\eta_{\rm Carnot}-\eta_{\
 
 </details>
 
-## 13. Carnot's bound for arbitrary working substances
+## No engine can do better {#13-carnot-s-bound-for-arbitrary-working-substances}
 
-A heat engine absorbs positive heat $Q_H$ from a hot reservoir, delivers positive net work $W_{\rm out}$, rejects positive heat $Q_C$ to the cold reservoir and returns to its initial state. These are magnitudes in engine mode. For cyclic operation with exactly these two constant positive-temperature reservoirs, no matter exchange and no other net effects,
-
-$$
-W_{\rm out}=Q_H-Q_C,\qquad S_{\rm gen}=Q_C/T_C-Q_H/T_H\ge0.
-$$
-
-Therefore
+Is the limit special to switches? Draw a box around *any* engine that works in cycles between two reservoirs. Forget what is inside. After one cycle the engine is back in its starting state, so its own energy and entropy have not changed. The accounts are:
 
 $$
-\eta=1-Q_C/Q_H\le1-T_C/T_H=\eta_{\rm Carnot}.
+W_{\rm out}=Q_H-Q_C,\qquad S_{\rm gen}=\frac{Q_C}{T_C}-\frac{Q_H}{T_H}\ge0 .
 $$
 
-Equality holds for a reversible engine. This bound is independent of microscopic energy levels, the equation of state, or the working substance. Rearrange the entropy balance:
+The second line says how much heat must go to the cold side: at least $Q_H\,T_C/T_H$. Insert it into the first:
 
 $$
-Q_C=(T_C/T_H)Q_H+T_CS_{\rm gen},
-$$
-$$
-W_{\rm out}=Q_H(1-T_C/T_H)-T_CS_{\rm gen},
-$$
-$$
-\eta=\eta_{\rm Carnot}-T_CS_{\rm gen}/Q_H.
+\boxed{\eta=\frac{W_{\rm out}}{Q_H}\le1-\frac{T_C}{T_H}}.
 $$
 
-At fixed heat input and reservoir temperatures, lost work compared with the reversible reference is $T_CS_{\rm gen}$. Energy is not destroyed; additional energy must be rejected as heat. The energy-budget lab compares useful work, minimum rejected heat, and the extra rejection due to irreversibility. The irreversibility slider prescribes a fraction of reversible work lost; it is not a microscopic prediction of engine performance.
+This is **Carnot's limit**. It contains no steam, no levels, and no pistons. Sadi Carnot found it in 1824, before the first law was known and while he still believed that heat was a fluid. A picture can be wrong and lead to something right, if one asks a question that is simple enough.
+
+For a real engine the lost work follows from the same two lines:
+
+$$
+\boxed{W_{\rm out}=Q_H\left(1-\frac{T_C}{T_H}\right)-T_CS_{\rm gen}}.
+$$
 
 {{experiment:engine-irreversibility-budget}}
 
-## 14. A reversible two-state Carnot cycle
+## Can the switches reach the limit? {#14-a-reversible-two-state-carnot-cycle}
 
-The Otto cycle approaches Carnot efficiency only as its population difference, net work and heat input vanish. To obtain a reversible cycle with finite work **per cycle**, replace fixed-gap thermal equilibration with reversible isothermal strokes. Choose $0<x_a<x_b<1/2$ and $T_H>T_C>0$, with $S_a=Nk_Bh(x_a)$, $S_b=Nk_Bh(x_b)$ and $\Delta S=S_b-S_a>0$.
+Yes, if we avoid every temperature difference. Replace the two contacts at a fixed gap by contacts at a fixed *temperature*. While the crowd touches the hot reservoir, lower the rungs slowly. Units climb all the time, but always in balance with the reservoir. Then isolate the crowd and lower the rungs further until its temperature has fallen to $T_C$. Do the same in reverse on the cold side.
 
-The equilibrium gap at any point is $\epsilon=k_BT\ln[(1-x)/x]$. Four states:
+| Stroke | Temperature | Populations | Heat into the units |
+|---|---|---|---:|
+| Lower the rungs in hot contact | $T_H$ | $x_a\to x_b$ | $T_H\Delta S$ |
+| Lower the rungs, isolated | falls to $T_C$ | $x_b$ | $0$ |
+| Raise the rungs in cold contact | $T_C$ | $x_b\to x_a$ | $-T_C\Delta S$ |
+| Raise the rungs, isolated | rises to $T_H$ | $x_a$ | $0$ |
 
-| State | Population | Temperature | Energy gap |
-|---|---|---|---|
-| A | $x_a$ | $T_H$ | $k_BT_H\ln[(1-x_a)/x_a]$ |
-| B | $x_b$ | $T_H$ | $k_BT_H\ln[(1-x_b)/x_b]$ |
-| C | $x_b$ | $T_C$ | $k_BT_C\ln[(1-x_b)/x_b]$ |
-| D | $x_a$ | $T_C$ | $k_BT_C\ln[(1-x_a)/x_a]$ |
-
-A to B: reversible isothermal gap reduction at $T_H$, absorbs $Q_H=T_H\Delta S$. B to C: reversible adiabatic cooling at fixed population. C to D: reversible isothermal gap increase at $T_C$, rejects $Q_C=T_C\Delta S$. D to A: reversible adiabatic heating at fixed population. Evaluate stroke work by $W=\Delta U-Q$ (or integrate $Nx d\epsilon$). Then
+The entropy taken in on the hot side, $\Delta S$, is thrown out completely on the cold side. Nothing is generated, and
 
 $$
-W_{\rm out}=(T_H-T_C)\Delta S,\qquad \eta=1-T_C/T_H,\qquad S_{\rm gen}=0.
+W_{\rm out}=(T_H-T_C)\,\Delta S,\qquad\eta=1-\frac{T_C}{T_H}.
 $$
 
-The Carnot cycle encloses a rectangle in $T,S$ space because $\delta Q_{\rm rev}=T dS$. The signed integral $\oint T dS$ equals net output work. Finite work per cycle does not imply finite power in a reversible quasistatic limit. The Carnot lab shows the rectangle, the four microscopic states, and linked population–gap coordinates with curved isotherms. This is the same cycle in two coordinate systems, not two different cycles.
+This is the **Carnot cycle**. In a diagram of temperature against entropy it is a simple rectangle. The upper edge is the heat taken in, the lower edge the heat given away, and the area between them is the work.
+
+It gives a finite amount of work per cycle. But it needs to be in balance at all times, so each cycle takes forever. The *power* is zero. Real engines give up some efficiency in order to run at all.
 
 {{experiment:two-state-carnot-cycle}}
 
-## 15. Refrigeration and heat pumps
+## Run it backward {#15-refrigeration-and-heat-pumps}
 
-A refrigerator extracts heat $Q_C>0$ from the cold environment, requires work $W_{\rm in}>0$, and rejects heat $Q_H>0$ to the hot environment. First law and entropy balance:
-
-$$
-Q_H=Q_C+W_{\rm in},\qquad Q_H/T_H-Q_C/T_C=S_{\rm gen}\ge0.
-$$
-
-The performance metric is a coefficient of performance, not a heat-engine efficiency:
+A refrigerator takes heat $Q_C$ from the cold side, needs the work $W_{\rm in}$, and gives $Q_H=Q_C+W_{\rm in}$ to the warm side. The entropy account now says that enough heat must arrive on the warm side to carry the entropy away. This requires a minimum of work:
 
 $$
-\mathrm{COP}_R=Q_C/W_{\rm in},\qquad W_{\rm in}\ge Q_C(T_H/T_C-1),
-$$
-$$
-\mathrm{COP}_R\le T_C/(T_H-T_C).
+W_{\rm in}\ge Q_C\left(\frac{T_H}{T_C}-1\right).
 $$
 
-For a heat pump the desired output is heat supplied to the hot environment:
+The measure of success is the heat moved per unit of work, called the **coefficient of performance**:
 
 $$
-\mathrm{COP}_{HP}=Q_H/W_{\rm in}=1+\mathrm{COP}_R\le T_H/(T_H-T_C).
+\boxed{\mathrm{COP}_{\rm cooling}=\frac{Q_C}{W_{\rm in}}\le\frac{T_C}{T_H-T_C},\qquad
+\mathrm{COP}_{\rm heating}=\frac{Q_H}{W_{\rm in}}\le\frac{T_H}{T_H-T_C}}.
 $$
 
-COP greater than one does not violate conservation of energy because heat is moved from one environment to another, not created entirely from work. For fixed cold temperature and cooling duty, increasing the hot temperature raises minimum required work. The cooling lab varies temperature lift and an assumed fraction of reversible performance. Compare the Otto refrigerator regime and the reversed reversible Carnot cycle.
+These numbers can be much larger than one. Nothing is created. The work only *moves* heat, and moving it up a small step is cheap. If the two temperatures are close, a little work goes a long way. For very low temperatures it becomes expensive: to take one joule from $4\,\mathrm K$ and deliver it at $300\,\mathrm K$, even an ideal machine needs $74$ joules.
 
 {{experiment:refrigerator-heat-pump}}
 
-## 16. Classical statements of the second law and cyclic inequality
+## Three sentences that say the same {#16-classical-statements-of-the-second-law-and-cyclic-inequality}
 
-The Kelvin–Planck statement rules out a cyclic device whose sole effect is extracting heat from one positive-temperature reservoir and converting it completely into work. Energy conservation alone would permit $W_{\rm out}=Q_H$, but $\Delta S_{\rm total}=-Q_H/T_H<0$. The Clausius statement rules out a cyclic device whose sole effect is transferring heat from a colder to a hotter body. Without compensating work or another effect, the entropy change would be $Q(1/T_H-1/T_C)<0$. Both follow from the macroscopic entropy balance in the stated setting. This argument concerns positive-temperature reservoirs.
+The second law was first stated in words, by people who built and studied machines.
 
-For a cyclic working substance, $\Delta S=0$. With signed heats into the system and appropriate reservoir or boundary temperatures,
+- **Kelvin and Planck:** no cyclic machine can take heat from one reservoir and turn all of it into work, with no other effect. *In our account: the reservoir would lose entropy, and nobody would gain it.*
+- **Clausius:** no cyclic machine can move heat from cold to hot with no other effect. *The cold side would lose more entropy than the hot side gains.*
+- **For any cycle:** the sum of each heat, divided by the temperature at which it enters, is never positive:
 
 $$
-0=\sum_j Q_j/T_j+S_{\rm gen},\qquad \sum_j Q_j/T_j\le0,
+\oint\frac{\delta Q}{T}\le0 .
 $$
 
-or $\oint\delta Q/T_b\le0$. Equality holds when the relevant total entropy production vanishes. This is the Clausius inequality for cycles. Distinguish it from the finite-process entropy inequality and the reversible integrating-factor equality.
+The last one is the **Clausius inequality**. A cycle must send out the entropy that it takes in, *and* the entropy that it makes. All three follow from $S_{\rm gen}\ge0$.
 
-## 17. Property diagrams: one state space, many descriptions
+## Maps of a process {#17-property-diagrams-one-state-space-many-descriptions}
 
-At fixed $N$, our two-state equilibrium model uses two independent coordinates, for example $(x,\epsilon)$, $(T,\epsilon)$, $(U,\epsilon)$ or $(S,\epsilon)$ on a specified temperature branch. At $x=1/2$ the temperature diverges; entropy is not globally invertible across both branches. Restrict this discussion to positive temperatures. The state does not change when the coordinates change.
+Two numbers fix the state of our crowd, for example $x$ and $\epsilon$. But we may choose any two. In the same way a city can be drawn as a street map or as a map of altitudes. It is the same city, and each map is good for a different question.
 
-In the property-diagram lab, the gap varies from $0.5E_*$ to $3E_*$ starting at a specified positive reduced temperature. For isothermal changes compute $x=(1+e^{e/t})^{-1}$; for reversible adiabatic changes freeze the initial population and scale $t$ with $e$. Compare the same point and trajectory in four coordinated plots: $(x,e)$, $(s,t)$, $(s,u)$, and $(e,Y_\epsilon/N)$ where $Y_\epsilon/N=-x$. The $T,S$ view makes isothermal and isentropic trajectories horizontal and vertical respectively. The slopes of $U(S,\lambda)$ yield $T$ and $-Y$; slopes of $F(T,\lambda)$ yield $-S$ and $-Y$. Areas have a process interpretation: $Q_{\rm rev}=\int T dS$, $W_{\rm rev}=-\int Y d\lambda$. Likewise, the area $\int P dV$ gives reversible pressure-volume work output. For irreversible processes the area under an equilibrium $T,S$ path is not necessarily actual heat; actual mechanical boundary work uses the relevant external force. 
+| Diagram | What is a straight line? | What is an area? |
+|---|---|---|
+| Force against control, such as $P$ against $V$ | fixed control: vertical | work |
+| Temperature against entropy | isothermal: horizontal. Reversible adiabatic: vertical | heat |
+
+In a closed loop the net heat equals the net work, so both diagrams enclose the same area. In the first you see what the machine does, and in the second why it cannot do better.
+
+One warning: the area under a curve is the heat or the work only if the process is reversible. The map shows the states. It does not show what was wasted between them.
 
 {{experiment:coordinated-property-diagrams}}
 
-For a reversible equilibrium cycle, the signed work output can be read either as $\oint Y\,d\lambda$ or as the net reversible heat $\oint T\,dS$. These are two representations of the same cycle balance.
+## Worked example: heat a house with gas or with electricity?
+
+A house needs $10\,\mathrm{kW}$ at $20\,^\circ\mathrm C$ while it is $0\,^\circ\mathrm C$ outside. A gas boiler turns $95$ percent of the fuel energy into heat. A power plant turns $50$ percent into electricity, and a heat pump in the house reaches $40$ percent of the ideal performance. Which one needs less fuel?
+
+1. **Reason.** The boiler takes heat from a flame and lets it fall to $20\,^\circ\mathrm C$ without using the fall. The other way uses the fall in the power plant and spends the work to lift heat from outside. It should win if the machines are good.
+2. **Boiler.** $10/0.95=10.5\,\mathrm{kW}$ of fuel.
+3. **Heat pump.** The ideal value is $293/20=14.7$. Forty percent of this is $5.9$. It needs $10/5.9=1.7\,\mathrm{kW}$ of electricity, made from $3.4\,\mathrm{kW}$ of fuel.
+4. **Judge.** The heat pump needs a third of the fuel. On a very cold day with old radiators the lift may be $60$ kelvins instead of $20$, and the ideal value falls to about $5.5$. With forty percent of that it needs $9\,\mathrm{kW}$ of fuel, and the advantage is nearly gone. *Before you improve the machine, reduce the lift.*
+
+## What we have, and what is missing
+
+Between two temperatures, the entropy account limits every machine, whatever it is made of. The colder the cold side, the better the engine and the harder the work of the refrigerator. This raises a question. Is there a coldest temperature, and what happens to entropy there?
 
 ## Right for the wrong reason?
 

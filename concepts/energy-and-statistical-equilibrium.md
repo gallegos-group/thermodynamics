@@ -15,97 +15,61 @@ With four units this is a mild preference. With $10^{23}$ units it becomes a cer
 
 Two things are needed to make this precise. We must say which arrangements are allowed, because energy cannot appear from nothing. And we must state openly the assumption that none of the allowed ones is special.
 
-## 7. From configurations to physical states
+## Give the coins an energy {#7-from-configurations-to-physical-states}
 
-Replace the coins with N distinguishable two-state units, such as idealized localized spins with two allowed energy levels in a fixed external field. Take the lower energy to be zero and the upper energy to be a positive constant $\epsilon$. The choice of zero is a reference convention.
+Replace each coin by a small magnet in a magnetic field. It points along the field or against it. Pointing against costs energy. Call the cheap state $0$ and the expensive state $\epsilon$. For unit $i$ the energy is $\epsilon s_i$, with $s_i=0$ or $1$ as before.
 
-$$
-E_i(s_i)=\epsilon s_i,\qquad s_i\in\{0,1\}.
-$$
-
-For noninteracting units the total energy is additive:
+If the units do not push on each other, their energies add:
 
 $$
-E(\boldsymbol{s})=\sum_i E_i(s_i)=\epsilon\sum_i s_i=n\epsilon.
+E=\epsilon\sum_is_i=n\epsilon .
 $$
 
-We have introduced a physical meaning for the same mathematical configurations. The population n now determines the energy. The multiplicity becomes the number of configurations at a specified energy:
+So the number of heads has become an energy. A unit in the upper state is called **excited**, and $n$ counts the portions of energy in the crowd. The multiplicity now has a physical meaning: $\Omega(E)=\binom{N}{E/\epsilon}$ is the number of ways in which the crowd can hold the energy $E$.
+
+This **two-state unit** is a poor picture of water. But it is a very good picture of a magnetic atom, a molecule with two shapes, or a site on a surface that is empty or full. We will keep it for the whole of Part I, because everything can be counted by hand.
+
+## What is allowed? {#8-physical-constraints-and-compatible-states}
+
+The coins could show any number of heads. Energy is different. It cannot appear from nothing, so what a system can do depends on what crosses its boundary.
+
+| System | Matter crosses? | Energy crosses? | Example |
+|---|---|---|---|
+| **Open** | yes | yes | a boiling pot, a section of pipe |
+| **Closed** | no | yes | a sealed can on a stove |
+| **Isolated** | no | no | a perfect vacuum flask |
+
+Do not confuse *insulated* with *isolated*. A gas behind an insulated piston can still receive energy when somebody pushes the piston.
+
+Take eight units, isolated, with three portions of energy. Without the energy rule there would be $2^8=256$ microstates. With it, only those with exactly three excited units remain:
 
 $$
-\Omega(E)=\binom{N}{E/\epsilon},
+\Omega=\binom83=56 .
 $$
 
-when $E/\epsilon$ is an integer between zero and N, and zero otherwise. This is a discrete count at an energy level, not a continuous density of states.
+The rule removed most possibilities, and it still left $56$. **Knowing the energy exactly does not tell you the microstate.**
 
-We are not yet assigning a probability to an upper-state unit, and we have not introduced a thermal reservoir or temperature.
-
-## 8. Physical constraints and compatible states
-
-The boundary of a physical system determines which exchanges with its surroundings are permitted. We distinguish three idealized classes:
-
-- An **open system** permits matter to cross its boundary and may also exchange energy.
-- A **closed system** does not exchange matter across its boundary, but energy may cross through heat or work.
-- An **isolated system** exchanges neither matter nor energy with its surroundings.
-
-A sealed vessel heated from outside is closed, not isolated. A flowing section of pipe is open. A perfectly insulated, rigid, sealed vessel with no other energy transfer is an idealization of an isolated system. Insulation alone does not ensure isolation: a moving insulated piston can still transfer energy through work. We will define heat and work more precisely when we develop the first law.
-
-These classifications concern permitted exchanges, not whether a particular exchange happens to vanish at an instant. They also depend on the chosen boundary. For the fixed-field two-state model, isolation means that the total energy is conserved and no units enter or leave. The energy gap and number of units are fixed model parameters.
-
-Consider an isolated eight-unit system with fixed energy $E=3\epsilon$. There are $2^8=256$ configurations in the full binary model, but only
-
-$$
-\Omega(3\epsilon)=\binom83=56
-$$
-
-are compatible with the energy constraint. A state with four excitations cannot occur at this energy.
-
-More formally, let $\mathcal X$ denote the full state space and define the constrained subset
-
-$$
-\mathcal X_E=\{\boldsymbol{s}\in\mathcal X:E(\boldsymbol{s})=E\},
-\qquad \Omega(E)=|\mathcal X_E|.
-$$
-
-Knowing energy exactly still leaves many microscopic possibilities. A macroscopic constraint does not generally determine the microscopic state.
-
-Distinguish three ideas:
-
-- Possible states: all states admitted by the model.
-- Constraint-compatible states: states satisfying the specified conserved quantities and boundary conditions.
-- Dynamically reachable states: states that can actually be reached from a specified initial state under the allowed dynamics.
-
-A strictly noninteracting system may not possess a mechanism for exchanging excitations. Energy compatibility does not guarantee dynamical accessibility or equilibration. We will introduce an idealized energy-exchange mechanism later.
+There is one more restriction, and it is easy to forget. A state may be allowed by the energy and still never be visited, because no process leads there. If our units truly ignored each other, no portion could ever move from one to another. We need a tiny contact between them that lets energy pass. We assume that it exists, and that its own energy is too small to matter.
 
 {{experiment:energy-constraints}}
 
-## 9. Two systems exchanging energy
+## Two crowds in contact {#9-two-systems-exchanging-energy}
 
-Consider systems A and B with $N_A$ and $N_B$ distinguishable two-state units and the same energy gap $\epsilon$. Initially their energies are $E_A=n_A\epsilon$ and $E_B=n_B\epsilon$. Establish a weak coupling that permits energy exchange without particle exchange. The composite system is isolated, and we neglect the coupling energy in the energy accounting.
-
-$$
-E_A+E_B=E,\qquad n_A+n_B=n.
-$$
-
-The outer boundary encloses A and B together; the internal boundary separates them. Each subsystem is closed but not isolated from the other. The composite is isolated. The fixed external field does not perform work through a changing field parameter in this model.
-
-Weak coupling serves two different purposes. It permits transitions that redistribute energy, while its contribution to the energy is neglected relative to the subsystem energies. More generally, the composite energy includes an interaction contribution in addition to the two subsystem energies. The additive expression above is exact in our idealized exchange model and is an approximation when a physical interaction energy is neglected. Weak coupling by itself does not establish that every compatible configuration can be reached; the allowed dynamics must also be considered.
-
-A quantity can fluctuate within a subsystem while remaining conserved in the composite system. The allowed range of the excitation count in A is
+Now bring together a crowd A of $N_A$ units and a crowd B of $N_B$ units. They may pass energy to each other, but the pair is isolated. So the total number of portions is fixed:
 
 $$
-\max(0,n-N_B)\leq n_A\leq\min(N_A,n).
+n_A+n_B=n .
 $$
 
-For each allocation, every compatible configuration of A can be paired with every compatible configuration of B. Thus
+In how many ways can A have $n_A$ portions? Each arrangement of A can occur together with each arrangement of B, so the numbers multiply:
 
 $$
-\Omega_{AB}(n_A)=\Omega_A(n_A)\Omega_B(n-n_A)
-=\binom{N_A}{n_A}\binom{N_B}{n-n_A}.
+\boxed{\Omega_{AB}(n_A)=\binom{N_A}{n_A}\binom{N_B}{n-n_A}}.
 $$
 
-For $N_A=N_B=6$ and n=6:
+Put six portions into two crowds of six units each.
 
-| n_A | n_B | Multiplicity A | Multiplicity B | Combined multiplicity |
+| $n_A$ | $n_B$ | Ways in A | Ways in B | Ways together |
 |---:|---:|---:|---:|---:|
 | 0 | 6 | 1 | 1 | 1 |
 | 1 | 5 | 6 | 6 | 36 |
@@ -115,133 +79,76 @@ For $N_A=N_B=6$ and n=6:
 | 5 | 1 | 6 | 6 | 36 |
 | 6 | 0 | 1 | 1 | 1 |
 
-The sum is 924. Conservation permits all seven allocations. It does not tell us which is most probable. Counting shows that there are 400 times as many configurations for the balanced allocation as for either extreme allocation.
+The energy rule allows all seven rows. Yet the even split has $400$ ways, and the extreme ones have a single way.
 
-## 10. The statistical equilibrium assumption
+## The one assumption {#10-the-statistical-equilibrium-assumption}
 
-A system is in **statistical equilibrium** when its equilibrium probability distribution is unchanged by the allowed dynamics, with the external constraints held fixed. Individual microscopic states can continue to change, and instantaneous subsystem energies can fluctuate. Equilibrium does not require molecular motion to cease or every microscopic transfer to vanish. For the isolated exchange model, the equilibrium distribution will have no net mean energy transfer between the subsystems.
+We have counted ways. To speak about probabilities we must say how likely each way is. For real matter nobody can follow the motion of all molecules and find out. Instead we make an assumption and judge it by its results:
 
-Time-independent macroscopic measurements alone do not establish thermodynamic equilibrium. A fluid flowing through a pipe may have a steady temperature and density profile while matter and energy continually pass through it. A **steady state** is a description whose specified macroscopic quantities do not change with time; a driven steady state can sustain currents and gradients. Equilibrium is more restrictive. Even a stationary microscopic distribution need not be the equilibrium distribution appropriate to a specified preparation and constraints.
+> **An isolated system at equilibrium is equally likely to be in any of its accessible microstates.**
 
-We now need a statistical assumption beyond conservation and counting. For an isolated system in microcanonical statistical equilibrium, assign equal probability to the microstates in the specified accessible energy sector, assuming the relevant constraints and invariant sectors have been accounted for. In this idealized model we assume the full fixed-excitation sector is sampled.
+This is called the postulate of equal a priori probabilities. It says that we have no reason to favor one allowed arrangement over another. It is plausible, because collisions stir the system and none of them aims at anything. But it is not a theorem of counting. Everything in this book rests on it, and the evidence is that the results keep agreeing with experiments.
 
-This is the postulate of equal a priori probabilities. It is not a theorem of combinatorics. Actual microscopic dynamics can have further conserved quantities, disconnected regions, or very long relaxation times. For classical continuous systems an appropriate phase-space measure and energy shell are needed; our finite discrete model avoids that complication.
+What does **equilibrium** mean here? Not that everything stands still. Portions of energy keep moving. Equilibrium means that the *probabilities* no longer change, and that no energy flows from A to B on average. A river has a constant level too, but it is not at equilibrium, because water runs through it all the time. That is a **steady state**.
 
-Counting all configurations across allocations gives
-
-$$
-\Omega_{\rm total}(n)=\sum_k\binom{N_A}{k}\binom{N_B}{n-k}
-=\binom{N_A+N_B}{n}.
-$$
-
-The last equality (Vandermonde's identity) counts the same configurations directly by selecting n excited positions among all units.
-
-Consequently, the exact equilibrium probability is
+With the assumption, probability is a share of the ways. The total number of ways is the number of choices of $n$ excited units among all $N_A+N_B$, so
 
 $$
-\boxed{P(n_A)=\frac{\binom{N_A}{n_A}\binom{N_B}{n-n_A}}{\binom{N_A+N_B}{n}}.}
+\boxed{P(n_A)=\frac{\binom{N_A}{n_A}\binom{N_B}{n-n_A}}{\binom{N_A+N_B}{n}}}.
 $$
 
-This hypergeometric distribution is zero outside the allowed range. In contrast to the biased coin example, we derive the population probabilities from the physical constraint and the statistical equilibrium assumption.
+In our table the sum is $924$. The even split has a probability of $400/924=43$ percent. Add its two neighbors, and we have $92$ percent. Compare this with the coins. There we chose the bias. Here the probabilities follow from a rule of physics and one assumption.
 
 {{experiment:coupled-equilibrium}}
 
-## 11. What does equilibrium equalize?
+## What becomes equal? {#11-what-does-equilibrium-equalize}
 
-Let $M=N_A+N_B$ and $q=n/M$. Symmetry of all M positions gives an excitation probability q for each unit, hence
-
-$$
-\langle n_A\rangle=N_Aq,\qquad\langle n_B\rangle=N_Bq.
-$$
-
-The exact variance for M greater than one is
+On average every unit is excited with the same probability $q=n/(N_A+N_B)$, because nothing distinguishes one unit from another. Therefore
 
 $$
-\operatorname{Var}(n_A)=N_Aq(1-q)\frac{N_B}{M-1}.
+\langle n_A\rangle=N_Aq,\qquad \langle n_B\rangle=N_Bq .
 $$
 
-To see the origin of the finite-size correction, two distinct positions have joint excitation probability $n(n-1)/[M(M-1)]$. Their covariance is $-q(1-q)/(M-1)$ because the total excitation count is fixed. Summing the variances and pair covariances over positions in A gives the stated result.
-
-Mean energies follow by multiplying populations by $\epsilon$; energy variance follows by multiplying population variance by $\epsilon^2$.
+The large crowd gets more energy, and each unit gets the same. The scatter around this average is
 
 $$
-\frac{\langle E_A\rangle}{N_A}=\frac{\langle E_B\rangle}{N_B}=\epsilon q.
+\operatorname{Var}(n_A)=N_Aq(1-q)\,\frac{N_B}{N_A+N_B-1}.
 $$
 
-The model equalizes mean energy per unit, not total energy. Mean and most probable integer allocation need not coincide. For example, with $N_A=5$, $N_B=49$, and n=8, the mean population in A is 40/54, while the most probable integer allocation is zero. Small systems can have broad distributions and significant finite-size effects.
+The first part is the result for biased coins. The last factor is new. The portions in A and B must add up to $n$, so when A has too many, B has too few. If B is small, it cannot give much, and A scatters less. If B is huge, the factor becomes one, and A behaves like independent coins with the bias $q$. **A large neighbor turns a fixed total into a bias.** We will build on this soon.
 
-This equality of energy per unit is a consequence of the identical independent-unit model, not a universal equilibrium condition. Systems with different energy spectra or interactions need not have the same mean energy per constituent at equilibrium.
+You may now think that equilibrium equalizes the energy per unit. For identical units it does. But put these magnets in contact with a gas, whose molecules have quite different energy levels. There is no reason to expect equal energy per member. So what becomes equal in general?
 
-## 12. A universal candidate: maximizing multiplicity
+## The question that leads to temperature {#12-a-universal-candidate-maximizing-multiplicity}
 
-For two general weakly coupled systems with multiplicities $\Omega_A(E_A)$ and $\Omega_B(E_B)$, suppose energy is the only exchanged conserved quantity and the combined energy is fixed. The probability of an energy allocation is proportional to
-
-$$
-\Omega_{AB}(E_A)=\Omega_A(E_A)\Omega_B(E-E_A).
-$$
-
-Before taking a continuous derivative, return to the exact binary model. Write $k=n_A$ and let $k$ and $k+1$ both be allowed allocations. Cancellation of factorials in the hypergeometric probabilities gives
+Look at a single portion of energy that moves from B to A. A gains ways, and B loses ways. The ratio of the new number of ways to the old one is
 
 $$
-\frac{P(k+1)}{P(k)}=\frac{N_A-k}{k+1}\frac{n-k}{N_B-n+k+1}.
+\frac{P(n_A+1)}{P(n_A)}=\underbrace{\frac{\Omega_A(n_A+1)}{\Omega_A(n_A)}}_{\text{A gains}}\times\underbrace{\frac{\Omega_B(n_B-1)}{\Omega_B(n_B)}}_{\text{B loses}} .
 $$
 
-The first factor compares the number of configurations in A after gaining an excitation; the second compares the number in B after losing one. A ratio greater than one means that the neighboring allocation with one more excitation in A is more probable; a ratio less than one means it is less probable. At an interior mode, the ratio from the preceding allocation is at least one and the ratio to the following allocation is at most one. Equality can produce tied modes. At a boundary only the allowed neighbor is compared.
+If the ratio is larger than one, the move leads to a more common macrostate. If it is smaller than one, the reverse move does. At the peak, neither pays. The gain of one crowd just balances the loss of the other.
 
-For example, take $N_A=20$, $N_B=40$, and $n=24$. The ratios at $k=7$ and $k=8$ are $221/192$ and $192/225$, respectively. The ratio decreases with $k$ throughout the allowed neighboring pairs, so the unique mode is $k=8$. The two fractions are then both 0.4. This agreement of mode and mean is particular to this example; it is not required in a finite system.
-
-Taking logarithms makes the two subsystem contributions explicit:
+Products and ratios are awkward. Take the logarithm, and they become sums and differences. For large crowds the difference made by one small portion is a slope, and the peak lies where the two slopes match:
 
 $$
-\ln\frac{P(k+1)}{P(k)}=
-[\ln\Omega_A(k+1)-\ln\Omega_A(k)]
-+[\ln\Omega_B(n-k-1)-\ln\Omega_B(n-k)].
+\boxed{\frac{\partial\ln\Omega_A}{\partial E_A}=\frac{\partial\ln\Omega_B}{\partial E_B}}.
 $$
 
-Here the multiplicities are written as functions of excitation count. In energy notation, with $E_A=k\epsilon$ and $E_B=(n-k)\epsilon$, a transfer increases $E_A$ by $\epsilon$ and decreases $E_B$ by the same amount. If the logarithmic multiplicities admit smooth interpolations whose slopes vary little over this energy increment, the leading Taylor term is
+Nothing in this line mentions two states. It holds for any two systems that share energy, a magnet and a gas, or a spoon and a cup of tea. **What becomes equal is not the energy, but how strongly the number of ways responds to energy.** We have found the quantity before we have given it a name.
 
-$$
-\ln\frac{P(k+1)}{P(k)}\approx\epsilon\left(\frac{\partial\ln\Omega_A}{\partial E_A}-\frac{\partial\ln\Omega_B}{\partial E_B}\right).
-$$
+## Worked example: where do the portions go?
 
-The derivatives are evaluated at the initial allocation, holding the other subsystem constraints fixed. This is an approximation to the finite difference, not an exact equality for a finite discrete spectrum. The sign of the exact ratio compares equilibrium probabilities; it does not by itself specify transition rates or guarantee the direction of an individual transfer.
+Crowd A has $20$ units, B has $40$, and they share $24$ portions. Where is the peak, and how sharp is it?
 
-For discrete systems, compare products at allowed energies. For a smooth large-system description, use multiplicities in consistent narrow energy bins (or an appropriate density-of-states formulation). At a differentiable interior maximum with positive multiplicities,
+1. **Reason.** With identical units, expect equal shares per unit: $q=24/60=0.4$, so $8$ portions in A and $16$ in B.
+2. **Test the peak with single moves.** To take A from $7$ to $8$ portions, use the ratio of neighbors: $\frac{13}{8}\times\frac{17}{24}=1.15$. This is above one, so the move pays. From $8$ to $9$: $\frac{12}{9}\times\frac{16}{25}=0.85$. This is below one. The peak is at $8$.
+3. **Width.** The variance is $20\times0.4\times0.6\times40/59=3.25$, so the typical miss is $1.8$ portions. You will often find $6$ or $10$ in A.
+4. **Now think big.** Make both crowds $10^{20}$ times larger. The relative miss shrinks by a factor of $10^{10}$. The peak becomes a needle, and nobody will ever see anything but the balance.
 
-$$
-0=\frac{d\Omega_{AB}}{dE_A}
-=\Omega_B\frac{\partial\Omega_A}{\partial E_A}-\Omega_A\frac{\partial\Omega_B}{\partial E_B}.
-$$
+## What we have, and what is missing
 
-Dividing by the product gives
-
-$$
-\boxed{\frac{\partial\ln\Omega_A}{\partial E_A}=\frac{\partial\ln\Omega_B}{\partial E_B}.}
-$$
-
-We have identified a general stationarity condition without prescribing what physical property must equalize. A stationary point is not necessarily a maximum. A strictly negative second derivative of the combined logarithm is sufficient for a local maximum, while global equilibrium requires comparing all allowed allocations, including boundaries. Multiple peaks or broad distributions require additional care.
-
-We have two reasons to examine the logarithm of multiplicity. For fixed subsystem allocations, multiplication of independent configuration counts becomes addition:
-
-$$
-\ln\Omega_{AB}=\ln\Omega_A+\ln\Omega_B.
-$$
-
-Moreover, its derivative appears naturally in the equilibrium condition. Define the dimensionless mathematical quantity $L(E)=\ln\Omega(E)$ for positive multiplicity. Then the favored allocation maximizes
-
-$$
-L_A(E_A)+L_B(E-E_A),
-$$
-
-and an interior stationary allocation satisfies
-
-$$
-\frac{\partial L_A}{\partial E_A}=\frac{\partial L_B}{\partial E_B}.
-$$
-
-The logarithm of the total count after summing over allocations is not exactly the logarithm of the largest product. The latter may dominate in an appropriate large-system limit. Do not conflate them in finite systems.
-
-The additive logarithmic measure and its energy derivative give us a starting point for the next theoretical development. First, we examine how a system can explore the allocations we have counted.
+One assumption and some counting tell us where energy will be found. But we have only compared *finished* states. We have not shown that a system which starts far from the peak will actually get there. Let us watch one do it.
 
 ## Right for the wrong reason?
 
