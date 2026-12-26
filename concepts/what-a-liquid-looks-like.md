@@ -1,4 +1,6 @@
 <!-- What a liquid looks like | Stand on a molecule, count its neighbors at every distance, and turn that picture into energy, pressure, and compressibility. -->
+**Play first.** Sit on a molecule in a liquid and look around. You will see neighbors in rings. What makes the rings: the attraction between the molecules, or only the lack of room? [Switch the attraction off](../lab/liquid-state.html#looking-around-a-molecule) and find out.
+
 ## The question an average cannot answer
 
 The van der Waals equation gives every molecule the same surroundings: an even fog of neighbors with the average density. We found that this picture describes splitting but gets the liquid wrong. What is missing?

@@ -1,4 +1,6 @@
 <!-- Heat and yield of reactions | Trace the heat of a reaction to its bonds, predict a flame, and see how temperature forces a compromise. -->
+**Play first.** A flame needs oxygen. So give it twice as much air. Does it become hotter, colder, or stay the same? Guess, then [open the damper](../lab/reactions.html#how-hot-is-a-flame).
+
 ## Where does the heat of a fire come from?
 
 A flame does not release the energy "stored in the fuel". Breaking the bonds of methane *costs* energy. Oxygen has a weak double bond for its size. The products, carbon dioxide and water, have strong ones. The heat is the difference between what the new bonds return and what the old bonds cost.

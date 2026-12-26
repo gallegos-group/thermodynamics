@@ -1,4 +1,6 @@
 <!-- Hard spheres, the skeleton of liquids | Find how much pressure crowding alone creates, repair the van der Waals room, and see order appear without attraction. -->
+**Play first.** Fill a box with hard balls that never attract. How full can it be before nothing moves: a quarter, a half, three quarters? Write down your number. Then [raise the filled fraction](../lab/liquid-state.html#hard-spheres-under-pressure) and see how the pressure answers.
+
 ## Why throw the attraction away?
 
 We just saw that packing shapes a dense liquid. There is a simple reason. A molecule deep in a liquid is pulled by neighbors on every side, and the pulls nearly cancel. The pushes do not. They are short and sudden, and they decide who can be where. As David Chandler put it, [repulsive forces "are found to determine the structure of dense liquids"](https://arxiv.org/pdf/1609.04837).

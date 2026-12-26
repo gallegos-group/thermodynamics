@@ -1,4 +1,6 @@
 <!-- Boiling a mixture | Predict what leaves first, draw phase diagrams, calculate a flash, and see why distillation stops at an azeotrope. -->
+**Play first.** Heat a half-and-half mixture of benzene and toluene until the first bubble appears. Is the bubble half and half? Which way does it lean? Guess, then [heat the mixture](../lab/mixtures.html#boiling-diagram) through the whole range and follow both compositions.
+
 ## What leaves first?
 
 Heat a mixture of benzene and toluene. Benzene attracts its neighbors less, so it escapes more easily. The vapor will contain more benzene than the liquid. This small difference is the basis of distillation, the most common large-scale separation in the chemical industry.

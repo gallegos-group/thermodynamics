@@ -1,4 +1,6 @@
 <!-- The edge of a liquid and the birth of a droplet | Look at the few molecular layers where one phase ends, and find out why clouds need dust. -->
+**Play first.** Moist air holds three times more water than it should. So it must rain at once, or not? Guess how long you would wait for the first droplet in perfectly clean air. Then [raise the supersaturation slowly](../lab/beyond-averages.html#birth-of-a-droplet) and watch for the moment when everything changes.
+
 ## Why is a droplet round?
 
 A water strider stands on a pond. A needle can float. Water behaves as if it had a skin. There is no skin, only molecules that miss some neighbors.

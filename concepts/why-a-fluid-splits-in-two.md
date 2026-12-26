@@ -1,4 +1,6 @@
 <!-- Why a fluid splits in two | Follow a cold fluid that cannot stay uniform, find what its two parts share, and predict vapor pressure and boiling. -->
+**Play first.** A sealed tube holds liquid and vapor. You push in more molecules at the same temperature. Does the liquid become denser? Does the vapor? Decide, then [change the overall density](../lab/phase-equilibrium.html#splitting-a-fluid) and watch which numbers move and which refuse to.
+
 ## The question we left open
 
 Take the van der Waals fluid, cool it below its critical temperature, and set its density in the middle of the forbidden range. Squeezing a small region lowers its pressure, so the surroundings push in more molecules, and the region becomes denser still. Next to it, a thinner region empties out. The fluid cannot stay as it is. What does it become?

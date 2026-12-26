@@ -1,4 +1,6 @@
 <!-- Mixtures and the phase rule | Give every species its own share of a property, mix without interactions, and count how many variables you may choose. -->
+**Play first.** Two kinds of molecules share a glass. You make life more comfortable for one kind. Can life stay the same for the other? [Slide the composition](../lab/mixtures.html#reading-tangent-intercepts) and watch the two ends of the tangent line.
+
 ## One plus one is not always two
 
 Mix $50\,\mathrm{cm^3}$ of ethanol with $50\,\mathrm{cm^3}$ of water. You get about $96\,\mathrm{cm^3}$. Nothing evaporated. What happened to the rest?
@@ -21,11 +23,15 @@ $$
 
 The most important case is the Gibbs energy, because $\overline G_i=\mu_i$. The chemical potential is the partial molar Gibbs energy.
 
+**Try it with marbles and sand.** Fill a bucket with marbles and pour in one cup of sand. The level hardly rises, because the sand slips into the gaps. In this company the sand has a partial volume near zero. Pour the same cup into a bucket of sand, and the level rises by a full cup. The grains did not change. Their neighbors did.
+
 **Partners are not independent.** Suppose a change makes life better for the water. Then it must have changed life for the ethanol too. Differentiate the sum and compare it with the definition. At constant $T$ and $P$ this gives
 
 $$
 \boxed{\sum_ix_i\,d\mu_i=0}.
 $$
+
+Try numbers. One molecule in four is ethanol. A small change raises the chemical potential of ethanol by $3$ units. Then $0.25\times3+0.75\times d\mu_{\rm water}=0$, and that of water must fall by $1$. The two always move in opposite directions, and the rarer species moves farther.
 
 This is the **Gibbs–Duhem equation**. In a mixture of two species you need to measure only one of them. It is also a test for data. If two measured curves break this rule, at least one of them is wrong.
 

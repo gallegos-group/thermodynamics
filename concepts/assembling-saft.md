@@ -1,4 +1,6 @@
 <!-- Assembling a molecular equation of state | Add spheres, attraction, chains, and bonds into SAFT, and compare a molecular model with a cubic equation. -->
+**Play first.** You now have balls, attraction, strings, and glue. Can they describe real propane and real ethanol? Say what you expect: right within a factor of two, ten percent, or one percent? [Test them against measurements](../lab/liquid-state.html#test-a-molecular-equation-of-state).
+
 ## Four ideas, one sum
 
 Every article in this part added one feature to the previous fluid. Write the result in one line:
@@ -36,6 +38,20 @@ A substance without sticky spots needs three numbers.
 | Ethanol | $2.38$ | $3.18$ | $198$ | $2653$ |
 
 They are found by fitting vapor pressures and liquid densities of the pure substance. Because they have a molecular meaning, you can check them with common sense. The diameter of a methane molecule is reasonable. The number of beads grows steadily with the length of an alkane. You can therefore estimate the numbers for a longer alkane that nobody has measured. The parameters of a cubic equation do not allow this so easily, since they come from a critical point that a long molecule may never reach before it decomposes.
+
+### How large is each part?
+
+A sum is easier to trust when you know the size of its terms. Here they are for three liquids, in units of $k_BT$ per molecule. Zero is an ideal gas at the same temperature and volume.
+
+| Part | Methane, $133\,\mathrm K$ | Propane, $259\,\mathrm K$ | Ethanol, $298\,\mathrm K$ |
+|---|---:|---:|---:|
+| Spheres | $+3.0$ | $+5.1$ | $+7.1$ |
+| Attraction | $-6.2$ | $-7.5$ | $-8.2$ |
+| Chain | $0$ | $-1.1$ | $-1.8$ |
+| Bonds | $0$ | $0$ | $-4.7$ |
+| Sum | $-3.2$ | $-3.6$ | $-7.6$ |
+
+Read it like a household budget. Crowding is the big expense, and attraction is the big income. What is left is only a few $k_BT$, the small difference between two large numbers. This is why a small error in one term can spoil a vapor pressure. And look at ethanol: its sticky spots contribute more than half of the final sum.
 
 {{experiment:test-a-molecular-equation-of-state}}
 

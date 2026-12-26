@@ -1,9 +1,23 @@
 <!-- Attraction as a perturbation | Place attraction on the hard-sphere skeleton, one careful correction at a time, and predict a critical point from a pair energy. -->
+**Play first.** Hard balls are packed in a box. Now switch on a weak attraction. In which box will the balls move more to enjoy it: one that is nearly empty, or one that is nearly full? Guess, then compare the second correction [in a thin gas and in a liquid](../lab/liquid-state.html#attraction-on-a-skeleton).
+
 ## Put the attraction back gently
 
 We know the free energy of hard spheres. We want the free energy of spheres that also attract. Since the attraction hardly changes where the molecules are, treat it as a small disturbance and ask what it does on average.
 
 This is a method worth remembering: **solve a simple problem that has the right structure, and then correct it.**
+
+## Try it on two arrangements
+
+Suppose the balls had only two arrangements, and without attraction both were equally likely. The attraction lowers the energy of the first by $0.5\,k_BT$ and of the second by $1.5\,k_BT$. How much does the free energy fall?
+
+**The exact answer.** Average the Boltzmann factors. $e^{0.5}=1.65$ and $e^{1.5}=4.48$, so the average is $3.07$. Its logarithm is $1.12$. The free energy falls by $1.12\,k_BT$.
+
+**A lazy guess.** Just average the energies: $1.00\,k_BT$. This is already close, but a little too small. The guess forgets that the fluid now visits the better arrangement more often.
+
+**A better guess.** The two energies lie $0.5$ above and below their average. Square this: $0.25$. Take half: $0.125$. Add it to the lazy guess, and you get $1.125$. The exact number is $1.120$.
+
+That is the entire method: *the average, plus half of the squared spread*. Now make the spread larger, with energies of $0$ and $2\,k_BT$. The method gives $1.50$ and the exact answer is $1.43$. It works when the energies do not differ much. Real molecules have countless arrangements instead of two, and the steps are the same.
 
 ## The first correction: do not rearrange
 

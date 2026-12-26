@@ -1,4 +1,6 @@
 <!-- From crowding and attraction to an equation of state | Replace many neighbors by an average, derive the van der Waals equation, and find the temperature below which a uniform fluid gives up. -->
+**Play first.** Squeeze a gas and it pushes back. Could there be a fluid that pushes back *less* the more you squeeze it? Look for one [with two sliders](../lab/real-fluids.html#room-and-attraction). Remember where you found it.
+
 ## Too many neighbors to count
 
 In a dilute gas we could follow one pair at a time. In a dense fluid every molecule is surrounded, and its neighbors come and go constantly. Here the crowd becomes an advantage. With many neighbors, the push and pull that a molecule feels is nearly the same from moment to moment. Part I used the same idea when large numbers made averages predictable.

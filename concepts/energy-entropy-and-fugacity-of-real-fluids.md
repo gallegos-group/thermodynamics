@@ -1,4 +1,6 @@
 <!-- Energy, entropy, and fugacity of real fluids | Turn the forces on gradually to find how interactions change energy, entropy, and escaping tendency, then predict what happens in a valve. -->
+**Play first.** Gas rushes through a valve. Nobody heats it and nobody cools it. Does it come out warmer, colder, or the same? Choose a gas and [open the valve](../lab/real-fluids.html#throttling-a-real-gas). Then look for a case that does the opposite.
+
 ## Why does a gas cool in a valve?
 
 Open the valve on a carbon dioxide cylinder and frost forms at the outlet. No heat is removed and no work is extracted. If the gas were ideal its temperature would not change at all. Helium does the opposite and warms slightly.

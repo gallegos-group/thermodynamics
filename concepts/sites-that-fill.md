@@ -1,4 +1,6 @@
 <!-- Sites that fill | Fill a surface, an acid, and a hemoglobin molecule with one idea: the two-state unit in contact with a reservoir. -->
+**Play first.** Your blood must grab oxygen in the lungs and let go of it in the muscles. Would four seats that ignore each other do this well? Then let the seats [help each other](../lab/reactions.html#filling-sites-together), and compare how much is delivered.
+
 ## A parking problem
 
 A surface has places where molecules can park. So has a protein in your blood, a grain of charcoal in a gas mask, and an acid group in vinegar. A place is empty or full. That is again the unit with which we started, but now its two states differ by one *molecule*. The [open system](matter-crossing-a-boundary.html#a-small-system-open-to-a-reservoir) tells us the weights: $1$ for empty and $e^{(\mu-\varepsilon)/(k_BT)}$ for full.

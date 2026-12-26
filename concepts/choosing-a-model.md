@@ -1,4 +1,6 @@
 <!-- Choosing a model | Compare every model of this part on real design questions, and learn to defend a choice. -->
+**Play first.** You must describe ethanol, and a menu offers five models. Which question would you ask first: how accurate is it, or what does it know about ethanol? Look once more at [a model that knows its molecules](../lab/liquid-state.html#test-a-molecular-equation-of-state), and change the fluid. Where does it slip?
+
 ## Which one should I use?
 
 A process simulator offers dozens of property models in a menu. It will calculate with any of them and will not complain. The choice changes the number of trays in a column, the power of a compressor, and sometimes whether a separation is possible at all. How do you decide?
@@ -95,6 +97,16 @@ The same mistake is too optimistic at one end and too pessimistic at the other. 
 - **Write down why you chose it.** "It was the default" is not a reason.
 
 Two models that agree may share the same mistake. A measurement does not.
+
+## Right for the wrong reason?
+
+**You see:** the simulation agrees with the measured purity of an operating column.
+
+**Your explanation:** the property model is right.
+
+**A rival:** the model gives the wrong ratio of volatilities, and somebody adjusted the efficiency of the trays until the purity fitted. Two errors cancel.
+
+**What would decide?** Change something and predict again *without* a new adjustment. Use another feed composition, another pressure, or a sample from the middle of the column. Two errors that cancel at one point rarely cancel at the next. A single agreement tests the adjustment. A second one tests the model.
 
 ## Test your intuition
 

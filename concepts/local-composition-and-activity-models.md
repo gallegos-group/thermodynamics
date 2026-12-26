@@ -1,4 +1,6 @@
 <!-- Local composition and activity models | Let molecules choose their neighbors, and see what Wilson, NRTL, UNIQUAC, and UNIFAC really assume. -->
+**Play first.** Three models with three different pictures of a liquid are fitted to the same mixture. If all three agree, is at least one of the pictures true? Keep your answer in mind while you [compare them with measurements](../lab/mixtures.html#three-models-one-solution).
+
 ## Do molecules sit at random?
 
 The regular solution fills its seats without looking. Real molecules look. If a neighbor of the right kind lowers the energy by $k_BT$, it is chosen more often. Around a water molecule in ethanol there is not the average mixture but a **local composition**.
@@ -10,6 +12,12 @@ $$
 $$
 
 Here $x_{21}$ is the fraction of species 2 around a central molecule of species 1. Grant Wilson used this idea in 1964. Almost all activity models in process simulators descend from it.
+
+### Fill one seat by hand
+
+A mixture is half red and half blue. A red molecule likes a red neighbor better, by a factor of two. For each empty seat beside it, the odds are not $1:1$ but $2:1$. So $67$ percent of its neighbors are red, although only $50$ percent of the mixture is. A factor of two sounds like much. It needs an energy of only $RT\ln2=1.7\,\mathrm{kJ/mol}$ at room temperature, a small part of a hydrogen bond.
+
+Now make red rare, with $10$ percent. The odds for a red neighbor are $2\times0.1:0.9$, which is $18$ percent. Red molecules still find each other more often than chance, but most of their neighbors are blue. **Preference changes the odds, and it cannot create partners that are not there.**
 
 ## Three models from one idea
 

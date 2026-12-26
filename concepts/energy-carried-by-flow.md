@@ -1,4 +1,6 @@
 <!-- Energy carried by flow | Follow matter through pumps, turbines, nozzles, and valves with one balance of energy and one of entropy. -->
+**Play first.** You want a gas to flow faster. Do you make the pipe narrower or wider? Most people are sure. [Raise the pressure](../lab/flow-and-cycles.html#gas-through-a-nozzle) and look at the shape the gas asks for.
+
 ## What does a molecule bring through the door?
 
 So far a system stood still and we watched it. A chemical plant never stands still. Steam rushes through a turbine, gas is squeezed in a compressor, and liquid passes a valve. New molecules replace the old ones every second.

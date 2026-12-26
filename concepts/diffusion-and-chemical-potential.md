@@ -1,4 +1,6 @@
 <!-- How molecules find their way | Let blind walkers spread, find what really drives diffusion, and meet mixtures that unmix by themselves. -->
+**Play first.** A hundred blindfolded walkers start in the middle of a hall. After an hour they have spread ten meters. How far after four hours? Guess, then [let the crowd walk](../lab/beyond-averages.html#a-crowd-of-walkers).
+
 ## How does a molecule know where to go?
 
 Open a bottle of perfume in a corner. After a while the scent reaches the whole room. It looks as if the molecules wanted to go where there are few of them. But a molecule knows nothing about concentration. It is hit from all sides and turns at random.

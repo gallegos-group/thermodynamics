@@ -1,4 +1,6 @@
 <!-- Power and cold from a fluid that boils | Follow water through a power plant, pump heat uphill, and liquefy air with one valve. -->
+**Play first.** You may improve one thing in a power plant: hotter steam, higher pressure, or colder cooling water. Which would you pay for? Place your bet, then [turn one knob at a time](../lab/flow-and-cycles.html#steam-power-cycle).
+
 ## Why boil water to move a train?
 
 A [cycle between two temperatures](engines-refrigeration-and-property-diagrams.html#13-carnot-s-bound-for-arbitrary-working-substances) cannot do better than Carnot. Nothing in that statement mentions water, steam, or boiling. Why then do power plants boil water?
