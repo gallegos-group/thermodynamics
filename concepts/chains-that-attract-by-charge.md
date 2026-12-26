@@ -1,6 +1,16 @@
 <!-- When opposite chains meet | Mix two charged polymers and find a liquid within a liquid. Derive its phase diagram and test two rival stories about why it forms. -->
 **What to bring.** [Liquids on a lattice](liquids-on-a-lattice.html) for long chains, the [energy of the ion cloud](ions-in-solution.html#the-cloud-lowers-the-free-energy), and the [common tangent](why-a-fluid-splits-in-two.html).
 
+## In plain words
+
+Take a strip of tape with a very weak glue. One square millimeter holds almost nothing. A long strip holds well, because all of its parts work together.
+
+A long chain in water is such a strip. Suppose that one unit gains only $0.1\,k_BT$ when it lies beside a chain of opposite charge. For a single unit this is nothing. The factor is $e^{0.1}=1.1$, and thermal motion laughs at it. But tie 100 units together, and the chain gains $10\,k_BT$. The factor is $e^{10}=22{,}000$. **Weak and many beats strong and few.**
+
+So long chains of opposite charge gather, although each contact is feeble. And because each contact is feeble, every single one can open and close easily. The chains stay together and still slide past each other. That is not a solid lump. It is a liquid.
+
+Now add table salt. Its small ions also like opposite charges, and there are very many of them. They offer each unit another partner. The gain per unit falls a little, say from 0.1 to 0.02. For the chain it falls from 10 to 2, and the liquid dissolves.
+
 ## Two clear solutions make a cloudy one
 
 Dissolve gelatin in water. Dissolve gum arabic in another glass. Both are clear. Pour them together at the right acidity, and the mixture turns milky. After some time a syrupy liquid collects at the bottom. It contains nearly all of the polymer, and most of it is still water.

@@ -1,6 +1,16 @@
 <!-- What a liquid looks like | Stand on a molecule, count its neighbors at every distance, and turn that picture into energy, pressure, and compressibility. -->
 **Play first.** Sit on a molecule in a liquid and look around. You will see neighbors in rings. What makes the rings: the attraction between the molecules, or only the lack of room? [Switch the attraction off](../lab/liquid-state.html#looking-around-a-molecule) and find out.
 
+## In plain words
+
+Put a coin on the table and push other coins of the same kind against it. Exactly six fit around it. Now try to put a coin *a little* farther away than these six. You cannot, because the six are in the way. The next coins have to stand behind them, in a second ring.
+
+Nobody pulled the coins together. **The rings appear because there is no room for anything else.** A liquid looks like this in three dimensions, but its rings are blurred, because everything moves.
+
+Why should an engineer care about rings? Because a molecule feels only its nearest neighbors, and the first ring tells you how many there are. In liquid argon it holds about 12. One pair of argon atoms is worth about $1\ \mathrm{kJ/mol}$, and each pair belongs to two atoms. So an atom is held by $12/2=6\ \mathrm{kJ/mol}$. The measured value is $5.7$.
+
+You looked at a picture, counted to twelve, and found the energy that it takes to boil argon.
+
 ## The question an average cannot answer
 
 The van der Waals equation gives every molecule the same surroundings: an even fog of neighbors with the average density. We found that this picture describes splitting but gets the liquid wrong. What is missing?

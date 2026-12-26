@@ -1,6 +1,25 @@
 <!-- Sites that fill | Fill a surface, an acid, and a hemoglobin molecule with one idea: the two-state unit in contact with a reservoir. -->
 **Play first.** Your blood must grab oxygen in the lungs and let go of it in the muscles. Would four seats that ignore each other do this well? Then let the seats [help each other](../lab/reactions.html#filling-sites-together), and compare how much is delivered.
 
+## In plain words
+
+A parking lot stands at a busy road. Each place is empty or taken. When will it be half full?
+
+That depends on two things: how many cars pass, and how much the drivers like the place. Let $r$ be the ratio of "taken" to "empty". Twice as many cars make it twice as large. So the fraction taken is $r/(1+r)$.
+
+| Cars, compared with half full | Fraction taken |
+|---:|---:|
+| 1/10 | 9% |
+| 1 | 50% |
+| 10 | 91% |
+| 100 | 99% |
+
+Two things catch the eye. At the beginning, twice as many cars fill twice as many places. At the end, even ten times as many change almost nothing. **You cannot fill the last places by force.**
+
+Now replace the cars by gas molecules and the lot by a surface, or a protein, or an acid that holds protons. The table stays the same. It describes a gas mask, a drug, and the pH of vinegar.
+
+It also shows a problem. To go from 9% to 91% you need a hundredfold change. Your blood has to do most of this between the lungs and the muscles, where the oxygen changes only fivefold. How does it manage? Its places help each other.
+
 ## A parking problem
 
 A surface has places where molecules can park. So has a protein in your blood, a grain of charcoal in a gas mask, and an acid group in vinegar. A place is empty or full. That is again the unit with which we started, but now its two states differ by one *molecule*. The [open system](matter-crossing-a-boundary.html#a-small-system-open-to-a-reservoir) tells us the weights: $1$ for empty and $e^{(\mu-\varepsilon)/(k_BT)}$ for full.

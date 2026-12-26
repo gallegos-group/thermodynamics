@@ -1,6 +1,16 @@
 <!-- Mixtures and the phase rule | Give every species its own share of a property, mix without interactions, and count how many variables you may choose. -->
 **Play first.** Two kinds of molecules share a glass. You make life more comfortable for one kind. Can life stay the same for the other? [Slide the composition](../lab/mixtures.html#reading-tangent-intercepts) and watch the two ends of the tangent line.
 
+## In plain words
+
+A class of 20 students has an average grade of 70. A new student comes, and the average rises to 71. What is the grade of the new student? Not 71. The total went from 1400 to 1491, so the grade is 91. **To find out what somebody contributes, look at how the total changes when they arrive.**
+
+Molecules in a mixture must be asked in the same way. One mole of water has a volume of $18\ \mathrm{cm^3}$. Pour it into a large barrel of water, and the barrel gains 18. Pour it into a large barrel of ethanol, and the barrel gains [only about 14](https://en.wikipedia.org/wiki/Partial_molar_property). The water has not shrunk. Its molecules have found places between the ethanol molecules that nobody was using.
+
+So a mole of water does not have *a* volume. It has a volume *in this company*. The same is true of its energy, its entropy, and its wish to leave. For each of them we ask the question of the new student.
+
+The most important answer is the last one. The amount by which the Gibbs energy of a mixture grows when one more mole of water arrives is the chemical potential of water.
+
 ## One plus one is not always two
 
 Mix $50\,\mathrm{cm^3}$ of ethanol with $50\,\mathrm{cm^3}$ of water. You get about $96\,\mathrm{cm^3}$. Nothing evaporated. What happened to the rest?

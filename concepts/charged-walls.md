@@ -1,6 +1,23 @@
 <!-- Charged walls | Follow ions to a charged surface, find how much charge a wall can hold, and catch the theory when it packs ions like ghosts. -->
 **What to bring.** The [cloud around an ion](ions-in-solution.html#every-ion-has-a-cloud) and the [functional of a density profile](fluids-in-an-external-field.html#one-quantity-that-knows-everything).
 
+## In plain words
+
+Thermal motion can climb a certain voltage by itself. For one unit of charge at room temperature this is about 25 mV, a sixtieth of the voltage of a small battery. **Each 25 mV on a wall multiplies the ions of opposite charge near it by 2.7, and divides the others by the same factor.**
+
+Try it with salt water of 0.1 mol/L.
+
+| Wall | Opposite ions at the wall |
+|---:|---:|
+| 25 mV | 0.27 mol/L |
+| 50 mV | 0.7 mol/L |
+| 100 mV | 5 mol/L |
+| 200 mV | 240 mol/L |
+
+The first lines look reasonable. With so many opposite ions close by, the wall is soon hidden, and a few nanometers away nobody notices its charge. This thin double layer of charge can store electricity.
+
+Now look at the last line. A liter of pure water contains only 55 moles of molecules. Where should 240 moles of ions go? The rule has treated the ions as if they had no size. **A good theory tells you itself where it stops being good, if you look at its numbers.** You will see how to repair it.
+
 ## How does a battery electrode hide its charge?
 
 Put a metal plate into salt water and give it a positive voltage. Negative ions come closer, and positive ones move away. A few nanometers from the plate, nothing of its charge can be felt. The layer of ions is so thin that it stores a large amount of charge at a small voltage. A supercapacitor is nothing else, folded into a carbon full of pores.

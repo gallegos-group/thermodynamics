@@ -1,6 +1,20 @@
 <!-- Energy carried by flow | Follow matter through pumps, turbines, nozzles, and valves with one balance of energy and one of entropy. -->
 **Play first.** You want a gas to flow faster. Do you make the pipe narrower or wider? Most people are sure. [Raise the pressure](../lab/flow-and-cycles.html#gas-through-a-nozzle) and look at the shape the gas asks for.
 
+## In plain words
+
+You enter a crowded bus. You bring what is in your pockets. But somebody behind you also *pushed* you in, and the people inside felt the push.
+
+A kilogram of fluid that enters a machine does the same. It brings its internal energy, and it is pushed in by the fluid behind it. For steam at 100 °C and atmospheric pressure:
+
+- in its pockets: 2506 kJ
+- the push, $Pv=101\ \mathrm{kPa}\times1.67\ \mathrm{m^3}$: 170 kJ
+- together: 2676 kJ
+
+The sum is the enthalpy. **It is the energy that arrives with matter that flows.** You will find it in every steam table, and now you know why the tables list this number.
+
+With it, a power plant becomes simple bookkeeping. Write down what enters and what leaves. If a kilogram of steam enters a turbine with 3400 kJ and leaves with 2300, and no heat was lost, then 1100 kJ went into the shaft. You did not have to know the shape of a single blade.
+
 ## What does a molecule bring through the door?
 
 So far a system stood still and we watched it. A chemical plant never stands still. Steam rushes through a turbine, gas is squeezed in a compressor, and liquid passes a valve. New molecules replace the old ones every second.

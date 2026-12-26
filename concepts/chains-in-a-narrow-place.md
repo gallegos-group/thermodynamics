@@ -13,6 +13,16 @@ Before we join them, make a guess.
 
 In a thin fluid the chains avoid the wall. In a crowded one they press against it. Two effects compete. Can we say more than that?
 
+## In plain words
+
+Hold a pencil in the middle of a room. You can point it in any direction. Now put one end against a wall. Half of the directions are gone, because the pencil would have to go through the wall.
+
+A molecule of two beads has the same trouble. When one bead touches the wall, only half of its positions are allowed. **So you find it there half as often.** Nothing repels it. It has just fewer ways to be there. A longer chain loses more, and stays away more strongly.
+
+But this is the story of a chain that is alone. Fill the room with chains, and each of them is pushed from all sides, except from the side of the wall. Now the crowd presses them against it, as it does with single beads.
+
+So the answer to the question above is "it depends". Few chains avoid the wall, and many chains crowd against it. In between, the two effects balance, and you could believe that the wall does nothing at all. The next section finds the exact rule behind this.
+
 ## The wall counts molecules
 
 There is an exact statement, and we already have it. The [density at a hard wall equals the pressure](crowds-against-a-wall.html#the-wall-feels-the-pressure) divided by $k_BT$. The wall is hit by beads, so this is the density of *beads*:

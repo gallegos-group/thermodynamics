@@ -1,6 +1,21 @@
 <!-- Assembling a molecular equation of state | Add spheres, attraction, chains, and bonds into SAFT, and compare a molecular model with a cubic equation. -->
 **Play first.** You now have balls, attraction, strings, and glue. Can they describe real propane and real ethanol? Say what you expect: right within a factor of two, ten percent, or one percent? [Test them against measurements](../lab/liquid-state.html#test-a-molecular-equation-of-state).
 
+## In plain words
+
+A builder can tell you the price of a house without having built it before. He adds up the walls, the roof, the pipes, and the windows. The sum is not perfect, but you know what every part of it means.
+
+We have the parts of a liquid. Here is the bill for liquid propane at 259 K, in units of $k_BT$ per molecule:
+
+- crowding of the spheres: $+5.1$
+- attraction: $-7.5$
+- joining the beads to a chain: $-1.1$
+- sticky spots: none
+
+The sum is about $-3.6$ (the parts are rounded). This is how much better off a molecule is in the liquid than it would be if nobody noticed anybody.
+
+Ethanol gets one more line, $-4.7$ for its hydrogen bonds. You do not need a new theory for it. **You add a line to the bill.** This is what makes the method so useful in chemical engineering. A new molecule is often a new combination of old parts.
+
 ## Four ideas, one sum
 
 Every article in this part added one feature to the previous fluid. Write the result in one line:

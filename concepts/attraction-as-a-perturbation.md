@@ -1,6 +1,16 @@
 <!-- Attraction as a perturbation | Place attraction on the hard-sphere skeleton, one careful correction at a time, and predict a critical point from a pair energy. -->
 **Play first.** Hard balls are packed in a box. Now switch on a weak attraction. In which box will the balls move more to enjoy it: one that is nearly empty, or one that is nearly full? Guess, then compare the second correction [in a thin gas and in a liquid](../lab/liquid-state.html#attraction-on-a-skeleton).
 
+## In plain words
+
+What is the square root of 101? You do not need a calculator. The square root of 100 is 10, and 101 is only a little more. Correct a little: $10+\frac{1}{2\times10}=10.05$. The exact value is $10.0499$.
+
+You have used one of the most successful ideas in physics. **Find a simple problem close to yours, solve it, and then correct the difference.** It works only if the simple problem is really close. Start from $\sqrt{81}=9$ instead, and the same correction gives $10.11$. That is worse, because you began too far away.
+
+For a liquid, the simple neighbor is a fluid of hard spheres. Is it close enough? The last article says yes. Packing decides where the molecules stand, and attraction hardly moves them. So the first correction is easy: leave everybody in place and add up the attraction. The second asks how much the molecules gain if they may shift a little.
+
+In a dense liquid they can hardly shift at all. So the first correction is already good, exactly where the older theories were worst.
+
 ## Put the attraction back gently
 
 We know the free energy of hard spheres. We want the free energy of spheres that also attract. Since the attraction hardly changes where the molecules are, treat it as a small disturbance and ask what it does on average.

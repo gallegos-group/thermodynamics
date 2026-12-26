@@ -1,6 +1,16 @@
 <!-- Dilute solutions | Explain fizzy drinks, salted roads, kidneys, and desalination with one logarithm. -->
 **Play first.** One glass of water holds sugar, another the same number of moles of table salt. Which one freezes at the lower temperature? Would a different sugar change anything? [Try it](../lab/mixtures.html#strangers-in-a-crowd) before you read why.
 
+## In plain words
+
+Put 2 strangers among 98 water molecules, and let the strangers be of a kind that cannot leave the liquid. At the surface, two of a hundred places are now held by somebody who never evaporates. Fewer water molecules leave. The vapor pressure falls by 2%.
+
+Notice what you did *not* need to know. Not what the strangers are, and not whether they are large or small. **You only counted heads.**
+
+The same count explains more than a glass of sugar water. Ice in contact with the solution gets fewer visitors from the liquid, while its own molecules leave as before. So it melts, unless you cool it. One mole of particles in a kilogram of water lowers the freezing point by 1.86 °C. Seawater contains about 1.1 moles of ions per kilogram, and so you expect it to freeze near −2 °C. It does.
+
+And if two solutions are separated by a wall that lets only water pass, the water goes to the side with more strangers. It pushes with a pressure that you can calculate by treating the strangers as an ideal gas. For the sea this is 27 bar. It is the least pressure you need to press fresh water out of it.
+
 ## A few strangers in a crowd
 
 A liter of seawater contains about $35\,\mathrm g$ of salt. That is about two salt particles for every hundred water molecules. How much can so few strangers do?

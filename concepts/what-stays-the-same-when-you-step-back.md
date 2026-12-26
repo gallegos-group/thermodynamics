@@ -11,6 +11,16 @@ Close by, the fluids are easy to tell apart. Neighbors agree with a likeness of 
 
 The [previous article](near-the-critical-point.html#why-do-different-substances-agree) told you that details disappear when you look from far away. Now we turn the sentence into a calculation.
 
+## In plain words
+
+Take a photograph of a field and make it smaller, again and again. The blades of grass go first, then the flowers. In the end you see only what was large to begin with.
+
+Let us do it with numbers. People stand in a line, and each wears black or white. A neighbor agrees with you with a probability of 80%. Now send away every other person. How often do the new neighbors agree? Either both steps kept the color, $0.8\times0.8=0.64$, or both changed it, $0.2\times0.2=0.04$. Together 68%. Do it again: $0.68^2+0.32^2=56\%$. And again: 51%. **From far away, the line looks like pure chance.** Whatever the neighbors had in common is gone.
+
+If you had begun with 100%, you would have kept 100% forever. So there are two endings, perfect order and perfect chance, and each step takes you toward one of them.
+
+In a plane something new is possible. Between the two endings there is a balance that no step disturbs. A fluid that sits on this balance looks the same from near and from far. That is the critical point, and we can calculate its properties by asking what a single step does.
+
 ## A chain that we can do exactly
 
 Begin with a line. Each site is filled, $s=+1$, or empty, $s=-1$. Neighbors that agree gain the energy $J$, and those that differ lose it. With $K=J/k_BT$ the weight of a pair is $e^{Kss'}$.

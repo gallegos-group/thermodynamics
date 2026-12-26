@@ -1,6 +1,20 @@
 <!-- Heat and yield of reactions | Trace the heat of a reaction to its bonds, predict a flame, and see how temperature forces a compromise. -->
 **Play first.** A flame needs oxygen. So give it twice as much air. Does it become hotter, colder, or stay the same? Guess, then [open the damper](../lab/reactions.html#how-hot-is-a-flame).
 
+## In plain words
+
+Burning is a trade. You sell weak bonds and buy strong ones, and the difference is paid out to you in heat.
+
+For one mole of methane the profit is 802 kJ. Who gets it? Nobody but the gas that is there: the carbon dioxide and water that have just formed, and the nitrogen that came along with the air. Together that is about 10.5 moles. Each mole needs about 38 J to become one kelvin warmer. Share the money:
+
+$$
+\frac{802{,}000}{10.5\times38}\approx2000\ \mathrm K.
+$$
+
+This is the temperature rise of the flame, on the back of an envelope.
+
+Now open the damper and give the fire twice the air that it needs. The profit is the same, but there are 20 moles to share it. Each gets about half. The flame is far colder. **Extra air does not feed a flame that already has enough. It has to be heated.** You can also turn it around: take the nitrogen away and burn in pure oxygen, and only three moles share. This is how welders melt steel.
+
 ## Where does the heat of a fire come from?
 
 A flame does not release the energy "stored in the fuel". Breaking the bonds of methane *costs* energy. Oxygen has a weak double bond for its size. The products, carbon dioxide and water, have strong ones. The heat is the difference between what the new bonds return and what the old bonds cost.
