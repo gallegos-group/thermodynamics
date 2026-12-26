@@ -45,6 +45,8 @@ The owner accepted the S001 local foundation checkpoint on December 3, 2026. The
 | C007-E | Rewrites the five older articles outside the main path (ideal gas, molecular pressure, size and ensemble limits, coarse-graining, statistical equilibrium) in the same style. The two gas articles gain full derivations and worked examples. In the other three, the original mathematics is kept, mostly in folded boxes. Verified locally. Scientific acceptance is pending. |
 | C007-F | Opens the five articles of Part II with an experiment and a plain-words explanation with a small calculation, adds a worked example on the pressure of a single confined atom and a check of the total differential, and completes the rival-explanation sections. Derivations are unchanged. Verified locally. Scientific acceptance is pending. |
 | C007-G | Adds a plain-words explanation with a small calculation to each of the five articles of Part III and completes their rival-explanation sections. Derivations are unchanged. Verified locally. Scientific acceptance is pending. |
+| C007-H | Adds a plain-words explanation with a small calculation to each of the 25 articles of Parts IV to VIII. Derivations are unchanged. The owner answered on December 26, 2026 (UTC) that the book is "turning into something pretty good" and can be fine-tuned later. Verified locally. Scientific acceptance is pending. |
+| C007-I | Adds a plain-words explanation with a small calculation to each of the nine articles of Part IX. Derivations are unchanged. Verified locally. Scientific acceptance is pending. |
 
 ## Future work
 

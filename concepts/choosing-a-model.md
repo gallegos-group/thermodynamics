@@ -1,6 +1,16 @@
 <!-- Choosing a model | Compare every model of this part on real design questions, and learn to defend a choice. -->
 **Play first.** You must describe ethanol, and a menu offers five models. Which question would you ask first: how accurate is it, or what does it know about ethanol? Look once more at [a model that knows its molecules](../lab/liquid-state.html#test-a-molecular-equation-of-state), and change the fluid. Where does it slip?
 
+## In plain words
+
+You would not use a map of the world to find a bakery, and you would not cross an ocean with a town plan. Neither map is wrong. Each leaves out what its user does not need.
+
+Models of fluids are maps. Try the simplest one, the ideal gas, on two gases at 100 bar and 300 K. For nitrogen its error is about half a percent. For methane it is about 15%. It is the same model at the same pressure. **The question is never whether a model is good. The question is what it is good for.**
+
+How could you have known this without the measured values? Look at what the model leaves out, which is attraction. Then ask whether attraction matters for your substance. Nitrogen at 300 K is far above its critical temperature of 126 K. Methane, with 191 K, is much closer to condensing.
+
+This is all there is to the art of choosing. Know what each model has left out. Know what your molecules do. See whether the two collide. The rest of this article practices it on real designs.
+
 ## Which one should I use?
 
 A process simulator offers dozens of property models in a menu. It will calculate with any of them and will not complain. The choice changes the number of trays in a column, the power of a compressor, and sometimes whether a separation is possible at all. How do you decide?

@@ -1,6 +1,22 @@
 <!-- How molecules find their way | Let blind walkers spread, find what really drives diffusion, and meet mixtures that unmix by themselves. -->
 **Play first.** A hundred blindfolded walkers start in the middle of a hall. After an hour they have spread ten meters. How far after four hours? Guess, then [let the crowd walk](../lab/beyond-averages.html#a-crowd-of-walkers).
 
+## In plain words
+
+Toss a coin and take a step to the right for heads and to the left for tails. After 100 steps, where are you? On average, exactly where you began. But you are rarely *there*. Typically you are about 10 steps away, on one side or the other.
+
+Ten is the square root of a hundred. To get twice as far, you need four times as many steps. **A random walk becomes hopeless over long distances.** A small molecule in water shows it:
+
+| Distance | Time |
+|---|---:|
+| 10 µm, a cell | 0.025 s |
+| 0.1 mm | 2.5 s |
+| 1 cm | 7 hours |
+
+So a cell can live without a pump, and you cannot. You need a heart and lungs, because no part of you may be farther from your blood than diffusion can go in a second or so.
+
+Now a puzzle. If each molecule walks blindly, why does sugar always spread *out* of the crowded region? Nobody tells it to. There are just more walkers who can leave the crowded side than walkers who can come back.
+
 ## How does a molecule know where to go?
 
 Open a bottle of perfume in a corner. After a while the scent reaches the whole room. It looks as if the molecules wanted to go where there are few of them. But a molecule knows nothing about concentration. It is hit from all sides and turns at random.

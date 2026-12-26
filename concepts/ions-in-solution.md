@@ -1,6 +1,22 @@
 <!-- Ions in solution | Follow an ion and its cloud of opposite charge, derive the Debye length, and find why salt changes everything. -->
 **Play first.** Put one positive ion in salt water. How far away can another ion still feel it? Now add more salt. Does the ion reach farther or less far? Choose, then [add salt](../lab/mixtures.html#ions-and-their-clouds).
 
+## In plain words
+
+A famous person walks through a town. People gather around. From the far side of the square you no longer see the star. You see a crowd, and it does not interest you any more.
+
+A positive ion in salt water has the same fate. Negative ions come a little closer, and positive ones keep a little away. Together the ion and its crowd are neutral. **From a distance, there is nothing to feel.** A force without an end has become a short one.
+
+How large is the crowd? For simple salts in water there is a handy rule. Divide $0.30$ nm by the square root of the concentration in mol/L.
+
+| Water | Salt (mol/L) | Size of the cloud (nm) |
+|---|---:|---:|
+| Weak salt water | 0.01 | 3 |
+| Body fluids | about 0.15 | 0.8 |
+| Seawater | about 0.7 | 0.4 |
+
+More salt means more people who can join the crowd, so a smaller crowd is enough. In the sea an ion hides behind a cloud that is hardly larger than a water molecule. This is why river mud sinks when the river meets the sea. The particles were kept apart by their charge, and suddenly they no longer feel it.
+
 ## A force that does not stop
 
 Neutral molecules feel each other over a diameter or two. Ions are different. Their energy falls only as $1/r$. A single ion acts on many shells of others at once, and a virial expansion in pairs fails: its integral does not converge. How can a salt solution have ordinary properties at all?

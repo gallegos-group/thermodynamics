@@ -1,6 +1,16 @@
 <!-- Lost work and the price of separation | Measure what every irreversible step throws away and find the least work that nature charges for unmixing. -->
 **Play first.** Carbon dioxide is three hundred times rarer in air than in the smoke of a power plant. Must it cost three hundred times more work to collect it? Write down your factor, then [compare the two](../lab/flow-and-cycles.html#price-of-separation).
 
+## In plain words
+
+A kilogram of boiling water stands in a room at 25 °C. While it cools, it gives away 314 kJ. How much of this could a perfect machine turn into work?
+
+The first joules come at 100 °C, and an engine could use about a fifth of them. The last come at 25 °C and are worth nothing. Add up all the steps, and you get 34 kJ, or 11%. Leave the pot standing on the table, and you get none.
+
+Where did the 34 kJ go? No energy is missing. The room has all 314 kJ. What has disappeared is a *difference*: hot here and cold there. **You cannot live from energy. You live from differences, and once they are gone, no one can sell them to you again.**
+
+Mixing is another way to lose a difference. Salt and water, or smoke and air, mix by themselves and give nothing in return. If you want them apart again, nature sends you a bill, and we can calculate the smallest one she accepts. It depends on how rare the wanted thing is, but only through a logarithm. This will settle the bet that you made above.
+
 ## If energy is conserved, what do we pay for?
 
 A power plant sends more energy into the river than into the grid. The river gains a huge amount of energy, and nobody wants to buy it. Energy is conserved, so it cannot be what we consume. What do we consume?

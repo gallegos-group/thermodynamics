@@ -1,6 +1,16 @@
 <!-- Boiling a mixture | Predict what leaves first, draw phase diagrams, calculate a flash, and see why distillation stops at an azeotrope. -->
 **Play first.** Heat a half-and-half mixture of benzene and toluene until the first bubble appears. Is the bubble half and half? Which way does it lean? Guess, then [heat the mixture](../lab/mixtures.html#boiling-diagram) through the whole range and follow both compositions.
 
+## In plain words
+
+A room holds 50 lively guests and 50 sleepy ones. A lively guest leaves three times as easily. Look at the first people at the door: three lively for each sleepy one. So 75% of those outside are lively, although it was 50% inside.
+
+Now collect these people in a second room and do the same again. The odds are $3:1$ inside, and at the door they become $9:1$, or 90%. A third room gives $27:1$, or 96%. **Each step multiplies the odds by three.**
+
+You have invented distillation. The rooms are the trays of a column. The number three is called the *relative volatility*, and for benzene and toluene it is about 2.5. You see at once how to get a purer product, and why the last bit of purity needs many more trays.
+
+You can also see what would spoil it. Suppose the lively guests become less lively when only a few sleepy ones are left. At some composition both kinds leave equally easily, and the odds stop changing. No number of rooms will help. This happens to ethanol and water. It is the azeotrope.
+
 ## What leaves first?
 
 Heat a mixture of benzene and toluene. Benzene attracts its neighbors less, so it escapes more easily. The vapor will contain more benzene than the liquid. This small difference is the basis of distillation, the most common large-scale separation in the chemical industry.

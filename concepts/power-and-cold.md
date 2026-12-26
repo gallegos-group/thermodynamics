@@ -1,6 +1,19 @@
 <!-- Power and cold from a fluid that boils | Follow water through a power plant, pump heat uphill, and liquefy air with one valve. -->
 **Play first.** You may improve one thing in a power plant: hotter steam, higher pressure, or colder cooling water. Which would you pay for? Place your bet, then [turn one knob at a time](../lab/flow-and-cycles.html#steam-power-cycle).
 
+## In plain words
+
+An engine pushes a fluid out and has to push it back in. Whatever the return costs is lost from the profit. So make the return cheap.
+
+Take one kilogram of water and bring it to 100 bar, in two ways.
+
+- **As a liquid.** It has a volume of one liter, and it hardly changes. The work is pressure times volume, $10^7\ \mathrm{Pa}\times0.001\ \mathrm{m^3}=10$ kJ.
+- **As a vapor.** At 500 K, squeezing it from 1 to 100 bar takes about $\frac{RT}{M}\ln100\approx1060$ kJ, if it behaves as an ideal gas.
+
+The liquid is a hundred times cheaper. **So let the fluid condense, push it back while it is small, and let it boil again.** This is the whole secret of the steam plant. The turbine receives about 1100 kJ from each kilogram, and the pump asks for 10.
+
+Run the same trick backward, and you have a refrigerator. A liquid that boils in a cold place takes up a lot of heat there. Compress its vapor, let it condense in a warm place, and it gives the heat away. The machine in your kitchen and the power plant are the same loop, walked in two directions.
+
 ## Why boil water to move a train?
 
 A [cycle between two temperatures](engines-refrigeration-and-property-diagrams.html#13-carnot-s-bound-for-arbitrary-working-substances) cannot do better than Carnot. Nothing in that statement mentions water, steam, or boiling. Why then do power plants boil water?
