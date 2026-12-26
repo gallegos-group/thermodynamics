@@ -556,5 +556,43 @@
         ]
       }
     ]
+  },
+  "beyond-averages": {
+    "title": "Diffusion, interfaces, and the critical point",
+    "objective": "Use chemical potential and fluctuations where a system is not uniform.",
+    "prerequisites": "Mixtures, phase equilibrium, and fluctuations in open systems.",
+    "steps": [
+      {
+        "id": "diffusion",
+        "resource": "diffusion-and-chemical-potential",
+        "prompt": "Predict a flow from chemical potential.",
+        "excursions": [
+          "a-crowd-of-walkers",
+          "fade-or-grow",
+          "the-breath-of-a-cell",
+          "uphill-or-downhill"
+        ]
+      },
+      {
+        "id": "edges",
+        "resource": "interfaces-and-nucleation",
+        "prompt": "Explain why a new phase has difficulty being born.",
+        "excursions": [
+          "the-edge-of-a-liquid",
+          "birth-of-a-droplet",
+          "a-cloud-in-a-bottle"
+        ]
+      },
+      {
+        "id": "critical",
+        "resource": "near-the-critical-point",
+        "prompt": "Decide where theories of averages fail.",
+        "excursions": [
+          "at-every-scale",
+          "one-curve-for-many-fluids",
+          "stepping-back"
+        ]
+      }
+    ]
   }
 }

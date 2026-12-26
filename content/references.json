@@ -773,7 +773,8 @@
     "summary": "Reviews critical points, density fluctuations, and the limits of mean-field theory.",
     "concepts": [
       "critical-softening",
-      "why-a-fluid-splits-in-two"
+      "why-a-fluid-splits-in-two",
+      "universality"
     ],
     "type": "history",
     "level": "Advanced",
@@ -1044,6 +1045,90 @@
     "summary": "Tells how air was first liquefied on a large scale.",
     "concepts": [
       "gas-liquefaction"
+    ],
+    "type": "history",
+    "level": "General",
+    "access": "Open"
+  },
+  "nobel-chemistry-1968": {
+    "authors": "Nobel Foundation",
+    "title": "Award Ceremony Speech, Nobel Prize in Chemistry 1968",
+    "year": 1968,
+    "venue": "Nobel Foundation",
+    "url": "https://nobelprize.org/prizes/chemistry/1968/ceremony-speech",
+    "summary": "Explains the reciprocal relations of Lars Onsager.",
+    "concepts": [
+      "chemical-potential-gradient"
+    ],
+    "type": "history",
+    "level": "General",
+    "access": "Open"
+  },
+  "cahn-hilliard-1958": {
+    "authors": "J. W. Cahn and J. E. Hilliard",
+    "title": "Free Energy of a Nonuniform System. I. Interfacial Free Energy",
+    "year": 1958,
+    "venue": "Journal of Chemical Physics 28, 258",
+    "url": "https://ui.adsabs.harvard.edu/abs/1958JChPh..28..258C/abstract",
+    "summary": "Derives the energy and thickness of an interface from a gradient term.",
+    "concepts": [
+      "surface-tension"
+    ],
+    "type": "original",
+    "level": "Research paper",
+    "access": "Abstract open"
+  },
+  "wilson-1927-lecture": {
+    "authors": "C. T. R. Wilson",
+    "title": "On the Cloud Method of Making Visible Ions and the Tracks of Ionizing Particles",
+    "year": 1927,
+    "venue": "Nobel lecture",
+    "url": "https://nobelprize.org/prizes/physics/1927/wilson/lecture",
+    "summary": "Describes condensation on ions and the cloud chamber.",
+    "concepts": [
+      "nucleation"
+    ],
+    "type": "original",
+    "level": "Nobel lecture",
+    "access": "Open"
+  },
+  "thomson-1871": {
+    "authors": "J. Thomson",
+    "title": "Continuity of the Fluid and Gaseous States of Matter",
+    "year": 1871,
+    "venue": "Nature 5, 106",
+    "url": "https://www.nature.com/articles/005106a0.pdf",
+    "summary": "Discusses the critical point found by Andrews and a continuous curve between liquid and gas.",
+    "concepts": [
+      "critical-fluctuations"
+    ],
+    "type": "original",
+    "level": "Research paper",
+    "access": "Open"
+  },
+  "levelt-sengers-1977": {
+    "authors": "A. Levelt Sengers, R. Hocken, and J. V. Sengers",
+    "title": "Critical-point universality and fluids",
+    "year": 1977,
+    "venue": "Physics Today, December 1977",
+    "url": "https://aip.brightspotcdn.com/PTO.v30.i12.42_1.online.pdf",
+    "summary": "Compares measured exponents of fluids with theory.",
+    "concepts": [
+      "universality"
+    ],
+    "type": "data",
+    "level": "General",
+    "access": "Open"
+  },
+  "nobel-physics-1982": {
+    "authors": "Royal Swedish Academy of Sciences",
+    "title": "Press release, Nobel Prize in Physics 1982",
+    "year": 1982,
+    "venue": "Nobel Foundation",
+    "url": "https://nobelprize.org/prizes/physics/1982/press-release",
+    "summary": "Explains the renormalization group of Kenneth Wilson.",
+    "concepts": [
+      "universality"
     ],
     "type": "history",
     "level": "General",

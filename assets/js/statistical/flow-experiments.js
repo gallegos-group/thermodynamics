@@ -4,7 +4,7 @@ import { refrigerants, saturatedWater, steam } from "./process-data.js";
 import { crimson, dot, gold, line, samples } from "./process-ui.js";
 
 const celsius = value => value - 273.15;
-const dome = [...saturatedWater.map(row => [row[4], celsius(row[0])]), ...saturatedWater.toReversed().map(row => [row[5], celsius(row[0])])];
+const dome = [...saturatedWater.map(row => [row[4], celsius(row[0])]), [4.407, 373.95], ...saturatedWater.toReversed().map(row => [row[5], celsius(row[0])])];
 
 export const flowDefinitions = {
   "gas-through-a-nozzle": {

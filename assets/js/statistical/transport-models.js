@@ -79,21 +79,36 @@ export function droplet(temperature, saturation, volume = 2.99e-29, prefactor = 
 // Lattice gas on a square lattice with nearest-neighbor attraction, open to a reservoir that favors neither phase.
 export const latticeCritical = 2 / Math.log(1 + Math.SQRT2);
 export const latticeDensity = reduced => reduced >= 1 ? .5 : .5 + .5 * (1 - Math.sinh(2 / (latticeCritical * reduced)) ** -4) ** .125;
-export function latticeGas({ reduced, size = 48, sweeps = 600, seed = 3 }) {
-  const random = randomSource(seed), beta = 1 / (latticeCritical * reduced), n = size * size;
-  const s = new Int8Array(n).map(() => reduced < 1 ? 1 : random() < .5 ? 1 : -1), fill = [-4, -2, 0, 2, 4].map(h => 1 / (1 + Math.exp(-2 * beta * h)));
+export function latticeGas({ reduced, width = 144, height = 48, sweeps = 500, seed = 3 }) {
+  const random = randomSource(seed), beta = 1 / (latticeCritical * reduced), n = width * height;
+  const s = new Int8Array(n).map(() => reduced < 1 || random() < .5 ? 1 : -1), fill = [-4, -2, 0, 2, 4].map(h => 1 / (1 + Math.exp(-2 * beta * h)));
   let sum = 0, squares = 0, count = 0;
   for (let sweep = 0; sweep < sweeps; sweep++) {
-    let total = 0;
-    for (let parity = 0; parity < 2; parity++) for (let i = 0; i < size; i++) for (let j = (i + parity) % 2; j < size; j += 2) {
-      const h = s[(i ? i - 1 : size - 1) * size + j] + s[(i + 1 < size ? i + 1 : 0) * size + j] + s[i * size + (j ? j - 1 : size - 1)] + s[i * size + (j + 1 < size ? j + 1 : 0)];
-      s[i * size + j] = random() < fill[(h + 4) / 2] ? 1 : -1;
+    for (let parity = 0; parity < 2; parity++) for (let i = 0; i < height; i++) for (let j = (i + parity) % 2; j < width; j += 2) {
+      const h = s[(i ? i - 1 : height - 1) * width + j] + s[(i + 1 < height ? i + 1 : 0) * width + j] + s[i * width + (j ? j - 1 : width - 1)] + s[i * width + (j + 1 < width ? j + 1 : 0)];
+      s[i * width + j] = random() < fill[(h + 4) / 2] ? 1 : -1;
     }
-    if (sweep >= sweeps / 3) { for (const v of s) total += v; const m = Math.abs(total / n); sum += m; squares += m * m; count++; }
+    if (sweep >= sweeps / 3) {
+      let total = 0;
+      for (const v of s) total += v;
+      const m = Math.abs(total / n);
+      sum += m; squares += m * m; count++;
+    }
   }
-  const mean = sum / count;
-  let near = 0, far = 0;
-  const filled = [];
-  for (let i = 0; i < size; i++) for (let j = 0; j < size; j++) { near += s[i * size + j] * s[i * size + (j + 1) % size]; far += s[i * size + j] * s[i * size + (j + 8) % size]; if (s[i * size + j] > 0) filled.push([j, i]); }
-  return { filled, order: mean, fluctuation: n * (squares / count - mean * mean) / 4, neighbor: near / n, distant: far / n };
+  const mean = sum / count, correlation = [1, 2, 4, 8, 16].map(r => {
+    let total = 0;
+    for (let i = 0; i < height; i++) for (let j = 0; j < width; j++) total += s[i * width + j] * s[i * width + (j + r) % width];
+    return [r, total / n];
+  });
+  return { sites: s, width, height, order: mean, fluctuation: n * (squares / count - mean * mean) / 4, correlation };
+}
+// Replace each square of 3 by 3 sites by its majority: one step of looking from farther away.
+export function blocked({ sites, width, height }) {
+  const w = width / 3, h = height / 3;
+  return { width: w, height: h, sites: Int8Array.from({ length: w * h }, (_, index) => {
+    const i = Math.floor(index / w), j = index % w;
+    let total = 0;
+    for (let a = 0; a < 3; a++) for (let b = 0; b < 3; b++) total += sites[(3 * i + a) * width + 3 * j + b];
+    return Math.sign(total);
+  }) };
 }

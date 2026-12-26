@@ -130,3 +130,5 @@ No energy is lost in either. The valve leaves $h$ and $T$ unchanged and destroys
 </details>
 
 [Previous: Power and cold from a fluid that boils](power-and-cold.html)
+
+[Next: How molecules find their way](diffusion-and-chemical-potential.html)

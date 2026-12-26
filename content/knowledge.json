@@ -1564,6 +1564,135 @@
       "description": "Find the least work to capture a dilute substance.",
       "theory": "minimum-work-of-separation",
       "collection": "flows"
+    },
+    "diffusion-and-chemical-potential": {
+      "kind": "concept",
+      "page": "concepts/diffusion-and-chemical-potential.html"
+    },
+    "random-walk-diffusion": {
+      "kind": "concept",
+      "page": "concepts/diffusion-and-chemical-potential.html",
+      "anchor": "why-is-diffusion-so-slow",
+      "title": "Random walks and diffusion",
+      "description": "Relate distance and time for blind walkers."
+    },
+    "einstein-relation": {
+      "kind": "concept",
+      "page": "concepts/diffusion-and-chemical-potential.html",
+      "anchor": "einstein-s-argument",
+      "title": "Einstein relation",
+      "description": "Connect wandering and friction through equilibrium."
+    },
+    "chemical-potential-gradient": {
+      "kind": "concept",
+      "page": "concepts/diffusion-and-chemical-potential.html",
+      "anchor": "what-really-pushes-a-molecule",
+      "title": "Diffusion from chemical potential",
+      "description": "Predict flow from differences in chemical potential."
+    },
+    "spinodal-decomposition": {
+      "kind": "concept",
+      "page": "concepts/diffusion-and-chemical-potential.html",
+      "anchor": "worked-example-carbon-that-climbed-uphill",
+      "title": "Uphill diffusion",
+      "description": "Explain flow from low to high concentration."
+    },
+    "interfaces-and-nucleation": {
+      "kind": "concept",
+      "page": "concepts/interfaces-and-nucleation.html"
+    },
+    "surface-tension": {
+      "kind": "concept",
+      "page": "concepts/interfaces-and-nucleation.html",
+      "anchor": "how-thick-is-the-edge",
+      "title": "Surface tension and the shape of an interface",
+      "description": "Obtain surface tension from the free energy between two phases."
+    },
+    "kelvin-equation": {
+      "kind": "concept",
+      "page": "concepts/interfaces-and-nucleation.html",
+      "anchor": "pressure-inside-a-small-drop",
+      "title": "Small droplets",
+      "description": "Relate the curvature of a drop to its pressure and vapor pressure."
+    },
+    "nucleation": {
+      "kind": "concept",
+      "page": "concepts/interfaces-and-nucleation.html",
+      "anchor": "why-clouds-need-dust",
+      "title": "Nucleation",
+      "description": "Explain why a new phase needs a rare fluctuation or a surface."
+    },
+    "near-the-critical-point": {
+      "kind": "concept",
+      "page": "concepts/near-the-critical-point.html"
+    },
+    "critical-fluctuations": {
+      "kind": "concept",
+      "page": "concepts/near-the-critical-point.html",
+      "anchor": "molecules-that-agree-over-long-distances",
+      "title": "Critical fluctuations",
+      "description": "Explain why a critical fluid turns milky."
+    },
+    "universality": {
+      "kind": "concept",
+      "page": "concepts/near-the-critical-point.html",
+      "anchor": "why-do-different-substances-agree",
+      "title": "Universality",
+      "description": "Explain why different fluids share an exponent."
+    },
+    "a-crowd-of-walkers": {
+      "kind": "experiment",
+      "page": "lab/beyond-averages.html",
+      "anchor": "a-crowd-of-walkers",
+      "title": "A crowd of walkers",
+      "description": "Let blind walkers spread and push them toward the floor.",
+      "theory": "random-walk-diffusion",
+      "collection": "patterns"
+    },
+    "fade-or-grow": {
+      "kind": "experiment",
+      "page": "lab/beyond-averages.html",
+      "anchor": "fade-or-grow",
+      "title": "Fade or grow",
+      "description": "Watch a wave in composition fade or grow.",
+      "theory": "chemical-potential-gradient",
+      "collection": "patterns"
+    },
+    "the-edge-of-a-liquid": {
+      "kind": "experiment",
+      "page": "lab/beyond-averages.html",
+      "anchor": "the-edge-of-a-liquid",
+      "title": "The edge of a liquid",
+      "description": "Look across the surface between liquid and vapor.",
+      "theory": "surface-tension",
+      "collection": "patterns"
+    },
+    "birth-of-a-droplet": {
+      "kind": "experiment",
+      "page": "lab/beyond-averages.html",
+      "anchor": "birth-of-a-droplet",
+      "title": "Birth of a droplet",
+      "description": "Find the barrier and the rate of condensation.",
+      "theory": "nucleation",
+      "collection": "patterns"
+    },
+    "at-every-scale": {
+      "kind": "experiment",
+      "page": "lab/beyond-averages.html",
+      "anchor": "at-every-scale",
+      "title": "At every scale",
+      "description": "Compare a fluid near its critical point from close by and from far away.",
+      "theory": "critical-fluctuations",
+      "collection": "patterns"
+    },
+    "one-curve-for-many-fluids": {
+      "kind": "experiment",
+      "page": "lab/beyond-averages.html",
+      "anchor": "one-curve-for-many-fluids",
+      "title": "One curve for many fluids",
+      "description": "Test the exponent of the density gap.",
+      "theory": "universality",
+      "collection": "patterns"
     }
   },
   "browse": {
@@ -2505,6 +2634,90 @@
       "label": "All separations",
       "reverse": "Water and salt",
       "description": "Desalination is one example of the least work."
+    },
+    {
+      "from": "counting-and-fluctuations",
+      "to": "random-walk-diffusion",
+      "label": "Counting becomes motion",
+      "reverse": "Counting without time",
+      "description": "Random steps lead toward the most likely arrangement."
+    },
+    {
+      "from": "molecular-pressure",
+      "to": "einstein-relation",
+      "label": "Balance in motion",
+      "reverse": "The final state",
+      "description": "The Boltzmann law fixes the ratio of diffusion and mobility."
+    },
+    {
+      "from": "ideal-gas-chemical-potential",
+      "to": "chemical-potential-gradient",
+      "label": "Differences drive flow",
+      "reverse": "Meaning of μ",
+      "description": "Differences in chemical potential drive diffusion."
+    },
+    {
+      "from": "regular-solution",
+      "to": "spinodal-decomposition",
+      "label": "Unmixing in time",
+      "reverse": "Unmixing at equilibrium",
+      "description": "Dislike between molecules can reverse diffusion."
+    },
+    {
+      "from": "exergy",
+      "to": "chemical-potential-gradient",
+      "label": "Gradients cost work",
+      "reverse": "Total loss",
+      "description": "Flow down a gradient creates entropy."
+    },
+    {
+      "from": "common-tangent",
+      "to": "surface-tension",
+      "label": "The barrier has a price",
+      "reverse": "The barrier in the bulk",
+      "description": "The height above the common tangent sets the surface tension."
+    },
+    {
+      "from": "metastability",
+      "to": "nucleation",
+      "label": "Climb the hill",
+      "reverse": "States that wait",
+      "description": "A metastable phase waits for a critical droplet."
+    },
+    {
+      "from": "number-fluctuations",
+      "to": "critical-fluctuations",
+      "label": "Without limit",
+      "reverse": "The rule",
+      "description": "Number fluctuations diverge at the critical point."
+    },
+    {
+      "from": "pair-distribution",
+      "to": "critical-fluctuations",
+      "label": "Long reach",
+      "reverse": "Near neighbors",
+      "description": "Correlations reach far near the critical point."
+    },
+    {
+      "from": "critical-softening",
+      "to": "universality",
+      "label": "Beyond the average",
+      "reverse": "Average theory",
+      "description": "Fluctuations change the exponent that average theories predict."
+    },
+    {
+      "from": "saft",
+      "to": "surface-tension",
+      "label": "Molecules at an edge",
+      "reverse": "Molecules in bulk",
+      "description": "A molecular free energy can be used inside an interface."
+    },
+    {
+      "from": "osmotic-pressure",
+      "to": "einstein-relation",
+      "label": "Einstein’s starting point",
+      "reverse": "Pressure of a solute",
+      "description": "Einstein began his argument with osmotic pressure."
     }
   ],
   "associations": {
@@ -2741,6 +2954,24 @@
     ],
     "minimum-work-of-separation": [
       "price-of-separation"
+    ],
+    "random-walk-diffusion": [
+      "a-crowd-of-walkers"
+    ],
+    "chemical-potential-gradient": [
+      "fade-or-grow"
+    ],
+    "surface-tension": [
+      "the-edge-of-a-liquid"
+    ],
+    "nucleation": [
+      "birth-of-a-droplet"
+    ],
+    "critical-fluctuations": [
+      "at-every-scale"
+    ],
+    "universality": [
+      "one-curve-for-many-fluids"
     ]
   }
 }
