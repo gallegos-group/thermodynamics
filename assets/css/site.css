@@ -356,3 +356,23 @@ a.person { color: inherit; text-decoration-color: var(--crimson); text-decoratio
 .notebook p { margin: 6px 0 0; color: var(--muted); font-size: .9rem; }
 .notebook-pages > section { padding-block: 10px; border-top: 1px solid var(--line); }
 .notebook-pages p { white-space: pre-wrap; }
+
+/* The self-check before the class */
+.self-check-question { min-width: 0; margin: 0 0 1.2rem; padding: 12px 18px 14px; background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); }
+.self-check-question legend { padding: 0 6px; color: var(--muted); font-size: .9rem; font-weight: 600; }
+.self-check-question > p { margin-bottom: .7rem; }
+.self-check-question .form-row label { font-weight: 600; }
+.self-check-question .form-row input { flex: 0 1 12rem; }
+.self-check-choices label, .self-check-unsure { display: flex; align-items: baseline; gap: 9px; padding: 5px 0; cursor: pointer; }
+.self-check input[type="radio"], .self-check input[type="checkbox"] { flex: none; accent-color: var(--crimson); }
+.self-check-unsure { margin-top: 6px; color: var(--muted); font-size: .94rem; }
+.self-check-verdict { margin-top: 8px; font-weight: 600; }
+[data-verdict="correct"] .self-check-verdict { color: var(--accent); }
+.self-check details summary { cursor: pointer; }
+.self-check details p { margin: .5rem 0 0; }
+.self-check-actions { display: flex; flex-wrap: wrap; gap: 10px; margin: 1.6rem 0; }
+.self-check-actions .btn { font: inherit; font-weight: 600; cursor: pointer; }
+.self-check-actions .ghost { background: transparent; color: var(--crimson); }
+.self-check-result { padding: 18px 22px; background: var(--panel); border: 1px solid var(--line); border-left: 3px solid var(--accent); border-radius: var(--radius); }
+.self-check [hidden], .self-check-result[hidden] { display: none; }
+@media print { .self-check-actions { display: none; } }
