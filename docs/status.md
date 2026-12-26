@@ -47,6 +47,7 @@ The owner accepted the S001 local foundation checkpoint on December 3, 2026. The
 | C007-G | Adds a plain-words explanation with a small calculation to each of the five articles of Part III and completes their rival-explanation sections. Derivations are unchanged. Verified locally. Scientific acceptance is pending. |
 | C007-H | Adds a plain-words explanation with a small calculation to each of the 25 articles of Parts IV to VIII. Derivations are unchanged. The owner answered on December 26, 2026 (UTC) that the book is "turning into something pretty good" and can be fine-tuned later. Verified locally. Scientific acceptance is pending. |
 | C007-I | Adds a plain-words explanation with a small calculation to each of the nine articles of Part IX. Derivations are unchanged. Verified locally. Scientific acceptance is pending. |
+| SM-A | Adds the pathway `thermodynamics-from-one-sum`: 15 workbooks in which the student derives a textbook law from a list of states and compares it with a measurement, and one experiment, `build-a-ladder`. Generalizes the done marks and links of the AI-guided tour to all guided pathways. A numerical suite recalculates every checked answer independently. Published as a draft under the owner's approval of December 26, 2026 (UTC). Scientific acceptance is pending. |
 
 ## Future work
 

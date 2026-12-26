@@ -406,6 +406,652 @@
       }
     ]
   },
+  "thermodynamics-from-one-sum": {
+    "guided": true,
+    "title": "Thermodynamics from one sum",
+    "objective": "Derive the laws of a thermodynamics course yourself, each from a list of what molecules can do.",
+    "prerequisites": "Calculus with one variable, and logarithms. No earlier thermodynamics. If a derivation is new to you, open the first article under “Read more” at that stop.",
+    "steps": [
+      {
+        "id": "why-heat-runs-downhill",
+        "resource": "why-heat-runs-downhill",
+        "leg": {
+          "title": "One rule",
+          "text": "Start with a list of states and nothing else. After three stops you own the method, and it does not change any more."
+        },
+        "prompt": "Two crystals share six quanta. Write down every way they can do it.",
+        "notes": [
+          [
+            "The textbook says",
+            "Heat flows from hot to cold."
+          ],
+          [
+            "You put in",
+            "All divisions of the energy, each state equally likely"
+          ],
+          [
+            "You get out",
+            "Equal slopes of $\\ln\\Omega$, and a meaning for temperature"
+          ]
+        ],
+        "links": [
+          [
+            "Read more",
+            [
+              "thermal-equilibrium-and-temperature",
+              "logarithmic-multiplicity-and-entropy"
+            ]
+          ],
+          [
+            "Play",
+            [
+              "coupled-equilibrium",
+              "thermal-contact"
+            ]
+          ],
+          [
+            "Practice",
+            [
+              "zeroth-law-unequal-gaps"
+            ]
+          ]
+        ]
+      },
+      {
+        "id": "one-weight-for-everything",
+        "resource": "one-weight-for-everything",
+        "prompt": "Remove the surroundings from the calculation and climb a mountain.",
+        "notes": [
+          [
+            "The textbook says",
+            "The pressure of the air falls exponentially with height."
+          ],
+          [
+            "You put in",
+            "A bath, of which only the temperature remains"
+          ],
+          [
+            "You get out",
+            "The weight $e^{-E/k_BT}$ and the sum $Z$"
+          ]
+        ],
+        "links": [
+          [
+            "Read more",
+            [
+              "finite-reservoir-and-canonical-ensemble",
+              "playing-with-probability"
+            ]
+          ],
+          [
+            "Play",
+            [
+              "reservoir-approximation",
+              "shape-a-distribution"
+            ]
+          ],
+          [
+            "Practice",
+            [
+              "biased-population-probability"
+            ]
+          ]
+        ]
+      },
+      {
+        "id": "ask-the-sum",
+        "resource": "ask-the-sum",
+        "prompt": "Two states are enough to find the first law, entropy, and a heat capacity.",
+        "notes": [
+          [
+            "The textbook says",
+            "$dU=T\\,dS-P\\,dV$ and $F=U-TS$."
+          ],
+          [
+            "You put in",
+            "Two states"
+          ],
+          [
+            "You get out",
+            "$U$, $S$, $F$, and $C$ as answers of one sum"
+          ]
+        ],
+        "links": [
+          [
+            "Read more",
+            [
+              "partition-function-and-thermal-response",
+              "gibbs-entropy-and-helmholtz-identity",
+              "microscopic-energy-transfer"
+            ]
+          ],
+          [
+            "Play",
+            [
+              "build-a-ladder",
+              "partition-derivatives"
+            ]
+          ],
+          [
+            "Practice",
+            [
+              "canonical-energy-origin",
+              "canonical-three-level-degeneracy"
+            ]
+          ]
+        ]
+      },
+      {
+        "id": "a-gas-law-without-a-gas",
+        "resource": "a-gas-law-without-a-gas",
+        "leg": {
+          "title": "Fill the sum with a gas",
+          "text": "Now the states come from real rooms and real molecules. The questions to the sum stay the same."
+        },
+        "prompt": "Ask how the levels of one atom move when you push a wall.",
+        "notes": [
+          [
+            "The textbook says",
+            "$PV=nRT$ and $PV^\\gamma=$ const."
+          ],
+          [
+            "You put in",
+            "Levels proportional to $V^{-2/3}$"
+          ],
+          [
+            "You get out",
+            "$Z\\propto VT^{3/2}$, the gas law, and the heat of a pump"
+          ]
+        ],
+        "links": [
+          [
+            "Read more",
+            [
+              "particle-in-a-box",
+              "molecular-pressure"
+            ]
+          ],
+          [
+            "Play",
+            [
+              "from-two-levels-to-a-moving-atom"
+            ]
+          ],
+          [
+            "Practice",
+            [
+              "helium-in-a-nanometer-box",
+              "ideal-gas-compression"
+            ]
+          ]
+        ]
+      },
+      {
+        "id": "the-price-of-one-more",
+        "resource": "the-price-of-one-more",
+        "prompt": "Take the names away from the atoms, and learn what a chemical potential is.",
+        "notes": [
+          [
+            "The textbook says",
+            "A table with the entropy of argon, and $\\mu$ as a derivative."
+          ],
+          [
+            "You put in",
+            "Atoms that nobody can tell apart"
+          ],
+          [
+            "You get out",
+            "States for each atom: $\\mu=-k_BT\\ln(q/N)$"
+          ]
+        ],
+        "links": [
+          [
+            "Read more",
+            [
+              "gas-of-particles",
+              "matter-crossing-a-boundary"
+            ]
+          ],
+          [
+            "Play",
+            [
+              "partition-and-indistinguishability",
+              "translational-states-and-entropy"
+            ]
+          ],
+          [
+            "Practice",
+            [
+              "argon-entropy-from-atomic-mass",
+              "removing-a-wall-between-gases"
+            ]
+          ]
+        ]
+      },
+      {
+        "id": "listen-to-a-molecule-bend",
+        "resource": "listen-to-a-molecule-bend",
+        "prompt": "Predict the speed of sound in carbon dioxide from the light that it absorbs.",
+        "notes": [
+          [
+            "The textbook says",
+            "$\\gamma=1.40$ for diatomic gases, and a table for the rest."
+          ],
+          [
+            "You put in",
+            "Ladders for turning and bending"
+          ],
+          [
+            "You get out",
+            "Heat capacities, and a sound you can check"
+          ]
+        ],
+        "links": [
+          [
+            "Read more",
+            [
+              "molecular-rotation-and-vibration"
+            ]
+          ],
+          [
+            "Play",
+            [
+              "molecular-heat-capacity",
+              "level-ladders-and-heat-capacity"
+            ]
+          ],
+          [
+            "Practice",
+            [
+              "when-does-a-bond-start-to-vibrate",
+              "heating-carbon-dioxide"
+            ]
+          ]
+        ]
+      },
+      {
+        "id": "an-engine-made-of-rungs",
+        "resource": "an-engine-made-of-rungs",
+        "prompt": "Drive one unit around a circle and find the limit of every engine.",
+        "notes": [
+          [
+            "The textbook says",
+            "$\\eta=1-T_c/T_h$, after a page of integrals."
+          ],
+          [
+            "You put in",
+            "Two levels with a knob, and two baths"
+          ],
+          [
+            "You get out",
+            "The same limit for anything that has levels"
+          ]
+        ],
+        "links": [
+          [
+            "Read more",
+            [
+              "reversibility-and-entropy-balances",
+              "engines-refrigeration-and-property-diagrams"
+            ]
+          ],
+          [
+            "Play",
+            [
+              "two-state-carnot-cycle",
+              "two-level-otto-cycle"
+            ]
+          ],
+          [
+            "Practice",
+            [
+              "two-state-carnot-stroke-accounting",
+              "finite-hot-source-reversible-work"
+            ]
+          ]
+        ]
+      },
+      {
+        "id": "the-vapor-of-a-crystal",
+        "resource": "the-vapor-of-a-crystal",
+        "leg": {
+          "title": "Open a door",
+          "text": "Atoms may now leave, settle, or change partners. Balance means that no side offers more states for each particle."
+        },
+        "prompt": "Let atoms choose between a warm nest and a million empty states.",
+        "notes": [
+          [
+            "The textbook says",
+            "The slope of a vapor pressure curve."
+          ],
+          [
+            "You put in",
+            "Sites with addresses against a gas"
+          ],
+          [
+            "You get out",
+            "The vapor pressure itself, over a thousandfold range"
+          ]
+        ],
+        "links": [
+          [
+            "Read more",
+            [
+              "matter-crossing-a-boundary",
+              "the-crystal-that-would-not-warm"
+            ]
+          ],
+          [
+            "Play",
+            [
+              "atoms-choosing-between-two-boxes"
+            ]
+          ],
+          [
+            "Practice",
+            [
+              "from-a-kettle-to-a-molecule"
+            ]
+          ]
+        ]
+      },
+      {
+        "id": "one-place-to-rest",
+        "resource": "one-place-to-rest",
+        "prompt": "Find Langmuir’s law in a sum of two terms.",
+        "notes": [
+          [
+            "The textbook says",
+            "$\\theta=KP/(1+KP)$ with a fitted $K$."
+          ],
+          [
+            "You put in",
+            "A site that is empty or full"
+          ],
+          [
+            "You get out",
+            "The law, and $K$ from the last stop"
+          ]
+        ],
+        "links": [
+          [
+            "Read more",
+            [
+              "sites-that-fill",
+              "layers-upon-layers"
+            ]
+          ],
+          [
+            "Play",
+            [
+              "filling-sites-together"
+            ]
+          ],
+          [
+            "Practice",
+            [
+              "how-strongly-must-a-pore-attract"
+            ]
+          ]
+        ]
+      },
+      {
+        "id": "hydrogen-swaps-a-partner",
+        "resource": "hydrogen-swaps-a-partner",
+        "prompt": "Calculate an equilibrium constant without touching a chemical.",
+        "notes": [
+          [
+            "The textbook says",
+            "$\\ln K=-\\Delta G^\\circ/RT$ and a long table."
+          ],
+          [
+            "You put in",
+            "The states of each partner"
+          ],
+          [
+            "You get out",
+            "$K$ as a ratio of sums"
+          ]
+        ],
+        "links": [
+          [
+            "Read more",
+            [
+              "when-molecules-react",
+              "heat-and-yield-of-reactions"
+            ]
+          ],
+          [
+            "Play",
+            [
+              "balance-of-a-reaction"
+            ]
+          ],
+          [
+            "Practice",
+            [
+              "bread-from-air"
+            ]
+          ]
+        ]
+      },
+      {
+        "id": "when-two-molecules-meet",
+        "resource": "when-two-molecules-meet",
+        "leg": {
+          "title": "Let them feel each other",
+          "text": "The sum can no longer be added up exactly. From here on, progress means a good guess for the sum and an honest test."
+        },
+        "prompt": "Add a single pair to the sum of a gas.",
+        "notes": [
+          [
+            "The textbook says",
+            "$PV/RT=1+B/v+\\dots$ with $B$ from a table."
+          ],
+          [
+            "You put in",
+            "One pair at all distances"
+          ],
+          [
+            "You get out",
+            "$B(T)$: room lost minus lingering"
+          ]
+        ],
+        "links": [
+          [
+            "Read more",
+            [
+              "when-molecules-feel-each-other",
+              "pairs-and-the-virial-expansion"
+            ]
+          ],
+          [
+            "Play",
+            [
+              "two-molecules-at-a-distance",
+              "crowding-against-lingering"
+            ]
+          ],
+          [
+            "Practice",
+            [
+              "who-wins-crowding-or-lingering"
+            ]
+          ]
+        ]
+      },
+      {
+        "id": "a-crowd-splits-in-two",
+        "resource": "a-crowd-splits-in-two",
+        "prompt": "Guess the sum of a dense fluid, cool it, and watch it divide.",
+        "notes": [
+          [
+            "The textbook says",
+            "The van der Waals equation, and boiling in another chapter."
+          ],
+          [
+            "You put in",
+            "Less room, and a pull from the average crowd"
+          ],
+          [
+            "You get out",
+            "A liquid, a vapor, and a critical point"
+          ]
+        ],
+        "links": [
+          [
+            "Read more",
+            [
+              "from-crowding-and-attraction-to-an-equation-of-state",
+              "why-a-fluid-splits-in-two",
+              "hard-spheres-the-skeleton-of-liquids"
+            ]
+          ],
+          [
+            "Play",
+            [
+              "room-and-attraction",
+              "splitting-a-fluid"
+            ]
+          ],
+          [
+            "Practice",
+            [
+              "sizing-a-molecule-from-its-liquid"
+            ]
+          ]
+        ]
+      },
+      {
+        "id": "why-salt-melts-ice",
+        "resource": "why-salt-melts-ice",
+        "prompt": "Count the places for strangers in a liquid.",
+        "notes": [
+          [
+            "The textbook says",
+            "A list of colligative constants, and Raoult’s law."
+          ],
+          [
+            "You put in",
+            "All arrangements of two kinds of molecules"
+          ],
+          [
+            "You get out",
+            "$RT\\ln x$ for all of them, and the point where oil leaves water"
+          ]
+        ],
+        "links": [
+          [
+            "Read more",
+            [
+              "mixtures-and-the-phase-rule",
+              "liquids-on-a-lattice",
+              "dilute-solutions"
+            ]
+          ],
+          [
+            "Play",
+            [
+              "strangers-in-a-crowd",
+              "mixing-on-a-lattice"
+            ]
+          ],
+          [
+            "Practice",
+            [
+              "drinking-the-sea",
+              "which-way-does-the-salt-go"
+            ]
+          ]
+        ]
+      },
+      {
+        "id": "what-the-average-hides",
+        "resource": "what-the-average-hides",
+        "leg": {
+          "title": "Look past the average",
+          "text": "See what the sum knows beyond the laws, and then build one without help."
+        },
+        "prompt": "Turn the crank a second time and look at the sky.",
+        "notes": [
+          [
+            "The textbook says",
+            "Averages."
+          ],
+          [
+            "You put in",
+            "A window that molecules may cross"
+          ],
+          [
+            "You get out",
+            "Fluctuations, compressibility, a blue sky, and a milky fluid"
+          ]
+        ],
+        "links": [
+          [
+            "Read more",
+            [
+              "near-the-critical-point",
+              "what-stays-the-same-when-you-step-back"
+            ]
+          ],
+          [
+            "Play",
+            [
+              "a-window-in-a-gas",
+              "at-every-scale"
+            ]
+          ],
+          [
+            "Practice",
+            [
+              "when-is-density-a-property"
+            ]
+          ]
+        ]
+      },
+      {
+        "id": "a-sum-of-your-own",
+        "resource": "a-sum-of-your-own",
+        "prompt": "Unzip a molecule that you have not met. Then write everything on one page.",
+        "notes": [
+          [
+            "The textbook says",
+            "Nothing. You are alone with the molecule."
+          ],
+          [
+            "You put in",
+            "Your own list of states"
+          ],
+          [
+            "You get out",
+            "A melting curve, and all of thermodynamics on one page"
+          ]
+        ],
+        "links": [
+          [
+            "Read more",
+            [
+              "thinking-like-a-researcher"
+            ]
+          ],
+          [
+            "Play",
+            [
+              "build-a-ladder"
+            ]
+          ],
+          [
+            "Go on",
+            [
+              "fluids-in-an-external-field",
+              "assembling-saft"
+            ]
+          ]
+        ]
+      }
+    ]
+  },
   "statistical-foundations": {
     "title": "From microscopic uncertainty to statistical equilibrium",
     "objective": "Develop macroscopic predictability from counting, add physical constraints, and compare equilibrium predictions with stochastic energy exchange. Continue through entropy, temperature, and canonical statistics to the Helmholtz identity. Then use maximum entropy and relative entropy to justify canonical Helmholtz equilibrium. Connect those statistical results to energy transfer, entropy balances, cycles, and the limits of equilibrium prediction.",

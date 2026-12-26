@@ -18,6 +18,7 @@ import { runSurfaceChecks } from "./surface-models.mjs";
 import { runChargeChecks } from "./charge-models.mjs";
 import { runScaleChecks } from "./scale-models.mjs";
 import { runChainFilmChecks } from "./chain-film-models.mjs";
+import { runOneSumChecks } from "./one-sum-models.mjs";
 
 const suites = {
   assistant: runAssistantChecks,
@@ -40,6 +41,7 @@ const suites = {
   charge: runChargeChecks,
   scale: runScaleChecks,
   chainFilm: runChainFilmChecks,
+  oneSum: runOneSumChecks,
 };
 
 export const results = {};
