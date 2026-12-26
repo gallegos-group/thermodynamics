@@ -10,6 +10,7 @@ Repository structure reconciled with the completed R001 implementation in commit
 | content/book.json | Order of parts and articles, branches that leave an article (story, AI workbook, side trail, depth, advanced), and names that link to biographies |
 | content/pathways.json | Ordered learning steps and objectives. `guided` on a pathway adds done marks and links between its stops. A step may carry a `leg` (opens a group), `notes` (pairs of label and Markdown), and `links` (pairs of label and resource IDs) |
 | content/pathways/ | Optional introductions, as HTML fragments, for pathways |
+| content/self-check.json | Questions, answers, and reasoning of the ungraded self-check, by skill. `first` and `again` are its two rounds, and `guide` names the section to review |
 | content/guides/ | Plain guide texts for the stops of the AI-guided tour |
 | content/learning/ | Canonical Markdown and metadata for problems, examples, workbooks, and investigations |
 | content/future-investigations.json | Source-only backlog |
@@ -22,6 +23,7 @@ Repository structure reconciled with the completed R001 implementation in commit
 | _build/knowledge.py | Registry resolution, context, search, pathways, experiment embeds |
 | _build/learning.py, assets/js/workbook.js | Learning-source validation and rendering, catalog and prompt-only search content, shared numerical feedback |
 | _build/tour.py, assets/js/tour.js | Position, navigation, and done marks of all guided pathways, and the guide texts of the AI-guided tour |
+| _build/selfcheck.py, assets/js/self-check.js | Validation and rendering of the self-check, and the list of sections to review. Answers stay in the browser |
 | _build/layout.html, assets/css/site.css | Shared layout and visual styles |
 | assets/js/statistical/bench-models.js, bench-experiments.js | Simulated instruments with noise and rival explanations, and the shared bench that takes readings, fits, and shows what is left over |
 | assets/js/notebook.js | Notes on activity pages, kept in the browser |

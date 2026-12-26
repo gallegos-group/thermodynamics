@@ -1,0 +1,470 @@
+[
+  {
+    "id": "logarithms",
+    "title": "Logarithms and exponentials",
+    "guide": "mathematics-you-will-use#logarithms",
+    "first": [
+      {
+        "id": "ln-20",
+        "prompt": "Use only $\\ln2\\approx0.693$ and $\\ln5\\approx1.609$. What is $\\ln20$?",
+        "label": "Your value",
+        "target": 2.995,
+        "abs_tol": 0.01,
+        "rel_tol": 0,
+        "reasoning": "$20=2\\times2\\times5$, so $\\ln20=2(0.693)+1.609=2.995$. A logarithm turns a product into a sum."
+      },
+      {
+        "id": "same-fraction",
+        "prompt": "A quantity follows $y=Ae^{-x}$. Between $x=1$ and $x=2$ it falls to $37\\%$ of its value. What happens between $x=5$ and $x=6$?",
+        "choices": [
+          "It falls by the same amount as before.",
+          "It hardly changes, because the curve is almost flat there.",
+          "It again falls to $37\\%$ of its value.",
+          "You cannot tell without knowing $A$."
+        ],
+        "answer": 2,
+        "reasoning": "$e^{-6}/e^{-5}=e^{-1}=0.37$. An exponential loses the same *fraction* in each step. The curve looks flat only because there is little left to lose."
+      }
+    ],
+    "again": [
+      {
+        "id": "doublings",
+        "prompt": "How large must $n$ be, so that $2^n=10^6$? Give one decimal.",
+        "label": "n",
+        "target": 19.93,
+        "abs_tol": 0.06,
+        "rel_tol": 0,
+        "reasoning": "$n=\\ln10^6/\\ln2=13.82/0.693=19.9$. Twenty coins already have more than a million different results."
+      }
+    ]
+  },
+  {
+    "id": "slopes",
+    "title": "Slopes",
+    "guide": "mathematics-you-will-use#slopes",
+    "first": [
+      {
+        "id": "water-level",
+        "prompt": "You fill a vase and draw the height of the water against time. The slope of the curve is positive but keeps shrinking. What does the water level do?",
+        "choices": [
+          "It rises, more and more slowly.",
+          "It falls slowly.",
+          "It has stopped rising.",
+          "It rises faster and faster."
+        ],
+        "answer": 0,
+        "reasoning": "A positive slope means that the level rises. A shrinking slope means that it rises less in each second. The vase is getting wider."
+      },
+      {
+        "id": "peak",
+        "prompt": "For which $x$ is $f(x)=x\\,e^{-x}$ largest?",
+        "label": "x",
+        "target": 1,
+        "abs_tol": 0.01,
+        "rel_tol": 0,
+        "reasoning": "The slope is $e^{-x}-xe^{-x}=(1-x)e^{-x}$. It is positive before $x=1$ and negative after it, so there is a top at $x=1$. One factor grows, the other falls, and the top is where they balance."
+      }
+    ],
+    "again": [
+      {
+        "id": "valley",
+        "prompt": "For which positive $x$ is $f(x)=x^2+16/x$ smallest?",
+        "label": "x",
+        "target": 2,
+        "abs_tol": 0.01,
+        "rel_tol": 0,
+        "reasoning": "The slope is $2x-16/x^2$. It is zero when $x^3=8$, so $x=2$. For smaller $x$ the slope is negative, and for larger $x$ it is positive, so this is a valley."
+      }
+    ]
+  },
+  {
+    "id": "areas",
+    "title": "Areas",
+    "guide": "mathematics-you-will-use#areas",
+    "first": [
+      {
+        "id": "spring",
+        "prompt": "The force on a spring grows steadily from $0$ to $10\\,\\mathrm N$ while you stretch it by $0.40\\,\\mathrm m$. How much work do you do?",
+        "label": "Work (J)",
+        "target": 2,
+        "abs_tol": 0.02,
+        "rel_tol": 0,
+        "reasoning": "The work is the area under the line, a triangle: $\\tfrac12\\times0.40\\,\\mathrm m\\times10\\,\\mathrm N=2.0\\,\\mathrm J$. The answer $4\\,\\mathrm J$ would need the full force from the beginning."
+      },
+      {
+        "id": "one-over-x",
+        "prompt": "Find $\\displaystyle\\int_2^6\\frac{dx}{x}$.",
+        "label": "Value",
+        "target": 1.0986,
+        "abs_tol": 0.01,
+        "rel_tol": 0,
+        "reasoning": "$\\ln6-\\ln2=\\ln3=1.10$. Only the ratio of the two limits matters."
+      }
+    ],
+    "again": [
+      {
+        "id": "ratio",
+        "prompt": "Compare the area under $1/x$ from $1$ to $2$ with the area from $10$ to $20$.",
+        "choices": [
+          "The second is ten times larger.",
+          "The second is ten times smaller.",
+          "The second is a little smaller.",
+          "They are equal."
+        ],
+        "answer": 3,
+        "reasoning": "Both are $\\ln2$. The second strip is ten times wider, and the curve there is ten times lower."
+      }
+    ]
+  },
+  {
+    "id": "one-knob-at-a-time",
+    "title": "One knob at a time",
+    "guide": "mathematics-you-will-use#one-knob-at-a-time",
+    "first": [
+      {
+        "id": "partial",
+        "prompt": "Take $f(x,y)=x^2y$. You keep $y=3$ fixed and change only $x$. What is the slope of $f$ at $x=2$?",
+        "label": "Slope",
+        "target": 12,
+        "abs_tol": 0.01,
+        "rel_tol": 0,
+        "reasoning": "Treat $y$ as a number. The slope is $2xy=2\\times2\\times3=12$."
+      },
+      {
+        "id": "percent",
+        "prompt": "The length of a rectangle grows by $2\\%$, and its width shrinks by $1\\%$. What happens to its area?",
+        "choices": [
+          "It shrinks by about $2\\%$.",
+          "It grows by about $1\\%$.",
+          "It grows by about $3\\%$.",
+          "It does not change."
+        ],
+        "answer": 1,
+        "reasoning": "The two effects add: $+2\\%-1\\%=+1\\%$. Exactly, $1.02\\times0.99=1.0098$. The small difference is the corner where both changes meet."
+      }
+    ],
+    "again": [
+      {
+        "id": "quotient",
+        "prompt": "A quantity is $V=cT/P$ with a constant $c$. Now $T$ grows by $2\\%$ and $P$ grows by $3\\%$. By about how many percent does $V$ change? Include the sign.",
+        "label": "Change (%)",
+        "target": -1,
+        "abs_tol": 0.1,
+        "rel_tol": 0,
+        "reasoning": "Percentages subtract when quantities divide: $2\\%-3\\%=-1\\%$. Exactly, $1.02/1.03=0.990$."
+      }
+    ]
+  },
+  {
+    "id": "chance",
+    "title": "Chance, averages, and spread",
+    "guide": "mathematics-you-will-use#chance",
+    "first": [
+      {
+        "id": "two-of-three",
+        "prompt": "You throw three fair coins. What is the chance of exactly two heads?",
+        "label": "Chance (between 0 and 1)",
+        "target": 0.375,
+        "abs_tol": 0.005,
+        "rel_tol": 0,
+        "reasoning": "There are $2^3=8$ equally likely results, and three of them have two heads: HHT, HTH, and THH. The chance is $3/8=0.375$."
+      },
+      {
+        "id": "average",
+        "prompt": "A molecule has energy 0 with chance $0.7$, energy 10 with chance $0.2$, and energy 20 with chance $0.1$. What is its average energy?",
+        "label": "Average energy",
+        "target": 4,
+        "abs_tol": 0.01,
+        "rel_tol": 0,
+        "reasoning": "$0.7(0)+0.2(10)+0.1(20)=4$. The plain average of the three numbers would be $10$. It forgets that the low energy is much more common."
+      }
+    ],
+    "again": [
+      {
+        "id": "at-least-one",
+        "prompt": "You throw two dice. What is the chance that at least one of them shows a six?",
+        "label": "Chance (between 0 and 1)",
+        "target": 0.30556,
+        "abs_tol": 0.004,
+        "rel_tol": 0,
+        "reasoning": "The chance of no six is $(5/6)^2=25/36$, so the chance of at least one is $11/36=0.31$. Adding $\\tfrac16+\\tfrac16$ counts the double six twice."
+      }
+    ]
+  },
+  {
+    "id": "graphs",
+    "title": "Graphs and stubborn equations",
+    "guide": "mathematics-you-will-use#graphs",
+    "first": [
+      {
+        "id": "log-plot",
+        "prompt": "You draw $\\ln y$ against $x$ and find a straight line with slope $-2$. Which formula describes $y$? The number $A$ is a constant.",
+        "choices": [
+          "$y=A-2x$",
+          "$y=Ax^{-2}$",
+          "$y=A-e^{2x}$",
+          "$y=Ae^{-2x}$"
+        ],
+        "answer": 3,
+        "reasoning": "The line says $\\ln y=\\text{constant}-2x$. Undo the logarithm, and $y=Ae^{-2x}$. The formula $Ax^{-2}$ would give a straight line only if you drew $\\ln y$ against $\\ln x$."
+      },
+      {
+        "id": "fixed-point",
+        "prompt": "Solve $e^{-x}=x$. No rearrangement will help, so try values. Give two decimals.",
+        "label": "x",
+        "target": 0.567,
+        "abs_tol": 0.006,
+        "rel_tol": 0,
+        "reasoning": "At $x=0.5$ the left side is $0.61$, which is larger than $x$. At $x=0.6$ it is $0.55$, which is smaller. The curves cross between them, at $x=0.567$."
+      }
+    ],
+    "again": [
+      {
+        "id": "fixed-point-again",
+        "prompt": "Solve $x+\\ln x=3$ by trying values. Give two decimals.",
+        "label": "x",
+        "target": 2.208,
+        "abs_tol": 0.008,
+        "rel_tol": 0,
+        "reasoning": "At $x=2$ the left side is $2.69$, and at $x=2.5$ it is $3.42$. Closing in gives $x=2.21$."
+      }
+    ]
+  },
+  {
+    "id": "units",
+    "title": "Units, sizes, and estimates",
+    "guide": "matter-and-energy-you-will-use#units",
+    "first": [
+      {
+        "id": "energy-units",
+        "prompt": "Which of these has the units of an energy?",
+        "choices": [
+          "pressure × area",
+          "mass × velocity",
+          "pressure × volume",
+          "force ÷ distance"
+        ],
+        "answer": 2,
+        "reasoning": "$\\mathrm{(N/m^2)\\times m^3=N\\,m=J}$. Pressure times area is a force, and mass times velocity is a momentum."
+      },
+      {
+        "id": "liter-bar",
+        "prompt": "How many joules are $1\\,\\mathrm{L\\,bar}$?",
+        "label": "Energy (J)",
+        "target": 100,
+        "abs_tol": 0.5,
+        "rel_tol": 0,
+        "reasoning": "$10^{-3}\\,\\mathrm{m^3}\\times10^5\\,\\mathrm{Pa}=100\\,\\mathrm J$."
+      }
+    ],
+    "again": [
+      {
+        "id": "car",
+        "prompt": "A car of $1000\\,\\mathrm{kg}$ drives at $36\\,\\mathrm{km/h}$. What is its kinetic energy in kilojoules?",
+        "label": "Energy (kJ)",
+        "target": 50,
+        "abs_tol": 0.5,
+        "rel_tol": 0,
+        "reasoning": "$36\\,\\mathrm{km/h}=10\\,\\mathrm{m/s}$, so $\\tfrac12mv^2=\\tfrac12(1000)(10)^2=5\\times10^4\\,\\mathrm J=50\\,\\mathrm{kJ}$. Convert the speed before you square it."
+      }
+    ]
+  },
+  {
+    "id": "moles",
+    "title": "Moles and molecules",
+    "guide": "matter-and-energy-you-will-use#moles",
+    "first": [
+      {
+        "id": "water-molecules",
+        "prompt": "How many molecules are in $36\\,\\mathrm g$ of water? Write the answer in the form 1.5e23.",
+        "label": "Number of molecules",
+        "target": 1.2044e+24,
+        "abs_tol": 0,
+        "rel_tol": 0.02,
+        "reasoning": "$36/18=2$ moles, and $2\\times6.022\\times10^{23}=1.2\\times10^{24}$ molecules."
+      },
+      {
+        "id": "most-molecules",
+        "prompt": "You have $1\\,\\mathrm g$ of each of these. Which contains the most molecules?",
+        "choices": [
+          "Hydrogen, $\\mathrm{H_2}$",
+          "Water, $\\mathrm{H_2O}$",
+          "Oxygen, $\\mathrm{O_2}$",
+          "They are equal, because the masses are equal."
+        ],
+        "answer": 0,
+        "reasoning": "A molecule of hydrogen weighs least, with $2\\,\\mathrm{g/mol}$, so a gram contains the most of them: half a mole."
+      }
+    ],
+    "again": [
+      {
+        "id": "mole-fraction",
+        "prompt": "A tank contains $4\\,\\mathrm g$ of hydrogen ($2\\,\\mathrm{g/mol}$) and $32\\,\\mathrm g$ of oxygen ($32\\,\\mathrm{g/mol}$). What is the mole fraction of hydrogen?",
+        "label": "Mole fraction (between 0 and 1)",
+        "target": 0.6667,
+        "abs_tol": 0.005,
+        "rel_tol": 0,
+        "reasoning": "There are 2 moles of hydrogen and 1 of oxygen, so the fraction is $2/3=0.67$. By mass, hydrogen is only $4/36=0.11$."
+      }
+    ]
+  },
+  {
+    "id": "gas",
+    "title": "Pressure and the ideal gas",
+    "guide": "matter-and-energy-you-will-use#gas",
+    "first": [
+      {
+        "id": "heated-tank",
+        "prompt": "A closed steel tank holds a gas at $27\\,^\\circ\\mathrm C$ and $3.0\\,\\mathrm{bar}$ (absolute). You heat it to $127\\,^\\circ\\mathrm C$. What is the pressure now?",
+        "label": "Pressure (bar)",
+        "target": 4,
+        "abs_tol": 0.02,
+        "rel_tol": 0,
+        "reasoning": "$V$ and $n$ stay the same, so $P$ is proportional to $T$ in kelvin: $3.0\\times400/300=4.0\\,\\mathrm{bar}$. If you found $14$, you used degrees Celsius."
+      },
+      {
+        "id": "equal-tanks",
+        "prompt": "Two equal tanks have the same temperature and the same low pressure. One holds hydrogen, the other nitrogen. Which holds more molecules?",
+        "choices": [
+          "The hydrogen tank, because its molecules are smaller.",
+          "Both hold the same number.",
+          "The nitrogen tank, because its molecules are heavier.",
+          "The hydrogen tank, because its molecules are faster."
+        ],
+        "answer": 1,
+        "reasoning": "$n=PV/RT$ does not ask what kind of molecule it is. Hydrogen molecules are faster but lighter, and the two effects on the pressure cancel."
+      }
+    ],
+    "again": [
+      {
+        "id": "ideal-pressure",
+        "prompt": "What is the pressure of $1.0\\,\\mathrm{mol}$ of an ideal gas in $5.0\\,\\mathrm L$ at $300\\,\\mathrm K$? Use $R=0.08314\\,\\mathrm{L\\,bar/(mol\\,K)}$.",
+        "label": "Pressure (bar)",
+        "target": 4.9884,
+        "abs_tol": 0.05,
+        "rel_tol": 0,
+        "reasoning": "$P=nRT/V=1.0(0.08314)(300)/5.0=5.0\\,\\mathrm{bar}$."
+      }
+    ]
+  },
+  {
+    "id": "energy",
+    "title": "Energy and work",
+    "guide": "matter-and-energy-you-will-use#energy",
+    "first": [
+      {
+        "id": "falling-ball",
+        "prompt": "A ball of $0.20\\,\\mathrm{kg}$ falls from rest through $5.0\\,\\mathrm m$. Ignore the air. How fast is it at the end? Use $g=9.81\\,\\mathrm{m/s^2}$.",
+        "label": "Speed (m/s)",
+        "target": 9.905,
+        "abs_tol": 0.12,
+        "rel_tol": 0,
+        "reasoning": "$mgh$ becomes $\\tfrac12mv^2$, so $v=\\sqrt{2gh}=\\sqrt{98.1}=9.9\\,\\mathrm{m/s}$. The mass does not matter."
+      },
+      {
+        "id": "piston",
+        "prompt": "A gas at a steady $200\\,\\mathrm{kPa}$ pushes a piston of area $0.010\\,\\mathrm{m^2}$ out by $0.10\\,\\mathrm m$. How much energy passes from the gas to the piston?",
+        "label": "Energy (J)",
+        "target": 200,
+        "abs_tol": 2,
+        "rel_tol": 0,
+        "reasoning": "The force is $PA=2\\times10^5(0.010)=2000\\,\\mathrm N$, and $2000\\,\\mathrm N\\times0.10\\,\\mathrm m=200\\,\\mathrm J$. This equals $P\\,\\Delta V$."
+      }
+    ],
+    "again": [
+      {
+        "id": "sliding-book",
+        "prompt": "A book slides across a table and comes to rest. What has happened to the energy of the book, the table, and the air together?",
+        "choices": [
+          "It has become smaller, because the motion is gone.",
+          "It has turned into the force of friction.",
+          "It is stored in the book, which could use it to start again.",
+          "It is the same, and now belongs to the disordered motion of many molecules."
+        ],
+        "answer": 3,
+        "reasoning": "Energy is conserved. The table and the book are slightly warmer. A force is not a form of energy. It is the way in which the energy was handed over."
+      }
+    ]
+  },
+  {
+    "id": "balances",
+    "title": "Keeping the books",
+    "guide": "matter-and-energy-you-will-use#balances",
+    "first": [
+      {
+        "id": "dilution",
+        "prompt": "A stream of $100\\,\\mathrm{kg/h}$ with $10\\%$ salt is mixed with pure water. The product has $4\\%$ salt. How much water is added?",
+        "label": "Water (kg/h)",
+        "target": 150,
+        "abs_tol": 1,
+        "rel_tol": 0,
+        "reasoning": "The salt is $10\\,\\mathrm{kg/h}$ before and after. It is $4\\%$ of the product, so the product is $10/0.04=250\\,\\mathrm{kg/h}$, and the water is $250-100=150\\,\\mathrm{kg/h}$."
+      },
+      {
+        "id": "leftover",
+        "prompt": "You burn $3$ moles of hydrogen with $2$ moles of oxygen, $\\mathrm{2\\,H_2+O_2\\to2\\,H_2O}$, until one of them is used up. How many moles of oxygen are left?",
+        "label": "Oxygen left (mol)",
+        "target": 0.5,
+        "abs_tol": 0.01,
+        "rel_tol": 0,
+        "reasoning": "Three moles of hydrogen need $1.5$ moles of oxygen. The hydrogen runs out first, and $2-1.5=0.5$ moles of oxygen remain."
+      }
+    ],
+    "again": [
+      {
+        "id": "ammonia-moles",
+        "prompt": "Start with $1$ mole of $\\mathrm{N_2}$ and $3$ moles of $\\mathrm{H_2}$. They react, $\\mathrm{N_2+3\\,H_2\\to2\\,NH_3}$, until $0.6$ moles of $\\mathrm{N_2}$ are left. How many moles of gas are there in total?",
+        "label": "Total (mol)",
+        "target": 3.2,
+        "abs_tol": 0.02,
+        "rel_tol": 0,
+        "reasoning": "The reaction has happened $0.4$ times. So there are $0.6$ moles of $\\mathrm{N_2}$, $3-1.2=1.8$ of $\\mathrm{H_2}$, and $0.8$ of $\\mathrm{NH_3}$, which makes $3.2$. Atoms are conserved, and moles of molecules are not."
+      }
+    ]
+  },
+  {
+    "id": "molecules",
+    "title": "How molecules push and pull",
+    "guide": "matter-and-energy-you-will-use#molecules",
+    "first": [
+      {
+        "id": "energy-valley",
+        "prompt": "The energy of two molecules has a valley when you draw it against their distance. The two are now a little farther apart than at the lowest point. What do they do to each other?",
+        "choices": [
+          "They pull each other together.",
+          "They push each other apart.",
+          "Nothing, because they do not touch.",
+          "It depends on how fast they move."
+        ],
+        "answer": 0,
+        "reasoning": "The force points downhill, $F=-dU/dr$. To the right of the lowest point, downhill means closer together."
+      },
+      {
+        "id": "boiling-breaks",
+        "prompt": "What must be overcome when water boils?",
+        "choices": [
+          "The bonds between oxygen and hydrogen.",
+          "The weight of the molecules.",
+          "Nothing. The molecules only move faster.",
+          "The attraction between neighboring molecules."
+        ],
+        "answer": 3,
+        "reasoning": "Steam is still $\\mathrm{H_2O}$. The molecules stay whole and leave their neighbors. This costs about $41\\,\\mathrm{kJ/mol}$, while an O–H bond costs about $460\\,\\mathrm{kJ/mol}$."
+      }
+    ],
+    "again": [
+      {
+        "id": "ethane-methanol",
+        "prompt": "Ethane ($30\\,\\mathrm{g/mol}$) boils at $-89\\,^\\circ\\mathrm C$ and methanol ($32\\,\\mathrm{g/mol}$) at $65\\,^\\circ\\mathrm C$. What is the best explanation?",
+        "choices": [
+          "Methanol molecules are heavier.",
+          "The bonds inside ethane are weaker, so the molecule falls apart sooner.",
+          "Methanol molecules form hydrogen bonds with each other.",
+          "At the same temperature, methanol molecules have less kinetic energy."
+        ],
+        "answer": 2,
+        "reasoning": "The masses are almost the same. Boiling does not break the molecules. At the same temperature the average kinetic energy is the same for both. What differs is how strongly the neighbors hold on."
+      }
+    ]
+  }
+]

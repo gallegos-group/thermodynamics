@@ -15,6 +15,7 @@ from book import Book
 from knowledge import Knowledge, search_form, search_results
 from history import History
 from learning import catalog, learning_body, read_learning, register_learning
+from selfcheck import ROUNDS, read_topics, self_check
 from tour import Tour
 
 BUILD = Path(__file__).resolve().parent
@@ -184,6 +185,9 @@ def make_bodies(pages, lectures, articles, knowledge, history, learning, book):
     values["laboratory"] = book.laboratory(knowledge)
     values.update(history.entries(knowledge))
     values["search_form"] = search_form()
+    topics = read_topics(ROOT / "content")
+    for name in ROUNDS:
+        values[f"self_check_{name}"] = self_check(topics, name, knowledge, MARKDOWN)
     values["lectures"] = "".join(card(item.url.name, item.title, item.description) for item in lectures)
     for section in ("problems", "workbooks"):
         values[f"{section}_catalog"] = catalog(
@@ -204,7 +208,10 @@ def make_bodies(pages, lectures, articles, knowledge, history, learning, book):
                 body = body.replace("{{" + key + "}}", value)
         bodies[page.url] = knowledge.experiments(body, page) + history.notes(page, knowledge)
     search = PurePosixPath("search/index.html")
-    search_bodies = {**bodies, **{url: item.search_body(MARKDOWN) for url, item in learning.items()}}
+    # Leave the reasoning of the self-check out of the search index.
+    self_checks = {PurePosixPath(f"workbooks/{name}.html"): " ".join(topic["title"] for topic in topics)
+                   for name in ("ready-for-thermodynamics", "ready-for-thermodynamics-again")}
+    search_bodies = {**bodies, **self_checks, **{url: item.search_body(MARKDOWN) for url, item in learning.items()}}
     bodies[search] = bodies[search].replace("{{search_results}}", search_results(pages, search_bodies, knowledge))
     return bodies
 

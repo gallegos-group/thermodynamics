@@ -99,3 +99,7 @@ The pathway [guided-by-experiments](../content/pathways.json) consists of invest
 Titles, descriptions, and objectives must not give away the result. `### Solution: Your label` replaces the words "Show the solution". `{{notebook:id|Label}}` on its own line gives a field that the browser remembers, and `{{notebook-pages}}` shows all notes and saves them as a file. Notes never leave the browser.
 
 The instruments are defined in `assets/js/statistical/bench-models.js`. An instrument has settings, a true value, the size of its noise, ways to draw the data, and explanations with knobs. State in `source` where its numbers come from, and say so plainly if they are invented. Add the intended explanation and its rivals to `tests/bench-models.mjs`, which checks that noisy readings can tell them apart.
+
+## The self-check before the class
+
+The questions live in `content/self-check.json`, grouped by skill. Each skill names the `guide` section that repairs it and has two rounds: `first` with two questions and `again` with one. A question has either a number (`label`, `target`, `abs_tol`, `rel_tol`) or `choices` with the index of the `answer`. Wrong choices should be mistakes that people make, and the `reasoning` should show where they come from. Add an independent calculation of every number to `tests/self-check.mjs`. Test only what the book assumes, and nothing that it teaches.

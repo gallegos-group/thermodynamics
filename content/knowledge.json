@@ -2413,6 +2413,26 @@
       "description": "Follow small spheres that wander in water, and find Boltzmann’s constant.",
       "theory": "einstein-relation",
       "collection": "bench"
+    },
+    "before-you-begin": {
+      "kind": "concept",
+      "page": "concepts/before-you-begin.html"
+    },
+    "mathematics-you-will-use": {
+      "kind": "concept",
+      "page": "concepts/mathematics-you-will-use.html"
+    },
+    "matter-and-energy-you-will-use": {
+      "kind": "concept",
+      "page": "concepts/matter-and-energy-you-will-use.html"
+    },
+    "ready-for-thermodynamics": {
+      "kind": "workbook",
+      "page": "workbooks/ready-for-thermodynamics.html"
+    },
+    "ready-for-thermodynamics-again": {
+      "kind": "workbook",
+      "page": "workbooks/ready-for-thermodynamics-again.html"
     }
   },
   "browse": {
@@ -3726,6 +3746,34 @@
       "label": "Off the lattice",
       "reverse": "On a lattice",
       "description": "Both count the shapes of a chain in a field from its two ends."
+    },
+    {
+      "from": "mathematics-you-will-use",
+      "to": "mathematics-for-many-particles",
+      "label": "Continues in",
+      "reverse": "Review first",
+      "description": "Slopes, areas, and logarithms grow into the few further tools that Part II needs."
+    },
+    {
+      "from": "mathematics-you-will-use",
+      "to": "counting-and-fluctuations",
+      "label": "Used first in",
+      "reverse": "Review first",
+      "description": "Chance, averages, and logarithms are enough for the first chapter."
+    },
+    {
+      "from": "matter-and-energy-you-will-use",
+      "to": "microscopic-energy-transfer",
+      "label": "Explained again in",
+      "reverse": "Review first",
+      "description": "Work and energy return as rungs that are climbed or lifted."
+    },
+    {
+      "from": "matter-and-energy-you-will-use",
+      "to": "when-molecules-feel-each-other",
+      "label": "Used in",
+      "reverse": "Review first",
+      "description": "The energy valley of two molecules is the starting point for real fluids."
     }
   ],
   "associations": {
@@ -4069,6 +4117,21 @@
     ],
     "einstein-relation": [
       "bench-restless-grains"
+    ],
+    "before-you-begin": [
+      "ready-for-thermodynamics",
+      "ready-for-thermodynamics-again"
+    ],
+    "mathematics-you-will-use": [
+      "ready-for-thermodynamics",
+      "ready-for-thermodynamics-again",
+      "from-a-sum-to-an-integral"
+    ],
+    "matter-and-energy-you-will-use": [
+      "ready-for-thermodynamics",
+      "ready-for-thermodynamics-again",
+      "isotherm",
+      "two-molecules-at-a-distance"
     ]
   }
 }

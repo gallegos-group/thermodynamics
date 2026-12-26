@@ -1,6 +1,20 @@
 {
   "parts": [
     {
+      "id": "before",
+      "title": "Before you begin",
+      "text": "Find out which of twelve everyday skills are fresh and which need a review, before the class begins. You do not need any thermodynamics yet.",
+      "sections": [
+        {
+          "articles": [
+            "before-you-begin",
+            "mathematics-you-will-use",
+            "matter-and-energy-you-will-use"
+          ]
+        }
+      ]
+    },
+    {
       "id": "start",
       "title": "Start by playing",
       "text": "These three need no preparation. The first shows how to question an explanation, the second lets you find Boltzmann’s law with your hands, and the third shows how to work with an AI and still do the understanding yourself.",
