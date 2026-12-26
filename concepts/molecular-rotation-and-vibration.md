@@ -184,3 +184,5 @@ Within these limits, a few spectroscopic numbers supply the ideal-gas heat capac
 The glass of water that opened Part I held molecules that were moving, rotating, and interacting. We have now counted the first two motions. Interactions remain, and so does a question that comes first: what happens when molecules can leave the box? Letting energy cross a boundary led to temperature. Letting molecules cross will give the [chemical potential](gas-of-particles.html#chemical-potential-the-cost-of-adding-an-atom) its full meaning.
 
 [Previous: A gas of identical atoms](gas-of-particles.html)
+
+[Continue: Matter crossing a boundary](matter-crossing-a-boundary.html)

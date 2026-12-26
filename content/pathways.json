@@ -263,6 +263,17 @@
           "heating-carbon-dioxide",
           "entropy-of-nitrogen-and-carbon-monoxide"
         ]
+      },
+      {
+        "id": "matter-exchange",
+        "resource": "matter-crossing-a-boundary",
+        "prompt": "Open a door between two systems and explain why chemical potential, not density, becomes equal.",
+        "excursions": [
+          "atoms-choosing-between-two-boxes",
+          "how-strongly-must-a-pore-attract",
+          "a-window-in-a-gas",
+          "when-is-density-a-property"
+        ]
       }
     ]
   }

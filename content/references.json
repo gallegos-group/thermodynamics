@@ -361,7 +361,8 @@
     "concepts": [
       "finite-reservoir-and-canonical-ensemble",
       "partition-function-and-thermal-response",
-      "gas-of-particles"
+      "gas-of-particles",
+      "matter-crossing-a-boundary"
     ],
     "type": "textbook",
     "level": "Advanced",
@@ -426,7 +427,8 @@
       "partition-function-and-thermal-response",
       "ideal-gas",
       "gas-of-particles",
-      "molecular-rotation-and-vibration"
+      "molecular-rotation-and-vibration",
+      "matter-crossing-a-boundary"
     ],
     "type": "textbook",
     "level": "Advanced",
@@ -593,5 +595,19 @@
     "type": "data",
     "level": "Research data",
     "access": "Open database"
+  },
+  "perrin-1910": {
+    "authors": "Jean Perrin",
+    "title": "Brownian Movement and Molecular Reality (excerpt)",
+    "year": 1910,
+    "venue": "Taylor and Francis; excerpt at Le Moyne College",
+    "url": "https://web.lemoyne.edu/GIUNTA/perrin.html",
+    "summary": "Counts suspended grains at several heights and finds the exponential distribution expected for molecules.",
+    "concepts": [
+      "matter-crossing-a-boundary"
+    ],
+    "type": "original",
+    "level": "Advanced",
+    "access": "Open excerpt"
   }
 }

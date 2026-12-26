@@ -732,6 +732,49 @@
       "description": "Warm an atom in a box and watch it leave the two-state curve.",
       "theory": "thermal-wavelength",
       "collection": "gases"
+    },
+    "matter-crossing-a-boundary": {
+      "kind": "concept",
+      "page": "concepts/matter-crossing-a-boundary.html"
+    },
+    "chemical-equilibrium-of-matter": {
+      "kind": "concept",
+      "page": "concepts/matter-crossing-a-boundary.html",
+      "anchor": "the-quantity-that-becomes-equal",
+      "title": "Equality of chemical potential",
+      "description": "Atoms move from high to low chemical potential until it is equal on both sides."
+    },
+    "grand-canonical-ensemble": {
+      "kind": "concept",
+      "page": "concepts/matter-crossing-a-boundary.html",
+      "anchor": "a-small-system-open-to-a-reservoir",
+      "title": "Grand canonical ensemble",
+      "description": "Weight the microstates of a system that exchanges both energy and matter with a reservoir."
+    },
+    "number-fluctuations": {
+      "kind": "concept",
+      "page": "concepts/matter-crossing-a-boundary.html",
+      "anchor": "how-many-atoms-are-in-the-window",
+      "title": "Fluctuations in the number of atoms",
+      "description": "Predict how the number of atoms in an open volume varies around its mean."
+    },
+    "atoms-choosing-between-two-boxes": {
+      "kind": "experiment",
+      "page": "lab/matter-exchange.html",
+      "anchor": "atoms-choosing-between-two-boxes",
+      "title": "Atoms choosing between two boxes",
+      "description": "Change the size and energy cost of one box and find what becomes equal.",
+      "theory": "chemical-equilibrium-of-matter",
+      "collection": "gases"
+    },
+    "a-window-in-a-gas": {
+      "kind": "experiment",
+      "page": "lab/matter-exchange.html",
+      "anchor": "a-window-in-a-gas",
+      "title": "A window in a gas",
+      "description": "Count the molecules inside a small open cube and see when density becomes steady.",
+      "theory": "number-fluctuations",
+      "collection": "gases"
     }
   },
   "browse": {
@@ -1232,6 +1275,34 @@
       "label": "Size of the reference cell",
       "reverse": "Continuous-state counting",
       "description": "Comparison with quantum levels assigns a volume of h cubed to each state."
+    },
+    {
+      "from": "ideal-gas-chemical-potential",
+      "to": "chemical-equilibrium-of-matter",
+      "label": "Condition for matter to stop moving",
+      "reverse": "Formula for a dilute gas",
+      "description": "The derivative found for a closed gas becomes the quantity that two open systems equalize."
+    },
+    {
+      "from": "finite-reservoir-and-canonical-ensemble",
+      "to": "grand-canonical-ensemble",
+      "label": "Add exchange of matter",
+      "reverse": "Energy exchange only",
+      "description": "The reservoir argument is repeated with a door that atoms can pass through."
+    },
+    {
+      "from": "counting-and-fluctuations",
+      "to": "number-fluctuations",
+      "label": "Application to atoms in space",
+      "reverse": "Coin model",
+      "description": "Each atom is a biased coin that lands inside or outside the volume."
+    },
+    {
+      "from": "molecular-rotation-and-vibration",
+      "to": "matter-crossing-a-boundary",
+      "label": "Let molecules leave the box",
+      "reverse": "Fixed number of molecules",
+      "description": "The last fixed quantity of the gas model becomes free to change."
     }
   ],
   "associations": {
@@ -1375,6 +1446,12 @@
     ],
     "molecular-entropy": [
       "molecular-heat-capacity"
+    ],
+    "chemical-equilibrium-of-matter": [
+      "atoms-choosing-between-two-boxes"
+    ],
+    "number-fluctuations": [
+      "a-window-in-a-gas"
     ]
   }
 }
