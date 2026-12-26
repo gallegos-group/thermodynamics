@@ -1,6 +1,18 @@
 <!-- A coacervate in a pore | Put the liquid of charged chains into a narrow crack. Find the physics of nitrogen in charcoal again, and arrive at questions that are still open. -->
 **What to bring.** [Condensation in a pore](condensation-in-a-pore.html) and [when opposite chains meet](chains-that-attract-by-charge.html). If either is new to you, the pathways at the end show the way there.
 
+## In plain words
+
+You have a sticky wall and a chain of 100 units. Each unit that touches the wall gains only $\tfrac12k_BT$, less than its thermal motion. Will the chain stay?
+
+A single unit would hardly care: $e^{1/2}=1.6$. But if just 20 units of the chain touch the wall, the chain gains $10\,k_BT$, and the factor is 22,000. **A wall that a small molecule does not notice is a trap for a long one.**
+
+Now put two such walls close together. Chains cover both, even from a very thin solution. More chains come to those that are already there, since they like each other. If the gap is narrow, the two layers meet in the middle, and the crack fills at once.
+
+You have seen this film before, with nitrogen and charcoal. The actors are different. There it was small molecules and simple attraction, and here it is long chains and clouds of charge. The story is the same, because it has the same three parts: a crowd that likes itself, a wall that is liked, and little room.
+
+This is what we hoped for when we began with coins. You meet a system that nobody taught you, and you can already say what it will do.
+
 ## A strange question
 
 What happens to a coacervate in a crack that is a few nanometers wide? The question sounds specialized. It appears when a glue enters a scratch, when a drug carrier enters a porous rock or a bone, and when droplets form between membranes in a cell.

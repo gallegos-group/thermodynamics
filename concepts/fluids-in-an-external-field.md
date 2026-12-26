@@ -1,6 +1,18 @@
 <!-- A gas in a field | Replace the parking lot by a landscape, predict adsorption from a force law, and meet the functional that contains all of it. -->
 **What to bring.** The [Boltzmann factor](finite-reservoir-and-canonical-ensemble.html), [chemical potential](matter-crossing-a-boundary.html), and the [forces between molecules](when-molecules-feel-each-other.html).
 
+## In plain words
+
+People on a slope settle mostly in the valley, because climbing is tiring. How many live higher up? For molecules there is an exact answer. **Each $k_BT$ of height costs a factor of 2.7 in number.**
+
+For air above the sea, one $k_BT$ is about eight kilometers. So on a high mountain there is still about a third of the air.
+
+Near a solid wall the landscape goes the other way. The atoms of the wall attract, and beside the wall there is a deep and very narrow valley. Its depth for a simple gas on carbon is easily $5\,k_BT$. Now count: $e^5\approx150$. The gas in the room is at 1 bar. In this valley, less than a nanometer wide, it is as dense as if it were at 150 bar.
+
+Nobody has compressed it. The wall did it, and it asks for no electricity. This is how a gas mask works, and why a tank filled with carbon can hold more gas than an empty one.
+
+The rule has a limit. At 150 bar the molecules begin to feel each other, and the simple count fails. In the second half of the article we look for a rule that still holds in the crowd.
+
 ## Why is the air thinner on a mountain?
 
 The air in a valley and on a peak are in contact, and nothing flows between them when the air is still. So the chemical potential must be equal. The densities are not. Gravity takes the difference.

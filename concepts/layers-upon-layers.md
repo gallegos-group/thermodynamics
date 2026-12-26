@@ -1,6 +1,20 @@
 <!-- Layers upon layers | Let molecules pile up on a surface, derive the equation of Brunauer, Emmett, and Teller, and ask why it works better than it should. -->
 **What to bring.** [Sites that fill](sites-that-fill.html) and the [weights of an open system](matter-crossing-a-boundary.html#a-small-system-open-to-a-reservoir).
 
+## In plain words
+
+You have to find the area of a strange wall, full of folds and holes. You cannot reach into them with a ruler. But you have paint, and you know that one liter covers ten square meters. So paint the wall, and see how much paint is gone.
+
+A powder is such a wall, and a gas is such a paint. One nitrogen molecule covers $0.162\ \mathrm{nm^2}$. Suppose that a gram of powder needs $100\ \mathrm{cm^3}$ of nitrogen gas, measured at 0 °C and one atmosphere, for one full coat. That is 0.00446 mol, or $2.7\times10^{21}$ molecules. Together they cover
+
+$$
+2.7\times10^{21}\times0.162\times10^{-18}\ \mathrm{m^2}\approx435\ \mathrm{m^2}.
+$$
+
+**One gram of powder has the area of a basketball court.** No wonder that it can clean gases and speed up reactions.
+
+There is one difficulty. Paint does not stop when the wall is covered. You can put a second coat on the first, and a third. The molecules do the same. So how do you know when *one* coat was complete? This article answers that question, and then doubts the answer.
+
 ## How large is a spoonful of powder?
 
 A catalyst works at its surface. In the 1920s Paul Emmett studied the iron that makes ammonia from nitrogen and hydrogen, and he [needed to know how much surface the iron had](https://www.nationalacademies.org/read/4894/chapter/7). A ruler does not help. The surface is hidden in cracks and pores.

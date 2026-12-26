@@ -1,6 +1,22 @@
 <!-- How influence spreads | Split the order in a liquid into direct and passed-on influence, and solve for the structure of a fluid without simulating it. -->
 **What to bring.** The [pair distribution](what-a-liquid-looks-like.html), [hard spheres](hard-spheres-the-skeleton-of-liquids.html), and the [functional of the previous article](fluids-in-an-external-field.html#one-quantity-that-knows-everything).
 
+## In plain words
+
+You tell a story to a friend. With a chance of one half, the friend tells it to somebody else, who again passes it on with a chance of one half. How many people hear it, on average, because of you?
+
+$$
+1+\tfrac12+\tfrac14+\tfrac18+\dots=2.
+$$
+
+Now let the story be better, so that each person tells it on with a chance of 0.9. The sum is $1/(1-0.9)=10$. With 0.99 it is 100. And if everybody passes it on, there is no end.
+
+**A tiny change in what neighbors do to each other can make an enormous change in how far it reaches.** Nobody shouts louder. The chain just breaks less often.
+
+A liquid works like this. Molecules act on their neighbors only, and yet the order around one molecule reaches several diameters away, because it is passed on. Near the critical point the chance to pass it on approaches one, and the whole fluid knows about each of its parts.
+
+The equation of this article is the sum above. It separates what one molecule does *directly* to another from the *total* that arrives through all the others.
+
 ## A rumor in a crowd
 
 Hard spheres act on each other only when they touch. Yet the [pair distribution](what-a-liquid-looks-like.html) of a dense fluid shows shells at two, three, and four diameters. How can a sphere arrange others that it never touches?

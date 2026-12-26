@@ -1,6 +1,24 @@
 <!-- Condensation in a pore | Combine crowding, attraction, and a wall in one functional. Watch a gas condense too early, refuse to leave, and fill a fuel tank. -->
 **What to bring.** [Why a fluid splits in two](why-a-fluid-splits-in-two.html), [the edge of a liquid](interfaces-and-nucleation.html), and [crowds against a wall](crowds-against-a-wall.html).
 
+## In plain words
+
+A molecule in the open air has nobody to hold on to. On a wall it has the wall. In a narrow crack it has a wall on *both* sides, and soon neighbors too. It can stay there, although outside it is far too dry for a drop to form.
+
+You can estimate when a crack fills with water. The liquid in it has a hollow surface, which pulls like a stretched skin. For a crack of width $w$ at room temperature the rule is roughly
+
+$$
+\ln(\text{humidity})\approx-\frac{1.05\ \mathrm{nm}}{w}.
+$$
+
+- A crack of 100 nm fills at 99% humidity.
+- One of 4 nm fills at 77%.
+- One of 2 nm fills at 59%, on an ordinary summer day.
+
+**The narrower the crack, the earlier it fills.** This is why the small bag of silica gel in a new pair of shoes keeps them dry, and why sand on the beach holds together well enough to build a castle.
+
+But the last line should make you suspicious. Two nanometers is seven water molecules. Does it make sense to speak of the *surface* of something seven molecules wide? No. This article does better.
+
 ## Why does a sponge hold water in dry air?
 
 Silica gel pulls water out of air that is far from saturated. Charcoal holds nitrogen as a liquid at a pressure where nitrogen should be a gas. A pore seems to change the rules of phase equilibrium.

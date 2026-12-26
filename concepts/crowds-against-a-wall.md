@@ -9,6 +9,16 @@ People in a packed train stand along the walls. Now take particles without any w
 
 Look at a particle near the wall. From the inside it is hit by others. From the wall side nobody hits it, because nobody can be there. The unbalanced hits press it against the wall. The crowd gathers at the wall, and no attraction is needed.
 
+## In plain words
+
+If you guessed that the crowd keeps away, you are in good company. Let us check with the simplest crowd, cars on a narrow street with a wall at its end.
+
+The cars move at random and fill 80% of the street. How often does one touch the wall? If the cars were points, the density at the wall would be the same as everywhere. But they are not points. All their moving takes place in the 20% that is left. A crowd with a fifth of the room is hit five times as often, so its pressure is five times larger, and so is the crowd at the wall. **You find a car at the wall five times more often than at an average place.**
+
+No car likes the wall. It is simply the one place where nobody can push you back from the other side.
+
+And behind the car that touches the wall there cannot be another one for a whole car length. So there is a gap, then a second crowd, then a weaker gap. These are the layers. You will see them in every dense liquid near a wall, and they need no attraction at all.
+
 ## A line that can be solved exactly
 
 Put rods of length one on a line between two walls, open to a reservoir. This fluid can be solved with a short argument, and exact results are precious.
