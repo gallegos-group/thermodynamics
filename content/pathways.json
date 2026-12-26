@@ -338,5 +338,24 @@
         ]
       }
     ]
+  },
+  "liquids-and-phases": {
+    "title": "Phase equilibrium from the liquid state",
+    "objective": "Explain why fluids separate, and build models of coexisting phases from the structure of liquids.",
+    "prerequisites": "Chemical potential, the van der Waals equation, and fugacity.",
+    "steps": [
+      {
+        "id": "splitting",
+        "resource": "why-a-fluid-splits-in-two",
+        "prompt": "Use one curve to decide whether a fluid splits, and explain what its two parts share.",
+        "excursions": [
+          "splitting-a-fluid",
+          "which-state-will-you-find",
+          "vapor-pressure-from-an-equation-of-state",
+          "cooking-at-altitude",
+          "listening-to-a-heat-of-boiling"
+        ]
+      }
+    ]
   }
 }

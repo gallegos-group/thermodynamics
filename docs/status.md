@@ -24,10 +24,11 @@ The owner accepted the S001 local foundation checkpoint on December 3, 2026. The
 | C005-C | Extends Part II with matter exchange, chemical potential, and the grand canonical ensemble. Adds one article, two experiments, two problems, and a numerical suite. Verified locally. Published as an initial draft at the owner's request on December 26, 2026 (UTC). Scientific acceptance is pending. |
 | C005-D | Adds Part III, from the ideal gas to real fluids: molecular forces, the second virial coefficient, the van der Waals equation, cubic equations of state, and residual properties with fugacity. Adds five articles, five experiments, four problems, a pathway, and a numerical suite tested against reference equations. Verified locally. Published as an initial draft at the owner's request on December 26, 2026 (UTC). Scientific acceptance is pending. |
 | C005-E | Revisits every step of Parts II and III for intuition and mathematical basis. Adds an article on mathematical tools, the distribution of molecular speeds, worked derivations, sourced side stories, two experiments, and two problems. Verified locally. Published as an initial draft at the owner's request on December 26, 2026 (UTC). Scientific acceptance is pending. |
+| C005-F | Opens Part IV, phase equilibrium from the liquid state, with an article on why a fluid splits in two, two experiments, three problems, and a pathway. Awaiting the owner's review. Not published. |
 
 ## Future work
 
 - A bounded R003 shared accessibility and fallback package is the next candidate. Verify control units and stable readouts with assistive technology, inspect playback on narrow screens, and pilot static predictions in selected labs.
 - R005 navigation and experience remains a future package.
-- The statistical sequence pauses before phase equilibrium. The owner has plans for that part and chooses how it begins. Binding, reaction equilibrium, Legendre transforms, open-system balances, and diffusion are proposed for later.
+- Part IV continues from the structure of liquids through hard spheres, perturbation theory, chains, association, and SAFT to mixtures and empirical activity models, subject to the owner's review of the order. Binding, reaction equilibrium, Legendre transforms, open-system balances, and diffusion follow later.
 - Benchmark heading-anchor maintenance, search payload, registry growth and experiment loading when there is measurable friction.

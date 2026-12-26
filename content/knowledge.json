@@ -953,6 +953,56 @@
       "anchor": "when-can-a-sum-become-an-integral",
       "title": "Sums and integrals",
       "description": "Decide when many separate levels act like a smooth curve."
+    },
+    "why-a-fluid-splits-in-two": {
+      "kind": "concept",
+      "page": "concepts/why-a-fluid-splits-in-two.html"
+    },
+    "common-tangent": {
+      "kind": "concept",
+      "page": "concepts/why-a-fluid-splits-in-two.html",
+      "anchor": "a-splitting-that-lowers-the-free-energy",
+      "title": "Common tangent and phase coexistence",
+      "description": "See when a fluid lowers its free energy by separating into two parts."
+    },
+    "phase-coexistence-conditions": {
+      "kind": "concept",
+      "page": "concepts/why-a-fluid-splits-in-two.html",
+      "anchor": "what-do-the-two-parts-share",
+      "title": "Conditions for coexistence",
+      "description": "Find why liquid and vapor share temperature, pressure, and chemical potential."
+    },
+    "vapor-pressure": {
+      "kind": "concept",
+      "page": "concepts/why-a-fluid-splits-in-two.html",
+      "anchor": "why-does-the-vapor-pressure-rise-so-steeply",
+      "title": "Vapor pressure and the Clapeyron equation",
+      "description": "Relate the steepness of a vapor pressure curve to the energy of escape."
+    },
+    "metastability": {
+      "kind": "concept",
+      "page": "concepts/why-a-fluid-splits-in-two.html",
+      "anchor": "living-on-the-wrong-side-of-the-line",
+      "title": "Metastable fluids",
+      "description": "Explain how a fluid can outlive its own stability."
+    },
+    "splitting-a-fluid": {
+      "kind": "experiment",
+      "page": "lab/phase-equilibrium.html",
+      "anchor": "splitting-a-fluid",
+      "title": "Splitting a fluid",
+      "description": "Watch a cold fluid trade uniformity for a liquid and a vapor.",
+      "theory": "common-tangent",
+      "collection": "fluids"
+    },
+    "vapor-pressure-from-an-equation-of-state": {
+      "kind": "experiment",
+      "page": "lab/phase-equilibrium.html",
+      "anchor": "vapor-pressure-from-an-equation-of-state",
+      "title": "Vapor pressure from an equation of state",
+      "description": "Test what an equation fitted to the critical point knows about liquids.",
+      "theory": "vapor-pressure",
+      "collection": "fluids"
     }
   },
   "browse": {
@@ -1558,6 +1608,41 @@
       "label": "Source of the mean square speed",
       "reverse": "Pressure from collisions",
       "description": "The distribution of speeds supplies the average that the collision argument needs."
+    },
+    {
+      "from": "critical-softening",
+      "to": "common-tangent",
+      "label": "What an unstable fluid becomes",
+      "reverse": "Onset of instability",
+      "description": "Below the critical temperature the soft fluid separates."
+    },
+    {
+      "from": "helmholtz-variational-equilibrium",
+      "to": "common-tangent",
+      "label": "Minimize over split states",
+      "reverse": "Minimum principle",
+      "description": "The same minimum principle decides between uniform and separated fluids."
+    },
+    {
+      "from": "chemical-equilibrium-of-matter",
+      "to": "phase-coexistence-conditions",
+      "label": "Apply to two phases",
+      "reverse": "General condition",
+      "description": "The interface acts as a door that molecules can cross."
+    },
+    {
+      "from": "fugacity",
+      "to": "phase-coexistence-conditions",
+      "label": "Compare two phases",
+      "reverse": "Measure of escape",
+      "description": "Equal fugacity marks coexistence and the lower fugacity marks the stable phase."
+    },
+    {
+      "from": "corresponding-states",
+      "to": "vapor-pressure",
+      "label": "Scaled boiling of simple fluids",
+      "reverse": "Scaling principle",
+      "description": "Simple fluids gain nearly the same entropy when they boil."
     }
   ],
   "associations": {
@@ -1728,6 +1813,12 @@
     ],
     "sums-and-integrals": [
       "from-a-sum-to-an-integral"
+    ],
+    "common-tangent": [
+      "splitting-a-fluid"
+    ],
+    "vapor-pressure": [
+      "vapor-pressure-from-an-equation-of-state"
     ]
   }
 }

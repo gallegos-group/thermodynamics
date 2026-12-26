@@ -367,7 +367,8 @@
       "pairs-and-the-virial-expansion",
       "from-crowding-and-attraction-to-an-equation-of-state",
       "equations-of-state-for-real-fluids",
-      "energy-entropy-and-fugacity-of-real-fluids"
+      "energy-entropy-and-fugacity-of-real-fluids",
+      "why-a-fluid-splits-in-two"
     ],
     "type": "textbook",
     "level": "Advanced",
@@ -435,7 +436,8 @@
       "molecular-rotation-and-vibration",
       "matter-crossing-a-boundary",
       "pairs-and-the-virial-expansion",
-      "from-crowding-and-attraction-to-an-equation-of-state"
+      "from-crowding-and-attraction-to-an-equation-of-state",
+      "why-a-fluid-splits-in-two"
     ],
     "type": "textbook",
     "level": "Advanced",
@@ -628,7 +630,8 @@
       "pairs-and-the-virial-expansion",
       "from-crowding-and-attraction-to-an-equation-of-state",
       "equations-of-state-for-real-fluids",
-      "energy-entropy-and-fugacity-of-real-fluids"
+      "energy-entropy-and-fugacity-of-real-fluids",
+      "why-a-fluid-splits-in-two"
     ],
     "type": "data",
     "level": "Research paper",
@@ -645,7 +648,8 @@
       "pairs-and-the-virial-expansion",
       "from-crowding-and-attraction-to-an-equation-of-state",
       "equations-of-state-for-real-fluids",
-      "energy-entropy-and-fugacity-of-real-fluids"
+      "energy-entropy-and-fugacity-of-real-fluids",
+      "why-a-fluid-splits-in-two"
     ],
     "type": "data",
     "level": "Research paper",
@@ -662,7 +666,8 @@
       "pairs-and-the-virial-expansion",
       "from-crowding-and-attraction-to-an-equation-of-state",
       "equations-of-state-for-real-fluids",
-      "energy-entropy-and-fugacity-of-real-fluids"
+      "energy-entropy-and-fugacity-of-real-fluids",
+      "why-a-fluid-splits-in-two"
     ],
     "type": "data",
     "level": "Research paper",
@@ -678,7 +683,8 @@
     "concepts": [
       "pairs-and-the-virial-expansion",
       "from-crowding-and-attraction-to-an-equation-of-state",
-      "equations-of-state-for-real-fluids"
+      "equations-of-state-for-real-fluids",
+      "why-a-fluid-splits-in-two"
     ],
     "type": "data",
     "level": "Research paper",
@@ -706,7 +712,8 @@
     "url": "https://web.lemoyne.edu/GIUNTA/maxwell1.html",
     "summary": "Describes the conflict between the heat capacities of gases and classical equipartition.",
     "concepts": [
-      "molecular-rotation-and-vibration"
+      "molecular-rotation-and-vibration",
+      "why-a-fluid-splits-in-two"
     ],
     "type": "original",
     "level": "Advanced",
@@ -734,7 +741,8 @@
     "url": "https://arxiv.org/pdf/1002.2985",
     "summary": "Reviews critical points, density fluctuations, and the limits of mean-field theory.",
     "concepts": [
-      "critical-softening"
+      "critical-softening",
+      "why-a-fluid-splits-in-two"
     ],
     "type": "history",
     "level": "Advanced",
@@ -767,5 +775,33 @@
     "type": "original",
     "level": "Advanced",
     "access": "Open lecture"
+  },
+  "pockman-1995": {
+    "authors": "W. T. Pockman, J. S. Sperry, and J. W. O’Leary",
+    "title": "Sustained and Significant Negative Water Pressure in Xylem",
+    "year": 1995,
+    "venue": "Nature 378, 715",
+    "url": "https://www.nature.com/articles/378715a0",
+    "summary": "Shows that water columns in plant stems survive large tensions.",
+    "concepts": [
+      "metastability"
+    ],
+    "type": "original",
+    "level": "Research paper",
+    "access": "Abstract open"
+  },
+  "wagner-pruss-2002": {
+    "authors": "W. Wagner and A. Pruß",
+    "title": "The IAPWS Formulation 1995 for the Thermodynamic Properties of Ordinary Water Substance for General and Scientific Use",
+    "year": 2002,
+    "venue": "Journal of Physical and Chemical Reference Data 31, 387",
+    "url": "https://ui.adsabs.harvard.edu/abs/2002JPCRD..31..387W/abstract",
+    "summary": "Reference equation of state for water used to test the vapor pressure and liquid volume here.",
+    "concepts": [
+      "why-a-fluid-splits-in-two"
+    ],
+    "type": "data",
+    "level": "Research paper",
+    "access": "Abstract open"
   }
 }

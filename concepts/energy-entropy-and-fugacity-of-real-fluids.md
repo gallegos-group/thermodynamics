@@ -195,3 +195,5 @@ Compare fugacities, because they carry the chemical potential. They are $45$ and
 </details>
 
 [Previous: Equations of state for real fluids](equations-of-state-for-real-fluids.html)
+
+[Continue to Part IV: Why a fluid splits in two](why-a-fluid-splits-in-two.html)
