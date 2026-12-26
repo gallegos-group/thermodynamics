@@ -104,7 +104,3 @@ Not necessarily. Neighboring carbon atoms overlap, so one bead covers about two 
 The second is usually safer. A physical form limits how the model can behave where there is no data. Test it on something that was not used in the fit before relying on it.
 
 </details>
-
-[Previous: Sticky spots and association](sticky-spots-and-association.html)
-
-[Next: Choosing what to hold fixed](choosing-what-to-hold-fixed.html)

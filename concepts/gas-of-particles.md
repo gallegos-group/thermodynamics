@@ -208,7 +208,3 @@ Divide a gas with a wall and then remove the wall. Nothing happens to the gas, b
 You did work, but its energy is unchanged. The same amount left as heat. What the compression used up was room, not energy.
 
 </details>
-
-[Previous: One atom in a box](particle-in-a-box.html)
-
-[Continue: Molecules that rotate and vibrate](molecular-rotation-and-vibration.html)

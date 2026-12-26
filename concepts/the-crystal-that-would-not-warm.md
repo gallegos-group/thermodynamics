@@ -5,7 +5,7 @@ Diamond did not obey. At room temperature it takes only a quarter of that. This 
 
 ## First guess: every vibration takes its share
 
-**Guess.** An atom in a crystal is held by its neighbors as if by springs. It can vibrate in three directions. A vibration stores energy in motion and in the spring, and each takes $\tfrac12kT$ when it is warm. That gives $3kT$ per atom.
+**Guess.** An atom in a crystal is held by its neighbors as if by springs. It can vibrate in three directions. A vibration stores energy in motion and in the spring, and each takes $\tfrac12k_BT$ when it is warm. That gives $3k_BT$ per atom.
 
 **Predict.** The heat capacity is $3R=24.9\,\mathrm{J/(mol\,K)}$, for every crystal at every temperature.
 
@@ -15,13 +15,13 @@ Diamond did not obey. At room temperature it takes only a quarter of that. This 
 
 Now use the colder data. The heat capacity of copper falls to $16$ at $100\,\mathrm K$, to $0.5$ at $20\,\mathrm K$, and to almost nothing at $1\,\mathrm K$. The model has no way to do this. Nothing in it knows what "cold" means.
 
-**What is missing?** An energy to compare with $kT$.
+**What is missing?** An energy to compare with $k_BT$.
 
 ## Second guess: vibrations have steps
 
-You know from [molecules that vibrate](molecular-rotation-and-vibration.html) that a vibration of frequency $\nu$ accepts energy only in steps of $h\nu$. When $kT\ll h\nu$, almost nobody can pay for the first step. The vibration is frozen.
+You know from [molecules that vibrate](molecular-rotation-and-vibration.html) that a vibration of frequency $\nu$ accepts energy only in steps of $h\nu$. When $k_BT\ll h\nu$, almost nobody can pay for the first step. The vibration is frozen.
 
-In 1907 Einstein applied this to crystals. Let every atom vibrate alone at one frequency, and define $\theta=h\nu/k$. Then
+In 1907 Einstein applied this to crystals. Let every atom vibrate alone at one frequency, and define $\theta=h\nu/k_B$. Then
 
 $$
 C=3R\left(\frac{\theta}{T}\right)^2\frac{e^{\theta/T}}{(e^{\theta/T}-1)^2}.
@@ -43,7 +43,7 @@ Go to copper, use the data down to $10\,\mathrm K$, and choose logarithmic axes.
 
 Look at the picture again. Atoms do not vibrate alone. When one moves, it pushes its neighbors. A long wave, in which thousands of atoms move together, is a slow vibration with small steps. You know such waves. They are sound.
 
-In 1912 Peter Debye counted these waves. Count them as we counted [states in a box](particle-in-a-box.html). At temperature $T$ only waves with $h\nu\lesssim kT$ are awake. The number of waves up to a frequency $\nu$ grows as $\nu^3$, because a wave can go in three directions. So the number of awake vibrations grows as $T^3$, and each stores about $k$.
+In 1912 Peter Debye counted these waves. Count them as we counted [states in a box](particle-in-a-box.html). At temperature $T$ only waves with $h\nu\lesssim k_BT$ are awake. The number of waves up to a frequency $\nu$ grows as $\nu^3$, because a wave can go in three directions. So the number of awake vibrations grows as $T^3$, and each stores about $k_B$.
 
 **Predict.** The cold heat capacity is proportional to $T^3$. On logarithmic axes this is a straight line of slope three.
 
@@ -52,7 +52,7 @@ In 1912 Peter Debye counted these waves. Count them as we counted [states in a b
 <details class="scientific-extension">
 <summary>Mathematics: Debye's count</summary>
 
-Give the crystal of $N$ atoms its $3N$ vibrations, distributed as $g(\nu)\propto\nu^2$ up to a highest frequency $\nu_D=k\theta_D/h$. Then $g(\nu)=9N\nu^2/\nu_D^3$. Add up the Einstein functions:
+Give the crystal of $N$ atoms its $3N$ vibrations, distributed as $g(\nu)\propto\nu^2$ up to a highest frequency $\nu_D=k_B\theta_D/h$. Then $g(\nu)=9N\nu^2/\nu_D^3$. Add up the Einstein functions:
 
 $$
 C=9R\left(\frac{T}{\theta_D}\right)^3\int_0^{\theta_D/T}\frac{x^4e^x}{(e^x-1)^2}\,dx .
@@ -74,7 +74,7 @@ Now include all of the data, down to $1\,\mathrm K$. The waves fail again. At $1
 
 This raises an older puzzle. If the electrons were a [gas of free particles](gas-of-particles.html), they would add $\tfrac32R$, or half as much as the vibrations. Room-temperature data show no trace of it. Why do the electrons keep silent?
 
-Electrons refuse to share a state. They fill the states of the metal from the bottom like seats in a theater, up to energies that are hundreds of times larger than $kT$. An electron deep inside cannot accept a little energy, because the seats just above it are taken. Only those within about $kT$ of the top can move. Their share is proportional to $T$, and each accepts about $k$. So the electrons add $\gamma T$, with a small $\gamma$.
+Electrons refuse to share a state. They fill the states of the metal from the bottom like seats in a theater, up to energies that are hundreds of times larger than $k_BT$. An electron deep inside cannot accept a little energy, because the seats just above it are taken. Only those within about $k_BT$ of the top can move. Their share is proportional to $T$, and each accepts about $k_B$. So the electrons add $\gamma T$, with a small $\gamma$.
 
 At room temperature this is less than $1\%$ of the total. But a term proportional to $T$ dies more slowly than one proportional to $T^3$. **Below about $4\,\mathrm K$ the electrons win.**
 
@@ -108,7 +108,7 @@ A constant that depends on where you measure is a messenger. Two things are at w
 
 | Model | New idea | Fails at | What the failure said |
 |---|---|---|---|
-| $3R$ | Every vibration takes $kT$ | Cold | Energy has a scale |
+| $3R$ | Every vibration takes $k_BT$ | Cold | Energy has a scale |
 | Einstein | Steps | Very cold | Some steps are small |
 | Debye | Waves | Colder still, in metals | Something else is inside |
 | Waves and electrons | Full seats | Fine details | Real crystals have complicated waves |
@@ -148,7 +148,3 @@ The heavy one. Its frequency is half as large, so θ is halved, and it reaches 3
 Their θ lies near or below room temperature. The laboratory happened to be warm for them. Measurements made only at a comfortable temperature can hide a law.
 
 </details>
-
-[Previous: The four laws and the limits of equilibrium predictions](thermodynamic-laws-and-kinetic-limits.html)
-
-[Next: A spring made of disorder](rubber-bands-and-entropy.html)

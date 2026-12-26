@@ -11,6 +11,7 @@ from tempfile import TemporaryDirectory
 from markdown_it import MarkdownIt
 from mdit_py_plugins.dollarmath import dollarmath_plugin
 
+from book import Book
 from knowledge import Knowledge, search_form, search_results
 from history import History
 from learning import catalog, learning_body, read_learning, register_learning
@@ -80,7 +81,7 @@ def card(href, title, description):
             f'{html.escape(title)}</a></h2><p>{html.escape(description)}</p></article>')
 
 
-def article_body(page):
+def article_body(page, opening="", closing="", polish=lambda text: text):
     tokens = MARKDOWN.parse(page.body)
     sections = {}
     for index, token in enumerate(tokens):
@@ -107,10 +108,10 @@ def article_body(page):
         f'<li class="{level}"><a href="#{html.escape(anchor)}">{html.escape(label)}</a></li>'
         for anchor, (label, level) in sections.items()
     )
-    article = MARKDOWN.renderer.render(tokens, MARKDOWN.options, {})
+    article = polish(MARKDOWN.renderer.render(tokens, MARKDOWN.options, {}))
     contents = (f'<nav class="toc" aria-label="On this page">'
                 f'<strong>On this page</strong><ul>{toc}</ul></nav>') if toc else ""
-    return f'<div class="docs">{contents}<article class="prose">{article}</article></div>'
+    return f'<div class="docs">{contents}<article class="prose">{opening}{article}{closing}</article></div>'
 
 
 def lecture_navigation(page, lectures):
@@ -128,7 +129,7 @@ def lecture_navigation(page, lectures):
             f'<a href="index.html">All lectures</a>{neighbors}</nav>')
 
 
-def render(page, body, is_article, layout):
+def render(page, body, is_article, layout, book):
     root = "../" * (len(page.url.parts) - 1)
     is_home = page.section == ""
     active_section = PARENT_SECTIONS.get(page.section, page.section)
@@ -150,7 +151,7 @@ def render(page, body, is_article, layout):
     if is_home:
         section_title = "An open thermodynamics resource"
     elif page.section == "concepts":
-        section_title = "Textbook · Concept"
+        section_title = book.eyebrow(page)
     elif page.section == "lectures":
         section_title = "Textbook · Lecture Library"
 
@@ -163,23 +164,27 @@ def render(page, body, is_article, layout):
     )
 
 
-def make_bodies(pages, lectures, articles, knowledge, history, learning):
+def make_bodies(pages, lectures, articles, knowledge, history, learning, book):
     values = knowledge.entries()
+    values["book"] = book.contents(lambda key: knowledge.pathways[key]["title"])
+    values["laboratory"] = book.laboratory(knowledge)
     values.update(history.entries(knowledge))
     values["search_form"] = search_form()
     values["lectures"] = "".join(card(item.url.name, item.title, item.description) for item in lectures)
     for section in ("problems", "workbooks"):
-        values[f"{section}_catalog"] = catalog(learning.values(), knowledge.pages, section)
+        values[f"{section}_catalog"] = catalog(
+            learning.values(), knowledge.pages, section, lambda item: book.part_of_activity(item, knowledge))
     bodies = {}
     for page in pages:
         body = page.body
         if page.url in learning:
-            body = learning_body(learning[page.url], MARKDOWN, knowledge)
+            body = book.came_from(page) + learning_body(learning[page.url], MARKDOWN, knowledge)
         elif page.url in articles:
             backlink = ('<a href="index.html">← People of Thermodynamics</a>' if page.section == "people" else
                         '<a href="index.html">← Lecture Library</a>' if page in lectures else
                         '<a href="{{root}}textbook/index.html">← Textbook</a>')
-            body = f'<p class="backlink">{backlink}</p>' + article_body(page)
+            extras = {"closing": book.closing(page), "polish": book.introduce} if page.section == "concepts" else {}
+            body = f'<p class="backlink">{backlink}</p>' + article_body(page, book.came_from(page), **extras)
         else:
             for key, value in values.items():
                 body = body.replace("{{" + key + "}}", value)
@@ -223,7 +228,11 @@ def main():
     if any(page.url in registry for page in knowledge.pathway_pages):
         raise ValueError("A generated pathway conflicts with an existing page")
     pages.extend(knowledge.pathway_pages)
-    bodies = make_bodies(pages, lectures, articles, knowledge, history, learning)
+    book = Book(ROOT, registry, {
+        key: [knowledge.resource(step["resource"])[0].url for step in pathway["steps"]]
+        for key, pathway in knowledge.pathways.items()
+    })
+    bodies = make_bodies(pages, lectures, articles, knowledge, history, learning, book)
     for url, fragment in knowledge.fragments:
         if f'id="{html.escape(fragment)}"' not in bodies[url]:
             raise ValueError(f"Unknown fragment for resource: {url}#{fragment}")
@@ -241,7 +250,7 @@ def main():
             body = bodies[page.url] + knowledge.context(page)
             if page in lectures:
                 body += lecture_navigation(page, lectures)
-            path.write_text(render(page, body, page.url in articles or page.url in learning, layout),
+            path.write_text(render(page, body, page.url in articles or page.url in learning, layout, book),
                             encoding="utf-8", newline="\n")
         (destination / ".nojekyll").touch()
         if OUTPUT.exists():

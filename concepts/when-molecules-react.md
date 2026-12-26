@@ -114,7 +114,3 @@ Not if the product is removed. The balance fixes a ratio. Take the product away 
 Equilibrium does not depend on the catalyst. Perhaps the old experiment had not reached equilibrium, or the new catalyst produces a different product, or the temperature differs.
 
 </details>
-
-[Previous: Choosing a model](choosing-a-model.html)
-
-[Next: Heat and yield of reactions](heat-and-yield-of-reactions.html)

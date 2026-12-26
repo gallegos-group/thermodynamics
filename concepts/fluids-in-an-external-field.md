@@ -133,7 +133,3 @@ Density does not decide about flow. The chemical potential does, and it is equal
 Weaker. The energy is divided by $k_BT$ in the exponent. This is why hot air regenerates a drying agent.
 
 </details>
-
-[Previous: Layers upon layers](layers-upon-layers.html)
-
-[Next: How influence spreads](how-influence-spreads.html)

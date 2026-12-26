@@ -244,7 +244,3 @@ Argon. All of its energy goes into moving through the box, and that motion is wh
 Ask how many ladders the molecule has and whether they are all open. Once they are, the heat capacity levels off, apart from smaller corrections. A polynomial does not know this and may rise or fall without limit.
 
 </details>
-
-[Previous: A gas of identical atoms](gas-of-particles.html)
-
-[Continue: Matter crossing a boundary](matter-crossing-a-boundary.html)

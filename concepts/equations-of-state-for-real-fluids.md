@@ -161,7 +161,3 @@ Less. For hydrogen $T_r$ is near nine, so attraction hardly matters and crowding
 In a gas the attraction and a few encounters dominate. In a liquid the packing of cores dominates. An equation can describe the first well and still have a poor account of the second.
 
 </details>
-
-[Previous: From crowding and attraction to an equation of state](from-crowding-and-attraction-to-an-equation-of-state.html)
-
-[Continue: Energy, entropy, and fugacity of real fluids](energy-entropy-and-fugacity-of-real-fluids.html)

@@ -115,7 +115,3 @@ Not in this form. Such molecules stick together for a long time, and the structu
 Both start from a problem that can be solved and has the main features. The correction is then small, and each further term is smaller than the last.
 
 </details>
-
-[Previous: Hard spheres, the skeleton of liquids](hard-spheres-the-skeleton-of-liquids.html)
-
-[Next: Molecules that are chains](molecules-that-are-chains.html)

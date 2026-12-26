@@ -2208,17 +2208,18 @@
   },
   "browse": {
     "map": [
+      "playing-with-probability",
       "counting-and-fluctuations",
-      "microcanonical-ensemble",
-      "stochastic-energy-exchange",
-      "logarithmic-multiplicity-and-entropy",
-      "thermal-equilibrium-and-temperature",
-      "finite-reservoir-and-canonical-ensemble"
-    ],
-    "reading": [
-      "molecular-pressure",
-      "ideal-gas",
-      "isothermal-work"
+      "finite-reservoir-and-canonical-ensemble",
+      "the-demon-and-the-price-of-forgetting",
+      "gas-of-particles",
+      "matter-crossing-a-boundary",
+      "why-a-fluid-splits-in-two",
+      "liquids-on-a-lattice",
+      "diffusion-and-chemical-potential",
+      "sites-that-fill",
+      "condensation-in-a-pore",
+      "coacervates-in-a-pore"
     ]
   },
   "connections": [

@@ -119,7 +119,3 @@ At low density the forbidden regions of different spheres do not overlap, and co
 No. For hard objects at high density, the ordered arrangement leaves more free room for each object. Total entropy can rise while the visible pattern becomes more regular. Gravity also helps by favoring dense packing.
 
 </details>
-
-[Previous: What a liquid looks like](what-a-liquid-looks-like.html)
-
-[Next: Attraction as a perturbation](attraction-as-a-perturbation.html)

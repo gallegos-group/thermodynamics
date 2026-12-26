@@ -117,7 +117,3 @@ Two separate liquids each exert their own full vapor pressure. The sum reaches o
 It means that the mixture is all vapor, above its dew point. The equation has a mathematical root outside the physical range. Check the bubble and dew points before solving a flash.
 
 </details>
-
-[Previous: Local composition and activity models](local-composition-and-activity-models.html)
-
-[Next: Dilute solutions](dilute-solutions.html)
