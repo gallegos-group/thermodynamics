@@ -2433,6 +2433,78 @@
     "ready-for-thermodynamics-again": {
       "kind": "workbook",
       "page": "workbooks/ready-for-thermodynamics-again.html"
+    },
+    "calculate-the-edge-of-a-liquid": {
+      "kind": "concept",
+      "page": "concepts/calculate-the-edge-of-a-liquid.html"
+    },
+    "when-a-crack-fills-and-empties": {
+      "kind": "concept",
+      "page": "concepts/when-a-crack-fills-and-empties.html"
+    },
+    "layer-density-functional": {
+      "kind": "concept",
+      "page": "concepts/calculate-the-edge-of-a-liquid.html",
+      "anchor": "one-rule-for-every-layer",
+      "title": "Density functional theory in layers",
+      "description": "Find the density with the lowest cost by repeating one rule."
+    },
+    "contact-angle": {
+      "kind": "concept",
+      "page": "concepts/calculate-the-edge-of-a-liquid.html",
+      "anchor": "will-a-drop-spread",
+      "title": "Contact angle and Young’s equation",
+      "description": "Predict whether a drop spreads from the three surface tensions."
+    },
+    "confined-phase-change": {
+      "kind": "concept",
+      "page": "concepts/when-a-crack-fills-and-empties.html",
+      "anchor": "from-one-row-to-an-equation",
+      "title": "Condensation in a crack",
+      "description": "Balance the gain at the walls against the cost of the liquid inside."
+    },
+    "capillary-evaporation": {
+      "kind": "concept",
+      "page": "concepts/when-a-crack-fills-and-empties.html",
+      "anchor": "a-crack-that-throws-the-liquid-out",
+      "title": "Capillary evaporation",
+      "description": "See why a waxy crack stays dry in contact with a liquid."
+    },
+    "guess-the-edge": {
+      "kind": "experiment",
+      "page": "lab/edges-and-pores.html",
+      "anchor": "guess-the-edge",
+      "title": "Guess the edge",
+      "description": "Shape the edge of a liquid and try to make it cheap.",
+      "theory": "layer-density-functional",
+      "collection": "patterns"
+    },
+    "argon-at-its-edge": {
+      "kind": "experiment",
+      "page": "lab/edges-and-pores.html",
+      "anchor": "argon-at-its-edge",
+      "title": "Argon at its edge",
+      "description": "Compare two calculations of the surface tension with measurements.",
+      "theory": "layer-density-functional",
+      "collection": "patterns"
+    },
+    "will-it-spread": {
+      "kind": "experiment",
+      "page": "lab/edges-and-pores.html",
+      "anchor": "will-it-spread",
+      "title": "Will it spread?",
+      "description": "Change the pull of a wall and watch the drop.",
+      "theory": "contact-angle",
+      "collection": "patterns"
+    },
+    "a-crack-that-fills-and-empties": {
+      "kind": "experiment",
+      "page": "lab/edges-and-pores.html",
+      "anchor": "a-crack-that-fills-and-empties",
+      "title": "A crack that fills and empties",
+      "description": "Fill a crack below saturation and find its memory.",
+      "theory": "confined-phase-change",
+      "collection": "patterns"
     }
   },
   "browse": {
@@ -3774,6 +3846,55 @@
       "label": "Used in",
       "reverse": "Review first",
       "description": "The energy valley of two molecules is the starting point for real fluids."
+    },
+    {
+      "from": "surface-tension",
+      "to": "layer-density-functional",
+      "label": "Calculate it yourself",
+      "reverse": "What the number means",
+      "description": "A rule for each layer gives the surface tension of a simple liquid."
+    },
+    {
+      "from": "layer-density-functional",
+      "to": "classical-density-functional",
+      "label": "Let molecules sit anywhere",
+      "reverse": "The simplest version",
+      "description": "The same four steps, with a better account of crowding."
+    },
+    {
+      "from": "layer-density-functional",
+      "to": "contact-angle",
+      "label": "Bring a wall",
+      "reverse": "Where the tensions come from",
+      "description": "Two more surfaces decide the shape of a drop."
+    },
+    {
+      "from": "contact-angle",
+      "to": "confined-phase-change",
+      "label": "Two walls close together",
+      "reverse": "What the walls prefer",
+      "description": "The sign of the cosine decides whether a crack fills early or late."
+    },
+    {
+      "from": "kelvin-equation",
+      "to": "confined-phase-change",
+      "label": "From a drop to a crack",
+      "reverse": "The curved surface",
+      "description": "The same balance of surface and volume, with the sign set by the wall."
+    },
+    {
+      "from": "confined-phase-change",
+      "to": "capillary-condensation",
+      "label": "The advanced version",
+      "reverse": "The version for a spreadsheet",
+      "description": "Replace the grid by molecules that may sit anywhere."
+    },
+    {
+      "from": "confined-phase-change",
+      "to": "capillary-evaporation",
+      "label": "Reverse the sign",
+      "reverse": "The mirror image",
+      "description": "Walls that offer too little push the transition above saturation."
     }
   ],
   "associations": {
@@ -4132,6 +4253,19 @@
       "ready-for-thermodynamics-again",
       "isotherm",
       "two-molecules-at-a-distance"
+    ],
+    "layer-density-functional": [
+      "guess-the-edge",
+      "argon-at-its-edge"
+    ],
+    "contact-angle": [
+      "will-it-spread"
+    ],
+    "confined-phase-change": [
+      "a-crack-that-fills-and-empties"
+    ],
+    "capillary-evaporation": [
+      "a-crack-that-fills-and-empties"
     ]
   }
 }
