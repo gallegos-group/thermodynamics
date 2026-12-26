@@ -82,10 +82,22 @@ r134a,liquid molar volume,cm3/mol,273.312,78.851,measured,Saleh and Wendland 200
 r134a,liquid molar volume,cm3/mol,283.164,80.9338,measured,Saleh and Wendland 2005
 r134a,liquid molar volume,cm3/mol,293.216,83.2667,measured,Saleh and Wendland 2005
 r134a,liquid molar volume,cm3/mol,303.252,85.9395,measured,Saleh and Wendland 2005
+r134a,liquid molar volume,cm3/mol,313.175,88.9972,measured,Saleh and Wendland 2005
+r134a,liquid molar volume,cm3/mol,323.193,92.5568,measured,Saleh and Wendland 2005
+r134a,liquid molar volume,cm3/mol,333.164,96.9305,measured,Saleh and Wendland 2005
+r134a,liquid molar volume,cm3/mol,343.032,102.326,measured,Saleh and Wendland 2005
+r134a,liquid molar volume,cm3/mol,353.162,109.909,measured,Saleh and Wendland 2005
 r32,vapor pressure,bar,278.1,9.56,measured,Coquelet et al. 2003
-r32,vapor pressure,bar,294.83,15.47,measured,Coquelet et al. 2003
-r32,vapor pressure,bar,303.23,19.37,measured,Coquelet et al. 2003
-r32,vapor pressure,bar,313.26,24.91,measured,Coquelet et al. 2003
+r32,vapor pressure,bar,283.19,11.11,measured,Coquelet et al. 2003
+r32,vapor pressure,bar,288.21,12.86,measured,Coquelet et al. 2003
+r32,vapor pressure,bar,293.24,14.81,measured,Coquelet et al. 2003
+r32,vapor pressure,bar,298.26,16.97,measured,Coquelet et al. 2003
+r32,vapor pressure,bar,303.27,19.35,measured,Coquelet et al. 2003
+r32,vapor pressure,bar,308.28,21.97,measured,Coquelet et al. 2003
+r32,vapor pressure,bar,313.3,24.85,measured,Coquelet et al. 2003
+r32,vapor pressure,bar,318.28,28.01,measured,Coquelet et al. 2003
+r32,vapor pressure,bar,323.3,31.47,measured,Coquelet et al. 2003
+r32,vapor pressure,bar,328.31,35.26,measured,Coquelet et al. 2003
 r32,vapor pressure,bar,343.26,48.92,measured,Coquelet et al. 2003
 r32,liquid molar volume,cm3/mol,190.32,40.152,reference,reference equation of Tillner-Roth and Yokozeki 1997
 r32,liquid molar volume,cm3/mol,205.01,41.372,reference,reference equation of Tillner-Roth and Yokozeki 1997

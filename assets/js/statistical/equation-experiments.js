@@ -45,10 +45,10 @@ function mixtureErrors(system, equation, kij, temperature) {
     for (const [t, x, pressure, y] of rows) {
       if (temperature !== undefined && t !== temperature) continue;
       const state = bubble(model, t, x);
-      if (state) found.push({ x, t, state, pressure: 100 * (state.pressure / pressure - 1), y: y === null ? undefined : state.y - y });
+      if (state) found.push({ x, t, state, pressure: 100 * (state.pressure / pressure - 1), y: state.y - y });
       else missing++;
     }
-    return { found, missing, pressure: size(found.map(row => row.pressure)), y: size(found.flatMap(row => row.y === undefined ? [] : [row.y])) };
+    return { found, missing, pressure: size(found.map(row => row.pressure)), y: size(found.map(row => row.y)) };
   });
 }
 const curveOf = (system, equation, kij, temperature, steps = 24) => once(`curve|${system}|${equation}|${kij}|${temperature}|${steps}`,
@@ -159,7 +159,7 @@ export const equationDefinitions = {
     presets: [["No correction", { kij: 0 }], ["CO₂ and propane", { set: "co2-propane|273.15" }], ["R-32 and propane", { set: "r32-propane|278.1" }], ["Ethanol and water", { set: "ethanol-water|all" }]],
     prompt: "The equation knows both pure substances. Can it guess how their mixture boils? If not, is the pressure of the guess too high or too low, and what does that say about the unlike pairs?",
     plots: [
-      ["Pressure where the liquid boils", "Gold points are measured liquids and crimson is the equation. Where vapor was analyzed, blue points are measured and the blue line is the equation."],
+      ["Pressure where the liquid boils", "Gold points are measured liquids and crimson is the equation. For the vapor, blue points are measured and the blue line is the equation. At fixed pressure only the liquid is drawn."],
       ["Vapor against liquid", "Mole fraction of the first substance in the vapor over a boiling liquid. On the dashed diagonal both are equal."]
     ],
     headings: ["Equation", "Error of P here (%)", "Error of y here", "Error of P, all data (%)", "Error of y, all data"],
@@ -172,16 +172,16 @@ export const equationDefinitions = {
       const bias = mean(here.found.map(row => row.pressure));
       const one = equationFluids[data.species[0]].name.replace(/ \(.*/, "");
       return {
-        stats: [["Mean error of the pressure", percent(here.pressure)], ["Mean error of the vapor mole fraction", here.y === undefined ? "not measured here" : here.y],
+        stats: [["Mean error of the pressure", percent(here.pressure)], ["Mean error of the vapor mole fraction", here.y ?? "–"],
           ...(here.missing ? [["Points where the equation finds no boiling", here.missing]] : [])],
         note: here.pressure < 3 ? "The equation describes these pressures to within a few percent. Now change the temperature and leave the correction as it is."
           : bias < 0 ? "The calculated pressure is too low. The equation holds the molecules in the liquid too tightly."
             : "The calculated pressure is too high. The equation lets the molecules escape too easily.",
         plots: [
           { series: [line(curve.map(state => [state.x, state.pressure]), crimson), ...(data.isobaric ? [] : [line(curve.map(state => [state.y, state.pressure]), blue)]),
-            ...rows.flatMap(([, x, pressure, y]) => [dot(x, pressure, gold), ...(y === null || data.isobaric ? [] : [dot(y, pressure, blue)])])],
+            ...rows.flatMap(([, x, pressure, y]) => [dot(x, pressure, gold), ...(data.isobaric ? [] : [dot(y, pressure, blue)])])],
             domain: [0, 1], xTicks: tenths, yMin: 0, yMax: top, xLabel: `Mole fraction of ${one}`, yLabel: "Pressure (bar)" },
-          { series: [line([[0, 0], [1, 1]], colors.muted, { dash: true }), line(curve.map(state => [state.x, state.y]), crimson), ...rows.flatMap(([, x, , y]) => y === null ? [] : [dot(x, y, gold)])],
+          { series: [line([[0, 0], [1, 1]], colors.muted, { dash: true }), line(curve.map(state => [state.x, state.y]), crimson), ...rows.map(([, x, , y]) => dot(x, y, gold))],
             domain: [0, 1], xTicks: tenths, yMax: 1, xLabel: `${one} in the liquid`, yLabel: "In the vapor" }
         ],
         get rows() {
@@ -223,7 +223,7 @@ export const equationDefinitions = {
           : result.state === "vapor" ? "Everything stays vapor. Raise the pressure or cool the drum." : "No bubble forms. Lower the pressure or warm the drum.",
         plots: [
           { series: [line(curve.map(state => [state.x, state.pressure]), crimson), line(curve.map(state => [state.y, state.pressure]), blue),
-            ...measured.flatMap(([, x, pressure, y]) => [dot(x, pressure, dataColors.simulated), ...(y === null ? [] : [dot(y, pressure, dataColors.simulated)])]),
+            ...measured.flatMap(([, x, pressure, y]) => [dot(x, pressure, dataColors.simulated), dot(y, pressure, dataColors.simulated)]),
             ...(both ? [line([[result.x, p], [result.y, p]], gold), dot(result.x, p), dot(result.y, p, blue)] : []), dot(z, p, gold)],
             domain: [0, 1], xTicks: tenths, yMax: top, xLabel: "Mole fraction of CO₂", yLabel: "Pressure (bar)" },
           { series: [line(split.map(row => [row.pressure, row.y]), crimson), line(split.map(row => [row.pressure, row.kept]), blue)], domain: [0, top], yMax: 1, marks: [{ value: p, color: gold }],
