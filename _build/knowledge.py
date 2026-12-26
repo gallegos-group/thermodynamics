@@ -71,6 +71,10 @@ class Knowledge:
     def __init__(self, content, pages, page_factory, history, register):
         data = json.loads((content / "knowledge.json").read_text(encoding="utf-8"))
         self.pathways = json.loads((content / "pathways.json").read_text(encoding="utf-8"))
+        # A pathway may begin with a page of its own, content/pathways/<id>.html.
+        self.openings = {path.stem: path.read_text(encoding="utf-8") for path in (content / "pathways").glob("*.html")}
+        if not self.openings.keys() <= self.pathways.keys():
+            raise ValueError("Each file in content/pathways must belong to a pathway")
         self.pages = pages
         self.resources = data["resources"]
         history.register(self.resources, pages)
@@ -171,17 +175,24 @@ class Knowledge:
                 for field, label in (("excursions", "Optional excursions"), ("branches", "Alternative practice"))
                 if step.get(field)
             )
+            # A leg opens a new part of a long pathway. The numbers of the steps continue.
+            if leg := step.get("leg"):
+                sections.append(f'</ol><h2>{escape(leg["title"])}</h2><p>{escape(leg["text"])}</p>'
+                                f'<ol class="pathway-steps" start="{len(used_ids)}">')
             sections.append(
-                f'<li id="{anchor}" data-pathway-step><h3>{link}</h3>'
+                f'<li id="{anchor}" data-pathway-step data-stop="{escape(step["resource"])}"><h3>{link}</h3>'
                 f'<p>{escape(step["prompt"])}</p>{optional}</li>'
             )
         prerequisites = pathway.get("prerequisites")
         intro = f'<h2>Suggested preparation</h2><p>{escape(prerequisites)}</p>' if prerequisites else ""
+        heading = "" if "leg" in pathway["steps"][0] else "<h2>Pathway steps</h2>"
+        steps = f'{heading}<ol class="pathway-steps">{"".join(sections)}</ol>'.replace('<ol class="pathway-steps"></ol>', "")
         body = f"""
         <div class="prose" data-pathway="{escape(title)}">
           <p class="backlink"><a href="index.html">← Learning Pathways</a></p>
           {intro}
-          <h2>Pathway steps</h2><ol class="pathway-steps">{"".join(sections)}</ol>
+          {self.openings.get(key, "").replace("{{stops}}", str(len(used_ids)))}
+          {steps}
         </div>
         """
         return page_factory(url, title, pathway["objective"], body)

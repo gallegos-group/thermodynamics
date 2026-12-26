@@ -112,6 +112,107 @@ class WorkbookPrograms(unittest.TestCase):
         self.assertAlmostEqual(long[25], 1.478, delta=0.002)
         self.assertAlmostEqual(long[75], 0.351, delta=0.002)
 
+    def test_coin_program(self):
+        program = load("steady_crowds")
+        self.assertAlmostEqual(program.simulate(4)[1], 1.0, delta=0.02)
+        for coins, copied, independent in ((100, 15.81, 5.0), (1000, 158.1, 15.81)):
+            self.assertAlmostEqual(program.simulate(coins, 2000)[1] / copied, 1, delta=0.06)
+            self.assertAlmostEqual(program.simulate(coins, 2000, pool=coins)[1] / independent, 1, delta=0.06)
+
+    def test_contact_program(self):
+        program = load("thermal_contact")
+        start = program.log_ways(100, 10) + program.log_ways(1000, 50)
+
+        def gain(up_a, up_b):
+            return exp(program.log_ways(100, up_a) + program.log_ways(1000, up_b) - start)
+
+        for split, factor in (((9, 51), 2.05), ((11, 49), 0.43), ((12, 49), 3.19)):
+            self.assertAlmostEqual(gain(*split), factor, delta=0.005)
+        a, b = program.average(program.splits(100, 1000, 10, 50))
+        self.assertAlmostEqual(a, 5.45, delta=0.01)
+        self.assertAlmostEqual(b, 54.55, delta=0.01)
+        a, b = program.average(program.splits(100, 1000, 10, 50, gap_b=2))
+        self.assertAlmostEqual(a, 18.05, delta=0.01)
+        self.assertAlmostEqual(b, 45.98, delta=0.01)
+        self.assertAlmostEqual(program.temperature(100, a, 1), 0.661, delta=0.001)
+        self.assertAlmostEqual(program.temperature(1000, b, 2), 0.660, delta=0.001)
+
+    def test_ladder_program(self):
+        program = load("ladder_heat")
+        self.assertAlmostEqual(program.partition(1, 2), 1.368, delta=0.001)
+        self.assertAlmostEqual(program.heat_capacity(1, 2), 0.197, delta=0.001)
+        for t, value in ((0.1, 0.005), (0.3, 0.426), (0.5, 0.724), (1, 0.916), (2, 0.809), (3, 0.565), (5, 0.273), (10, 0.078)):
+            self.assertAlmostEqual(program.heat_capacity(t), value, delta=0.001)
+        for t, rungs, value in ((2, 40, 0.979), (5, 40, 0.975), (10, 200, 0.999)):
+            self.assertAlmostEqual(program.heat_capacity(t, rungs), value, delta=0.001)
+        for step, value in ((805, 0.567), (3390, 0.0016), (308, 0.917)):
+            self.assertAlmostEqual(program.heat_capacity(300 / step, 100), value, delta=0.001)
+
+    def test_bouncing_program(self):
+        program = load("bouncing_atoms")
+        for mass, hits in ((1, 0.433), (4, 0.217), (10, 0.137)):
+            ratio, count = program.simulate(mass)
+            self.assertAlmostEqual(ratio, 1, delta=0.01)
+            self.assertAlmostEqual(count, hits, delta=0.002)
+        ratio, count = program.simulate(draw=lambda mass, rng: rng.gauss(0, mass**-0.5))
+        self.assertAlmostEqual(ratio, 1, delta=0.01)
+        self.assertAlmostEqual(count, 0.399, delta=0.002)
+
+    def test_coexistence_program(self):
+        program = load("coexistence")
+        for t, vapor, liquid, pressure in ((0.80, 0.520, 0.521, 0.531), (0.85, 0.320, 1.807, 0.504), (0.90, 0.426, 1.657, 0.647),
+                                           (0.95, 0.579, 1.462, 0.812), (0.98, 0.727, 1.289, 0.922)):
+            found = program.coexist(t)
+            for value, expected in zip((*found[:2], program.pressure(found[0], t), *found[2:]), (vapor, liquid, pressure, 0, 0)):
+                self.assertAlmostEqual(value, expected, delta=0.0006)
+        vapor, liquid, *_ = program.coexist(0.80, 0.3, 1.8)
+        for value, expected in ((vapor, 0.240), (liquid, 1.933), (program.pressure(vapor, 0.80), 0.383)):
+            self.assertAlmostEqual(value, expected, delta=0.0006)
+        self.assertAlmostEqual(program.slope_pressure(0.5205, 0.80), 0, delta=0.001)
+
+    def test_fresh_water_program(self):
+        program = load("fresh_water")
+        sugar, salt = program.concentration(35, 342.3), program.concentration(35, 58.44)
+        self.assertAlmostEqual(program.osmotic_pressure(sugar), 2.53, delta=0.01)
+        self.assertAlmostEqual(program.osmotic_pressure(salt), 14.8, delta=0.05)
+        self.assertAlmostEqual(program.osmotic_pressure(2 * salt), 29.7, delta=0.05)
+        for recovery, work in ((0, 0.41), (0.25, 0.47), (0.5, 0.57), (0.75, 0.76)):
+            self.assertAlmostEqual(program.least_work(salt, recovery), work, delta=0.006)
+        self.assertAlmostEqual(program.least_work(2 * salt, 0.5), 1.14, delta=0.006)
+
+    def test_steam_program(self):
+        program = load("steam_plant")
+        for t, room, heat in ((300, 0.998, 1.000), (350, 0.991, 1.016), (400, 0.972, 1.000), (450, 0.833, 1.000), (500, 0.866, 1.000)):
+            self.assertAlmostEqual(program.room_test(t), room, delta=0.001)
+            self.assertAlmostEqual(program.heat_test(t), heat, delta=0.001)
+        for rows, value in (((350, 300, 400), 1.044), ((400, 350, 450), 1.095), ((450, 400, 500), 0.906)):
+            self.assertAlmostEqual(program.neighbor_test(*rows), value, delta=0.001)
+        for turbine, share, efficiency in ((1.0, 0.810, 0.394), (0.85, 0.890, 0.335)):
+            result = program.plant(turbine)
+            self.assertAlmostEqual(result[0], share, delta=0.001)
+            self.assertAlmostEqual(result[2], efficiency, delta=0.001)
+
+    def test_plant_audit(self):
+        result = load("plant_audit").audit()
+        for name, value in (("heat", 3200), ("rejected", 2129), ("work", 1071), ("available", 2564)):
+            self.assertAlmostEqual(result[name], value, delta=0.7)
+        for name, value in (("pump", 0), ("boiler", 1175), ("turbine", 178), ("condenser", 140)):
+            self.assertAlmostEqual(result["lost"][name], value, delta=0.7)
+        self.assertAlmostEqual(sum(result["lost"].values()), result["available"] - result["work"], places=6)
+
+    def test_machine_offers(self):
+        verdict = load("machines_for_sale").verdict
+        for flows, work, start in (
+            ([(600, 1000), (300, -400)], 600, "impossible: it would destroy 0.33"),
+            ([(600, 1000), (300, -450)], 450, "impossible: the energy"),
+            ([(600, 1000), (300, -600)], 400, "possible: it creates 0.33"),
+            ([(600, 1000), (400, -300), (300, -300)], 400, "possible: it creates 0.08"),
+            ([(600, 1000), (300, -500)], 500, "possible: it creates 0.00"),
+            ([(273, 9000), (293, -10000)], -1000, "possible"),
+            ([(273, 9400), (293, -10000)], -600, "impossible: it would destroy"),
+        ):
+            self.assertTrue(verdict(flows, work).startswith(start), verdict(flows, work))
+
 
 if __name__ == "__main__":
     unittest.main()

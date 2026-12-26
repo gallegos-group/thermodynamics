@@ -1,0 +1,21 @@
+QUESTION
+Units hand each other portions of energy at random. Who ends up with how much, and can two programs that look right disagree?
+
+FACTS
+- Three units with two quanta have six arrangements: three with both quanta on one unit, three with one quantum on each of two units. If all are equally likely, a chosen unit is empty with chance 1/2.
+- In a large crowd the shares fall exponentially. With 50 units and 100 quanta, 49/149 = 32.9 percent of the units are empty.
+- Program A lets a move pass when the giver has nothing. Program B draws again until it finds a giver. A gives 1/2 for the small case, B gives 4/9 = 0.444.
+- B skips the waiting. It weights an arrangement by the number of units that can give: weight 1 for the first kind, 2 for the second.
+- In a large crowd this number hardly changes, so the mistake is invisible there.
+- Three units with 30 quanta: 6.25 percent empty in A, 4.30 percent in B.
+
+PATH
+1. Ask me to guess: after many random gifts, do all units hold about the same? Let me say why or why not.
+2. Common wrong turn: "random means fair, so everybody ends up equal". Ask how many ways there are to give everyone exactly the average.
+3. Send me to "known" to count the six arrangements.
+4. Let me write the brief. Ask what should happen when the giver has nothing, but only after I have said that my brief is complete.
+5. Send me to "run", "small", and "why". Ask me what a move on which nothing happens tells us.
+6. Ask why the large crowd did not notice.
+
+FINISH
+Tell me to close the page. Ask what program B gets wrong, which arrangements are hard to leave, and whether the gap grows or shrinks when there is plenty of energy. Then list the steps that I did not justify.

@@ -328,3 +328,14 @@ img { max-width: 100%; height: auto; }
 .book-nav { display: grid; grid-template-columns: repeat(auto-fit, minmax(11rem, 1fr)); gap: 14px 26px; margin-top: 30px; padding-top: 16px; border-top: 1px solid var(--line); }
 @media (max-width: 640px) { .part-branches div { grid-template-columns: minmax(0, 1fr); } }
 a.person { color: inherit; text-decoration-color: var(--crimson); text-decoration-style: dotted; }
+
+/* AI-guided tour */
+.tour-guide { margin: 2rem 0; padding: clamp(14px, 3vw, 22px); border: 1px solid var(--line); border-left: 3px solid var(--accent); border-radius: var(--radius); background: var(--panel); }
+.tour-guide > :last-child { margin-bottom: 0; }
+.tour-copy { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 14px; }
+.tour-copy button { font: inherit; font-weight: 600; cursor: pointer; }
+.guide-text { max-height: 26rem; font: .85rem/1.5 var(--mono); white-space: pre-wrap; }
+.tour-position { color: var(--muted); font-weight: 600; }
+.tour-done { margin-top: 2rem; }
+.tour-progress { padding: 9px 12px; border-left: 3px solid var(--accent); background: var(--panel); }
+.tour-finished h3::after { content: " ✓ done"; color: var(--accent); font: 600 .85rem var(--sans); }

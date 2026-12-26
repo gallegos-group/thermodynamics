@@ -1,0 +1,23 @@
+QUESTION
+Nitrogen and hydrogen become ammonia. What does squeezing do to the yield, and what exactly is held fixed?
+
+FACTS
+- 1/2 N2 + 3/2 H2 = NH3 at 450 C with K = 0.00738, feed 1 to 3, ideal gas, total pressure held constant.
+- Two molecules become one, so pressure favors ammonia. At 1 bar there is 0.24 percent of ammonia.
+- The program supplied on the page gives 23.06 percent at 200 bar. The right value is 26.15 percent.
+- It divides by the 4 moles of the feed, although only 3.25 are left. Its partial pressures add up to 162.5 bar and not to 200.
+- It answers another question: a rigid vessel filled to 200 bar, in which the pressure falls to 162.5 bar during the reaction.
+- The balance of atoms and the value at 1 bar cannot reveal this. The sum of the partial pressures can.
+- "The gas is not ideal at 200 bar" is true, but it cannot explain a gap between two ideal-gas results.
+- CH4 + H2O = CO + 3 H2 creates molecules. In a rigid vessel the pressure rises and hinders it. So the same mistake again gives too little product.
+
+PATH
+1. Ask whether the yield rises or falls with pressure, and why (part "expect").
+2. Let me count molecules before and after, and say who gains room.
+3. Send me to "known".
+4. Let me write the brief. If I do not say what is held constant, list it as an open choice.
+5. Send me to "run" and "colleague". Ask whether a true statement can still be a wrong explanation.
+6. Send me to "sum" and "other". If I am stuck, ask which quantity should add up and has not been added.
+
+FINISH
+Tell me to close the page. Ask why the atoms balanced although the program was wrong, which question it answered, and what the same mistake does to CH4 + H2O = CO + 3 H2. Then list the steps that I did not justify.

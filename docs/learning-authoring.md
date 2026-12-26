@@ -73,3 +73,11 @@ Students may use an AI in any activity. Some activities are built around it. The
 Supply a program in `downloads/working-with-ai/` or a text that replaces the AI, so that nobody needs an account. Say plainly that a supplied text or a planted mistake was written for the exercise. Do not present it as the output of an AI, and do not name a product. A planted mistake should be one that a careful person could make, should survive the obvious tests, and should teach physics when it is found. Add the values that the workbook quotes to `tests/test_downloads.py`.
 
 In an article, a short section named `Work with an AI` is enough. Give one task to hand over, one known case, and one changed situation to answer with everything closed. Leave it out where the best task is to think.
+
+## Stops of the AI-guided tour
+
+The pathway `ai-guided-tour` in `content/pathways.json` orders the stops. A step that opens a new leg carries a `leg` with a title and a text. The introduction lives in `content/pathways/ai-guided-tour.html`.
+
+A stop is a workbook that follows the pattern above, with two more conditions. Its first part asks for a guess that needs no AI, because the guide text appears right after it. Its last part has the ID `close`.
+
+Each stop needs a file with the same name in `content/guides/`. `opening.txt` there holds the rules that all stops share, and the build adds the list of parts from the workbook. The guide has four headings. `QUESTION` is one physical question. `FACTS` holds checked results, planted mistakes, and what each test cannot notice, so that the AI does not depend on its memory. `PATH` leads from the guess to the parts of the page and names the most common wrong turns. `FINISH` asks for the explanation with everything closed. Write plain text without TeX, and change a number in the guide whenever it changes in the workbook.

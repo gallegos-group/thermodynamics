@@ -1,0 +1,21 @@
+QUESTION
+Two bodies touch, and energy flows until something is equal on both sides. What is it?
+
+FACTS
+- Units are down or up. A has 100 units with 10 up, B has 1000 units with 50 up, one quantum per upper unit.
+- One quantum from A to B multiplies the arrangements by (10/91)(950/51) = 2.05. From B to A the factor is (90/11)(50/951) = 0.43. So energy flows from A to B, although B has more energy.
+- At equilibrium 5.45 units are up in A and 54.55 in B: 0.0545 quanta per unit in both.
+- "Energy per unit becomes equal" is wrong in general. If an upper unit of B holds 2 quanta, both bodies start with 0.1 quanta per unit, yet one step from B to A multiplies the arrangements by (90 x 89)/(11 x 12) x 50/951 = 3.19.
+- The new equilibrium: 18.05 up in A and 45.98 in B. kT = gap / ln(down/up) is 0.66 quanta in both.
+- 1/T is the slope of the entropy with energy: what one more portion of energy buys in new arrangements.
+
+PATH
+1. Ask which way the energy flows between A and B, and for a rule that I would tell a friend (part "guess").
+2. Send me to "known". Ask what the factor 2.05 means in words.
+3. Let me write the brief for the program. Then send me to "run".
+4. When I say that energy per unit becomes equal, agree only that it fits so far. Ask for two bodies for which this rule and another rule would disagree.
+5. Send me to "rival" and "equal". Let me say what the two bodies share.
+6. Common wrong turn: "temperature is the amount of energy". Ask about a spark and a bathtub.
+
+FINISH
+Tell me to close the page. Ask for the meaning of temperature without the word hot, for the equation, and about a gram of helium that touches a gram of water. Then list the steps that I did not justify.

@@ -1,4 +1,191 @@
 {
+  "ai-guided-tour": {
+    "title": "AI-guided tour through thermodynamics",
+    "objective": "Go from tossed coins to power plants with your own AI as a guide that asks more than it tells.",
+    "prerequisites": "High school algebra, and some calculus for the later stops. No earlier thermodynamics and no programming experience.",
+    "steps": [
+      {
+        "id": "why-large-things-are-calm",
+        "resource": "why-large-things-are-calm",
+        "prompt": "Throw coins, and count how many of them really decide.",
+        "excursions": [
+          "counting-and-fluctuations",
+          "macroscopic-predictability"
+        ],
+        "leg": {
+          "title": "Count, and let chance decide",
+          "text": "Four ideas carry everything that follows: many small things are calm, chance spreads energy in a definite way, temperature is a price, and only some states are within reach."
+        }
+      },
+      {
+        "id": "two-programs-one-histogram",
+        "resource": "two-programs-one-histogram",
+        "prompt": "Let units hand energy around, and find out which of two programs counts correctly.",
+        "excursions": [
+          "stochastic-energy-exchange",
+          "playing-with-probability"
+        ]
+      },
+      {
+        "id": "which-way-does-the-heat-go",
+        "resource": "which-way-does-the-heat-go",
+        "prompt": "Find out what becomes equal when two bodies touch.",
+        "excursions": [
+          "thermal-equilibrium-and-temperature",
+          "thermal-contact"
+        ]
+      },
+      {
+        "id": "how-many-states-can-you-afford",
+        "resource": "how-many-states-can-you-afford",
+        "prompt": "Predict which motions of a molecule wake up when you heat it.",
+        "excursions": [
+          "partition-function-and-thermal-response",
+          "molecular-rotation-and-vibration",
+          "level-ladders-and-heat-capacity"
+        ]
+      },
+      {
+        "id": "three-fluent-answers",
+        "resource": "three-fluent-answers",
+        "prompt": "Judge three smooth answers about a gas that rushes into empty space.",
+        "excursions": [
+          "microscopic-energy-transfer",
+          "reversibility-and-entropy-balances"
+        ],
+        "leg": {
+          "title": "Heat, work, and no way back",
+          "text": "Energy is conserved. So why is it hard to get anything done with it? Two stops with entropy."
+        }
+      },
+      {
+        "id": "three-machines-for-sale",
+        "resource": "three-machines-for-sale",
+        "prompt": "Be the examiner while your AI tries to sell you impossible machines.",
+        "excursions": [
+          "engines-refrigeration-and-property-diagrams",
+          "cyclic-engine-feasibility"
+        ]
+      },
+      {
+        "id": "a-pressure-made-of-bounces",
+        "resource": "a-pressure-made-of-bounces",
+        "prompt": "Build the gas law from single bounces, and find a wrong gas with the right pressure.",
+        "excursions": [
+          "gas-of-particles",
+          "speeds-of-gas-molecules"
+        ],
+        "leg": {
+          "title": "From atoms to real fluids",
+          "text": "Start with atoms that ignore each other. Then let them crowd, attract, and finally split into liquid and vapor."
+        }
+      },
+      {
+        "id": "a-program-you-can-trust",
+        "resource": "a-program-you-can-trust",
+        "prompt": "Let pairs of molecules feel each other, and catch a program that forgets some of the attraction.",
+        "excursions": [
+          "pairs-and-the-virial-expansion",
+          "crowding-against-lingering"
+        ]
+      },
+      {
+        "id": "a-fluid-that-cannot-decide",
+        "resource": "a-fluid-that-cannot-decide",
+        "prompt": "Cool a fluid until it splits, and unmask an answer that says nothing.",
+        "excursions": [
+          "from-crowding-and-attraction-to-an-equation-of-state",
+          "why-a-fluid-splits-in-two",
+          "splitting-a-fluid"
+        ]
+      },
+      {
+        "id": "a-simulation-that-remembers",
+        "resource": "a-simulation-that-remembers",
+        "prompt": "Fill a box with hard spheres, and find out when a simulation has run long enough.",
+        "excursions": [
+          "hard-spheres-the-skeleton-of-liquids",
+          "hard-spheres-under-pressure"
+        ]
+      },
+      {
+        "id": "fresh-water-from-the-sea",
+        "resource": "fresh-water-from-the-sea",
+        "prompt": "Find the price of unmixing, and let a freezing sea correct it.",
+        "excursions": [
+          "dilute-solutions",
+          "strangers-in-a-crowd"
+        ],
+        "leg": {
+          "title": "Mixtures and reactions",
+          "text": "Molecules of different kinds meet. Some gain room, some dislike the company, and some become something new."
+        }
+      },
+      {
+        "id": "a-diagram-that-looks-right",
+        "resource": "a-diagram-that-looks-right",
+        "prompt": "Boil two liquids that dislike each other, and find a mistake without any data.",
+        "excursions": [
+          "boiling-a-mixture",
+          "local-composition-and-activity-models"
+        ]
+      },
+      {
+        "id": "the-pressure-that-went-missing",
+        "resource": "the-pressure-that-went-missing",
+        "prompt": "Squeeze nitrogen and hydrogen into ammonia, and ask what is held fixed.",
+        "excursions": [
+          "when-molecules-react",
+          "balance-of-a-reaction"
+        ]
+      },
+      {
+        "id": "numbers-from-memory",
+        "resource": "numbers-from-memory",
+        "prompt": "Test a steam table without a better one, and calculate a power plant with it.",
+        "excursions": [
+          "energy-carried-by-flow",
+          "power-and-cold",
+          "steam-power-cycle"
+        ],
+        "leg": {
+          "title": "Machines that pay the bills",
+          "text": "Put it to work in a power plant, first with numbers that you have tested, and then with an eye for what is really lost."
+        }
+      },
+      {
+        "id": "find-the-leak",
+        "resource": "find-the-leak",
+        "prompt": "Follow the entropy through the plant, and win a debate against your AI.",
+        "excursions": [
+          "lost-work-and-separation",
+          "engine-irreversibility-budget"
+        ]
+      },
+      {
+        "id": "room-for-one-rod",
+        "resource": "room-for-one-rod",
+        "prompt": "Optional and harder: test a modern theory of crowds with a corridor for a single rod.",
+        "excursions": [
+          "crowds-against-a-wall",
+          "a-crowd-in-a-corridor"
+        ],
+        "leg": {
+          "title": "On your own",
+          "text": "One step to the edge of research, and one question that nobody has prepared for you."
+        }
+      },
+      {
+        "id": "a-question-of-your-own",
+        "resource": "a-question-of-your-own",
+        "prompt": "Choose a question, answer it from molecules, and defend it.",
+        "excursions": [
+          "thinking-like-a-researcher",
+          "learning-with-an-ai"
+        ]
+      }
+    ]
+  },
   "core-for-chemical-engineers": {
     "title": "A core path for chemical engineers",
     "objective": "Read the shortest route from counting to equations of state, phase and reaction equilibrium, flow processes, and separations. Articles that are not listed go deeper and can wait.",

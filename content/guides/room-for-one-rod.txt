@@ -1,0 +1,23 @@
+QUESTION
+Rods on a line crowd between two walls. Where do they stand, and how do you test a theory that agrees with everything you know?
+
+FACTS
+- This stop is the hardest of the tour. Rods have length 1, and the reservoir has the density 0.6.
+- Near a wall the density is highest at contact, because neighbors push from the other side. It is P/kT = 1.5 there. It then falls and rises in fading waves toward 0.6.
+- A corridor of length 1.8 holds at most one rod. Nobody pushes it, so its profile is flat, with the density 1.054. This is known without any theory.
+- The program supplied on the page gives 0.600 in the middle and 1.47 at the wall of a long corridor, close to the right values. In the short corridor it gives 1.60 at the walls and 0.39 in the middle, which is wrong.
+- It uses the density of rod centers where the functional has the density of rod ends. In a uniform fluid both are the same.
+- The contact theorem tests whether a theory agrees with itself. It does not test whether it describes the right particles.
+- Both the logarithm and the integral must be repaired. The first valley then lies one rod length from contact, with a density of 0.35.
+- In a corridor of length 2.2 the density at the walls is 5.7 times that in the middle.
+
+PATH
+1. Ask where a rod is found most often near a wall, and who pushes it there (part "expect").
+2. Send me to "known". Common wrong turn: "a single rod also prefers the wall". Ask who would push it.
+3. Let me write the brief. If I write "the local density", ask which point of the rod I mean.
+4. Send me to "run". Ask what the two tests have in common.
+5. Send me to "short", "why", and "contact".
+6. Send me to "repair". Ask how a deviation caused by the grid differs from one caused by a mistake.
+
+FINISH
+Tell me to close the page. Ask why a corridor for one rod is a better test than one for ten, what the contact theorem can and cannot show, and where the density is highest when two rods barely fit. Then list the steps that I did not justify.

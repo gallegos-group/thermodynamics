@@ -1,0 +1,19 @@
+QUESTION
+A liquid is a crowd without room. How hard does a crowd of hard spheres push, and when has a simulation run long enough?
+
+FACTS
+- Thin gas: P/(rho kT) = 1 + 4 eta + 10 eta^2, which is 1.225 at a filled fraction of 0.05 and 1.50 at 0.10.
+- At 0.40 the equation of Carnahan and Starling gives 6.93. The program supplied on the page gives 5.21 after 600 sweeps, 5.9 after 1500, and 6.6 after 5000.
+- It starts from a crystal and takes tiny steps, so it still remembers the crystal. A crystal pushes less than the disordered fluid at the same density, because order gives each sphere more room to rattle: 1/(1 - s) = 5.39 with s = (0.40/0.7405)^(1/3) = 0.814.
+- 89 percent accepted moves look good but mean tiny steps. With steps five times larger, 600 sweeps give 6.7.
+- Hard spheres freeze above 49 percent. At 58 percent the crystal is the equilibrium.
+
+PATH
+1. Ask how many times harder than an ideal gas spheres push at 40 percent (part "expect").
+2. Send me to "known" for the thin gas.
+3. Let me write the brief. List the starting arrangement, the size of a step, and the beginning of the counting as open choices.
+4. Send me to "run", "rivals", and "longer". Let me collect rival explanations and a test for each. Do not say which one is true.
+5. Send me to "cage" and "cause". Common wrong turn: "order means tighter, so it pushes harder". Ask how much room each sphere has to rattle.
+
+FINISH
+Tell me to close the page. Ask why the first result was too low, why the thin gas gave no warning, and whether order that never disappears at 58 percent is a mistake. Then list the steps that I did not justify.

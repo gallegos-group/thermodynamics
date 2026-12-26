@@ -4,7 +4,6 @@
       "id": "start",
       "title": "Start by playing",
       "text": "These three need no preparation. The first shows how to question an explanation, the second lets you find Boltzmann’s law with your hands, and the third shows how to work with an AI and still do the understanding yourself.",
-      "pathway": "playing-and-research",
       "sections": [
         {
           "articles": [
@@ -13,6 +12,10 @@
             "learning-with-an-ai"
           ]
         }
+      ],
+      "pathways": [
+        "playing-and-research",
+        "ai-guided-tour"
       ]
     },
     {
@@ -270,6 +273,11 @@
         "kind": "story",
         "to": "are-atoms-real",
         "text": "Fluctuations ended the argument over whether atoms exist."
+      },
+      {
+        "kind": "ai",
+        "to": "why-large-things-are-calm",
+        "text": "Find out how many coins in a program really decide."
       }
     ],
     "entropy-and-statistical-irreversibility": [
@@ -296,6 +304,11 @@
         "kind": "story",
         "to": "the-last-gas",
         "text": "Follow the race to liquefy the last gas."
+      },
+      {
+        "kind": "ai",
+        "to": "numbers-from-memory",
+        "text": "Test a steam table without a better one."
       }
     ],
     "the-demon-and-the-price-of-forgetting": [
@@ -336,6 +349,11 @@
         "kind": "depth",
         "to": "molecular-pressure",
         "text": "Find the same pressure from collisions with a wall."
+      },
+      {
+        "kind": "ai",
+        "to": "a-pressure-made-of-bounces",
+        "text": "A wrong gas with the right pressure."
       }
     ],
     "partition-function-and-thermal-response": [
@@ -343,6 +361,11 @@
         "kind": "trail",
         "to": "the-crystal-that-would-not-warm",
         "text": "The same peak and the same steps explain why diamond disobeyed a law of heat."
+      },
+      {
+        "kind": "ai",
+        "to": "how-many-states-can-you-afford",
+        "text": "Is a falling heat capacity physics or a missing rung?"
       }
     ],
     "molecular-rotation-and-vibration": [
@@ -525,6 +548,48 @@
         "kind": "further",
         "to": "chains-in-a-narrow-place",
         "text": "A wall also takes freedom from a chain. What does the chain do about it?"
+      }
+    ],
+    "thermal-equilibrium-and-temperature": [
+      {
+        "kind": "ai",
+        "to": "which-way-does-the-heat-go",
+        "text": "A tempting rule about energy passes the first test."
+      }
+    ],
+    "engines-refrigeration-and-property-diagrams": [
+      {
+        "kind": "ai",
+        "to": "three-machines-for-sale",
+        "text": "You examine machines, and the AI plays the inventor."
+      }
+    ],
+    "why-a-fluid-splits-in-two": [
+      {
+        "kind": "ai",
+        "to": "a-fluid-that-cannot-decide",
+        "text": "A solver finds a liquid that is the same as its vapor."
+      }
+    ],
+    "dilute-solutions": [
+      {
+        "kind": "ai",
+        "to": "fresh-water-from-the-sea",
+        "text": "Let a freezing sea decide between two answers."
+      }
+    ],
+    "lost-work-and-separation": [
+      {
+        "kind": "ai",
+        "to": "find-the-leak",
+        "text": "Argue with a consultant who repairs the wrong machine."
+      }
+    ],
+    "thinking-like-a-researcher": [
+      {
+        "kind": "ai",
+        "to": "a-question-of-your-own",
+        "text": "Carry your own question through, with an AI as the critic."
       }
     ]
   },
