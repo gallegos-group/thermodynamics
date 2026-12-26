@@ -18,56 +18,27 @@ So the energy flows from the poor crowd to the rich one. What counts is how much
 
 At room temperature, one joule multiplies the arrangements of any large body by about $10^{10^{20}}$, whatever it is made of. When two bodies touch, a difference between such numbers decides which way the heat goes.
 
-## 6. Energy exchange is governed by an entropy slope
+## Follow one small portion {#6-energy-exchange-is-governed-by-an-entropy-slope}
 
-Let the total energy be fixed, with $E_B=E-E_A$. At fixed other external constraints,
-
-$$
-S_{AB}(E_A)=S_A(E_A)+S_B(E-E_A).
-$$
-
-For an infinitesimal energy transfer $\delta E$ from B to A,
+Two bodies A and B touch, and their total energy is fixed. A small amount $\delta E$ moves from B to A. What happens to the total entropy? A gains, B loses, and each change is the slope of its entropy curve times $\delta E$:
 
 $$
-dE_A=\delta E,\qquad dE_B=-\delta E,
+dS_{\rm total}=\left(\frac{\partial S_A}{\partial E_A}-\frac{\partial S_B}{\partial E_B}\right)\delta E .
 $$
 
-$$
-dS_{AB}=\left(\frac{\partial S_A}{\partial E_A}-\frac{\partial S_B}{\partial E_B}\right)\delta E.
-$$
+Read it as a trade. The slope says how much entropy a body gets for one unit of energy. If A gets more for it than B loses, the total rises, and there are more ways after the transfer than before. **Energy goes to the body with the steeper entropy curve.** It does not matter who has more energy, who is larger, or what the bodies are made of. When the slopes are equal, the trade is over.
 
-The amount of entropy in either system is not what determines the local statistical preference for transfer; it is the rate at which entropy changes with energy. If the slope in A is greater than in B, the entropy gained in A exceeds the entropy lost in B. The tangent lines in the [thermal contact figure](#8-what-does-hotter-mean-thermal-equilibrium-and-stability) show the local statistical preference. Introduce the statistical parameter
+So the slope is the property that decides about thermal contact. Give it a name. Physicists use two versions, which contain the same information:
 
 $$
-\boxed{\beta=\left(\frac{\partial\ln\Omega}{\partial E}\right)_{\mathrm{constraints}}=\frac{1}{k_B}\left(\frac{\partial S}{\partial E}\right)_{\mathrm{constraints}}}.
+\boxed{\frac1T=\left(\frac{\partial S}{\partial E}\right)_{V,N},\qquad \beta=\frac{1}{k_BT}=\left(\frac{\partial\ln\Omega}{\partial E}\right)_{V,N}} .
 $$
 
-Its units are inverse energy. Therefore
+The letters outside the bracket say that nothing else changes meanwhile, such as the volume or the number of units.
 
-$$
-\frac{dS_{AB}}{k_B}=(\beta_A-\beta_B)\delta E.
-$$
+Why one over $T$, and not $T$? Because we want "hot" to be a large number. A cold body has a steep curve and is greedy for energy. A hot body has a flat curve and barely profits. Turn the slope over, and the greedy body gets the small number.
 
-Energy transfer from smaller beta to larger beta is locally entropy-favored. A smooth stable interior equilibrium requires equal beta, plus stability. A finite discrete system does not literally have an infinitesimal derivative; finite energy increments and exact multiplicity ratios are the appropriate starting point there. The slope criterion concerns statistical preference, not a microscopic rate law or guaranteed direction of each event.
-
-<details class="scientific-extension">
-<summary>Optional: exact steps in a small system</summary>
-
-For completeness, exact forward increments for our model give
-
-$$
-\frac{S_N(n+1)-S_N(n)}{k_B\epsilon}=\frac{1}{\epsilon}\ln\frac{N-n}{n+1}.
-$$
-
-These are defined for $0\le n<N$. They approach the smooth derivative away from the endpoints as the system becomes large. The exact log probability ratio for a transfer of one excitation from B to A is
-
-$$
-\ln\frac{P(k+1)}{P(k)}=\ln\frac{N_A-k}{k+1}+\ln\frac{n-k}{N_B-n+k+1},
-$$
-
-when both allocations are allowed. At a discrete mode, neither neighboring allowed allocation has a greater probability; there need not be an exact equality of finite-difference slopes. This is a useful qualification to the smooth treatment, not a new definition of temperature for all finite systems.
-
-</details>
+**Does this agree with a thermometer on the wall?** Yes. The Kelvin scale was fixed long before anybody counted states. In Part II we will count the states of a gas and find $PV=Nk_BT$ with exactly this $T$. The constant $k_B$ was chosen to make the two scales the same.
 
 <figure class="thermal-figure">
 <svg viewBox="0 0 560 245" role="img" aria-label="Identical entropy curves at different populations. At x A equals 0.2 the tangent is positive. At x B equals 0.8 it is negative. Energy transfer is favored from B to A.">
@@ -99,72 +70,68 @@ when both allocations are allowed. At a discrete mode, neither neighboring allow
 <figcaption>For identical gaps and the populations shown, transferring energy from B to A increases the entropy of both systems. A gains energy along a positive slope, while B loses energy along a negative slope.</figcaption>
 </figure>
 
-## 7. Temperature emerges from the two-state entropy
+<details class="scientific-extension">
+<summary>Optional: exact steps in a small system</summary>
 
-Using $S\simeq Nk_Bh(x)$ and $x=E/(N\epsilon)$,
-
-$$
-\frac{\partial S}{\partial x}=Nk_B[-\ln x-1+\ln(1-x)+1]=Nk_B\ln\frac{1-x}{x},
-$$
+For completeness, exact forward increments for our model give
 
 $$
-\frac{\partial x}{\partial E}=\frac{1}{N\epsilon},\qquad
-\boxed{\beta=\frac{1}{\epsilon}\ln\frac{1-x}{x}}.
+\frac{S_N(n+1)-S_N(n)}{k_B\epsilon}=\frac{1}{\epsilon}\ln\frac{N-n}{n+1}.
 $$
 
-The slope is positive, zero or negative.
+These are defined for $0\le n<N$. They approach the smooth derivative away from the endpoints as the system becomes large. The exact log probability ratio for a transfer of one excitation from B to A is
+
+$$
+\ln\frac{P(k+1)}{P(k)}=\ln\frac{N_A-k}{k+1}+\ln\frac{n-k}{N_B-n+k+1},
+$$
+
+when both allocations are allowed. At a discrete mode, neither neighboring allowed allocation has a greater probability; there need not be an exact equality of finite-difference slopes. This is a useful qualification to the smooth treatment, not a new definition of temperature for all finite systems.
+
+</details>
+
+## The temperature of our crowd {#7-temperature-emerges-from-the-two-state-entropy}
+
+Apply the definition to $N$ two-state units, with $S=Nk_Bh(x)$ and $E=N\epsilon x$. The slope of $h$ is $\ln[(1-x)/x]$. So
+
+$$
+\boxed{\frac{\epsilon}{k_BT}=\ln\frac{1-x}{x}}\qquad\text{or}\qquad \boxed{\frac{x}{1-x}=e^{-\epsilon/(k_BT)}}.
+$$
+
+Stop at the second form. It gives the ratio of excited to unexcited units, and it contains the famous exponential. Boltzmann's factor came out of nothing but counting. Remember the ratio $(N-n)/(n+1)$ from the coins. It was temperature all along.
+
+| Excited fraction $x$ | $k_BT/\epsilon$ | In words |
+|---:|---:|---|
+| $0.01$ | $0.22$ | cold, energy is precious |
+| $0.10$ | $0.46$ | |
+| $0.25$ | $0.91$ | thermal energy is close to the gap |
+| $0.45$ | $5.0$ | hot, both states are almost equal |
+| $0.50$ | infinite | one more portion brings no new freedom |
 
 {{experiment:entropy-slope}}
 
-Define the conventional absolute temperature by
+### Beyond infinitely hot
 
-$$
-\boxed{\beta=\frac{1}{k_BT}},\qquad \frac{1}{T}=\left(\frac{\partial S}{\partial E}\right)_{\mathrm{constraints}}.
-$$
+What if more than half of the units are excited? Then each further portion *reduces* the number of ways. The slope is negative, and so is $T$. This sounds absurd, but the definition is clear: such a crowd gains entropy by *giving energy away*. It will do so to any body that you bring near it. **A negative temperature is not colder than zero. It is hotter than infinity.**
 
-This identifies the statistical equilibrium parameter with the thermodynamic temperature scale (the eventual macroscopic calibration and zeroth law can be explored later). It is not a derivation of the numerical SI value of Boltzmann's constant. For the model,
+The scale looks less strange if you use $\beta$. From cold to hot it runs through $+\infty\to0\to-\infty$ without a jump. Only $T=1/(k_B\beta)$ makes a leap at $\beta=0$.
 
-$$
-T=\frac{\epsilon}{k_B\ln[(1-x)/x]}.
-$$
-
-When $0<x<1/2$, beta is positive and T positive. At x=1/2, beta=0, the temperature has divergent one-sided limits $+\infty$ and $-\infty$ rather than a finite temperature. When $1/2<x<1$, beta is negative and T negative, a population inversion. The low and high energy endpoints give the limits $0^+$ and $0^-$ respectively. The [negative-temperature lab](../lab/negative-temperature.html) displays this ordering using inverse temperature as the continuous coordinate. Example values:
-
-| x | beta epsilon | k_B T/epsilon |
-|---:|---:|---:|
-| .01 | 4.595 | .218 |
-| .10 | 2.197 | .455 |
-| .25 | 1.099 | .910 |
-| .50 | 0 | divergent |
-| .75 | -1.099 | -.910 |
-| .90 | -2.197 | -.455 |
-| .99 | -4.595 | -.218 |
+Can such a crowd exist? It needs an *upper limit* to its energy, and it must be well shielded from bodies without one. Magnetic nuclei in a crystal can do it for minutes, and the light of a laser comes from atoms prepared in this way. A gas cannot. Its molecules can always move faster, so its number of ways never falls.
 
 {{experiment:negative-temperature}}
 
-Negative temperature is not colder than absolute zero. It is a consequence of the decreasing shell multiplicity at high energy in this bounded spectrum. A normal ideal gas has unbounded kinetic energy and cannot have a normalizable negative-beta canonical distribution. Negative-temperature equilibrium requires suitable bounded, internally equilibrating degrees of freedom sufficiently isolated from unbounded modes. Boundedness alone is not a guarantee that every model realizes negative temperature. We use shell-counting entropy throughout this development, not cumulative state-count entropy; alternative finite-system conventions are a future topic.
+## Why is the balance stable? {#8-what-does-hotter-mean-thermal-equilibrium-and-stability}
 
-## 8. What does hotter mean? Thermal equilibrium and stability
+Equal slopes mean that the trade has stopped. But a pencil on its tip has also stopped. Is thermal balance like the pencil, or like a ball in a bowl?
 
-The transfer equation already answers the question: smaller beta is hotter in the sense of the entropy-favored direction of energy transfer. A negative-beta system is hotter in this sense than any positive-beta system. For two large two-state systems with identical gaps, vary x_A and x_B independently, inspect their slopes and reduced temperatures, predict transfer and compare. The figure below compares the two tangent slopes. If both systems can exchange energy, their equilibrium beta equalizes at a stable interior maximum. Their energies need not be equal, and equal excitation fractions for identical gaps are a feature of this specific model, not a general law. A system with a different spectrum or gap has a different energy-beta relationship.
-
-Stationarity does not prove stability. The combined curvature is
+Suppose that A accidentally gets a little too much energy. If its temperature rises, energy flows back out, and the balance repairs itself. This requires that the entropy curve bends downward, so that each portion is worth less than the one before. For our crowd it does:
 
 $$
-\frac{d^2S_{AB}}{dE_A^2}=\frac{\partial^2S_A}{\partial E_A^2}+\frac{\partial^2S_B}{\partial E_B^2}.
+\frac{\partial^2S}{\partial E^2}=-\frac{k_B}{N\epsilon^2\,x(1-x)}<0 .
 $$
 
-A negative curvature at a stationary point is sufficient for a strict local maximum. For our model,
+For any body the same condition says that its heat capacity $C=\partial E/\partial T$ is positive. **Matter warms up when it receives energy, and this is what makes temperature a useful idea.** Stars are an exception. When a star radiates energy, gravity pulls it together and it gets hotter. Two such bodies in contact would run away from balance.
 
-$$
-\frac{\partial\beta}{\partial E}=-\frac{1}{N\epsilon^2}\left(\frac1x+\frac1{1-x}\right),
-$$
-
-$$
-\boxed{\frac{\partial^2S}{\partial E^2}=-\frac{k_B}{N\epsilon^2x(1-x)}}.
-$$
-
-The smooth entropy is strictly concave in the interior; the combined entropy then has a unique interior maximum if the stationary allocation is accessible. Boundary cases must be considered separately. This is an example of testing thermodynamic stability through entropy curvature.
+The bend also tells how strongly the energy trembles around the balance. A gentle bend permits wide swings. The box below shows that the swing is set by the heat capacities.
 
 <details class="scientific-extension">
 <summary>Optional: stability, heat capacity, and the size of the fluctuations</summary>
@@ -199,32 +166,18 @@ The Gaussian mean and maximum coincide, although the exact distribution can have
 
 </details>
 
-For the identical two-state model, rearrange the population equation:
-
-$$
-e^{\beta\epsilon}=\frac{1-x}{x},\qquad
-\boxed{x=\frac{1}{1+e^{\beta\epsilon}}},\qquad \frac{x}{1-x}=e^{-\beta\epsilon}.
-$$
-
-We have recovered a Boltzmann population ratio from the large-system entropy without assuming the canonical distribution. This result concerns this specific independent two-state model. Now generalize it to arbitrary microscopic spectra.
-
 {{experiment:thermal-contact}}
 
-## Three systems and the zeroth law
+## Three bodies, and why a thermometer works {#three-systems-and-the-zeroth-law}
 
-Suppose A is in thermal equilibrium with B and B with C, with no material exchange and other macroscopic constraints held fixed. In the smooth entropy description, their measured equilibrium states obey
+If A has the same slope as B, and B the same as C, then A has the same slope as C. In mathematics this is trivial. In physics it is remarkable: you know what will happen when A meets C, although they have never touched. This is the **zeroth law**. It got its number because it was recognized as a law only after the first and second had been counted.
 
-$$
-\beta_A=\beta_B,\qquad\beta_B=\beta_C
-\quad\Longrightarrow\quad\beta_A=\beta_C.
-$$
+It is the license for thermometers. A thermometer is a body B that you carry from A to C. It must be small, so that it does not disturb them. And something about it must change visibly with its temperature, such as the length of a mercury column, or in our model the fraction of excited units.
 
-For a small transfer $\delta E$ from C to A, $dS_{AC}/k_B=(\beta_A-\beta_C)\delta E=0$ in those states. Equality establishes stationarity for accessible transfers. Mutual equilibrium also requires compatible constraints and stability. If the combined entropy is strictly concave in the accessible allocation, an interior stationary point is the unique maximum. With a nonconcave entropy, compare maxima and boundaries before concluding that two states are in stable contact equilibrium. A contact that forbids energy exchange is not a test of temperature equality.
-
-For three large two-state systems of sizes $N_A,N_B,N_C$ with a shared gap, $\beta\epsilon=\ln[(1-x)/x]$ decreases strictly as the excitation fraction increases in the interior. Equal slopes give equal fractions, not equal total energies. If all three can redistribute excitations while their sum is conserved, the entropy maximum has
+If three crowds with the same gap share their energy, they settle at the common fraction
 
 $$
-x_A=x_B=x_C=\frac{N_A x_{A,0}+N_B x_{B,0}+N_C x_{C,0}}{N_A+N_B+N_C}.
+x=\frac{N_Ax_A+N_Bx_B+N_Cx_C}{N_A+N_B+N_C}.
 $$
 
 <details class="scientific-extension">
@@ -250,9 +203,19 @@ At a finite-system mode, no allowed neighboring allocation has larger weight. In
 
 {{experiment:three-system-contact}}
 
-The zeroth law expresses the transitivity of mutual thermal equilibrium. It allows a calibrated thermometer B to compare A and C without placing them in direct contact, provided each thermal contact exchanges energy, permits equilibration, and perturbs the measured state negligibly. Its calibrated readout must vary reproducibly with the equilibrium parameter. For two-state populations with identical gaps this can be an excitation fraction. Equality across differently sized copies explains why temperature is intensive in this homogeneous model.
+## Worked example: the small hot crowd and the large cold one
 
-The inverse parameter $\beta$ orders thermal states through the direction of the entropy-favored transfer: smaller $\beta$ is hotter in this sense. For stable bounded systems supporting population inversion, $\beta<0$ can occur. It is hotter by this criterion than positive $\beta$. Across $\beta=0$, the absolute-temperature formula has divergent one-sided limits. An ordinary ideal-gas thermometer, with an unbounded energy spectrum, cannot equilibrate at negative inverse temperature. Probing those states requires a suitable bounded thermometer and compatible weak contact.
+Return to the crowds from the beginning. A has $100$ units with $10$ portions, and B has $1000$ units with $50$. Where does the exchange end?
+
+1. **Temperatures.** $x_A=0.10$ gives $k_BT_A=0.455\,\epsilon$. $x_B=0.05$ gives $k_BT_B=0.340\,\epsilon$. A is hotter, although B has five times more energy.
+2. **End.** Both reach $x=60/1100=0.0545$. A keeps $5.5$ portions and gives away $4.5$.
+3. **Common temperature.** $0.351\,\epsilon/k_B$. It lies close to the start of B, because B is larger. A cup of hot water does not warm a swimming pool.
+4. **Entropy account.** A goes from $32.5$ to $21.2$ in units of $k_B$, a loss of $11.3$. B goes from $198.5$ to $211.7$, a gain of $13.2$. The total rises by $1.8$.
+5. **Judge.** The number of ways has grown by the factor $e^{1.8}\approx6$. That is not much. With crowds this small you would sometimes see the energy go back. Make both $10^{20}$ times larger, and the $1.8$ grows by the same factor. Then the hot body never gets hotter again.
+
+## What we have, and what is missing
+
+Temperature is the exchange rate between energy and freedom. Bodies trade until their rates agree. We also met $e^{-\epsilon/(k_BT)}$, but only for one kind of unit. Real molecules have many levels. What if we do not know anything about a system, except that it touches something large and warm?
 
 ## Right for the wrong reason?
 

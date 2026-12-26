@@ -15,83 +15,77 @@ Divide each number by the one before it. You always get about $1.45$. A fixed fa
 
 **So two different roads lead to the same formula.** On the first road a real bath exchanges real energy. On the second we describe what we know, honestly. In the example below, with four states and a mean energy of $\epsilon$, the flattest honest answer is about $(0.42,\,0.28,\,0.18,\,0.12)$. Keep it in mind while you move the point in the experiment.
 
-## 1. From incomplete information to maximum entropy
+## Too few facts {#1-from-incomplete-information-to-maximum-entropy}
 
-We previously [derived the canonical distribution](finite-reservoir-and-canonical-ensemble.html#11-the-canonical-distribution-and-partition-function) by embedding a system in a much larger isolated composite system. Can we recover the same distribution from a different question: given a specified mean energy, which statistical description is consistent with our knowledge without assigning additional unsupported constraints?
+We derived $e^{-\beta E}$ by counting the states of a bath. Now forget the bath. Suppose that a system has four states with the energies $0$, $1$, $2$, and $3$, in units of $\epsilon$, and that you are told one fact: the average energy is $1$. What are the probabilities?
 
-Take four distinguishable microscopic states with energies $E_i=i\epsilon$, $i=0,1,2,3$, and prescribe $U=\epsilon$. Normalization and mean energy give
-
-$$
-p_0+p_1+p_2+p_3=1,\qquad p_1+2p_2+3p_3=1.
-$$
-
-These equations do not uniquely determine the distribution. Examples are $(0,1,0,0)$, $(1/2,0,1/2,0)$, $(2/3,0,0,1/3)$, and $(0.4,0.3,0.2,0.1)$. All have the same mean energy but different uncertainties and fluctuations. In particular, specifying a mean energy does not mean every realization has that energy.
-
-Eliminate two probabilities:
+Two equations are available, for four unknowns:
 
 $$
-p_0=p_2+2p_3,\qquad p_1=1-2p_2-3p_3.
+p_0+p_1+p_2+p_3=1,\qquad p_1+2p_2+3p_3=1 .
 $$
 
-The admissible region is the triangle $p_2\ge0$, $p_3\ge0$, $2p_2+3p_3\le1$. Every point corresponds to an entire probability distribution, not a microscopic configuration. This makes the optimization physically and geometrically interpretable (see the [constrained probability landscape](../lab/constrained-probability-landscape.html)).
+Many answers fit.
+
+| $p_0$ | $p_1$ | $p_2$ | $p_3$ | What it claims | $S/k_B$ |
+|---:|---:|---:|---:|---|---:|
+| $0$ | $1$ | $0$ | $0$ | the energy is always exactly $1$ | $0$ |
+| $\tfrac23$ | $0$ | $0$ | $\tfrac13$ | states 1 and 2 never occur | $0.64$ |
+| $\tfrac12$ | $0$ | $\tfrac12$ | $0$ | states 1 and 3 never occur | $0.69$ |
+| $0.4$ | $0.3$ | $0.2$ | $0.1$ | nothing special | $1.28$ |
+
+The first three make strong claims that nobody told us. The entropy exposes them. It measures how much a distribution leaves open. So the honest choice is the one with the **largest entropy that still agrees with the facts**. Whatever you choose beyond that is invented.
+
+All distributions that fit form a triangle, since two numbers are free. Over this triangle stands the entropy like a hill, and we look for the top.
 
 {{experiment:constrained-probability-landscape}}
 
-Recall our [replica-counting argument](gibbs-entropy-and-helmholtz-identity.html#17-generalizing-entropy-beyond-equal-probabilities): for $M$ distinguishable realizations with occupancies $m_i$, $W=M!/\prod_i m_i!$. With $p_i=m_i/M$, Stirling's approximation gives $\ln W=M H[p]+o(M)$ at fixed finite number of states, where
+There is also a counting reason. In the last article we handed out states to many copies. Among all ways of doing this with the right average, the overwhelming majority has nearly the same shares: those with the largest entropy. The honest guess is also the most common outcome.
+
+## Find the top of the hill {#2-constrained-maximization-and-conjugate-variables}
+
+At the top, no small allowed shift improves the entropy. Which shifts are allowed? They must keep the sum and the average. For example, take a little from state 1 and give half of it to state 0 and half to state 2. The average stays the same.
+
+How does the entropy change when a state gets a little more probability $\delta p_i$? The derivative of $-p\ln p$ is $-\ln p-1$. The ones cancel, because what one state gains the others lose. So at the top
 
 $$
-H[p]=-\sum_i p_i\ln p_i,\qquad S[p]=k_B H[p].
+\ln p_1=\tfrac12\left(\ln p_0+\ln p_2\right).
 $$
 
-If replica arrangements are assigned equal reference weight and restricted to the prescribed mean energy, the empirical distribution with maximum entropy dominates in the large-replica limit. The logarithmic statement is preferable to writing $W\approx e^{MH}$ as an ordinary relative-error approximation, because subexponential factors can remain important at finite size.
-
-This motivates maximum entropy as an inference principle relative to a specified reference measure. It does not prove that an arbitrary real physical system equilibrates or follows the inferred distribution. The physical reservoir derivation remains the justification for the canonical ensemble in the appropriate physical setting. Keep inference and actual dynamics distinct.
-
-## 2. Constrained maximization and conjugate variables
-
-Maximize $H[p]$ subject to normalization and $\sum_i p_i E_i=U$. Define
+**The logarithm of the middle state is the average of its neighbors' logarithms.** The same holds for every three neighbors. This is only possible if the logarithms lie on a straight line:
 
 $$
-\mathcal L=-\sum_i p_i\ln p_i-\alpha(\sum_i p_i-1)-\lambda(\sum_i p_i E_i-U).
+\boxed{\ln p_i=\text{constant}-\lambda E_i\qquad\Rightarrow\qquad p_i=\frac{e^{-\lambda E_i}}{Z}}.
 $$
 
-A Lagrange multiplier allows the constrained stationary point to be found through an unconstrained derivative of the auxiliary function. At an interior solution,
+The exponential is back, and no bath was in sight. For arbitrary energies one uses the method of Lagrange multipliers, which gives the same result.
+
+<details class="scientific-extension">
+<summary>Mathematics: the same result with Lagrange multipliers, and why it is the only top</summary>
+
+Maximize $-\sum_ip_i\ln p_i$ with the two conditions. Add each condition with its own multiplier:
 
 $$
-0=-\ln p_i-1-\alpha-\lambda E_i.
+\mathcal L=-\sum_ip_i\ln p_i-\alpha\Big(\sum_ip_i-1\Big)-\lambda\Big(\sum_ip_iE_i-U\Big).
 $$
 
-Thus $p_i=e^{-1-\alpha}e^{-\lambda E_i}$. Normalizing gives
+Setting the derivative with respect to $p_i$ to zero gives $-\ln p_i-1-\alpha-\lambda E_i=0$, which is the boxed form. The constant follows from normalization.
+
+Is it a maximum, and the only one? Along any allowed direction $v$ the second derivative of the entropy is $-k_B\sum_iv_i^2/p_i$. This is negative everywhere. The hill has a single top and no valleys. The solution exists with a finite $\lambda$ whenever the given average lies strictly between the lowest and the highest energy.
+
+</details>
+
+### What is the steepness? {#what-is-the-steepness}
+
+The number $\lambda$ says how fast the probabilities fall. It must be chosen so that the average comes out right. A small average needs a steep fall.
+
+Compare with the bath. The formula is the same, and so $\lambda=\beta=1/(k_BT)$ if the system touches one. There is also a direct way to see it. Ask how much the top of the hill rises when we allow a little more energy:
 
 $$
-p_i=\frac{e^{-\lambda E_i}}{Z(\lambda)},\qquad Z(\lambda)=\sum_i e^{-\lambda E_i}.
+\boxed{\frac{1}{k_B}\frac{dS_{\max}}{dU}=\lambda}.
 $$
 
-The multiplier has units of inverse energy. We have recovered the form of the canonical distribution, but the physical meaning of the multiplier still requires interpretation.
-
-Stationarity alone is insufficient. The Hessian of $S$ has elements $-k_B\delta_{ij}/p_i$. For an admissible nonzero direction $v$ satisfying $\sum_i v_i=\sum_i E_i v_i=0$,
-
-$$
-\left.\frac{d^2S[p+t v]}{dt^2}\right|_{t=0}=-k_B\sum_i\frac{v_i^2}{p_i}<0.
-$$
-
-Entropy is strictly concave on the probability simplex; the linear constraints define a convex feasible set. The interior stationary solution is therefore the unique global maximum. For a finite nonconstant spectrum and a mean strictly between its extreme energies, a finite multiplier exists and the distribution has positive weights. At extreme means only the corresponding extremal energy states can be populated; the maximum is uniform within that degenerate level. If every energy is identical, the energy constraint supplies no independent information and the multiplier is not identifiable.
-
-Along the family of optimized distributions,
-
-$$
-U=-\partial_\lambda\ln Z,\qquad S_{\max}/k_B=\ln Z+\lambda U.
-$$
-
-Differentiate with respect to $U$ (with the spectrum fixed):
-
-$$
-\frac{1}{k_B}\frac{dS_{\max}}{dU}=(-U+U)\frac{d\lambda}{dU}+\lambda=\lambda.
-$$
-
-Comparing to the physical canonical distribution for a reservoir at inverse temperature $\beta=1/(k_BT)$ identifies $\lambda=\beta$. The mean-energy constraint multiplier is conjugate to energy, and the entropy slope of the optimized distribution is that multiplier. This optimized entropy slope can differ from the finite microcanonical slope. See the discussion of [local and global ensemble predictions](size-and-ensemble-limits.html#local-equivalence-and-global-differences).
-
-Since $dU/d\lambda=-\operatorname{Var}(E)<0$ for a nonconstant finite spectrum at finite multiplier, the inverse problem of finding the multiplier given $U$ is well behaved in the interior. At $\lambda=0$, $U$ is the arithmetic mean of the microscopic state energies, counting degenerate states separately. It need not be halfway between the lowest and highest energies. Above this mean the multiplier is negative; below it positive. The [mean-energy and inverse-temperature lab](../lab/mean-energy-and-inverse-temperature.html) demonstrates this inverse problem.
+This is the slope of entropy against energy, our definition of temperature. **The multiplier is the price of the constraint.** Energy and $\beta$ belong together like a good and its price. Such pairs are called **conjugate variables**, and we will meet more of them: volume and pressure, number of molecules and chemical potential.
 
 {{experiment:mean-energy-and-inverse-temperature}}
 
@@ -118,22 +112,20 @@ This is the curvature of the optimized canonical entropy as a function of its me
 
 ### Several constraints
 
-If additional observables have specified means $a_r=\sum_i p_i A_r(i)$, the same derivation with one multiplier per independent constraint yields
+What if you know more than one average, say of $A_1$ and $A_2$? Each fact gets its own multiplier:
 
 $$
-p_i=Z^{-1}\exp[-\sum_r\lambda_r A_r(i)],\qquad Z=\sum_i\exp[-\sum_r\lambda_r A_r(i)].
+p_i=\frac{e^{-\lambda_1A_1(i)-\lambda_2A_2(i)}}{Z}.
 $$
 
-For fixed microscopic observables and reference measure, differentiation gives
+The machine works as before. The first derivatives of $\ln Z$ give the averages, and the second derivatives give the scatter and the *common* scatter of two quantities:
 
 $$
-\partial_{\lambda_r}\ln Z=-\langle A_r\rangle,
-$$
-$$
-\partial_{\lambda_s}\partial_{\lambda_r}\ln Z=\langle A_r A_s\rangle-\langle A_r\rangle\langle A_s\rangle.
+\frac{\partial\ln Z}{\partial\lambda_r}=-\langle A_r\rangle,\qquad
+\frac{\partial^2\ln Z}{\partial\lambda_r\,\partial\lambda_s}=\operatorname{Cov}(A_r,A_s).
 $$
 
-The Hessian is a covariance matrix, hence positive semidefinite: the quadratic form for any vector $v$ equals the variance of $\sum_r v_r A_r$. Redundant constraints can produce nonunique multipliers even if the maximizing probability distribution is unique. This result anticipates particle exchange and coupled response properties. The mathematical constraints need physical justification before being interpreted as thermodynamic control variables.
+When matter can enter and leave a system, energy and the number of molecules both vary. Then we will need exactly this.
 
 <details class="scientific-extension">
 <summary>Optional: gaps and curvatures with several constraints</summary>
@@ -141,6 +133,25 @@ The Hessian is a covariance matrix, hence positive semidefinite: the quadratic f
 The exact gap extends to several matched mean constraints because the average of each multiplier term cancels in the comparison. For minimization relative to a positive reference $r$ on the allowed support, the analogous gap is $D(p\Vert r)-D(q\Vert r)=D(p\Vert q)$, with $q$ the interior constrained minimizer. If the covariance matrix $C$ of the constrained observables is nonsingular, the response $\partial a_r/\partial\lambda_s=-C_{rs}$ can be inverted. The Hessian of $S_{\max}$ in mean coordinates is then $-k_BC^{-1}$. Affine dependencies or redundant observables can make $C$ singular, so this inverse requires independent mean coordinates.
 
 </details>
+
+## Worked example: solve it with pencil and paper
+
+Four states with energies $0,1,2,3$ and the average $1$. Find the best distribution.
+
+1. **Reason.** With equal probabilities the average would be $1.5$. We need less, so the probabilities must fall.
+2. **One unknown.** Let each state be $r$ times as likely as the one below. The probabilities are proportional to $1,r,r^2,r^3$.
+3. **Use the average.** $r+2r^2+3r^3=1\times(1+r+r^2+r^3)$. Most terms cancel, and $r^2+2r^3=1$ remains.
+4. **Solve by trying.** $r=0.6$ gives $0.79$. $r=0.7$ gives $1.18$. $r=0.657$ gives $1.00$.
+5. **Result.** The weights $1$, $0.657$, $0.432$, $0.284$ add up to $2.37$. The probabilities are $0.42$, $0.28$, $0.18$, $0.12$. The entropy is $1.28\,k_B$, a little higher than for our "nothing special" guess, which was already close.
+6. **Interpret.** $\lambda=\ln(1/0.657)=0.42$ in units of $1/\epsilon$. If the system is in a bath, $k_BT=2.4\,\epsilon$. We have found a temperature from an average.
+
+## What the method can and cannot do
+
+Maximum entropy tells you what to *expect* from what you know. It does not force nature to agree. A gas behind a closed valve does not care that a more even distribution exists. If the prediction fails, the most likely reason is a fact that you did not know. In this way Edwin Jaynes, who proposed this view in 1957, turned failure into a tool. The bath argument, in contrast, gives a physical reason. It is good to have both.
+
+## What we have, and what is missing
+
+The exponential is the most honest distribution for a known average, and its steepness is the price of energy. So far we assumed independent parts. What does entropy say when parts know about each other?
 
 ## Right for the wrong reason?
 

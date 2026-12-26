@@ -14,105 +14,95 @@ Both ways end at the same state, once the unit has settled. The jerk cost $0.08$
 
 So $F$ has now appeared three times: as the logarithm of $Z$, as the bargain between energy and freedom, and as the limit on work. It is worth asking why these should be the same thing.
 
-## 9. The fundamental equilibrium relation is not a process balance
+## One equation for properties {#9-the-fundamental-equilibrium-relation-is-not-a-process-balance}
 
-Combining the canonical equilibrium entropy differential with parameter work gives
-
-$$
-dU=T dS-Yd\lambda,
-$$
-
-or $dU=T dS-\sum_rY_r d\lambda_r$. For a simple compressible equilibrium system of fixed composition,
+For a gentle process, heat is $T\,dS$ and work is $-Y\,d\lambda$. Put them into the first law. For a fluid, where the control is the volume,
 
 $$
-dU=T dS-PdV,\qquad T=(\partial U/\partial S)_{V,N},\qquad P=-(\partial U/\partial V)_{S,N}.
+\boxed{dU=T\,dS-P\,dV}.
 $$
 
-This relates neighboring equilibrium states; an actual process between equilibrium endpoints may be irreversible. The first-law balance describes actual energy transfers. Applying the relation to a nonequilibrium process requires an internal-equilibrium approximation. For our two-state system,
+This is often called the **fundamental equation**. We derived it for a reversible process, but look at what is left in it. $U$, $T$, $S$, $P$, and $V$ are all properties. The equation compares two neighboring states of equilibrium, and it does not matter how you get from one to the other.
+
+So two statements must be kept apart.
+
+| | Always true | True only if reversible |
+|---|---|---|
+| Energy | $dU=\delta Q+\delta W$ | |
+| Properties | $dU=T\,dS-P\,dV$ | |
+| Terms one by one | | $\delta Q=T\,dS$ and $\delta W=-P\,dV$ |
+
+Let a gas rush into an empty chamber. No heat enters and no work is done, so $\delta Q=\delta W=0$. Yet $T\,dS$ and $P\,dV$ are both large. They cancel. **To calculate the change of a property, invent the most convenient path. To calculate heat and work, use the real one.**
+
+## The part of energy that you can use {#10-natural-variables-and-obtainable-work}
+
+A system at the temperature of its surroundings can exchange heat with them freely. How much work can you get from it when it changes from one state to another? Write down two accounts, one for energy and one for entropy:
 
 $$
-dU=N\epsilon dx+Nx d\epsilon=T dS+Nx d\epsilon,
+\Delta U=Q+W,\qquad\Delta S=\frac QT+S_{\rm gen}.
 $$
 
-so $Y_\epsilon=-Nx$. At fixed gap entropy is not globally one-to-one with energy across positive and negative temperature branches; treat $U(S,\lambda)$ locally on a specified branch. At the entropy maximum use the entropy representation or a regular limit.
-
-For an internally equilibrated simple compressible system with actual boundary work $-P_{\rm ext}dV$, negligible macroscopic kinetic/potential energy and no other work, equate $dU=\delta Q-P_{\rm ext}dV$ to the equilibrium relation:
+We are not interested in the heat. Take $Q$ from the second and insert it into the first:
 
 $$
-T dS=\delta Q+(P-P_{\rm ext})dV.
+\boxed{W=\Delta F+T\,S_{\rm gen}}.
 $$
 
-With heat from a reservoir at $T_R$, and an ideal work store, the combined entropy change is
+Everything is in this line.
+
+- **The least work** to bring about a change is $\Delta F$. Any real process costs more.
+- **The most work** that you can gain is $-\Delta F$. Any real process yields less.
+- **The difference is always $T$ times the generated entropy.** This is what the smith has missed.
+
+That is the reason for the name *free* energy. Of the energy $U$, the part $TS$ is tied to the freedom of the system and must stay as heat. The rest is free to become work.
+
+We have now met $F$ three times: as $-k_BT\ln Z$, as the quantity that equilibrium minimizes, and as the limit of work. They are one thing, because all three say how many ways the system and its surroundings have together.
+
+### What to hold fixed {#what-to-hold-fixed}
+
+$U$ is at its best when you control $S$ and $V$. But nobody can turn a knob for entropy. $F$ is made for people with a thermostat. Subtract $d(TS)$ from the fundamental equation:
 
 $$
-dS_{\rm total}=\delta Q(1/T-1/T_R)+(P-P_{\rm ext})dV/T.
+\boxed{dF=-S\,dT-P\,dV}.
 $$
 
-This illustrative internal-equilibrium description identifies thermal and mechanical driving forces. It assumes no additional dissipative energy storage or unaccounted boundaries. In the reversible limit both imbalances vanish. For rapid, spatially nonuniform motion the simple lumped relation need not apply. Pressure and external pressure must not be interchanged by default.
-
-## 10. Natural variables and obtainable work
-
-From $F=U-TS$,
+So the slopes of $F$ are the entropy and the pressure:
 
 $$
-dF=dU-TdS-SdT=-SdT-Yd\lambda.
+S=-\left(\frac{\partial F}{\partial T}\right)_V,\qquad P=-\left(\frac{\partial F}{\partial V}\right)_T .
 $$
 
-For simple compression, $dF=-SdT-PdV$ and $S=-(\partial F/\partial T)_{V,N}$, $P=-(\partial F/\partial V)_{T,N}$. $U$ naturally uses $S,V,N$ on a suitable equilibrium branch; $F$ naturally uses $T,V,N$. The transformation replaces a variable with its conjugate. The choice of natural variables matches the experimental controls, such as a temperature imposed by a reservoir.
-
-For a closed process in contact with one constant positive-temperature reservoir and an ideal work store,
+Since both come from one function, they cannot be independent. Differentiate the first by $V$ and the second by $T$. The order does not matter, and we get
 
 $$
-\Delta U=Q+W,\qquad \Delta S=Q/T_R+S_{\rm gen}.
+\left(\frac{\partial S}{\partial V}\right)_T=\left(\frac{\partial P}{\partial T}\right)_V .
 $$
 
-Eliminating $Q$ yields
+This is a **Maxwell relation**. The left side asks how much freedom a gas gains when it gets more room. No instrument can read this. The right side asks how fast the pressure rises when you heat a closed bottle, and any pressure gauge can tell. [Part V](choosing-what-to-hold-fixed.html) makes more use of this trick.
+
+## Four ways to stretch a gap {#11-thermodynamic-processes-as-constrained-trajectories}
+
+To see the ideas at work, change the gap of a two-state unit from $\epsilon_1$ to $\epsilon_2$ in four different ways. The three quantities $x$, $\epsilon$, and $T$ are tied by $x=1/(1+e^{\epsilon/k_BT})$. So each rule for the process fixes a path.
+
+### Isothermal: a bath holds the temperature {#isothermal}
+
+As the gap grows, units drop down and give heat to the bath. The work is the sum of small lifts, each with fewer units on the upper rung:
 
 $$
-W=\Delta U-T_R\Delta S+T_RS_{\rm gen}.
+W=N\int_{\epsilon_1}^{\epsilon_2}x\,d\epsilon=-Nk_BT\ln\frac{1+e^{-\epsilon_2/k_BT}}{1+e^{-\epsilon_1/k_BT}}=\Delta F .
 $$
 
-If both endpoints are equilibrated at $T_R$, this is $W=\Delta F+T_RS_{\rm gen}$. Thus $W\ge\Delta F$ and $W_{\rm out}\le-\Delta F$. Equality is attainable in an appropriate reversible process if such a path is available under the controls. Lost work relative to that reversible reference is $T_RS_{\rm gen}$. This is total work, not necessarily useful non-expansion work in an environment with fixed pressure. For nonequilibrium endpoints use the reservoir-referenced functional $U-T_RS$ rather than equilibrium $F(T,\lambda)$.
+The integral of the force gives exactly the change of $F$, as it must.
 
-Three interpretations of Helmholtz free energy are now established: $F=-k_BT\ln Z$ at canonical equilibrium; $F[p]\ge F_{\rm eq}$ at positive reservoir temperature; and maximum obtainable isothermal total work $-\Delta F$ under specified conditions.
+### Adiabatic: nobody can climb or fall {#reversible-adiabatic}
 
-On a smooth equilibrium branch, equality of mixed derivatives of $F$ gives a Maxwell relation:
-
-$$
-\left(\frac{\partial S}{\partial\lambda}\right)_T
-=\left(\frac{\partial Y}{\partial T}\right)_\lambda.
-$$
-
-For simple compression at fixed composition this becomes $(\partial S/\partial V)_T=(\partial P/\partial T)_V$. A mechanical response to temperature can therefore determine an entropy derivative. Microscopically, at fixed $\lambda$ and with temperature-independent energies and forces, differentiation of the canonical weights gives
+Without a bath, the populations are frozen. If $x$ is constant, so is $\epsilon/T$:
 
 $$
-\partial_T p_i=\frac{p_i(E_i-U)}{k_BT^2},\qquad
-\left(\frac{\partial Y}{\partial T}\right)_\lambda=\frac{\operatorname{Cov}(y,E)}{k_BT^2}.
+\boxed{\frac{T_2}{T_1}=\frac{\epsilon_2}{\epsilon_1}},\qquad W=Nx(\epsilon_2-\epsilon_1).
 $$
 
-For the binary system $y=-n$ and $E=\epsilon n$, so both sides of the Maxwell relation are $-N\epsilon x(1-x)/(k_BT^2)$.
-
-## 11. Thermodynamic processes as constrained trajectories
-
-At equilibrium on the positive-temperature branch, $x=(1+e^{\epsilon/(k_BT)})^{-1}$. Only two of $x,\epsilon,T$ are independent. Each process constraint determines a trajectory in this state space. Below, all processes are ideal reversible paths unless indicated; suitable continuously adjusted thermal contacts are required where populations change.
-
-### Isothermal
-
-At fixed $T$, $dx=-\beta x(1-x)d\epsilon$. Hence
-
-$$
-dU=N[x-\beta\epsilon x(1-x)]d\epsilon.
-$$
-
-Increasing the gap raises each excited state's energy but reduces its population; the net change in $U$ can have either sign. Integrate the work:
-
-$$
-W=N\int_{\epsilon_1}^{\epsilon_2}\frac{d\epsilon}{1+e^{\beta\epsilon}}=-Nk_BT\ln\frac{1+e^{-\beta\epsilon_2}}{1+e^{-\beta\epsilon_1}}=\Delta F.
-$$
-
-Then $Q=T\Delta S$ and $\Delta U=Q+W$. This explicitly realizes the reversible isothermal work relationship.
-
-### Reversible adiabatic
+Double the gap, and the temperature doubles, without any heat. The other way round, the crowd cools when you shrink the gap. This is how the coldest solids are made, as we will see. (The simple proportion belongs to two-state units. Other materials follow other rules, but the idea is the same.)
 
 <details class="scientific-extension">
 <summary>Optional: the same slope for any material</summary>
@@ -128,27 +118,31 @@ The quotient applies at regular equilibrium points with nonzero heat capacity. F
 
 </details>
 
-For a thermally isolated, population-preserving gap change, $dx=0$ and $dS=0$. The population ratio fixes $\epsilon/T$, so
+### Fixed gap, and fixed energy {#fixed-gap-and-isoenergetic}
+
+If the gap is fixed, there is no work, and all heat becomes energy: $Q=N\epsilon\,\Delta x$. If the *energy* is held fixed at $u_0$ per unit while the gap grows, then $x=u_0/\epsilon$. Work goes in and the same amount of heat comes out:
 
 $$
-T_2/T_1=\epsilon_2/\epsilon_1,\qquad Q=0,\qquad W=Nx(\epsilon_2-\epsilon_1)=\Delta U.
+W=Nu_0\ln\frac{\epsilon_2}{\epsilon_1}=-Q .
 $$
 
-Temperature can change without heat transfer. This result is specific to the two-state spectrum being scaled with no population-changing transitions; do not generalize its gap ratio to arbitrary materials.
-
-### Fixed gap and isoenergetic
-
-At fixed gap, $W=0$ and $Q=N\epsilon(x_2-x_1)=\Delta U$. For an isoenergetic process $x\epsilon=u_0$ (where $u_0=U/N$), $x=u_0/\epsilon$. Thus
-
-$$
-W=Nu_0\ln(\epsilon_2/\epsilon_1),\qquad Q=-W,\qquad \Delta U=0.
-$$
-
-These processes are not automatically isothermal or adiabatic. The process lab compares all four constraints on the positive-temperature branch. A continuously matched reservoir temperature is an idealization for making a path reversible when neither temperature nor entropy is fixed.
-
-In isothermal mode, compare the reversible work to the work for a [sudden gap change followed by relaxation](reversibility-and-entropy-balances.html#7-statistical-origin-of-entropy-production-in-relaxation) between the same equilibrium states. The comparison uses the initial state and selected point on the path as endpoints.
+Here is a process with much work, much heat, and no change of energy at all.
 
 {{experiment:two-state-process-paths}}
+
+## Worked example: what is a bottle of compressed air worth?
+
+One mole of air at $10\,\mathrm{bar}$ and $298\,\mathrm K$ expands to $1\,\mathrm{bar}$ at the same temperature. How much work can it do? Use $PV=RT$, and that the energy of a dilute gas does not depend on its volume.
+
+1. **Reason.** $\Delta U=0$. So the work comes entirely from heat that the air takes from the room. What makes it possible is the freedom that the gas gains when it gets more space.
+2. **The limit.** The gas pushes with $P=RT/V$. Add up small steps: $-\Delta F=\int P\,dV=RT\ln10=5.7\,\mathrm{kJ}$.
+3. **In one go.** Open the valve and let the air push back the atmosphere at $1\,\mathrm{bar}$. The work is $P_{\rm out}\Delta V=RT(1-0.1)=2.2\,\mathrm{kJ}$.
+4. **What was lost?** $3.5\,\mathrm{kJ}$. Check it with the entropy: the gas gains $R\ln10=19.1\ \mathrm{J/K}$, and the room loses $2230/298=7.5$. So $11.7\ \mathrm{J/K}$ is generated, and $298\times11.7=3.5\,\mathrm{kJ}$. The accounts agree.
+5. **Judge.** Most of the value was lost through haste. This is why compressed air is a convenient but expensive way to store energy, and why engineers expand gases in several steps with warming in between.
+
+## What we have, and what is missing
+
+The change of $F$ limits the work at one temperature. But with a single bath, a machine that returns to its starting point has $\Delta F=0$ and gives no work at all. To get work again and again from heat, we need two temperatures.
 
 ## Right for the wrong reason?
 

@@ -13,158 +13,139 @@ So the miss *grew*, from 5 to 500. Why does the result feel more certain? Becaus
 
 The rest of this article turns these sentences into counting. If a formula looks heavy, come back to the coins.
 
-## 1. Why is the macroscopic world predictable?
+## Why is a glass of water so calm? {#1-why-is-the-macroscopic-world-predictable}
 
-Consider a glass of water. Its molecules are continually moving, rotating, and interacting. A microscopic description would require an enormous amount of information. Yet a handful of macroscopic measurements can characterize many of its observable properties with remarkable reproducibility.
+Look at a glass of water on a table. Inside, every molecule turns, vibrates, and collides about a trillion times per second. A list of all positions and speeds would fill more books than have ever been printed. Yet you describe the water with a few numbers, such as its volume and temperature, and tomorrow a friend in another city gets the same results.
 
-How can we understand a system without knowing the detailed behavior of its constituents? Why can a description that discards so much information remain useful? Why do large systems often behave more predictably than small systems?
+How can so few numbers be enough? This question is the reason for the whole of Part I. We begin with something simpler than water, so that only the effect of *large numbers* remains. We throw coins.
 
-Before addressing these questions, we must specify what we are describing. A **system** is the portion of the physical world selected for study; everything outside it is called the **surroundings**. The **boundary** separates the two. It may be a material surface, such as the wall of a vessel, or an imaginary surface drawn through a fluid. The choice depends on the question being asked.
+First, three words that we will use all the time.
 
-For the glass of water, we might select the liquid alone, the liquid and its vapor, or the entire sealed container. These choices describe different systems. Water molecules can leave the liquid by evaporation even when no water leaves the sealed container. Whether the number of molecules is conserved therefore depends on where we draw the boundary.
+- The **system** is the part of the world that we choose to study. Everything else is the **surroundings**, and the **boundary** separates the two. The choice is ours. For the glass we may take the liquid alone, or the liquid with the vapor above it. Water that evaporates leaves the first system but not the second.
+- An **observable** is something we can read from the system, such as its energy or the number of molecules in its left half.
 
-An **observable** is a quantity associated with a microscopic state, such as the number of molecules in a region or the total energy. A macroscopic description retains selected observables rather than the detailed molecular configuration. The values of these observables can be measured or inferred without identifying every molecule. We will distinguish the value in one realization from its statistical average.
+## Two ways to describe the same coins {#2-a-world-of-two-possibilities}
 
-These questions motivate statistical thermodynamics. Rather than beginning with thermodynamic laws, we will first investigate the mathematical origins of collective predictability. We will gradually introduce physical constraints and discover what additional assumptions are needed to make statistical predictions about matter.
-
-Our first model is deliberately not a model of thermodynamic matter. It is a collection of coins. By removing the complexities of molecular motion, interactions, and energy, we can isolate the consequences of counting and probability.
-
-## 2. A world of two possibilities
-
-Consider four distinguishable coins, labeled 1 through 4. We represent tails by zero and heads by one. A complete description of the configuration is
+Take four coins and paint a number on each, so that we can tell them apart. Write $1$ for heads and $0$ for tails. A complete description lists every coin:
 
 $$
-\boldsymbol{s}=(s_1,s_2,\ldots,s_N),\qquad s_i\in\{0,1\}.
+\boldsymbol s=(s_1,s_2,\ldots,s_N),\qquad s_i\in\{0,1\}.
 $$
 
-For four coins, the sixteen configurations are 0000, 0001, 0010, 0011, 0100, 0101, 0110, 0111, 1000, 1001, 1010, 1011, 1100, 1101, 1110, 1111. Each configuration is distinct because the coins are labeled. For N coins there are $2^N$ possible configurations, by the multiplication principle.
+For four coins, $0110$ is one description and $1010$ is another. Each coin doubles the possibilities, so $N$ coins have $2^N$ of them. Four coins have $16$.
 
-Suppose we are interested only in the number of heads:
+Now suppose that you only want to know *how many* heads there are,
 
 $$
-n=\sum_{i=1}^N s_i.
+n=\sum_{i=1}^N s_i .
 $$
 
-There are only $N+1$ possible values of n, from zero to N. For four coins, configurations 0011 and 1010 are different but both have two heads. Knowing n does not generally allow us to reconstruct the complete configuration.
+This can take only $N+1$ values. For four coins, $0110$ and $1010$ both give $n=2$. You can go from the list to the number, but not back.
 
-A **microstate** is a complete state within the resolution of the model. A **macrostate** is a description in terms of selected collective variables. The map from a microstate to a macrostate is an example of **coarse-graining**: many distinct microscopic descriptions can yield the same macroscopic description. The choice of macrostate depends on the physical question. In the coin model n is sufficient to report the head population, but not to identify which coins are heads.
+These two levels of description run through all of statistical mechanics.
 
-A macrostate is not necessarily a complete thermodynamic state specification. For example, knowing the number of molecules in a vessel does not generally determine its energy or pressure. A useful macroscopic description must retain the variables relevant to the physical question. Later we will examine how equilibrium relations restrict which macroscopic variables can be specified independently.
+- A **microstate** is the full list. Nothing is left out that the model knows about.
+- A **macrostate** is a summary, such as $n$. Many microstates share it.
 
-The word complete is relative to the model: the orientation, motion, and material of a real coin are not included in this binary representation.
+Passing from the first to the second is called **coarse-graining**. We do it because we must, and also because it is useful. Nobody needs to know which coin shows heads.
 
 {{experiment:microstate-explorer}}
 
-## 3. Multiplicity: counting configurations
+## How many microstates share a macrostate? {#3-multiplicity-counting-configurations}
 
-How many configurations contain exactly n heads? Choose n of the N distinguishable positions to be heads. The other positions must be tails. There are $N!$ orderings of all positions, but permuting the n selected positions or the N−n remaining positions does not change the choice. Thus
+Count for two heads among four coins. Choose the first coin that shows heads: four ways. Choose the second: three ways. That makes twelve, but we have counted each pair twice, once in each order. So there are six.
 
-$$
-\Omega_N(n)=\binom{N}{n}=\frac{N!}{n!(N-n)!}.
-$$
-
-Here $0!=1$. For four coins:
-
-| Heads | Multiplicity |
-|---:|---:|
-| 0 | 1 |
-| 1 | 4 |
-| 2 | 6 |
-| 3 | 4 |
-| 4 | 1 |
-
-Every microstate belongs to exactly one of these macrostates, so
+The same reasoning works for any numbers. There are $N(N-1)\cdots(N-n+1)$ ways to pick $n$ coins one after another, and each group was counted $n!$ times:
 
 $$
-\sum_{n=0}^N\Omega_N(n)=2^N.
+\boxed{\Omega_N(n)=\binom Nn=\frac{N!}{n!\,(N-n)!}}.
 $$
 
-This identity is also the binomial theorem evaluated at unit arguments. It is a statement about counting, not probability.
+This number is the **multiplicity** of the macrostate. For four coins:
 
-The ratio of neighboring multiplicities is
+| Heads $n$ | 0 | 1 | 2 | 3 | 4 | Sum |
+|---|---:|---:|---:|---:|---:|---:|
+| Multiplicity | 1 | 4 | 6 | 4 | 1 | 16 |
+
+The sum is $2^4$, as it must be, because every microstate belongs to exactly one macrostate.
+
+**Why is the middle so rich?** Compare neighbors in the table. To go from $n$ to $n+1$ heads, turn over one of the $N-n$ tails. To come back, turn over one of the $n+1$ heads. The multiplicity therefore changes by the factor
 
 $$
 \frac{\Omega_N(n+1)}{\Omega_N(n)}=\frac{N-n}{n+1}.
 $$
 
-It is greater than one on the increasing side of the distribution and less than one on the decreasing side. For even N the unique maximum is at N/2; for odd N there are two equal maxima at the nearest integers on either side of N/2. Even without probability we can identify the macrostates that contain the largest number of configurations.
+With few heads there are many tails to turn, so the factor is large. It drops below one just after the middle. Remember this ratio. In a few articles it will become temperature.
 
-## 4. Counting is not probability
+## Counting is not yet probability {#4-counting-is-not-probability}
 
-Assigning probabilities requires additional information. Let $P(\boldsymbol{s})$ denote a normalized probability distribution over configurations. For any macrostate n,
-
-$$
-P(n)=\sum_{\boldsymbol{s}:\,\sum_i s_i=n} P(\boldsymbol{s}).
-$$
-
-This is the general relationship: a macrostate probability is the sum of the probabilities of its constituent microstates. Multiplicity alone is not a probability distribution.
-
-If the coins are independent and fair, each configuration has probability
+So far nobody has thrown a coin. The table lists what *can* happen, and it says nothing about how often. For that we need one more piece of information, the probability $P(\boldsymbol s)$ of each microstate. The probability of a macrostate is then the sum over its members:
 
 $$
-P(\boldsymbol{s})=2^{-N},
+P(n)=\sum_{\boldsymbol s\text{ with }n\text{ heads}}P(\boldsymbol s).
 $$
 
-so
+If the coins are fair and do not influence each other, every list has the same probability $1/2^N$, and
 
 $$
-P(n)=2^{-N}\Omega_N(n).
+P(n)=\frac{\Omega_N(n)}{2^N}.
 $$
 
-For four independent fair coins the five probabilities are 1/16, 4/16, 6/16, 4/16, 1/16. The most probable population is two heads, although its probability is only 37.5%. Most probable does not mean certain, and a particular microstate with two heads is no more probable than the all-heads microstate.
+For four coins, two heads come up in $6/16=37.5$ percent of all throws. Two heads are the most likely *number*. But the particular list $0110$ is exactly as likely as $1111$. **A macrostate is common because it has many members, and not because its members are special.**
 
-This distinction will remain essential when we introduce energy and statistical equilibrium.
+## Why the summary becomes sharp {#5-averages-fluctuations-and-the-emergence-of-predictability}
 
-## 5. Averages, fluctuations, and the emergence of predictability
-
-For an observable A with possible values A_j and probabilities P_j, define its expectation and variance by
+Now make the number of coins large. We need two quantities: where the results lie, and how far they scatter. The average of an observable $A$ is $\langle A\rangle=\sum_jP_jA_j$. For the scatter, take the distance from the average, square it so that both sides count, and average again:
 
 $$
-\langle A\rangle=\sum_j P_j A_j,
-\qquad
-\operatorname{Var}(A)=\langle(A-\langle A\rangle)^2\rangle
-=\langle A^2\rangle-\langle A\rangle^2.
+\operatorname{Var}(A)=\langle(A-\langle A\rangle)^2\rangle=\langle A^2\rangle-\langle A\rangle^2,\qquad\sigma_A=\sqrt{\operatorname{Var}(A)} .
 $$
 
-The standard deviation is $\sigma_A=\sqrt{\operatorname{Var}(A)}$. The expectation is an ensemble average, not necessarily the value observed in an individual realization.
+The **standard deviation** $\sigma_A$ is the typical miss.
 
-For independent fair binary variables, $\langle s_i\rangle=1/2$. Because $s_i^2=s_i$, their variance is 1/4. Linearity of expectation gives
+**One coin.** It gives $0$ or $1$ with equal chance. The average is $\tfrac12$. It always misses by $\tfrac12$, so the variance is $\tfrac14$.
 
-$$
-\langle n\rangle=\sum_i\langle s_i\rangle=\frac N2.
-$$
-
-In general the variance of a sum contains covariance terms:
+**Many coins.** Averages add. For the variance, multiply out the square of a sum. We get the variance of each coin, and for each *pair* a term that asks whether the two miss in the same direction. That term is the **covariance**:
 
 $$
 \operatorname{Var}(n)=\sum_i\operatorname{Var}(s_i)+2\sum_{i<j}\operatorname{Cov}(s_i,s_j).
 $$
 
-Independence makes the covariances vanish. Therefore
+Coins that ignore each other agree as often as they disagree, so the pair terms are zero. Only $N$ quarters remain:
 
 $$
-\operatorname{Var}(n)=\frac N4,\qquad \sigma_n=\frac{\sqrt N}{2}.
+\langle n\rangle=\frac N2,\qquad \sigma_n=\frac{\sqrt N}{2}.
 $$
 
-The absolute fluctuations actually grow with system size. But for the fraction of heads $x=n/N$,
+The miss grows, but slowly. Divide by $N$ to get the *fraction* of heads $x=n/N$:
 
 $$
-\langle x\rangle=\frac12,\qquad
-\operatorname{Var}(x)=\frac{1}{4N},\qquad
-\sigma_x=\frac{1}{2\sqrt N}.
+\boxed{\langle x\rangle=\frac12,\qquad\sigma_x=\frac{1}{2\sqrt N}}.
 $$
 
-The count n is additive: for two disjoint populations, their combined count is the sum of their individual counts. If we replicate a population, both its count and its size scale with the number of copies. This illustrates an **extensive** quantity. The fraction x is an **intensive** descriptor: replicating the same population leaves its value unchanged. Combining populations with different fractions gives a size-weighted average, not the sum of their fractions. In thermodynamics, total mass is extensive, while mass density is intensive. Additivity and extensivity are related but distinct properties; interactions and boundaries can complicate the scaling of physical quantities such as energy.
+| Coins | Typical miss in the count | Typical miss in the fraction |
+|---:|---:|---:|
+| $100$ | $5$ | $5$ percent |
+| $10^4$ | $50$ | $0.5$ percent |
+| $10^6$ | $500$ | $0.05$ percent |
 
-The fluctuations of this intensive descriptor decrease as the system grows. For N=100, the standard deviation of x is 0.05 (five percentage points); for N=10,000 it is 0.005; for N=1,000,000 it is 0.0005. The number of possible microscopic configurations grows exponentially at the same time.
+Here is the answer to our question. A hundred times more coins make the fraction ten times sharper. **Nothing became simpler inside. The summary became better.**
 
-A more precise statement follows from Chebyshev's inequality: for any fixed positive tolerance $\delta$,
+The count and the fraction also show two kinds of quantities. Put two equal crowds together, and the count doubles. Such a quantity is called **extensive**, like mass or volume. The fraction stays the same. It is **intensive**, like density or temperature.
+
+{{experiment:macroscopic-predictability}}
+
+### A guarantee, and a surprise {#mathematical-excursions}
+
+How sure can we be that $x$ lies close to one half? Large misses count heavily in the variance. So a small variance leaves little room for them. This is Chebyshev's inequality: for any tolerance $\delta$,
 
 $$
-P(|x-1/2|\geq\delta)\leq\frac{1}{4N\delta^2}.
+P\left(\left|x-\tfrac12\right|\ge\delta\right)\le\frac{1}{4N\delta^2}.
 $$
 
-Thus the fraction becomes concentrated near one-half as N grows. This does not mean that the probability of exactly N/2 heads approaches one. Indeed, the probability of this exact count decreases for large even N; a narrow interval of fractions can contain many possible counts.
+Choose any $\delta$ you like. With enough coins the chance of a larger miss becomes as small as you want. Mathematicians call this the **law of large numbers**. The histogram also takes a fixed shape, the bell curve, whatever the coins look like. That is the **central limit theorem**.
+
+The surprise is that *exactly* half heads becomes *less* likely as $N$ grows. With a million coins it happens once in $1250$ throws. There is no contradiction. The narrow range around one half contains thousands of different counts, and each gets only a small share.
 
 <details class="scientific-extension">
 <summary>Optional: how likely is exactly one half?</summary>
@@ -182,41 +163,19 @@ For example, at $N=10^6$ the probability of exactly half heads is approximately 
 
 </details>
 
-For large independent populations, a Gaussian approximation gives mean 1/2 and variance 1/(4N) for x. The exact distribution assigns probability mass to discrete values of $x$. In the Gaussian approximation, the area under a continuous probability density over an interval approximates the probability in that interval.
+## Coins that prefer one side {#6-multiplicity-and-statistical-preference-biased-coins}
 
-The important result is that increasing microscopic complexity can coexist with increasing macroscopic predictability. This is a first mathematical illustration, not a universal proof for all physical systems. Correlations and collective behavior can change fluctuation scaling; we will revisit these effects when we study interacting matter.
-
-{{experiment:macroscopic-predictability}}
-
-### Mathematical excursions
-
-The [multiplicity calculation](#3-multiplicity-counting-configurations) counts subsets of distinguishable positions. The [probability calculation](#4-counting-is-not-probability) then assigns weights to configurations and sums them over each population.
-
-Covariance measures how variables fluctuate together. Here, all pair covariances vanish because the coins are independent. The concentration of $x$ around one-half illustrates the law of large numbers. The central limit theorem gives a complementary result about shape: after centering $n$ at its mean and dividing by its standard deviation, the distribution approaches a standard normal distribution.
-
-Logarithms turn products into sums. This matters when we [compare multiplicities of energy allocations](energy-and-statistical-equilibrium.html#12-a-universal-candidate-maximizing-multiplicity).
-
-## 6. Multiplicity and statistical preference: biased coins
-
-Why should all configurations have equal probability? Suppose independent coins have head probability p and tail probability 1−p. The multiplicity of a population is unchanged, but the probability of a particular configuration is now
+Bend the coins so that each shows heads with probability $p$. A list with $n$ heads now has the probability $p^n(1-p)^{N-n}$. The multiplicity has not changed, because counting does not know about the bend. So
 
 $$
-P(\boldsymbol{s})=p^n(1-p)^{N-n}.
+\boxed{P(n)=\binom Nn\,p^n(1-p)^{N-n}}.
 $$
 
-All configurations in the same population have this weight because the coins are independent and identically distributed. Consequently,
+The average is $Np$ and the variance is $Np(1-p)$.
 
-$$
-P(n)=\binom{N}{n}p^n(1-p)^{N-n}.
-$$
+Look at the two factors. The first says how many ways there are. The second says how likely each way is. Take $100$ coins with $p=0.9$. The single most likely list is all heads. But it is only one list, and its probability is $0.9^{100}=0.00003$. A list with ten tails is less likely by itself, yet there are $1.7\times10^{13}$ of them. So you almost always see about $90$ heads.
 
-The distribution is normalized by the binomial theorem. Its mean and variance are
-
-$$
-\langle n\rangle=Np,\qquad\operatorname{Var}(n)=Np(1-p).
-$$
-
-There are two contributions: the number of configurations and the probability of each configuration. Multiplicity favors a balanced population, but individual weights may favor heads or tails. Neither contribution alone determines the distribution. This is a precursor to a central idea in thermodynamics: statistical populations reflect both the availability of states and their physical weighting.
+**The world shows you the product: how many, times how likely each.** Molecules will do the same. Low-energy states are the likely lists, and high-energy states are the numerous ones. Boiling, dissolving, and reacting are decided by this product.
 
 {{experiment:statistical-preference}}
 
@@ -253,7 +212,19 @@ Near $p$, Taylor expansion gives $D(x\Vert p)=(x-p)^2/[2p(1-p)]+O((x-p)^3)$ for 
 
 </details>
 
-There remains a crucial limitation. We assigned p arbitrarily. In a physical system, can we derive statistical weights from physical information rather than prescribe them?
+## Worked example: how small is too small?
+
+Air pressure feels perfectly steady. How small must a box be before the number of molecules in it visibly flickers, say by one percent?
+
+1. **Reason.** Each molecule of the room is either in the small box or not. That is a coin with a very small $p$. For small $p$ the variance $Np(1-p)$ is nearly equal to the average $Np$. So if the box holds $n$ molecules on average, the typical miss is $\sqrt n$.
+2. **Calculate.** A relative miss of $\sqrt n/n=0.01$ needs $n=10^4$ molecules. Air at room conditions has $2.4\times10^{25}$ molecules per cubic meter. The box has a volume of $4\times10^{-22}\,\mathrm{m^3}$, a cube with an edge of $75$ nanometers.
+3. **Judge.** This is about the size of a virus. An ordinary pressure gauge touches so many molecules that it never sees the flicker. But light can. A box of this size is not much smaller than a wavelength of light, and the flicker of the air scatters sunlight. It is the reason why the sky is bright.
+
+## What we have, and what is missing
+
+A large crowd of independent members has sharp averages, even though every member behaves at random. The most common macrostates win because they have more members.
+
+One thing should bother you. We *chose* the bias $p$. A molecule in a hot gas is more often excited than one in a cold gas, and nobody bent it. Can physics tell us what $p$ must be? The next article takes the first step and gives the coins an energy.
 
 ## Right for the wrong reason?
 

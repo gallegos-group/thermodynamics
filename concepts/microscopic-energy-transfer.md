@@ -14,104 +14,95 @@ Now ask what an observer notices who only knows *who stands where*. In the first
 
 It also explains why nobody can say how much heat a body contains. When the crowd stands at a certain height, you cannot tell whether people climbed or rungs moved. You see it already in the order. Climb first and then stretch, or stretch first and then climb: the end is the same, but the shares of heat and work are not.
 
-Heat and work are positive **into** the system, so $\Delta U=Q+W$. Symbols $W_{\rm out}$, $W_{\rm in}$, $Q_H$ and $Q_C$ denote positive magnitudes when explicitly identified. Unless stated otherwise, the model is a stationary closed system of fixed composition with weak thermal coupling and positive absolute temperature. We use $F$ for Helmholtz free energy (also denoted $A$ in engineering texts). Laboratory quantities use a fixed energy reference $E_*$: $e=\epsilon/E_*$, $t=k_BT/E_*$, $u=U/(NE_*)$, $s=S/(Nk_B)$, $q=Q/(NE_*)$, and $w=W/(NE_*)$. At fixed gap some labs instead use $\tau=k_BT/\epsilon$. The binary entropy is $h(x)=-x\ln x-(1-x)\ln(1-x)$, with $0\ln0=0$.
+**A convention for the rest of the book.** We count energy as positive when it goes **into** the system, so $\Delta U=Q+W$. When we speak about an engine we also use plain amounts, such as "work delivered", and we say so. The experiments measure energies in units of a fixed energy $E_*$: the gap is $e=\epsilon/E_*$ and the temperature is $t=k_BT/E_*$.
 
-## 1. Two mechanisms for changing internal energy
+## Climb, or lift the rungs {#1-two-mechanisms-for-changing-internal-energy}
 
-We have so far allowed probabilities to change, but generally kept the microscopic energy spectrum fixed. What happens if an external agent can alter that spectrum? A magnetic moment in an applied field is a concrete example: changing the field changes the energy splitting. The energy reference must be specified consistently when calculating work; a field-dependent shift of all levels changes parameter work, even though it leaves probabilities unchanged.
+So far the energy levels were given, and only the populations changed. But somebody can change the levels too. For small magnets, turn up the magnetic field, and the gap $\epsilon$ grows. For a gas, move a wall. We will see in Part II that this shifts every level.
 
-For our familiar two-state unit, take the model Hamiltonian with levels $0,\epsilon$. Then $U=N\epsilon x$ and $S=Nk_Bh(x)$. The product rule gives
-
-$$
-dU=N\epsilon\,dx+Nx\,d\epsilon.
-$$
-
-Changing populations at fixed gap changes energy and generally entropy. Changing the gap at fixed populations changes energy without changing statistical entropy. The latter does not require heat. Try changing each control independently in the laboratory.
-
-For an arbitrary discrete system with fixed state labels and energies $E_i(\lambda)$,
+The energy of $N$ two-state units is $U=N\epsilon x$. It contains two things that can change, so a small change has two parts:
 
 $$
-U=\sum_i p_iE_i,\qquad dU=\sum_i E_i\,dp_i+\sum_i p_i\,dE_i.
+dU=\underbrace{N\epsilon\,dx}_{\text{units climb}}+\underbrace{Nx\,d\epsilon}_{\text{the rung is lifted}} .
 $$
 
-This is an exact mathematical identity. In our idealized process model, externally changing levels at fixed labels accounts for parameter work, and probability changes produced by thermal exchange account for heat:
+The entropy $S=Nk_Bh(x)$ contains only $x$. So the first part changes the entropy, and the second does not.
+
+The same holds for any system. The average energy is a sum of populations times levels, $U=\sum_ip_iE_i$, and therefore
 
 $$
-\delta Q=\sum_i E_i\,dp_i,\qquad \delta W=\sum_i p_i\,dE_i.
+\boxed{dU=\underbrace{\sum_iE_i\,dp_i}_{\delta Q}+\underbrace{\sum_ip_i\,dE_i}_{\delta W}}.
 $$
 
-Then $dU=\delta Q+\delta W$. The product rule is a mathematical decomposition. The interpretation of each contribution depends on the mechanism of energy transfer. Work-driven transitions, internal relaxation, strong coupling and changing quantum eigenstates can require a different accounting. The physical first law is energy conservation; the statistical decomposition illustrates its mechanisms under specified conditions.
+This is the **first law** seen from the inside. *Heat* rearranges the populations among fixed levels. *Work* moves the levels and carries the populations along. From the outside, the first law is simply the conservation of energy:
 
-For a general closed system the first law includes macroscopic kinetic and potential energy, $d(U+E_{\rm kin}+E_{\rm pot})=\delta Q+\delta W$. We neglect those additional terms in the current model. Heat and work are transfers, not quantities stored in the system. Internal energy is a property of the system. Thermal exchange is energy transfer due to a thermal driving force; work is energy transfer through other mechanisms such as an externally controlled generalized force. A temperature change alone does not identify the transfer mechanism.
+$$
+\boxed{\Delta U=Q+W}.
+$$
+
+**A word of care.** This neat division holds when the levels are shifted gently, so that nobody is knocked from one level to another, and when only a thermal contact changes the populations. Friction and stirring are different. They put energy in by work, and the populations change as well. In such cases ask what happens at the *boundary*. Energy that crosses because of a temperature difference is heat. Energy that crosses because something pushes, pulls, or turns is work.
 
 {{experiment:energy-level-and-population-controls}}
 
-## 2. Different paths between the same states
+## Heat is not something a body has {#2-different-paths-between-the-same-states}
 
-Take one unit from $(x_1,\epsilon_1)$ to $(x_2,\epsilon_2)$. Path A first changes populations at fixed $\epsilon_1$ through appropriate thermal contacts, then changes the gap with populations frozen. Path B reverses the order.
+Take one unit from $x=0.2$, $\epsilon=1$ to $x=0.4$, $\epsilon=2$. You need a climb and a lift, and you may choose the order.
 
-$$
-Q_A=\epsilon_1(x_2-x_1),\qquad W_A=x_2(\epsilon_2-\epsilon_1),
-$$
-$$
-W_B=x_1(\epsilon_2-\epsilon_1),\qquad Q_B=\epsilon_2(x_2-x_1).
-$$
+| | Heat $\epsilon\,\Delta x$ | Work $x\,\Delta\epsilon$ | Sum |
+|---|---:|---:|---:|
+| **Path A:** climb first, then lift | $1\times0.2=0.2$ | $0.4\times1=0.4$ | $0.6$ |
+| **Path B:** lift first, then climb | $2\times0.2=0.4$ | $0.2\times1=0.2$ | $0.6$ |
 
-For both paths, expand the sum to show
+Beginning and end are the same, and the sum is the same. But the heat differs by a factor of two. It is cheap to climb while the rungs are low, and it is cheap to lift while few people stand on top.
 
-$$
-Q_A+W_A=Q_B+W_B=\epsilon_2x_2-\epsilon_1x_1=\Delta U.
-$$
+So energy is a property of the state, and heat and work are not. Nobody can look at the final state and say how much heat it contains. The question makes as much sense as asking how much of the water in a lake came as rain and how much came by river. The lake knows only its level.
 
-Generally $Q_A\ne Q_B$ and $W_A\ne W_B$. Their differences are equal and opposite: $Q_B-Q_A=W_A-W_B=(x_2-x_1)(\epsilon_2-\epsilon_1)$. For $x_1=0.2,x_2=0.7,\epsilon_1=1,\epsilon_2=2$, A gives $Q=0.5,W=0.7$ and B gives $Q=1,W=0.2$, both $\Delta U=1.2$. This algebraic example includes negative-temperature states; negative absolute temperature requires suitable bounded equilibrating degrees of freedom. The laboratory uses the positive-temperature branch. Frozen populations are a model-specific ideal adiabatic work stroke. A general adiabatic process does not freeze populations.
+### How the notation says it {#exact-and-inexact-differentials}
 
-### Exact and inexact differentials
+We write $dU$ for the small change of a property, and $\delta Q$ and $\delta W$ for small transfers. A property has a value at each point of a map, like the altitude in the mountains. The difference in altitude does not depend on your route. A transfer is like the length of your walk, and that depends on the route.
 
-For a smooth one-form $M(x,y)dx+L(x,y)dy$ on a simply connected domain, equality of cross partials is the exactness condition. For $dU=\epsilon dx+x d\epsilon$ the two cross derivatives are both 1. For $\delta Q=\epsilon dx+0d\epsilon$ they are 1 and 0; for $\delta W=0dx+x d\epsilon$ they are 0 and 1. Thus $dU$ is exact, while the individual transfers are path-dependent. Use $d$ for a state differential and $\delta$ for inexact process transfers. For finite paths use integrals, not merely endpoint differences of heat or work.
+There is a test. Suppose that a small quantity is $M\,dx+L\,d\epsilon$. If it is the change of some property, the order of two small steps must not matter, and this requires $\partial M/\partial\epsilon=\partial L/\partial x$. For $dU=\epsilon\,dx+x\,d\epsilon$ both derivatives are $1$. For $\delta Q=\epsilon\,dx$ alone they are $1$ and $0$. So $U$ is a property, and $Q$ is not.
 
 {{experiment:path-and-cycle-transfers}}
 
-## 3. Cycles and the geometrical meaning of work
+## Go around, and something is left over {#3-cycles-and-the-geometrical-meaning-of-work}
 
-Follow A forward and B backward. The system returns to the same state, so $\oint dU=0$, while
+Walk along path B from the start to the end, and return along path A. You are back where you began, so the energy has not changed. But on the way out you took in $0.4$ of heat, and on the way back you gave away only $0.2$. The balance of $0.2$ has left as work.
 
-$$
-\oint\delta Q=-(x_2-x_1)(\epsilon_2-\epsilon_1),\qquad \oint\delta W=(x_2-x_1)(\epsilon_2-\epsilon_1).
-$$
+**A closed loop can turn heat into work.** This is the idea of every engine. In a diagram with $x$ and $\epsilon$ on the axes, the loop is a rectangle, and the work per unit is its area, $\Delta x\,\Delta\epsilon=0.2\times1$. Go around in the opposite direction, and the machine takes in work and pumps heat.
 
-The magnitude of net work per unit is the rectangular area in the $x,\epsilon$ plane. Reversing the orientation reverses the signs. The first law allows net energy conversion in a cycle but does not establish that a particular arrangement of reservoirs is physically admissible. The rectangle requires appropriately matched thermal contacts. The path lab shows both orientations and accumulated signed transfers. Compare it with the [two-reservoir Otto cycle](engines-refrigeration-and-property-diagrams.html#12-a-microscopic-heat-engine-the-two-level-otto-cycle).
+The first law permits any loop. It does not say who provides the heat, or whether a hot and a cold body are needed. We come back to this when we build an [engine](engines-refrigeration-and-property-diagrams.html#12-a-microscopic-heat-engine-the-two-level-otto-cycle).
 
-[Compare the reversible entropy integrals and cycle totals](../lab/energy-transfers-and-paths.html#path-and-cycle-transfers).
+## Forces come from levels {#4-generalized-forces-and-the-meaning-of-free-energy-derivatives}
 
-## 4. Generalized forces and the meaning of free-energy derivatives
-
-A physically controllable external parameter $\lambda$ changes the microscopic energies $E_i(\lambda)$. At fixed labels,
+If lifting a level costs work, something must be pushing back. That push is a force. Let $\lambda$ be the quantity that we control, such as a volume, a length, or a field. When it changes by $d\lambda$, the work is $\sum_ip_i(\partial E_i/\partial\lambda)\,d\lambda$. Define the force $Y$ with which the system pushes *outward*, in the direction of growing $\lambda$:
 
 $$
-dE_i=(\partial_\lambda E_i)d\lambda,\qquad \delta W=\sum_i p_i(\partial_\lambda E_i)d\lambda.
+\boxed{Y=-\left\langle\frac{\partial E}{\partial\lambda}\right\rangle,\qquad\delta W=-Y\,d\lambda}.
 $$
 
-Define the force exerted by the system conjugate to the external displacement,
+| You control | The system pushes with | Work done on the system |
+|---|---|---|
+| Volume $V$ | pressure $P$ | $-P\,dV$ |
+| Length $L$ of a wire or a chain | minus the tension $f$ | $+f\,dL$ |
+| Area of a liquid surface | minus the surface tension $\gamma$ | $+\gamma\,dA$ |
+| Gap $\epsilon$ of $N$ units | $-Nx$ | $+Nx\,d\epsilon$ |
+
+**Pressure is an average of slopes of energy levels.** Do we have to calculate this average each time? No. Look at the partition function. Its terms $e^{-\beta E_i}$ also change when the levels move, and the derivative produces exactly this average:
 
 $$
-Y=-\langle\partial_\lambda E\rangle,\qquad \delta W=-Yd\lambda.
+\frac{\partial\ln Z}{\partial\lambda}=-\beta\left\langle\frac{\partial E}{\partial\lambda}\right\rangle=\beta Y .
 $$
 
-For several parameters, $\delta W=-\sum_r Y_r d\lambda_r$. Examples: volume and pressure ($-P dV$ for reversible compression/expansion), extension and tensile force ($+f dL$ for stretching), area and surface tension ($+\gamma dA$), and applied magnetic field and moment ($-M dB$ for a Hamiltonian with coupling $-MB$). These are defined relative to appropriate boundaries and sign conventions; magnetic field energy conventions vary. In mechanical nonequilibrium, external boundary forces determine actual work, not automatically equilibrium system pressure.
-
-For a canonical partition function with fixed state labels and measure,
+With $F=-k_BT\ln Z$ this becomes
 
 $$
-Z(\beta,\lambda)=\sum_i e^{-\beta E_i(\lambda)},
-$$
-$$
-\partial_\lambda Z=-\beta\sum_i (\partial_\lambda E_i)e^{-\beta E_i},
-$$
-$$
-\partial_\lambda\ln Z=-\beta\langle\partial_\lambda E\rangle=\beta Y.
+\boxed{Y=-\left(\frac{\partial F}{\partial\lambda}\right)_T\qquad\text{and for a gas}\qquad P=-\left(\frac{\partial F}{\partial V}\right)_T}.
 $$
 
-At finite nonzero $T$, $Y=k_BT(\partial\ln Z/\partial\lambda)_T=-(\partial F/\partial\lambda)_T$. This supplements the earlier statistical interpretation of $F=-k_BT\ln Z$: its derivatives predict physical forces. For $\lambda=V$ this previews $P=-(\partial F/\partial V)_{T,N}$. A changing integration domain or measure in continuous phase space needs a separate treatment. [One atom in a box](particle-in-a-box.html#moving-a-wall-is-work) shows how quantum levels avoid the difficulty.
+A system at constant temperature pushes toward lower free energy. Since $F$ contains entropy, such a force can exist even if the energy does not change at all. A stretched rubber band pulls in this way.
+
+This is the third handle of the machine. Differentiate $\ln Z$ by $\beta$ for the energy, and by volume for the pressure. In Part II the pressure of a gas will take one line.
 
 <details class="scientific-extension">
 <summary>Optional: how a force responds, and what its trembling tells</summary>
@@ -135,6 +126,20 @@ $$
 The explicit and fluctuation terms need not give a total response of either fixed sign. For $N$ independent binary units with $E=\epsilon n$, the force conjugate to the gap is $y=-n$ and $Y=-Nx$. The explicit force derivative vanishes, so $(\partial Y/\partial\epsilon)_T=N\beta x(1-x)$. This is the parameter-response counterpart of the [canonical thermal fluctuation relation](partition-function-and-thermal-response.html#15-heat-capacity-and-fluctuation-response). The fixed-measure calculation does not by itself account for a changing volume domain.
 
 </details>
+
+## Worked example: warming air with a pump
+
+Close the end of a bicycle pump and push the piston quickly, so that no heat can escape. One mole of air is compressed from $1$ to $2$ bar. How much work does it take, and how much warmer does the air get?
+
+1. **Reason.** No heat, so all the work becomes energy of the molecules. The populations stay on their rungs while the rungs move up. The temperature must rise.
+2. **Take a result from Part II.** For such a compression of air, $T$ grows as $P^{2/7}$. From $293\,\mathrm K$ it rises by the factor $2^{2/7}=1.22$, to $357\,\mathrm K$.
+3. **Energy.** Air stores $\tfrac52R=20.8\ \mathrm{J/(mol\,K)}$ at constant volume. So $W=\Delta U=20.8\times64=1.3\ \mathrm{kJ}$.
+4. **The other path.** Reach the same final state by heating: warm the air at constant volume, and then compress it slowly while a bath keeps it at $357\,\mathrm K$. The final state is identical. The work and the heat are completely different.
+5. **Judge.** The hot pump feels exactly like a pump that was held over a candle. Only somebody who watched the boundary can tell.
+
+## What we have, and what is missing
+
+Energy is a property. Heat and work are two ways to change it, and they depend on the route. That seems to make heat a hopeless quantity for bookkeeping. But there is a surprise. Divide each bit of heat by the temperature at which it enters, and the dependence on the route disappears.
 
 ## Right for the wrong reason?
 

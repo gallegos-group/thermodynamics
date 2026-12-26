@@ -14,47 +14,62 @@ This is the heart of the third law. Entropy has a natural zero because counting 
 
 **And why is absolute zero so hard to reach?** Cooling needs entropy to be moved out. Near zero, hardly any is left to move, so each step gains less than the one before.
 
-## 18. The third law: the low-temperature limit
+## When nothing is left to choose {#18-the-third-law-the-low-temperature-limit}
 
-At fixed positive gap, define $b=\epsilon/(k_BT)$. The independent two-state model has
+Cool a crowd of two-state units at a fixed gap. The excited fraction shrinks as $e^{-\epsilon/(k_BT)}$. Watch the numbers.
+
+| $k_BT/\epsilon$ | Excited fraction | $S/(Nk_B)$ |
+|---:|---:|---:|
+| $1$ | $0.27$ | $0.58$ |
+| $0.5$ | $0.12$ | $0.37$ |
+| $0.2$ | $0.0067$ | $0.040$ |
+| $0.1$ | $0.000045$ | $0.00050$ |
+| $0.05$ | $2\times10^{-9}$ | $4\times10^{-8}$ |
+
+Below about a tenth of the gap, practically everybody is at the bottom, and the entropy is gone. One arrangement is left, and $\ln1=0$. The heat capacity vanishes as well, because no step is affordable.
+
+This is the **third law**, as Max Planck stated it: *the entropy of a perfect crystal with a single lowest state goes to zero at absolute zero.*
+
+How *fast* it goes depends on the levels. With a gap between the lowest state and the next one, everything dies out exponentially, as in the table. In a large crystal the vibrations have levels that lie extremely close together, and the heat capacity falls only as $T^3$. The low-temperature behavior is a direct view of the lowest energy levels.
+
+### When a choice remains {#degenerate-ground-states-and-residual-entropy}
+
+Suppose that each unit has $g_0$ lowest states with the same energy. Then the coldest unit still has $g_0$ ways to be:
 
 $$
-Z=(1+e^{-b})^N,\quad U=N\epsilon/(1+e^b),
-$$
-$$
-S/(Nk_B)=\ln(1+e^{-b})+b/(1+e^b).
-$$
-
-As $T\to0^+$, $b\to\infty$, the excited population vanishes, $U\to0$ (with our energy reference), and $S\to0$. There is one ground configuration, so $k_B\ln\Omega_0=0$. At low temperature $x\sim e^{-b}$ and
-
-$$
-U\sim N\epsilon e^{-b},\quad S\sim Nk_B(1+b)e^{-b},\quad C_\epsilon\sim Nk_B b^2e^{-b}.
-$$
-
-These exponential asymptotics are properties of this gapped model, not universal laws. Gapless excitations can yield power laws. The low-energy spectrum determines low-temperature response.
-
-### Degenerate ground states and residual entropy
-
-Let one unit possess $g_0$ ground microstates at energy 0 and $g_1$ excited microstates at $\epsilon$. Then
-
-$$
-z=g_0+g_1e^{-b},\quad x=g_1e^{-b}/z,
-$$
-$$
-S/(Nk_B)=\ln z+bx,\quad C_\epsilon/(Nk_B)=b^2x(1-x).
+\boxed{S(T\to0)=Nk_B\ln g_0}.
 $$
 
-Each ground microstate has probability $1/z$ and each excited microstate $e^{-b}/z$. As $T\to0^+$, $z\to g_0$, the total ground-level population approaches one, and individual ground probabilities approach $1/g_0$. Thus $S(0)=Nk_B\ln g_0$ for independent units. More generally, a uniform ensemble over $\Omega_0$ exactly degenerate ground configurations has $S(0)=k_B\ln\Omega_0$. A selected pure ground configuration is not that uniform ensemble. A finite total degeneracy need not give extensive residual entropy. The ground-degeneracy lab compares probabilities, entropy, energy, and heat capacity, including their analytic endpoint limits. An independently orientable two-state solid with equal energy orientations would have molar residual entropy $R\ln2\simeq5.76$ J mol$^{-1}$ K$^{-1}$. Real ice has correlated proton configurations; glasses can retain configurational uncertainty due to kinetic arrest. The independent-orientation estimate is a model value. Ice and glasses require material-specific models.
+This leftover is called **residual entropy**. It appears in real solids. In ice, each oxygen atom has two hydrogen atoms close to it and two farther away, and there are many ways to arrange this in a crystal. In 1935 Linus Pauling counted them with a short argument and found $R\ln\tfrac32=3.37\ \mathrm{J/(mol\,K)}$. William Giauque and John Stout measured [$3.4\pm0.2$](https://arxiv.org/pdf/cond-mat/0609211).
+
+Is this a violation of the third law? No. The arrangements of ice have *nearly* the same energy, but not exactly. Given enough time, the crystal would find the best one. It cannot, because at low temperature the hydrogen atoms are stuck. Residual entropy is the memory of a choice that was frozen before it was made.
 
 {{experiment:ground-degeneracy}}
 
-### Three third-law formulations
+### Two more ways to say it {#three-third-law-formulations}
 
-Planck: the entropy of a pure perfect crystal with a unique equilibrium ground state tends to zero at absolute zero. Nernst: for appropriate equilibrium changes between external constraints the entropy difference tends to zero as $T\to0^+$, e.g. $S(T,\lambda_2)-S(T,\lambda_1)\to0$. Our fixed positive-gap model illustrates this, since both limiting entropies vanish. Ground-state degeneracy that changes with the control parameter, singular limits and kinetic freezing require care. Unattainability: absolute zero cannot be attained by a finite physical cooling procedure under the usual thermodynamic assumptions. The finite-state partition function illustrates equilibrium limits; it does not independently prove unattainability or universal equivalence of these formulations.
+- **Walther Nernst (1906):** near absolute zero, a change of pressure, field, or any other control no longer changes the entropy. *All curves of entropy meet at the same point.*
+- **Unattainability:** no finite number of steps can bring anything to absolute zero. *Since the curves meet, a step between them moves less and less entropy.*
 
-## 19. Adiabatic demagnetization and noncommuting limits
+The two belong together, and the next experiment shows how.
 
-For independent magnetic moments aligned or opposed to a field, the splitting is $\epsilon=2\mu B$ for $B>0$. Under a population-preserving isolated scaling, $\epsilon/T$ is constant, so $T_2/T_1=B_2/B_1$. An idealized cooling protocol first equilibrates the spin system in a strong field with a thermal bath, then isolates and decreases the field. Its spin temperature falls without heat transfer. At fixed nonzero $B$, taking $T\to0^+$ gives the unique ground population; along the adiabatic path with $B,T\to0$ together, the population and entropy remain constant. At $B=0$ the spectrum collapses; nonuniform frozen populations cannot be assigned a unique canonical temperature by this model. This is not a physically achieved absolute-zero thermal equilibrium. Residual interactions and other degrees of freedom limit real cooling.
+## Cooling with a magnet {#19-adiabatic-demagnetization-and-noncommuting-limits}
+
+How do you cool something that is already colder than any refrigerator? Use the crowd itself. The units are small magnets, and a field $B$ sets their gap: $\epsilon=2\mu B$.
+
+1. **Switch on a strong field while the sample touches a cold bath.** The gap grows, units fall to the lower state, and the heat goes into the bath. *Here the entropy leaves.*
+2. **Break the contact.** Nobody can climb or fall now.
+3. **Lower the field slowly.** The populations are frozen, so $\epsilon/T$ stays constant, and
+
+$$
+\boxed{\frac{T_2}{T_1}=\frac{B_2}{B_1}}.
+$$
+
+Reduce the field to a hundredth, and the temperature falls to a hundredth. Starting from $1\,\mathrm K$, you reach ten millikelvins without moving a single part. Peter Debye and Giauque [proposed this independently](https://en.wikipedia.org/wiki/Magnetic_refrigeration) in 1926 and 1927. In 1933 Giauque and Duncan MacDougall reached $0.25\,\mathrm K$ with it.
+
+**So why not reduce the field to zero, and reach $T=0$?** By the formula it seems possible. But the units also feel each other's small magnetic fields. When the outer field is gone, a tiny gap remains, and the temperature stops at a value set by that gap. The entropy is the same as before, only the scale has shrunk. To go lower, use units that feel each other less, such as atomic nuclei. There is always a smaller step, and never a last one.
+
+{{experiment:adiabatic-demagnetization}}
 
 <details class="scientific-extension">
 <summary>Optional: energy references, and why the order of two limits matters</summary>
@@ -72,17 +87,15 @@ Along $\epsilon=bk_BT$ at fixed positive $b$, the entropy instead stays at $h(b)
 
 </details>
 
-{{experiment:adiabatic-demagnetization}}
+## The entropy in your tables {#20-absolute-entropy-and-calorimetry}
 
-## 20. Absolute entropy and calorimetry
-
-For reversible heating at fixed external parameters and composition, $\delta Q_{\rm rev}=C_\lambda dT$. Thus
+If the entropy starts at a known value, we can find it at any temperature by adding up small steps of heat divided by temperature. At a melting or boiling point the heat goes in at a constant temperature, and the step is $\Delta H/T$:
 
 $$
-S(T)=S(0)+\int_0^T C_\lambda(T')/T'\,dT'.
+\boxed{S(T)=S(0)+\int_0^T\frac{C_P}{T'}\,dT'+\sum_j\frac{\Delta H_j}{T_j}}.
 $$
 
-A unique ground state provides $S(0)=0$ under the third-law conditions. This connects statistical entropy with experimentally accessible heat capacities. For the gapped model, substituting $b=\epsilon/(k_BT)$ gives $(S(T)-S(0))/(Nk_B)=\int_b^\infty b' x(b')[1-x(b')]\,db'$, which recovers the canonical entropy above the residual value.
+This needs a heater, a thermometer, and patience. No molecule appears in it. On the other side stands statistical mechanics, which counts states and needs no heater. *These are two completely different roads to one number.* When they agree, we may trust both. When they differ, as for ice, the difference is a discovery.
 
 <details class="scientific-extension">
 <summary>Optional: how the heat capacity must vanish</summary>
@@ -97,13 +110,19 @@ A strictly positive limiting heat capacity would give a logarithmically divergen
 
 </details>
 
-At constant pressure, an equilibrium phase transition contributes a separate entropy jump:
+## Worked example: the entropy of a two-state solid, measured and counted
 
-$$
-S(T)=S(0)+\int_{\rm single-phase\ regions}C_P(T')/T'\,dT'+\sum_j \Delta H_{{\rm tr},j}/T_{{\rm tr},j}.
-$$
+A solid contains one mole of units with the gap $\epsilon=k_B\times100\,\mathrm K$. An experimenter measures its extra heat capacity from very low temperature to $1000\,\mathrm K$. Which entropy will they find?
 
-This applies to a specified equilibrium heating path and fixed composition. The single-phase integral excludes the latent heat already included in the sum. Shell counting specifies the entropy of a uniform accessible set, Gibbs entropy uses an ensemble distribution, and calorimetry determines equilibrium entropy changes along a reversible path.
+1. **Reason.** At $1000\,\mathrm K$ thermal energy is ten times the gap. Both states are almost equally likely. The entropy must be close to $R\ln2=5.76\ \mathrm{J/(mol\,K)}$.
+2. **Count.** $b=0.1$ gives $x=1/(1+e^{0.1})=0.475$, and $S=R\,h(0.475)=5.75$.
+3. **Measure.** The [bump](partition-function-and-thermal-response.html#16-a-first-encounter-with-the-schottky-anomaly) of the heat capacity has its peak at $42\,\mathrm K$. Divide it by $T$ and take the area up to $1000\,\mathrm K$. The result is the same $5.75$. The remaining $0.01$ lies in the tail.
+4. **Use it backward.** Suppose that a new material shows a bump whose area is $9.1$ instead of $5.8$. Since $9.1=R\ln3$, its units have three states and not two. **The position of a bump tells the gap, and its area counts the states.**
+5. **And if some area is missing?** Then the units still had a choice at the lowest temperature of the measurement. Look there.
+
+## What we have, and what is missing
+
+Entropy has a natural zero, because a system cannot have fewer than one arrangement. We now have all four laws. It is time to put them side by side, and to ask what they do *not* tell us.
 
 ## Right for the wrong reason?
 

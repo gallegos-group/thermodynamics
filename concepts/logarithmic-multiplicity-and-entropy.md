@@ -11,81 +11,95 @@ Entropy counts dials. The number of arrangements $\Omega$ is the number of codes
 
 You may have heard that entropy is disorder. Freedom is the better picture. **Entropy measures how much a system can still do without your noticing.**
 
-## 1. A more useful measure of multiplicity
+## A measure that adds {#1-a-more-useful-measure-of-multiplicity}
 
-We began with coins to understand why a macroscopic description can be predictable despite microscopic uncertainty. Then we gave the states physical energies, constrained the energy, and allowed two systems to exchange excitations. We found that the probability of an energy allocation in two weakly coupled isolated systems is
+We found that energy goes where the number of ways is largest. But this number is hard to handle. For ten units it is in the hundreds. For a grain of salt it has far more *digits* than there are people on Earth. And it *multiplies*: two identical bodies side by side have $\Omega\times\Omega$ ways. Everything else that we measure about them, such as mass, volume, and energy, simply doubles.
 
-$$
-P(E_A)=\frac{\Omega_A(E_A)\Omega_B(E-E_A)}{\Omega_{AB}(E)}.
-$$
-
-Here the denominator counts the complete accessible composite energy shell, assuming equiprobable compatible microstates and sufficiently weak coupling that energies add. At a specified allocation the counts multiply; the complete shell count is the sum over all allocations. For two compatible macrostates I and II of this same equilibrium shell,
+So let us look for a function $L(\Omega)$ that adds when the numbers of ways multiply,
 
 $$
-\frac{P_{II}}{P_I}=\frac{\Omega_{II}}{\Omega_I}.
+L(\Omega_1\Omega_2)=L(\Omega_1)+L(\Omega_2),
 $$
 
-Nothing here strictly requires a new physical quantity. We could continue counting configurations. But counts become unwieldy, and the multiplication rule makes them inconvenient for additive macroscopic reasoning. For N independent binary subsystems, each with both configurations allowed, $\Omega=2^N$ while $\ln\Omega=N\ln2$. This example counts all binary configurations without imposing a shared energy constraint. The logarithm grows linearly rather than exponentially. The [multiplicity lab](../lab/logarithmic-multiplicity.html) visualizes this distinction.
+and grows when $\Omega$ grows. Is there more than one?
 
-Suppose we seek a measure $L$ of multiplicity that preserves ordering, is additive for independent collections of states, and is zero when only one state is possible. The functional equation is
-
-$$
-L(xy)=L(x)+L(y),\qquad L(1)=0.
-$$
-
-Assume a differentiable extension to positive real arguments. Differentiate with respect to y:
+Compare $\Omega$ and a slightly larger number $\Omega(1+\delta)$. The rule says $L(\Omega(1+\delta))-L(\Omega)=L(1+\delta)$. The right side does not contain $\Omega$ at all. **Increasing the number of ways by one percent adds the same amount, whether there were ten ways or $10^{100}$.** So the slope of $L$ must be proportional to $1/\Omega$, and the function with this slope is the logarithm:
 
 $$
-xL'(xy)=L'(y).
+L(\Omega)=C\ln\Omega .
 $$
 
-At $y=1$, $xL'(x)=L'(1)=C$. Hence $L'(x)=C/x$, and integrating yields $L(x)=C\ln x+D$. The reference condition sets $D=0$ and strict monotonicity requires $C>0$. Thus the logarithm is the unique form under these regularity and additivity requirements. The requirements are deliberate physical/mathematical choices, not consequences of probability theory alone.
+There is no other choice, except for the constant $C$. If only one way exists, $L=0$. No freedom, no entropy.
 
 {{experiment:logarithmic-multiplicity}}
 
-## 2. Entropy and statistical preference
+## Entropy {#2-entropy-and-statistical-preference}
 
-We introduce the shell-counting (Boltzmann) entropy
-
-$$
-S=k_B\ln\Omega,\qquad k_B=1.380649\times10^{-23}\ \mathrm{J\,K^{-1}}.
-$$
-
-The constant sets conventional physical units; for now $S/k_B$ is a useful dimensionless quantity. Entropy is an additive logarithmic measure of the number of microscopic configurations compatible with a specified macroscopic description when those configurations have equal statistical weight. The count refers to a specified macrostate and its compatible microstates. Additivity here requires a product of independent state sets or a fixed allocation in the weak-coupling approximation; it does not say that the entropy of the complete composite shell is the sum at an arbitrary allocation. Extensivity is a separate property, exemplified by independent identical units and later by appropriate thermodynamic limits.
-
-Using $\Omega=e^{S/k_B}$ gives
+The constant only sets the unit. History chose it so that the result fits the temperature scale and the joule:
 
 $$
-\frac{P_{II}}{P_I}=e^{(S_{II}-S_I)/k_B}=e^{\Delta S/k_B}.
+\boxed{S=k_B\ln\Omega},\qquad k_B=1.380649\times10^{-23}\ \mathrm{J/K}.
 $$
 
-This is a ratio of equilibrium macrostate probabilities in the same accessible shell, not a universal ratio of transition rates. A difference of $1,5,10,100,1000$ in $S/k_B$ corresponds to ratios of about $2.72,148,22026,2.69\times10^{43},1.97\times10^{434}$. A lower entropy macrostate is not necessarily forbidden, just less statistically favored. The [entropy and probability lab](../lab/entropy-probability-ratio.html) lets readers vary the difference and interpret conditional probabilities if only the two macrostates are considered.
+This is **entropy**. Three things are worth saying slowly.
+
+- **It belongs to a description.** $\Omega$ counts the microstates that fit what we have specified, for example the energy and the number of units. Specify more, and fewer remain.
+- **It is not mysterious.** $S/k_B$ is a pure number, the logarithm of a count. We could have done all of physics without $k_B$ by measuring temperature in joules.
+- **It is additive**, as long as the two parts are independent. That is what we built it for.
+
+Turn the definition around, $\Omega=e^{S/k_B}$. At equilibrium, probabilities are shares of ways. So two macrostates of the same isolated system compare as
+
+$$
+\boxed{\frac{P_{II}}{P_I}=e^{(S_{II}-S_I)/k_B}}.
+$$
+
+| $\Delta S/k_B$ | How much more likely |
+|---:|---:|
+| $1$ | $2.7$ times |
+| $5$ | $150$ times |
+| $10$ | $22{,}000$ times |
+| $100$ | $2.7\times10^{43}$ times |
+
+In everyday units, $\Delta S=1\ \mathrm{J/K}$ means $\Delta S/k_B\approx10^{23}$. The odds are then not written with $43$ digits but with $3\times10^{22}$ digits. This is why we never see a visible drop of entropy in an isolated system, and why a rule about probability can feel like an iron law.
 
 {{experiment:entropy-probability-ratio}}
 
-## 3. Entropy of the two-state system
+## The entropy of a crowd of two-state units {#3-entropy-of-the-two-state-system}
 
-Consider N distinguishable, noninteracting units with lower energy zero and upper energy $\epsilon>0$. A macrostate containing n excitations has $E=n\epsilon$ and
-
-$$
-\frac{S_N(n)}{k_B}=\ln\binom{N}{n}=\ln N!-\ln n!-\ln(N-n)!.
-$$
-
-For large N and both populations large, use $\ln m!\simeq m\ln m-m$. Then
+Now calculate one. A crowd of $N$ units holds $n$ portions of energy:
 
 $$
-\frac{S_N(n)}{k_B}\simeq N\ln N-n\ln n-(N-n)\ln(N-n).
+\frac{S}{k_B}=\ln\frac{N!}{n!\,(N-n)!}.
 $$
 
-Writing $x=n/N=E/(N\epsilon)$ and canceling the terms proportional to $\ln N$ gives
+Nobody wants to compute the factorial of $10^{23}$. But its logarithm is a sum, $\ln m!=\ln1+\ln2+\dots+\ln m$, and for large $m$ a sum is an area. The area under $\ln t$ from $0$ to $m$ is $m\ln m-m$. This is **Stirling's approximation**. Already for $m=100$ it is right within one percent.
+
+Insert it three times. The single terms cancel, because $N=n+(N-n)$. With the excited fraction $x=n/N$,
 
 $$
-\boxed{\frac{S}{Nk_B}\simeq h(x)=-x\ln x-(1-x)\ln(1-x)}.
+\boxed{\frac{S}{Nk_B}=h(x)=-x\ln x-(1-x)\ln(1-x)}.
 $$
 
-Use the continuous limiting convention $0\ln0=0$. The [finite shell entropy lab](../lab/finite-shell-entropy.html) compares exact finite-system values at discrete populations with the smooth leading extensive approximation. At x=0 and x=1 there is only one microstate and entropy is zero. Near x=1/2 the multiplicity is maximal (two tied populations for odd N); the limiting entropy per unit is $k_B\ln2$. The exact entropy at the maximum is generally smaller than $Nk_B\ln2$: the latter counts the entire unconstrained state space. The entropy of a bounded energy shell need not increase with energy. Energy and entropy are fundamentally different properties.
+Read the curve.
+
+- **At $x=0$ and $x=1$** it is zero. All units do the same, and there is one way.
+- **At $x=\tfrac12$** it has its peak, $\ln2=0.69$. Each unit keeps one free yes-or-no choice.
+- **At the ends it is infinitely steep.** The very first portion of energy brings an enormous gain in freedom. The ten-millionth brings little. Keep this in mind. The steepness of this curve is about to become temperature.
 
 {{experiment:finite-shell-entropy}}
+
+## Worked example: why is nothing perfectly pure?
+
+A crystal has $N$ sites. How much entropy does it gain if one site in a hundred holds a foreign atom, and what about one in ten thousand?
+
+1. **Reason.** A site is a two-state unit: own atom or foreign atom. The curve is steep near $x=0$, so even a trace should bring a noticeable entropy.
+2. **Calculate.** $h(0.01)=0.056$, which is $0.47\ \mathrm{J/(mol\,K)}$. And $h(0.0001)=0.0010$, or $0.0085\ \mathrm{J/(mol\,K)}$.
+3. **Per foreign atom.** Divide by the amount. At one percent each mole of foreign atoms brings $47\ \mathrm{J/K}$. At one in ten thousand it brings $85\ \mathrm{J/K}$. **The rarer the stranger, the more freedom each one enjoys**, because it has more sites to itself.
+4. **Judge.** To clean the crystal, we must take this freedom away again. Each further factor of ten in purity makes the remaining strangers harder to remove. That is one reason why silicon for computer chips is so expensive, and why no material is ever perfectly pure.
+
+## What we have, and what is missing
+
+Entropy is the logarithm of the number of ways. It adds, and differences in it decide what we see. Two questions are open. Can entropy ever go down? And what does its *slope* mean? We take the first one next.
 
 ## Right for the wrong reason?
 

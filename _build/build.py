@@ -95,7 +95,13 @@ def article_body(page, opening="", closing="", polish=lambda text: text):
             for child in inline.children or []
             if child.type in {"text", "code_inline", "math_inline", "image", "softbreak"}
         ).strip()
-        base = re.sub(r"[^\w]+", "-", label.lower()).strip("-") or "section"
+        # "## New title {#published-anchor}" keeps a published anchor when a heading is reworded.
+        kept = re.search(r"\s*\{#([\w-]+)\}$", label)
+        if kept:
+            label = label[:kept.start()]
+            last = [child for child in inline.children if child.type == "text"][-1]
+            last.content = re.sub(r"\s*\{#[\w-]+\}$", "", last.content)
+        base = kept[1] if kept else re.sub(r"[^\w]+", "-", label.lower()).strip("-") or "section"
         anchor = base
         suffix = 2
         while anchor in sections or anchor == "main":

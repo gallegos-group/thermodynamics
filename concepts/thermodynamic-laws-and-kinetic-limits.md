@@ -16,43 +16,64 @@ The inventor passes the first test. Now the second. The source loses $1000/600=1
 
 So keep two questions apart whenever you look at a process: *Where does it want to go?* and *How fast can it get there?* This book is mostly about the first. The second needs information that equilibrium does not contain.
 
-## 21. The four laws in a unified physical picture
+## Four laws, one picture {#21-the-four-laws-in-a-unified-physical-picture}
 
-The zeroth law provides consistent thermal equilibrium and thermometry: equality of inverse temperatures between A and B and between B and C implies equality between A and C, subject to accessibility and stability as discussed in the foundations. The first law accounts for conservation and transfers of total energy (in our stationary closed system $dU=\delta Q+\delta W$). The second law restricts macroscopic feasibility and energy conversion through the entropy balance with nonnegative generation. The third law constrains the absolute-zero equilibrium limit and provides a reference for entropy when its conditions hold. The laws answer complementary questions:
+You have met all four laws, one by one, as results about counting. Here they are together.
 
-| Law | Question in a refrigerator |
-|---|---|
-| Zeroth | Are the reservoir temperatures comparable through thermal equilibrium? |
-| First | How much heat must be rejected for the specified cooling and work input? |
-| Second | Is the specified cooling feasible, and how large can the COP be? |
-| Third | What does the absolute-zero limit imply for progressively colder operation? |
+| Law | What it says | What it means for the ways |
+|---|---|---|
+| Zeroth | Bodies in thermal balance share one property, the temperature | equal slopes of entropy |
+| First | $\Delta U=Q+W$ | populations and levels can change, energy cannot appear |
+| Second | $S_{\rm gen}\ge0$ | the world moves to more common macrostates |
+| Third | $S\to0$ for a single lowest state | nothing has fewer than one way |
 
-See [Refrigeration and heat pumps](engines-refrigeration-and-property-diagrams.html#15-refrigeration-and-heat-pumps) for the first- and second-law bounds on cooling performance, and [The third law](third-law-and-absolute-entropy.html#18-the-third-law-the-low-temperature-limit) for the low-temperature limit.
+They were not discovered in this order, and not in this way. Engineers and physicians found them in steam engines and in the color of blood, while atoms were still a disputed idea. That the same laws follow from counting is one of the strongest reasons to believe in atoms.
 
-### Engineering feasibility test
+The laws also share the work. Take a refrigerator. The first law tells you how much heat the kitchen receives. The second tells you the least electricity that it needs. The zeroth allows you to put a thermometer inside and trust it. The third explains why there is no refrigerator for absolute zero.
 
-A proposed cyclic engine receives 1000 J from 600 K, rejects 300 J to 300 K and produces 700 J work. Energy residual $1000-300-700=0$ but reservoir entropy change $300/300-1000/600=-2/3$ J/K; the process is forbidden under the specified assumptions. An irreversible admissible example has $W_{\rm out}=350$ J and $Q_C=650$ J, generation $0.5$ J/K. A reversible benchmark has $W_{\rm out}=Q_C=500$ J and zero generation. In the feasibility lab, test the energy and entropy conditions independently. If the energy balance fails, the reservoir entropy change is only a calculation on the proposed transfers. Passing both tests does not establish existence of a practical device or predict its rate.
+### Test a claim in two minutes {#engineering-feasibility-test}
+
+For any cyclic engine between two reservoirs, two lines are enough.
+
+1. **Energy:** does $Q_H=Q_C+W$ hold?
+2. **Entropy:** is $S_{\rm gen}=Q_C/T_C-Q_H/T_H$ zero or more?
+
+Here are four offers. Each engine takes $1000\,\mathrm J$ at $600\,\mathrm K$ and rejects heat at $300\,\mathrm K$.
+
+| Offer | Work (J) | Rejected (J) | Energy | $S_{\rm gen}$ (J/K) | Verdict |
+|---|---:|---:|---|---:|---|
+| A | $700$ | $300$ | adds up | $-0.67$ | impossible |
+| B | $500$ | $500$ | adds up | $0$ | the ideal limit |
+| C | $350$ | $650$ | adds up | $+0.50$ | allowed |
+| D | $400$ | $500$ | $100$ missing | $0$ | the account is wrong |
+
+Offer D is interesting. Its entropy looks fine, but the entropy test means nothing as long as the energy does not add up. Always ask for the missing joules first.
 
 {{experiment:cyclic-engine-feasibility}}
 
-## 22. Equilibrium thermodynamics does not determine kinetics
+## The laws carry no watch {#22-equilibrium-thermodynamics-does-not-determine-kinetics}
 
-Our equilibrium probabilities and partition function predict thermodynamic properties, not an actual relaxation time. Monte Carlo samples a distribution in fictitious sampling time. To demonstrate the additional information required for physical time evolution, introduce a simple two-state rate model with positive transition rates $k_{01},k_{10}$:
+Diamond should turn into graphite. Hydrogen and oxygen should turn into water. Your body should turn into carbon dioxide, water, and some ash. All these changes are allowed and favored, and fortunately nobody is in a hurry.
 
-$$
-dx/dt=k_{01}(1-x)-k_{10}x.
-$$
-
-At stationarity $x_e/(1-x_e)=k_{01}/k_{10}$. For rates consistent with a thermal canonical distribution, this ratio equals $e^{-\beta\epsilon}$. The rate sum sets the time scale:
+How much more do we need to know in order to predict the *speed*? Take the simplest case. A unit jumps up with the rate $k_\uparrow$ and down with the rate $k_\downarrow$. The excited fraction changes by the traffic in both directions:
 
 $$
-dx/dt=-(k_{01}+k_{10})(x-x_e),\quad \tau=1/(k_{01}+k_{10}),
-$$
-$$
-x(t)=x_e+(x_0-x_e)e^{-t/\tau}.
+\frac{dx}{dt}=k_\uparrow(1-x)-k_\downarrow x .
 $$
 
-Multiplying both rates by the same positive factor leaves equilibrium unchanged but changes the relaxation time. Equivalently, choose $k_{01}=x_e/\tau$, $k_{10}=(1-x_e)/\tau$. The kinetics lab compares two systems with identical spectrum and equilibrium distribution but prescribed different relaxation times. The units of seconds are meaningful only for the stipulated kinetic rates, not inferred from thermodynamics. Distinguish thermodynamics (equilibrium and feasibility), statistical mechanics (microscopic origin of properties), kinetics (rates), transport (spatial movement of momentum, energy and matter), and molecular dynamics (specified microscopic equations of motion). Reaction barriers, metastability, and kinetic arrest are further examples of why an equilibrium prediction alone does not determine how quickly a system changes.
+At equilibrium the traffic is balanced, so
+
+$$
+\frac{x_{\rm eq}}{1-x_{\rm eq}}=\frac{k_\uparrow}{k_\downarrow}=e^{-\epsilon/(k_BT)} .
+$$
+
+**Thermodynamics fixes the ratio of the two rates, and nothing more.** The approach to equilibrium depends on their sum:
+
+$$
+\boxed{x(t)=x_{\rm eq}+(x_0-x_{\rm eq})\,e^{-t/\tau},\qquad\tau=\frac{1}{k_\uparrow+k_\downarrow}}.
+$$
+
+Multiply both rates by a million. The ratio is the same, and so is the destination. Only the journey is a million times shorter. This is what a catalyst does. It lowers the hill between the two states, and a lower hill helps the traffic in both directions equally.
 
 {{experiment:same-equilibrium-different-rates}}
 
@@ -76,6 +97,23 @@ The logarithm is the difference of the increasing log-odds function at $x$ and $
 Near equilibrium the leading term is $D(x\Vert q)\simeq (x-q)^2/[2q(1-q)]$. Thus for a nonstationary preparation the deficit falls asymptotically as $e^{-2t/\tau}$, compared with $e^{-t/\tau}$ for the population deviation. This factor of two follows from the quadratic relative entropy and the specified exponential relaxation model. The experiment compares both the remaining deficit and the entropy already produced.
 
 </details>
+
+| Question | Who answers it |
+|---|---|
+| Is it allowed? Where does it end? | thermodynamics |
+| Why there? What are the properties? | statistical mechanics |
+| How fast? | kinetics |
+| How does it get from here to there in space? | transport |
+
+## Worked example: a hot pack and a cold test
+
+A chemical hand warmer holds a salt solution that should have crystallized long ago. It stays liquid for years at room temperature. You bend a small metal disk inside, and within seconds it turns solid and [warms to $54\,^\circ\mathrm C$](https://antoine.frostburg.edu/chem/senese/101/consumer/faq/how-do-handwarmers-work.shtml). Which law explains which part?
+
+1. **Why does it get warm?** First law. The crystal has a lower energy than the solution, and the difference goes into heat.
+2. **Why does it crystallize at all, although the crystal is more ordered?** Second law. The heat brings more freedom to the pack and its surroundings than the crystal loses.
+3. **Why does it stop at $54\,^\circ\mathrm C$?** Zeroth and second law. This is the melting point, where crystal and solution are in balance. Above it, melting would win.
+4. **Why did it wait for years?** None of the laws. The first tiny crystal is hard to form, and the disk provides a start. [Part VIII](interfaces-and-nucleation.html) explains the hill that it has to climb.
+5. **Judge.** Three questions out of four belong to thermodynamics. The fourth one decides whether you have a product.
 
 ## Right for the wrong reason?
 
