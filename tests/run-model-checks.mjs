@@ -26,6 +26,7 @@ import { runCourseChecks } from "./course-models.mjs";
 import { runSelfChecks } from "./self-check.mjs";
 import { runSimulationChecks } from "./simulation-models.mjs";
 import { runFreezingChecks } from "./freezing-models.mjs";
+import { runCellChecks } from "./cell-models.mjs";
 
 const suites = {
   assistant: runAssistantChecks,
@@ -56,6 +57,7 @@ const suites = {
   selfCheck: runSelfChecks,
   simulation: runSimulationChecks,
   freezing: runFreezingChecks,
+  cells: runCellChecks,
 };
 
 export const results = {};

@@ -174,7 +174,10 @@
           "articles": [
             "when-molecules-react",
             "heat-and-yield-of-reactions",
-            "sites-that-fill"
+            "sites-that-fill",
+            "a-reaction-through-a-wire",
+            "a-battery-is-a-crowded-lattice",
+            "a-fuel-cell-in-a-hurry"
           ]
         }
       ]
@@ -552,6 +555,11 @@
         "kind": "further",
         "to": "chains-that-attract-by-charge",
         "text": "What if long chains carry opposite charges?"
+      },
+      {
+        "kind": "further",
+        "to": "a-battery-is-a-crowded-lattice",
+        "text": "Use the same neighbor energy to read a battery."
       }
     ],
     "diffusion-and-chemical-potential": [
@@ -668,6 +676,11 @@
         "kind": "ai",
         "to": "find-the-leak",
         "text": "Argue with a consultant who repairs the wrong machine."
+      },
+      {
+        "kind": "further",
+        "to": "a-fuel-cell-in-a-hurry",
+        "text": "Get work from hydrogen without a flame, and see what hurry costs."
       }
     ],
     "thinking-like-a-researcher": [
@@ -807,6 +820,49 @@
         "kind": "further",
         "to": "let-newton-move-the-molecules",
         "text": "Cool a small crowd of molecules yourself, and watch them slow down."
+      }
+    ],
+    "a-reaction-through-a-wire": [
+      {
+        "kind": "data",
+        "to": "what-powers-the-lemon",
+        "text": "Find out who pays for the energy of a lemon battery, with a nail and a scale."
+      },
+      {
+        "kind": "further",
+        "to": "charged-walls",
+        "text": "Look closely at the cloud of ions beside an electrode."
+      }
+    ],
+    "a-battery-is-a-crowded-lattice": [
+      {
+        "kind": "data",
+        "to": "read-the-fuel-gauge",
+        "text": "Design a gauge for a battery whose voltage never changes."
+      },
+      {
+        "kind": "further",
+        "to": "near-the-critical-point",
+        "text": "What happens to a plateau when the two phases become one?"
+      }
+    ],
+    "a-fuel-cell-in-a-hurry": [
+      {
+        "kind": "data",
+        "to": "a-van-that-runs-on-hydrogen",
+        "text": "Size a fuel cell for a day in the city, and compare it with an engine."
+      },
+      {
+        "kind": "further",
+        "to": "lost-work-and-separation",
+        "text": "Find lost work in machines of every kind."
+      }
+    ],
+    "charged-walls": [
+      {
+        "kind": "further",
+        "to": "a-reaction-through-a-wire",
+        "text": "Learn what sets the voltage of an electrode."
       }
     ]
   },

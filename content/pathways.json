@@ -2219,6 +2219,35 @@
           "filling-sites-together",
           "a-sorbent-that-lets-go"
         ]
+      },
+      {
+        "id": "wire",
+        "resource": "a-reaction-through-a-wire",
+        "prompt": "Turn a free energy into a voltage, and measure a solubility with it.",
+        "excursions": [
+          "a-voltage-from-counting",
+          "a-nerve-at-rest",
+          "what-powers-the-lemon"
+        ]
+      },
+      {
+        "id": "battery",
+        "resource": "a-battery-is-a-crowded-lattice",
+        "prompt": "Read a battery as a lattice that fills.",
+        "excursions": [
+          "fill-the-electrode",
+          "read-the-fuel-gauge"
+        ]
+      },
+      {
+        "id": "fuel-cell",
+        "resource": "a-fuel-cell-in-a-hurry",
+        "prompt": "Follow the lost volts of a fuel cell and design a van.",
+        "excursions": [
+          "burn-or-wire",
+          "hurry-the-cell",
+          "a-van-that-runs-on-hydrogen"
+        ]
       }
     ]
   },
