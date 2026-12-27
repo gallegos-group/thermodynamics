@@ -28,6 +28,7 @@ import { layerDefinitions } from "./layer-experiments.js";
 import { benchLabs } from "./bench-experiments.js";
 import { ladderDefinitions } from "./ladder-experiments.js";
 import { equationDefinitions } from "./equation-experiments.js";
+import { simulationDefinitions, simulationLabs } from "./simulation-experiments.js";
 
 const experiments = {
   "microstate-explorer": microstates,
@@ -42,7 +43,8 @@ const experiments = {
   ...foundationLabs,
   ...variationalLabs,
   ...benchLabs,
-  ...Object.fromEntries(Object.entries({ ...transferDefinitions, ...cycleDefinitions, ...limitDefinitions, ...gasDefinitions, ...moleculeDefinitions, ...exchangeDefinitions, ...realFluidDefinitions, ...phaseDefinitions, ...liquidDefinitions, ...mixtureDefinitions, ...reactionDefinitions, ...flowDefinitions, ...transportDefinitions, ...explorationDefinitions, ...assistantDefinitions, ...surfaceDefinitions, ...chargeDefinitions, ...scaleDefinitions, ...chainFilmDefinitions, ...ladderDefinitions, ...layerDefinitions, ...equationDefinitions })
+  ...simulationLabs,
+  ...Object.fromEntries(Object.entries({ ...transferDefinitions, ...cycleDefinitions, ...limitDefinitions, ...gasDefinitions, ...moleculeDefinitions, ...exchangeDefinitions, ...realFluidDefinitions, ...phaseDefinitions, ...liquidDefinitions, ...mixtureDefinitions, ...reactionDefinitions, ...flowDefinitions, ...transportDefinitions, ...explorationDefinitions, ...assistantDefinitions, ...surfaceDefinitions, ...chargeDefinitions, ...scaleDefinitions, ...chainFilmDefinitions, ...ladderDefinitions, ...layerDefinitions, ...equationDefinitions, ...simulationDefinitions })
     .map(([name, definition]) => [name, root => makeLab(root, definition)]))
 };
 

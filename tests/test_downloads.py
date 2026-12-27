@@ -42,6 +42,12 @@ class WorkbookPrograms(unittest.TestCase):
         self.assertLess(program.crack(0.75, 1, 6, 0.96, 0)[0], 0.5)
         self.assertGreater(program.crack(0.75, 1, 6, 0.98, 0)[0], 0.8)
 
+    def test_yes_or_no_program(self):
+        # The supplied program counts arrivals. The values quoted in the workbook come from this mistake.
+        shares = load("yes_or_no").walk()
+        for share, quoted in zip(shares, (0.201, 0.322, 0.193, 0.115, 0.069)):
+            self.assertAlmostEqual(share, quoted, delta=0.0006)
+
     def test_hard_sphere_program(self):
         program = load("hard_spheres")
         # Thin gas: virial series. Crowded box: small moves keep the crystal, larger ones melt it.
