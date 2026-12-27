@@ -2754,6 +2754,112 @@
       "description": "Race the molecules of a syrup against your refrigerator.",
       "theory": "glass-transition",
       "collection": "fluids"
+    },
+    "a-reaction-through-a-wire": {
+      "kind": "concept",
+      "page": "concepts/a-reaction-through-a-wire.html"
+    },
+    "a-battery-is-a-crowded-lattice": {
+      "kind": "concept",
+      "page": "concepts/a-battery-is-a-crowded-lattice.html"
+    },
+    "a-fuel-cell-in-a-hurry": {
+      "kind": "concept",
+      "page": "concepts/a-fuel-cell-in-a-hurry.html"
+    },
+    "voltage-as-free-energy": {
+      "kind": "concept",
+      "page": "concepts/a-reaction-through-a-wire.html",
+      "anchor": "work-that-is-not-from-a-volume",
+      "title": "Voltage as free energy",
+      "description": "A voltage is a free energy for each unit of charge."
+    },
+    "nernst-equation": {
+      "kind": "concept",
+      "page": "concepts/a-reaction-through-a-wire.html",
+      "anchor": "nernst-equation",
+      "title": "Nernst’s equation",
+      "description": "Add the crowding of the ions to the voltage of a reaction."
+    },
+    "membrane-voltage": {
+      "kind": "concept",
+      "page": "concepts/a-reaction-through-a-wire.html",
+      "anchor": "a-nerve-is-a-concentration-cell",
+      "title": "The voltage of a cell wall",
+      "description": "Ions that can cross a wall charge it until as many return as leave."
+    },
+    "insertion-voltage": {
+      "kind": "concept",
+      "page": "concepts/a-battery-is-a-crowded-lattice.html",
+      "anchor": "neighbors-who-push",
+      "title": "Voltage of a crowded solid",
+      "description": "Ions on sites with neighbors explain a sloping battery voltage."
+    },
+    "flat-voltage": {
+      "kind": "concept",
+      "page": "concepts/a-battery-is-a-crowded-lattice.html",
+      "anchor": "neighbors-who-pull",
+      "title": "A flat voltage is a phase transition",
+      "description": "A constant battery voltage shows that two solids coexist."
+    },
+    "reversible-cell-voltage": {
+      "kind": "concept",
+      "page": "concepts/a-fuel-cell-in-a-hurry.html",
+      "anchor": "the-promise",
+      "title": "The best voltage of a fuel cell",
+      "description": "Find the limit for hydrogen, and compare it with Carnot."
+    },
+    "fuel-cell-losses": {
+      "kind": "concept",
+      "page": "concepts/a-fuel-cell-in-a-hurry.html",
+      "anchor": "the-first-bill-getting-started",
+      "title": "The price of a current",
+      "description": "Starting, resistance, and supply take their share of the voltage."
+    },
+    "a-voltage-from-counting": {
+      "kind": "experiment",
+      "page": "lab/voltage-and-current.html",
+      "anchor": "a-voltage-from-counting",
+      "title": "A voltage from counting",
+      "description": "Get work from two beakers that differ only in their crowding.",
+      "theory": "nernst-equation",
+      "collection": "reactions"
+    },
+    "a-nerve-at-rest": {
+      "kind": "experiment",
+      "page": "lab/voltage-and-current.html",
+      "anchor": "a-nerve-at-rest",
+      "title": "A nerve at rest",
+      "description": "Predict the voltage of a muscle fiber, and add a small leak.",
+      "theory": "membrane-voltage",
+      "collection": "reactions"
+    },
+    "fill-the-electrode": {
+      "kind": "experiment",
+      "page": "lab/voltage-and-current.html",
+      "anchor": "fill-the-electrode",
+      "title": "Fill the electrode",
+      "description": "Put lithium ions on the sites of a solid and compare the voltage with real batteries.",
+      "theory": "insertion-voltage",
+      "collection": "reactions"
+    },
+    "burn-or-wire": {
+      "kind": "experiment",
+      "page": "lab/voltage-and-current.html",
+      "anchor": "burn-or-wire",
+      "title": "Burn it or wire it?",
+      "description": "Compare a perfect fuel cell with Carnot’s engine at every temperature.",
+      "theory": "reversible-cell-voltage",
+      "collection": "reactions"
+    },
+    "hurry-the-cell": {
+      "kind": "experiment",
+      "page": "lab/voltage-and-current.html",
+      "anchor": "hurry-the-cell",
+      "title": "Hurry the cell",
+      "description": "Ask a fuel cell for a current and see which loss takes the volts.",
+      "theory": "fuel-cell-losses",
+      "collection": "reactions"
     }
   },
   "browse": {
@@ -4256,6 +4362,76 @@
       "label": "Entropy that got stuck",
       "reverse": "What the law says about equilibrium",
       "description": "A glass keeps disorder down to the lowest temperatures."
+    },
+    {
+      "from": "when-molecules-react",
+      "to": "voltage-as-free-energy",
+      "label": "Send the electrons through a wire",
+      "reverse": "Where the free energy comes from",
+      "description": "The driving force of a reaction can be read from a voltmeter."
+    },
+    {
+      "from": "voltage-as-free-energy",
+      "to": "nernst-equation",
+      "label": "Add the crowding",
+      "reverse": "The voltage at standard states",
+      "description": "Dilution changes a voltage by its logarithm."
+    },
+    {
+      "from": "nernst-equation",
+      "to": "membrane-voltage",
+      "label": "Look at a nerve",
+      "reverse": "The formula behind it",
+      "description": "A living wall with selective gates is a concentration cell."
+    },
+    {
+      "from": "ions-in-solution",
+      "to": "nernst-equation",
+      "label": "Measure ions with a voltmeter",
+      "reverse": "Why activities differ from concentrations",
+      "description": "A voltage measures the chemical potential of an ion."
+    },
+    {
+      "from": "sites-that-fill",
+      "to": "insertion-voltage",
+      "label": "Fill a solid with ions",
+      "reverse": "The same sites on a surface",
+      "description": "Each filled site changes the voltage as pressure changes on a surface."
+    },
+    {
+      "from": "liquids-on-a-lattice",
+      "to": "insertion-voltage",
+      "label": "The same energy in a battery",
+      "reverse": "Where the neighbor term comes from",
+      "description": "One neighbor energy describes liquid mixtures and battery electrodes."
+    },
+    {
+      "from": "why-a-fluid-splits-in-two",
+      "to": "flat-voltage",
+      "label": "See it on a voltmeter",
+      "reverse": "The loop and its cure",
+      "description": "A flat voltage is the vapor pressure of lithium in a solid."
+    },
+    {
+      "from": "reversible-cell-voltage",
+      "to": "fuel-cell-losses",
+      "label": "Ask for a current",
+      "reverse": "What the best cell would do",
+      "description": "The reversible voltage is the starting point of every bill."
+    },
+    {
+      "from": "engines-refrigeration-and-property-diagrams",
+      "to": "reversible-cell-voltage",
+      "label": "Avoid the furnace",
+      "reverse": "Where Carnot’s limit comes from",
+      "description": "A fuel cell and the best possible engine share the same limit."
+    },
+    {
+      "from": "diffusion-and-chemical-potential",
+      "to": "fuel-cell-losses",
+      "label": "When supply sets the limit",
+      "reverse": "The law of the flow",
+      "description": "Diffusion of oxygen limits the current of a fuel cell."
     }
   ],
   "associations": {
@@ -4675,6 +4851,27 @@
     ],
     "glass-transition": [
       "cool-it-faster"
+    ],
+    "nernst-equation": [
+      "a-voltage-from-counting"
+    ],
+    "voltage-as-free-energy": [
+      "a-voltage-from-counting"
+    ],
+    "membrane-voltage": [
+      "a-nerve-at-rest"
+    ],
+    "insertion-voltage": [
+      "fill-the-electrode"
+    ],
+    "flat-voltage": [
+      "fill-the-electrode"
+    ],
+    "reversible-cell-voltage": [
+      "burn-or-wire"
+    ],
+    "fuel-cell-losses": [
+      "hurry-the-cell"
     ]
   }
 }

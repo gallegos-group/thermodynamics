@@ -85,6 +85,8 @@ For human hemoglobin [the half-filling pressure is about $26\,\mathrm{mmHg}$ and
 
 If every site helps its neighbors on a whole surface, the guests condense at once at a certain pressure. The filled fraction jumps. This is the [splitting of a fluid](why-a-fluid-splits-in-two.html) again, in two dimensions. A small team gives a steep curve, and an infinite team gives a phase transition.
 
+The next three articles follow a guest with a charge. When electrons must take another way than the ions, a reaction becomes [a voltage](a-reaction-through-a-wire.html), and a solid full of sites becomes [a battery](a-battery-is-a-crowded-lattice.html).
+
 ## Right for the wrong reason?
 
 **You see:** a loading curve rises and levels off, and the Langmuir equation fits.
