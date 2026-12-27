@@ -1858,6 +1858,34 @@
         "excursions": [
           "test-a-molecular-equation-of-state"
         ]
+      },
+      {
+        "id": "dice",
+        "resource": "a-liquid-made-of-yes-and-no",
+        "prompt": "Build a liquid from random moves and use it to judge a theory.",
+        "excursions": [
+          "a-rule-for-yes-and-no",
+          "your-own-liquid",
+          "the-program-that-forgot-to-wait"
+        ]
+      },
+      {
+        "id": "newton",
+        "resource": "let-newton-move-the-molecules",
+        "prompt": "Follow the molecules themselves, forward and backward.",
+        "excursions": [
+          "molecules-in-motion",
+          "can-you-send-them-home"
+        ]
+      },
+      {
+        "id": "price",
+        "resource": "the-price-of-one-more-molecule",
+        "prompt": "Find the boiling line from the welcome of a ghost.",
+        "excursions": [
+          "where-two-phases-agree",
+          "boil-argon-without-argon"
+        ]
       }
     ]
   },

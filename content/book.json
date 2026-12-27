@@ -130,7 +130,10 @@
             "attraction-as-a-perturbation",
             "molecules-that-are-chains",
             "sticky-spots-and-association",
-            "assembling-saft"
+            "assembling-saft",
+            "a-liquid-made-of-yes-and-no",
+            "let-newton-move-the-molecules",
+            "the-price-of-one-more-molecule"
           ]
         }
       ]
@@ -472,6 +475,11 @@
         "kind": "further",
         "to": "how-influence-spreads",
         "text": "Calculate the view from a molecule instead of measuring it."
+      },
+      {
+        "kind": "further",
+        "to": "a-liquid-made-of-yes-and-no",
+        "text": "Learn how the moving disks in this article were made."
       }
     ],
     "hard-spheres-the-skeleton-of-liquids": [
@@ -506,6 +514,11 @@
         "kind": "data",
         "to": "when-molecules-hold-on",
         "text": "Bring water to an equation that knows bonds and to one that does not."
+      },
+      {
+        "kind": "further",
+        "to": "a-liquid-made-of-yes-and-no",
+        "text": "Test a theory against molecules that you know exactly."
       }
     ],
     "ions-in-solution": [
@@ -541,6 +554,11 @@
         "kind": "ai",
         "to": "two-programs-one-histogram",
         "text": "Two programs claim to follow the swaps. Find out which one to believe."
+      },
+      {
+        "kind": "further",
+        "to": "a-liquid-made-of-yes-and-no",
+        "text": "Give the blind exchange a rule, and it simulates a real liquid."
       }
     ],
     "pairs-and-the-virial-expansion": [
@@ -676,6 +694,42 @@
         "kind": "data",
         "to": "an-equation-on-trial",
         "text": "Put an equation of your own on trial."
+      }
+    ],
+    "a-liquid-made-of-yes-and-no": [
+      {
+        "kind": "ai",
+        "to": "the-program-that-forgot-to-wait",
+        "text": "Let an AI write ten lines, and find the mistake that passes the obvious test."
+      },
+      {
+        "kind": "ai",
+        "to": "a-simulation-that-remembers",
+        "text": "A simulation can also remember how it began. Find out how to tell."
+      }
+    ],
+    "let-newton-move-the-molecules": [
+      {
+        "kind": "story",
+        "to": "running-backward",
+        "text": "Loschmidt asked Boltzmann what happens if every velocity is reversed. What would you have answered?"
+      },
+      {
+        "kind": "further",
+        "to": "diffusion-and-chemical-potential",
+        "text": "Turn the wandering of single molecules into a law for flow."
+      }
+    ],
+    "the-price-of-one-more-molecule": [
+      {
+        "kind": "further",
+        "to": "condensation-in-a-pore",
+        "text": "Let molecules enter and leave a narrow pore, and compare with a theory."
+      },
+      {
+        "kind": "further",
+        "to": "interfaces-and-nucleation",
+        "text": "Ask what a drop pays for its surface, which our two boxes avoid."
       }
     ]
   },

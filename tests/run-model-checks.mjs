@@ -24,6 +24,7 @@ import { runOneSumChecks } from "./one-sum-models.mjs";
 import { runEquationChecks } from "./equation-models.mjs";
 import { runCourseChecks } from "./course-models.mjs";
 import { runSelfChecks } from "./self-check.mjs";
+import { runSimulationChecks } from "./simulation-models.mjs";
 
 const suites = {
   assistant: runAssistantChecks,
@@ -52,6 +53,7 @@ const suites = {
   equation: runEquationChecks,
   course: runCourseChecks,
   selfCheck: runSelfChecks,
+  simulation: runSimulationChecks,
 };
 
 export const results = {};

@@ -2559,6 +2559,82 @@
       "description": "Heat a closed cylinder and watch the liquid level and the pressure.",
       "theory": "vapor-pressure",
       "collection": "equations"
+    },
+    "a-liquid-made-of-yes-and-no": {
+      "kind": "concept",
+      "page": "concepts/a-liquid-made-of-yes-and-no.html"
+    },
+    "let-newton-move-the-molecules": {
+      "kind": "concept",
+      "page": "concepts/let-newton-move-the-molecules.html"
+    },
+    "the-price-of-one-more-molecule": {
+      "kind": "concept",
+      "page": "concepts/the-price-of-one-more-molecule.html"
+    },
+    "metropolis-rule": {
+      "kind": "concept",
+      "page": "concepts/a-liquid-made-of-yes-and-no.html",
+      "anchor": "which-rule-is-fair",
+      "title": "The Metropolis rule",
+      "description": "Accept an uphill move with the chance that keeps the traffic balanced."
+    },
+    "molecular-dynamics": {
+      "kind": "concept",
+      "page": "concepts/let-newton-move-the-molecules.html",
+      "anchor": "from-forces-to-a-film",
+      "title": "Molecular dynamics",
+      "description": "Move molecules by Newton’s laws in short steps."
+    },
+    "test-particle-insertion": {
+      "kind": "concept",
+      "page": "concepts/the-price-of-one-more-molecule.html",
+      "anchor": "a-visitor-who-is-never-let-in",
+      "title": "Widom’s test particle",
+      "description": "Find the chemical potential from visitors who are never let in."
+    },
+    "simulated-coexistence": {
+      "kind": "concept",
+      "page": "concepts/the-price-of-one-more-molecule.html",
+      "anchor": "find-the-boiling-line-without-a-bubble",
+      "title": "Coexistence from two boxes",
+      "description": "Match pressure and chemical potential of two simulated phases."
+    },
+    "a-rule-for-yes-and-no": {
+      "kind": "experiment",
+      "page": "lab/simulate-a-liquid.html",
+      "anchor": "a-rule-for-yes-and-no",
+      "title": "A rule for yes and no",
+      "description": "Choose when a random move is accepted, and see which rule finds the warm bath.",
+      "theory": "metropolis-rule",
+      "collection": "fluids"
+    },
+    "your-own-liquid": {
+      "kind": "experiment",
+      "page": "lab/simulate-a-liquid.html",
+      "anchor": "your-own-liquid",
+      "title": "Your own liquid",
+      "description": "Run molecules in three dimensions and put van der Waals on trial.",
+      "theory": "metropolis-rule",
+      "collection": "fluids"
+    },
+    "molecules-in-motion": {
+      "kind": "experiment",
+      "page": "lab/simulate-a-liquid.html",
+      "anchor": "molecules-in-motion",
+      "title": "Molecules in motion",
+      "description": "Cool a crowd that knows only Newton’s laws, or send it back to where it came from.",
+      "theory": "molecular-dynamics",
+      "collection": "fluids"
+    },
+    "where-two-phases-agree": {
+      "kind": "experiment",
+      "page": "lab/simulate-a-liquid.html",
+      "anchor": "where-two-phases-agree",
+      "title": "Where two phases agree",
+      "description": "Match pressure and price in two boxes to find the boiling line.",
+      "theory": "simulated-coexistence",
+      "collection": "fluids"
     }
   },
   "browse": {
@@ -3949,6 +4025,55 @@
       "label": "Reverse the sign",
       "reverse": "The mirror image",
       "description": "Walls that offer too little push the transition above saturation."
+    },
+    {
+      "from": "finite-reservoir-and-canonical-ensemble",
+      "to": "metropolis-rule",
+      "label": "Sample without the sum",
+      "reverse": "Where the weight comes from",
+      "description": "A rule built from ratios visits every state as often as the canonical distribution demands."
+    },
+    {
+      "from": "metropolis-rule",
+      "to": "molecular-dynamics",
+      "label": "Replace the dice by Newton",
+      "reverse": "Replace Newton by dice",
+      "description": "Two ways to walk through the arrangements lead to the same averages."
+    },
+    {
+      "from": "molecular-dynamics",
+      "to": "entropy-and-statistical-irreversibility",
+      "label": "Run the film backward",
+      "reverse": "Test it with molecules",
+      "description": "Reversed velocities bring a crowd home, but only with nearly perfect knowledge."
+    },
+    {
+      "from": "molecular-dynamics",
+      "to": "random-walk-diffusion",
+      "label": "Measure the wandering",
+      "reverse": "From a film of molecules",
+      "description": "The square of the distance grows in proportion to time."
+    },
+    {
+      "from": "matter-crossing-a-boundary",
+      "to": "test-particle-insertion",
+      "label": "Measure the price in a crowd",
+      "reverse": "What the price means",
+      "description": "The average welcome of a ghost molecule gives the chemical potential."
+    },
+    {
+      "from": "test-particle-insertion",
+      "to": "simulated-coexistence",
+      "label": "Compare two boxes",
+      "reverse": "How each price is found",
+      "description": "Equal pressure and equal price define the boiling line."
+    },
+    {
+      "from": "why-a-fluid-splits-in-two",
+      "to": "simulated-coexistence",
+      "label": "Do it without a theory",
+      "reverse": "The conditions used",
+      "description": "The same two conditions, applied to simulated boxes."
     }
   ],
   "associations": {
@@ -4334,6 +4459,20 @@
     ],
     "azeotrope": [
       "fit-a-mixture"
+    ],
+    "metropolis-rule": [
+      "a-rule-for-yes-and-no",
+      "your-own-liquid",
+      "canonical-monte-carlo"
+    ],
+    "molecular-dynamics": [
+      "molecules-in-motion"
+    ],
+    "test-particle-insertion": [
+      "your-own-liquid"
+    ],
+    "simulated-coexistence": [
+      "where-two-phases-agree"
     ]
   }
 }
