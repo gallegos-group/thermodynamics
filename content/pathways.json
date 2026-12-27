@@ -1886,6 +1886,14 @@
           "where-two-phases-agree",
           "boil-argon-without-argon"
         ]
+      },
+      {
+        "id": "melting",
+        "resource": "why-crystals-melt",
+        "prompt": "Find out when a crystal gives up its order.",
+        "excursions": [
+          "crystal-or-liquid"
+        ]
       }
     ]
   },
@@ -2137,6 +2145,26 @@
           "strangers-in-a-crowd",
           "drinking-the-sea",
           "a-pipe-into-the-deep-sea"
+        ]
+      },
+      {
+        "id": "dissolving",
+        "resource": "how-crystals-dissolve",
+        "prompt": "Predict a solubility from the melting point, and salt a bridge.",
+        "excursions": [
+          "how-much-dissolves",
+          "the-coldest-mixture",
+          "choose-a-road-salt",
+          "clean-it-by-cooling"
+        ]
+      },
+      {
+        "id": "extraction",
+        "resource": "a-guest-between-two-liquids",
+        "prompt": "Share a guest between two liquids and spend little solvent.",
+        "excursions": [
+          "share-the-solvent",
+          "divide-the-solvent"
         ]
       },
       {
@@ -2458,6 +2486,14 @@
         "excursions": [
           "which-model-of-a-crystal",
           "crystal-detective"
+        ]
+      },
+      {
+        "id": "glass",
+        "resource": "the-liquid-that-never-arrived",
+        "prompt": "Cool a syrup until its molecules run out of time.",
+        "excursions": [
+          "cool-it-faster"
         ]
       },
       {

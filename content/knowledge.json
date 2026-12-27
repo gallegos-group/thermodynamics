@@ -2635,6 +2635,125 @@
       "description": "Match pressure and price in two boxes to find the boiling line.",
       "theory": "simulated-coexistence",
       "collection": "fluids"
+    },
+    "why-crystals-melt": {
+      "kind": "concept",
+      "page": "concepts/why-crystals-melt.html"
+    },
+    "how-crystals-dissolve": {
+      "kind": "concept",
+      "page": "concepts/how-crystals-dissolve.html"
+    },
+    "a-guest-between-two-liquids": {
+      "kind": "concept",
+      "page": "concepts/a-guest-between-two-liquids.html"
+    },
+    "the-liquid-that-never-arrived": {
+      "kind": "concept",
+      "page": "concepts/the-liquid-that-never-arrived.html"
+    },
+    "melting-balance": {
+      "kind": "concept",
+      "page": "concepts/why-crystals-melt.html",
+      "anchor": "two-falling-lines",
+      "title": "Melting",
+      "description": "Compare the price of a molecule in a crystal and in its liquid."
+    },
+    "freezing-without-attraction": {
+      "kind": "concept",
+      "page": "concepts/why-crystals-melt.html",
+      "anchor": "balls-that-freeze-without-bonds",
+      "title": "Freezing by crowding",
+      "description": "Hard balls form a crystal because order gives each of them more room."
+    },
+    "ideal-solubility": {
+      "kind": "concept",
+      "page": "concepts/how-crystals-dissolve.html",
+      "anchor": "an-old-formula-in-new-clothes",
+      "title": "Solubility of a solid",
+      "description": "Predict from the crystal alone how much of it dissolves."
+    },
+    "eutectic-point": {
+      "kind": "concept",
+      "page": "concepts/how-crystals-dissolve.html",
+      "anchor": "the-coldest-mixture",
+      "title": "The eutectic",
+      "description": "Find the lowest temperature at which a mixture is still liquid."
+    },
+    "partition-coefficient": {
+      "kind": "concept",
+      "page": "concepts/a-guest-between-two-liquids.html",
+      "anchor": "one-price-two-crowds",
+      "title": "Partition coefficient",
+      "description": "A guest shares itself between two liquids by a Boltzmann factor."
+    },
+    "counter-current-extraction": {
+      "kind": "concept",
+      "page": "concepts/a-guest-between-two-liquids.html",
+      "anchor": "how-to-spend-a-liter",
+      "title": "Extraction in opposite directions",
+      "description": "Use a solvent many times by letting it meet cleaner and cleaner water."
+    },
+    "glass-transition": {
+      "kind": "concept",
+      "page": "concepts/the-liquid-that-never-arrived.html",
+      "anchor": "two-clocks",
+      "title": "The glass transition",
+      "description": "A liquid falls out of equilibrium when its molecules need more time than you give."
+    },
+    "crystal-or-liquid": {
+      "kind": "experiment",
+      "page": "lab/freezing-and-dissolving.html",
+      "anchor": "crystal-or-liquid",
+      "title": "Crystal or liquid?",
+      "description": "Heat or press a crystal and watch two prices cross.",
+      "theory": "melting-balance",
+      "collection": "fluids"
+    },
+    "how-much-dissolves": {
+      "kind": "experiment",
+      "page": "lab/freezing-and-dissolving.html",
+      "anchor": "how-much-dissolves",
+      "title": "How much dissolves?",
+      "description": "Predict a solubility from the melting point, and test it in thirteen solvents.",
+      "theory": "ideal-solubility",
+      "collection": "mixtures"
+    },
+    "the-coldest-mixture": {
+      "kind": "experiment",
+      "page": "lab/freezing-and-dissolving.html",
+      "anchor": "the-coldest-mixture",
+      "title": "The coldest mixture",
+      "description": "Freeze a mixture, see which crystal comes first, and find the eutectic.",
+      "theory": "eutectic-point",
+      "collection": "mixtures"
+    },
+    "keep-the-road-wet": {
+      "kind": "experiment",
+      "page": "lab/freezing-and-dissolving.html",
+      "anchor": "keep-the-road-wet",
+      "title": "Keep the road wet",
+      "description": "Count ions in strong brines and find out where counting fails.",
+      "theory": "eutectic-point",
+      "collection": "mixtures"
+    },
+    "share-the-solvent": {
+      "kind": "experiment",
+      "page": "lab/freezing-and-dissolving.html",
+      "anchor": "share-the-solvent",
+      "title": "Share the solvent",
+      "description": "Wash a guest out of water with fresh portions or in opposite directions.",
+      "theory": "counter-current-extraction",
+      "collection": "mixtures"
+    },
+    "cool-it-faster": {
+      "kind": "experiment",
+      "page": "lab/freezing-and-dissolving.html",
+      "anchor": "cool-it-faster",
+      "title": "Cool it faster",
+      "description": "Race the molecules of a syrup against your refrigerator.",
+      "theory": "glass-transition",
+      "collection": "fluids"
     }
   },
   "browse": {
@@ -4074,6 +4193,69 @@
       "label": "Do it without a theory",
       "reverse": "The conditions used",
       "description": "The same two conditions, applied to simulated boxes."
+    },
+    {
+      "from": "why-a-fluid-splits-in-two",
+      "to": "melting-balance",
+      "label": "Add a crystal",
+      "reverse": "Where the slope rule comes from",
+      "description": "The balance of two prices also decides when a crystal melts."
+    },
+    {
+      "from": "hard-spheres-the-skeleton-of-liquids",
+      "to": "freezing-without-attraction",
+      "label": "Crowd them until they freeze",
+      "reverse": "The fluid before it freezes",
+      "description": "Above a certain crowding, order leaves more room than disorder."
+    },
+    {
+      "from": "melting-balance",
+      "to": "ideal-solubility",
+      "label": "Dilute the liquid",
+      "reverse": "The price of the crystal",
+      "description": "A guest leaves its crystal until the gain from dilution is used up."
+    },
+    {
+      "from": "ideal-solubility",
+      "to": "eutectic-point",
+      "label": "Let both partners freeze",
+      "reverse": "One curve of two",
+      "description": "Two freezing curves meet at the coldest liquid."
+    },
+    {
+      "from": "osmotic-pressure",
+      "to": "eutectic-point",
+      "label": "Go to strong brines",
+      "reverse": "Counting in weak ones",
+      "description": "Counting particles explains weak salt solutions and fails for strong ones."
+    },
+    {
+      "from": "mixtures-and-the-phase-rule",
+      "to": "partition-coefficient",
+      "label": "Offer a second liquid",
+      "reverse": "What an activity coefficient means",
+      "description": "The ratio of two activity coefficients tells where a guest prefers to be."
+    },
+    {
+      "from": "partition-coefficient",
+      "to": "counter-current-extraction",
+      "label": "Repeat it cleverly",
+      "reverse": "What one contact does",
+      "description": "Opposite streams use the same preference again and again."
+    },
+    {
+      "from": "melting-balance",
+      "to": "glass-transition",
+      "label": "Miss the crystal",
+      "reverse": "What the liquid should have done",
+      "description": "A liquid that does not find its crystal in time becomes a glass."
+    },
+    {
+      "from": "third-law-and-absolute-entropy",
+      "to": "glass-transition",
+      "label": "Entropy that got stuck",
+      "reverse": "What the law says about equilibrium",
+      "description": "A glass keeps disorder down to the lowest temperatures."
     }
   ],
   "associations": {
@@ -4473,6 +4655,26 @@
     ],
     "simulated-coexistence": [
       "where-two-phases-agree"
+    ],
+    "melting-balance": [
+      "crystal-or-liquid"
+    ],
+    "ideal-solubility": [
+      "how-much-dissolves",
+      "the-coldest-mixture"
+    ],
+    "eutectic-point": [
+      "the-coldest-mixture",
+      "keep-the-road-wet"
+    ],
+    "partition-coefficient": [
+      "share-the-solvent"
+    ],
+    "counter-current-extraction": [
+      "share-the-solvent"
+    ],
+    "glass-transition": [
+      "cool-it-faster"
     ]
   }
 }
