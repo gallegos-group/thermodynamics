@@ -91,7 +91,7 @@ For salts the ideal law fails much earlier. Ions feel each other over long dista
 
 **A rival:** the solute attracts the water and holds it back.
 
-Then sugar, urea, and alcohol should differ, because they hold water with different strength. At equal numbers they agree in the dilute limit. Counting explains this, and holding does not. The rival returns at higher concentration, where the substances do begin to differ. The deviation is where the attraction can be seen.
+Then sugar, urea, and alcohol should differ, because they hold water with different strength. At equal numbers they agree in the dilute limit. Counting explains this, and holding does not. The rival returns at higher concentration, where the substances do begin to differ. The deviation is where the attraction can be seen. You can watch it happen in [a strong brine](how-crystals-dissolve.html#salt-on-the-road).
 
 ## Test your intuition
 

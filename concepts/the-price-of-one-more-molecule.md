@@ -116,7 +116,7 @@ Read it from the top. Repairing the crowding removes most of the error of van de
 
 Dice give the pressure, Newton gives the time, and a ghost gives the price. With these three you can boil a liquid that exists only in your computer, and you can use it as a judge between a theory and a measurement.
 
-All of this was for one kind of molecule. The [next part](choosing-what-to-hold-fixed.html) mixes them. Whenever a theory there makes a promise, you know now how somebody could check it.
+One thing never happened in our boxes: the molecules did not form a crystal. [Why should they](why-crystals-melt.html)? That is the last question of this part. All of this was also for one kind of molecule, and the [part after it](choosing-what-to-hold-fixed.html) mixes them. Whenever a theory there makes a promise, you know now how somebody could check it.
 
 ## Right for the wrong reason?
 

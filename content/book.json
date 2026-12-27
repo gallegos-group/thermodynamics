@@ -133,7 +133,8 @@
             "assembling-saft",
             "a-liquid-made-of-yes-and-no",
             "let-newton-move-the-molecules",
-            "the-price-of-one-more-molecule"
+            "the-price-of-one-more-molecule",
+            "why-crystals-melt"
           ]
         }
       ]
@@ -155,6 +156,8 @@
             "local-composition-and-activity-models",
             "boiling-a-mixture",
             "dilute-solutions",
+            "how-crystals-dissolve",
+            "a-guest-between-two-liquids",
             "ions-in-solution",
             "choosing-a-model"
           ]
@@ -248,6 +251,7 @@
         {
           "articles": [
             "the-crystal-that-would-not-warm",
+            "the-liquid-that-never-arrived",
             "rubber-bands-and-entropy",
             "the-demon-and-the-price-of-forgetting",
             "light-as-a-gas"
@@ -439,6 +443,11 @@
         "kind": "trail",
         "to": "the-crystal-that-would-not-warm",
         "text": "Why the heat capacity of every crystal vanishes in the cold."
+      },
+      {
+        "kind": "further",
+        "to": "the-liquid-that-never-arrived",
+        "text": "See how a glass keeps its entropy."
       }
     ],
     "sites-that-fill": [
@@ -468,6 +477,11 @@
         "kind": "further",
         "to": "condensation-in-a-pore",
         "text": "What does a vapor do in a pore that is a few molecules wide?"
+      },
+      {
+        "kind": "further",
+        "to": "why-crystals-melt",
+        "text": "Apply the same barrier to water that forgets to freeze."
       }
     ],
     "what-a-liquid-looks-like": [
@@ -497,6 +511,11 @@
         "kind": "ai",
         "to": "a-simulation-that-remembers",
         "text": "Let an AI simulate the crowd, and find out what the result has not forgotten."
+      },
+      {
+        "kind": "further",
+        "to": "why-crystals-melt",
+        "text": "Crowd the hard balls further, and they build a crystal."
       }
     ],
     "assembling-saft": [
@@ -730,6 +749,64 @@
         "kind": "further",
         "to": "interfaces-and-nucleation",
         "text": "Ask what a drop pays for its surface, which our two boxes avoid."
+      }
+    ],
+    "why-crystals-melt": [
+      {
+        "kind": "further",
+        "to": "the-liquid-that-never-arrived",
+        "text": "What happens to a liquid that never finds its crystal?"
+      },
+      {
+        "kind": "further",
+        "to": "interfaces-and-nucleation",
+        "text": "Ask what the first tiny crystal has to pay for its surface."
+      }
+    ],
+    "how-crystals-dissolve": [
+      {
+        "kind": "data",
+        "to": "choose-a-road-salt",
+        "text": "Keep a bridge free of ice at three temperatures, with measured brines."
+      },
+      {
+        "kind": "data",
+        "to": "clean-it-by-cooling",
+        "text": "Purify a solid by crystallization, and find where the dirt hides."
+      },
+      {
+        "kind": "further",
+        "to": "interfaces-and-nucleation",
+        "text": "A crystal needs a beginning. Find the barrier that it must cross."
+      }
+    ],
+    "a-guest-between-two-liquids": [
+      {
+        "kind": "data",
+        "to": "divide-the-solvent",
+        "text": "Size an extraction for acetic acid, and find the surprise at the end."
+      },
+      {
+        "kind": "further",
+        "to": "lost-work-and-separation",
+        "text": "Find the least work that any separation needs."
+      },
+      {
+        "kind": "depth",
+        "to": "coacervates-in-a-pore",
+        "text": "Two liquids made of the same water: an advanced look at charged chains."
+      }
+    ],
+    "the-liquid-that-never-arrived": [
+      {
+        "kind": "further",
+        "to": "third-law-and-absolute-entropy",
+        "text": "See why a glass does not break the third law."
+      },
+      {
+        "kind": "further",
+        "to": "let-newton-move-the-molecules",
+        "text": "Cool a small crowd of molecules yourself, and watch them slow down."
       }
     ]
   },
